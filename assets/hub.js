@@ -300,7 +300,7 @@
   });
 })();
 
-/* Hugo's Learning Center — hub header quote rotator (Pliny the Elder / Francis Bacon / Umberto Eco / Wendell Phillips / Carlos Ruiz Zafón).
+/* Hugo's Learning Center — hub header quote rotator (Pliny the Elder / Francis Bacon / Umberto Eco / Wendell Phillips / Carlos Ruiz Zafón / Zhu Xi).
    Crossfades every ~4.75s; pauses while hovered or focused; indicator dots (click / arrow keys) switch anytime.
    Slides share one grid cell, so the rotator keeps the height of the tallest quote and switching never shifts the layout. */
 (function(){
