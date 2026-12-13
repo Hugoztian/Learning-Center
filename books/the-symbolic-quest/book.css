@@ -74,3 +74,74 @@
 .cues-table{min-width:560px}
 @media (max-width:760px){.fn-stack{grid-template-columns:1fr}}
 @media (max-width:620px){.ba{grid-template-columns:1fr}.psy-hint{display:block}.psy-card{padding:12px}}
+
+/* ===== Dynamic learning widgets (Book #5 follow-up) ===== */
+.ep-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ep-list li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.93rem;border-bottom:1px dashed var(--line);padding-bottom:5px}
+.ep-list li:last-child{border-bottom:0}
+.ep-list small{color:var(--mut);white-space:nowrap;font-size:.8rem}
+.psy-svg .psy-part{cursor:pointer;outline:none}
+.psy-svg .psy-part:focus-visible .shape{stroke-width:5;filter:drop-shadow(0 0 4px var(--teal))}
+.psy-svg .psy-part.pin .shape{stroke-width:5}
+.psy-inspector{--c:var(--teal);margin-top:16px;border:1px solid color-mix(in srgb,var(--c) 45%,var(--line));border-left:6px solid var(--c);border-radius:12px;background:color-mix(in srgb,var(--c) 8%,var(--panel));padding:14px 16px}
+.ins-kicker{display:block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.psy-inspector h3{margin:2px 0 6px;font-size:1.25rem}
+.psy-inspector p{margin:0 0 8px}
+.ins-cue{color:var(--mut);font-size:.93rem}
+.ins-cue b{color:var(--ink)}
+.ins-jump[hidden],.ins-cue[hidden],.type-stack[hidden],#typeStack[hidden],#typeStress[hidden],.quiz-nav .btn[hidden],.quiz-fb[hidden]{display:none}
+.psy-leg[aria-pressed=true]{box-shadow:0 0 0 2px var(--c)}
+.types-table td{padding:4px}
+.type-cell{display:block;width:100%;min-height:100%;text-align:left;font:inherit;font-size:.9rem;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:9px;padding:8px 10px;cursor:pointer;transition:background .15s,border-color .15s,box-shadow .15s}
+.type-cell:hover{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 8%,var(--panel))}
+.type-cell:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.type-cell.sel{border-color:var(--teal);background:var(--teal-soft);box-shadow:0 0 0 2px var(--teal);font-weight:600}
+.type-cell.sel::before{content:"Dominant · ";color:var(--teal-d);font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;display:block}
+.type-cell.aux{border:1.5px dashed var(--pc2);background:color-mix(in srgb,var(--pc2) 9%,var(--panel))}
+.type-cell.aux::before{content:"Auxiliary option · ";color:var(--pc2);font-weight:700;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;display:block}
+.type-cell.inf{border:2px dotted var(--pc3);background:color-mix(in srgb,var(--pc3) 9%,var(--panel))}
+.type-cell.inf::before{content:"Inferior · ";color:var(--pc3);font-weight:700;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;display:block}
+.type-out{margin-top:14px}
+.type-prompt{color:var(--mut);margin:0;padding:10px 14px;border:1px dashed var(--line);border-radius:10px}
+.type-stress{margin:12px 0 0;padding:10px 14px;border-radius:10px;background:var(--gold-soft);font-size:.94rem}
+.type-stress b{color:var(--gold)}
+.fn-explain{margin:16px 0 8px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+
+/* quiz */
+.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:.9rem;color:var(--mut)}
+.quiz-score{font-weight:700;color:var(--teal-d)}
+.quiz-bar{height:6px;border-radius:999px;background:var(--panel2);margin:8px 0 14px;overflow:hidden}
+.quiz-bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.quiz-ep{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 4px}
+.quiz-q{font-family:var(--serif);font-size:1.15rem;margin:0 0 12px}
+.quiz-opts{display:grid;gap:8px}
+.quiz-opt{text-align:left;font:inherit;color:var(--ink);background:var(--panel2);border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;transition:border-color .15s,background .15s}
+.quiz-opt:hover:not(:disabled){border-color:var(--teal)}
+.quiz-opt:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.quiz-opt:disabled{cursor:default;opacity:.95}
+.quiz-opt.correct{border-color:var(--teal);background:var(--teal-soft)}
+.quiz-opt.correct::after{content:" ✓";color:var(--teal-d);font-weight:700}
+.quiz-opt.wrong{border-color:var(--pc3);background:color-mix(in srgb,var(--pc3) 12%,var(--panel))}
+.quiz-opt.wrong::after{content:" ✗";color:var(--pc3);font-weight:700}
+.quiz-fb{margin-top:12px;padding:10px 14px;border-radius:10px;font-size:.95rem;border-left:4px solid var(--teal);background:var(--teal-soft)}
+.quiz-fb.no{border-left-color:var(--pc3);background:color-mix(in srgb,var(--pc3) 10%,var(--panel))}
+.quiz-fb b{color:var(--teal-d)}
+.quiz-fb.no b{color:var(--pc3)}
+.quiz-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.quiz-result{text-align:center;padding:14px}
+.quiz-result b{display:block;font-family:var(--serif);font-size:2.4rem;color:var(--teal-d)}
+.quiz-result p{margin:4px 0 0;color:var(--mut)}
+
+/* try this */
+.try-list{display:grid;gap:10px}
+.try-item{border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
+.try-item summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px}
+.try-item summary::-webkit-details-marker{display:none}
+.try-ep{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-d);background:var(--teal-soft);border-radius:999px;padding:3px 9px}
+.try-item summary b{font-family:var(--serif);font-size:1.05rem}
+.try-chev{margin-left:auto;color:var(--mut);transition:transform .2s}
+.try-item[open] .try-chev{transform:rotate(180deg)}
+.try-body{padding:0 16px 14px}
+.try-body p{margin:0;background:var(--gold-soft);border-radius:8px;padding:10px 12px}
+#quiz,#trythis{scroll-margin-top:80px}
+@media (max-width:620px){.ep-list li{flex-direction:column;gap:0}.types-table td{padding:3px}.type-cell{padding:7px 8px;font-size:.84rem}}

@@ -570,17 +570,32 @@
       "episodes": [
         {
           "num": 1,
-          "title": "The Hidden Architecture of the Psyche",
+          "title": "The Symbolic Mind and the Unconscious",
           "ready": false
         },
         {
           "num": 2,
-          "title": "The Inner Cast of Characters",
+          "title": "Complexes, Archetypes and Your Personal Myth",
           "ready": false
         },
         {
           "num": 3,
-          "title": "The Quest for Wholeness",
+          "title": "Psychological Types, Persona and Shadow",
+          "ready": false
+        },
+        {
+          "num": 4,
+          "title": "Relatedness, Anima and Animus",
+          "ready": false
+        },
+        {
+          "num": 5,
+          "title": "The Self and the Complex of Identity",
+          "ready": false
+        },
+        {
+          "num": 6,
+          "title": "Phases of Life and Living Symbolically",
           "ready": false
         }
       ]
