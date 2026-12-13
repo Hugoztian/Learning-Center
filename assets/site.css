@@ -237,14 +237,14 @@ footer img{width:30px;height:30px;vertical-align:middle;margin-right:8px}
 }
 
 /* ===== Calm left-to-right brand shimmer (Hugo's Learning Center / The Great Library) =====
-   5.9s cycle: an unhurried sweep across the letters (~0-62%), then a calm rest (~62-100%). */
+   3.9s cycle: a smooth sweep across the letters (~0-62%), then a calm rest (~62-100%). */
 .brand > span{
   --shim-base:#2a2620; --shim-mid:#c88b2e; --shim-hi:#e3ae4f;
   line-height:1.22; padding:.06em .06em .16em; margin:-.06em -.06em -.16em; /* room for descenders (g) */
   background-image:linear-gradient(100deg,var(--shim-base) 0%,var(--shim-base) 40%,var(--shim-mid) 47%,var(--shim-hi) 50%,var(--shim-mid) 53%,var(--shim-base) 60%,var(--shim-base) 100%);
   background-size:260% 100%; background-repeat:no-repeat; background-position:100% 0;
   -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
-  animation:brandShimmer 5.9s cubic-bezier(.45,.05,.55,.95) infinite;
+  animation:brandShimmer 3.9s cubic-bezier(.45,.05,.55,.95) infinite;
 }
 .brand > span > small{
   --shim-base:#7a6c52; --shim-mid:#b8822a; --shim-hi:#d9a244;
@@ -252,7 +252,7 @@ footer img{width:30px;height:30px;vertical-align:middle;margin-right:8px}
   background-image:linear-gradient(100deg,var(--shim-base) 0%,var(--shim-base) 40%,var(--shim-mid) 47%,var(--shim-hi) 50%,var(--shim-mid) 53%,var(--shim-base) 60%,var(--shim-base) 100%);
   background-size:260% 100%; background-repeat:no-repeat; background-position:100% 0;
   -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
-  animation:brandShimmer 5.9s cubic-bezier(.45,.05,.55,.95) infinite;
+  animation:brandShimmer 3.9s cubic-bezier(.45,.05,.55,.95) infinite;
 }
 :root[data-theme=dark] .brand > span{
   --shim-base:rgba(235,229,217,.62); --shim-mid:#f6e7c4; --shim-hi:#ffffff;
@@ -298,9 +298,29 @@ h2{font-weight:700;line-height:1.15}
 h3,h4{font-weight:600}
 .brand{font-family:var(--font-display);letter-spacing:-0.018em}
 .brand small{font-family:var(--font-sans)}
-.hero h1.hero-quote{font-family:var(--font-display);font-weight:700;letter-spacing:-0.028em;line-height:1.14}
+.hero .hero-quote{font-family:var(--font-display);font-weight:700;letter-spacing:-0.028em;line-height:1.14}
 .hero .hero-attrib{font-family:var(--font-sans);font-style:normal;font-weight:500;letter-spacing:-0.006em;margin:0}
 .book-hero h1,.book-hero .bt{font-family:var(--font-display);letter-spacing:-0.028em;line-height:1.12}
 .section-head h2{letter-spacing:-0.018em}
 .rcard h3,.rcard h3 a{font-family:var(--font-display);letter-spacing:-0.018em;line-height:1.18}
 code,kbd,samp,pre{font-family:var(--font-mono)}
+
+/* ===== Epigraph quote shimmer (hub hero): same left-to-right sweep, 3.9s cycle, starts 0.9s after the header title ===== */
+.hero .hero-quote{
+  --shim-base:#2a2620; --shim-mid:#c88b2e; --shim-hi:#e3ae4f;
+  display:inline-block; max-width:100%;
+  padding:.04em .08em .14em; margin-top:calc(10px - .04em); margin-bottom:calc(8px - .14em); margin-left:-.08em; /* room for descenders (g, y) */
+  background-image:linear-gradient(100deg,var(--shim-base) 0%,var(--shim-base) 40%,var(--shim-mid) 47%,var(--shim-hi) 50%,var(--shim-mid) 53%,var(--shim-base) 60%,var(--shim-base) 100%);
+  background-size:260% 100%; background-repeat:no-repeat; background-position:100% 0;
+  -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
+  animation:brandShimmer 3.9s cubic-bezier(.45,.05,.55,.95) .9s infinite backwards;
+}
+:root[data-theme=dark] .hero .hero-quote{
+  --shim-base:rgba(235,229,217,.66); --shim-mid:#f6e7c4; --shim-hi:#ffffff;
+}
+@media (prefers-reduced-motion: reduce){
+  .hero .hero-quote{
+    animation:none; background-image:none; -webkit-background-clip:border-box; background-clip:border-box;
+    -webkit-text-fill-color:currentColor; color:var(--ink);
+  }
+}

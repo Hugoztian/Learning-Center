@@ -46,7 +46,7 @@
       var usedCats={}; books.forEach(function(b){ (b.categories||[]).forEach(function(c){ usedCats[c]=1; }); });
       var hookTotal = books.reduce(function(n,b){ return n+(b.hooks||[]).length; },0);
       var stats={ books:books.length, categories:Object.keys(usedCats).length, videos:books.filter(videoReady).length, hooks:hookTotal };
-      Object.keys(stats).forEach(function(k){ var el=document.querySelector('[data-stat="'+k+'"]'); if(el) el.textContent=stats[k]; });
+      Object.keys(stats).forEach(function(k){ var el=document.getElementById('stat-'+k) || (k==='categories' ? document.getElementById('stat-cats') : null) || document.querySelector('[data-stat="'+k+'"]'); if(el) el.textContent=stats[k]; });
       $('hookNavCount').textContent = hookTotal ? ' ('+hookTotal+')' : '';
 
       // ---- category pills
@@ -153,6 +153,10 @@
       window.addEventListener('hashchange', function(){ setView(location.hash==='#hooks'?'hooks':'library', false); });
 
 
+      // Only one stat pop-out open at a time: opening one closes the other.
+      var pickers={};
+      function closeOtherPickers(which){ Object.keys(pickers).forEach(function(k){ if(k!==which) pickers[k](); }); }
+
       // ---- Books stat card: hover/click/focus popover listing every book (same order as the grid)
       (function(){
         var stat=$('booksStat'), btn=$('booksStatBtn'), pop=$('booksPop'), list=$('booksPopList');
@@ -166,7 +170,7 @@
         }).join('');
         var closeTimer=null, pinned=false, hoverOpened=false, suppressFocusOpen=false;
         function isOpen(){ return stat.classList.contains('open'); }
-        function open(){ clearTimeout(closeTimer); stat.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+        function open(){ clearTimeout(closeTimer); closeOtherPickers('books'); stat.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
         function close(){ clearTimeout(closeTimer); pinned=false; hoverOpened=false; stat.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
         function scheduleClose(){ clearTimeout(closeTimer); closeTimer=setTimeout(function(){ if(!pinned && !stat.contains(document.activeElement)) close(); }, 220); }
         var canHover = window.matchMedia && matchMedia('(hover: hover)').matches;
@@ -215,10 +219,120 @@
         list.addEventListener('click', function(e){ var b=e.target.closest('[data-jump]'); if(b){ e.preventDefault(); jumpTo(b.dataset.jump); } });
       })();
 
+      // ---- Categories stat pill: hover/click/focus pop-out with a 2-column category matrix
+      (function(){
+        var stat=$('catsStat'), btn=$('catsStatBtn'), pop=$('catsPop'), grid=$('catsMatrix');
+        if(!stat || !btn || !pop || !grid) return;
+        pop.hidden=false;
+        function renderMatrix(){
+          // horizontal histogram, sorted by book count (descending), ties keep books.json order
+          var rows=cats.map(function(c,i){ return {c:c, i:i, n:countIn(c.id)}; })
+            .sort(function(a,b){ return (b.n-a.n) || (a.i-b.i); });
+          var maxN=Math.max.apply(null, rows.map(function(r){ return r.n; }).concat([1]));
+          grid.innerHTML = rows.map(function(r,k){
+            var pct=Math.round((r.n/maxN)*1000)/10;
+            return '<button type="button" class="cat-row cat-'+esc(r.c.id)+'" data-pick-cat="'+esc(r.c.id)+'" style="--i:'+k+'" aria-pressed="'+(state.cat===r.c.id)+'" aria-label="'+esc(r.c.label)+', '+r.n+' book'+(r.n===1?'':'s')+'">'
+              + '<span class="cr-name"><span class="dot" aria-hidden="true"></span>'+esc(r.c.label)+'</span>'
+              + '<span class="cr-track" aria-hidden="true"><span class="cr-bar" style="width:'+pct+'%"></span></span>'
+              + '<span class="cr-k">'+r.n+'</span></button>';
+          }).join('');
+        }
+        var closeTimer=null, pinned=false, hoverOpened=false, suppressFocusOpen=false;
+        function isOpen(){ return stat.classList.contains('open'); }
+        function place(){
+          // keep the histogram inside the viewport (mobile: the pill sits in the right half of the row)
+          pop.style.left='0px'; pop.style.right='auto';
+          var r=pop.getBoundingClientRect(), pad=12, vw=document.documentElement.clientWidth || window.innerWidth;
+          if(r.right > vw-pad){ pop.style.left = Math.round(Math.max(pad - stat.getBoundingClientRect().left, vw-pad-r.right)) + 'px'; }
+        }
+        function open(){ clearTimeout(closeTimer); if(!isOpen()){ renderMatrix(); closeOtherPickers('cats'); stat.classList.add('open'); btn.setAttribute('aria-expanded','true'); place(); } }
+        function close(){ clearTimeout(closeTimer); pinned=false; hoverOpened=false; stat.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+        pickers.cats=close;
+        pickers.books=function(){ var bs=$('booksStat'); if(bs && bs.classList.contains('open')){ bs.classList.remove('open'); var bb=$('booksStatBtn'); if(bb) bb.setAttribute('aria-expanded','false'); } };
+        function scheduleClose(){ clearTimeout(closeTimer); closeTimer=setTimeout(function(){ if(!pinned && !stat.contains(document.activeElement)) close(); }, 220); }
+        var canHover = window.matchMedia && matchMedia('(hover: hover)').matches;
+        stat.addEventListener('mouseenter', function(){ if(canHover){ if(!isOpen()) hoverOpened=true; open(); } });
+        stat.addEventListener('mouseleave', function(){ if(canHover) scheduleClose(); });
+        stat.addEventListener('click', function(e){
+          if(e.target.closest('[data-pick-cat]')) return;
+          if(isOpen() && !hoverOpened){ close(); return; }
+          pinned=true; hoverOpened=false; open();
+        });
+        function tiles(){ return [].slice.call(grid.querySelectorAll('.cat-row')); }
+        btn.addEventListener('keydown', function(e){
+          if(e.key==='ArrowDown' || e.key==='Down'){ e.preventDefault(); pinned=true; open(); var t=tiles(); if(t.length) t[0].focus(); }
+        });
+        grid.addEventListener('keydown', function(e){
+          var t=tiles(), i=t.indexOf(document.activeElement); if(i<0) return;
+          var j=null;
+          if(e.key==='ArrowDown' || e.key==='Down') j=Math.min(t.length-1,i+1);
+          else if(e.key==='ArrowUp' || e.key==='Up'){ if(i===0){ e.preventDefault(); btn.focus(); return; } j=i-1; }
+          else if(e.key==='Home') j=0;
+          else if(e.key==='End') j=t.length-1;
+          if(j!==null){ e.preventDefault(); t[j].focus(); }
+        });
+        document.addEventListener('keydown', function(e){ if(e.key==='Escape' && isOpen()){ close(); suppressFocusOpen=true; btn.focus(); suppressFocusOpen=false; } });
+        document.addEventListener('pointerdown', function(e){ if(isOpen() && !stat.contains(e.target)) close(); });
+        stat.addEventListener('focusin', function(e){ if(!suppressFocusOpen && e.target.matches && e.target.matches(':focus-visible')) { pinned=true; open(); } });
+        stat.addEventListener('focusout', function(e){ if(!stat.contains(e.relatedTarget)) close(); });
+        window.addEventListener('resize', function(){ if(isOpen()) place(); });
+        place(); // pre-position while closed so the hidden panel never widens the page on phones
+
+        function pickCategory(id){
+          close();
+          if(location.hash==='#hooks') setView('library', true);
+          // activate this category filter (clear search/video filters so the category shows fully), syncing the pills below
+          state.cat=id; state.q=''; state.video='all'; $('search').value='';
+          document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
+          renderLibrary();
+          var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+          var target=$('grid') || document.querySelector('.filters');
+          if(target) target.scrollIntoView({behavior: reduce?'auto':'smooth', block:'start'});
+        }
+        grid.addEventListener('click', function(e){ var b=e.target.closest('[data-pick-cat]'); if(b){ e.preventDefault(); pickCategory(b.dataset.pickCat); } });
+      })();
+
       renderLibrary(); renderHooks();
       setView(location.hash==='#hooks' ? 'hooks' : 'library', false);
     });
   }).catch(function(err){
     var g=$('grid'); if(g) g.innerHTML='<div class="empty">Could not load the library list.</div>';
   });
+})();
+
+/* Hugo's Learning Center — hub hero quote rotator (Pliny the Elder / Francis Bacon / Umberto Eco).
+   Crossfades every ~9.5s; pauses while hovered or focused; indicator dots (click / arrow keys) switch anytime.
+   Slides share one grid cell, so the rotator keeps the height of the tallest quote and switching never shifts the layout. */
+(function(){
+  if(document.body.dataset.page!=='hub') return;
+  var root=document.getElementById('quoteRotator'); if(!root) return;
+  var slides=[].slice.call(root.querySelectorAll('.quote-slide'));
+  var dots=[].slice.call(root.querySelectorAll('.quote-dot'));
+  if(slides.length<2) return;
+  var INTERVAL=9500, idx=0, timer=null, paused=false;
+  var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n){
+    idx=(n+slides.length)%slides.length;
+    slides.forEach(function(s,i){ var on=i===idx; s.classList.toggle('is-active', on); s.setAttribute('aria-hidden', String(!on)); });
+    dots.forEach(function(d,i){ d.setAttribute('aria-selected', String(i===idx)); });
+  }
+  function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+  function start(){ stop(); if(reduce || paused) return; timer=setInterval(function(){ show(idx+1); }, INTERVAL); }
+  function pause(){ paused=true; stop(); }
+  function resume(){ paused=false; start(); }
+  dots.forEach(function(d,i){
+    d.addEventListener('click', function(){ show(i); start(); });
+    d.addEventListener('keydown', function(e){
+      var j=null;
+      if(e.key==='ArrowRight' || e.key==='ArrowDown') j=i+1;
+      else if(e.key==='ArrowLeft' || e.key==='ArrowUp') j=i-1;
+      if(j!==null){ e.preventDefault(); show(j); start(); dots[(j+dots.length)%dots.length].focus(); }
+    });
+  });
+  root.addEventListener('mouseenter', pause);
+  root.addEventListener('mouseleave', resume);
+  root.addEventListener('focusin', pause);
+  root.addEventListener('focusout', function(e){ if(!root.contains(e.relatedTarget)) resume(); });
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) stop(); else start(); });
+  show(0); start();
 })();
