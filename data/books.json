@@ -96,7 +96,8 @@
       "coverStyle": "teal",
       "map": "books/thinking-in-systems/#knowledge-map",
       "flows": "books/thinking-in-systems/#interactive-flows",
-      "dateRead": "2026-12-13"
+      "dateRead": "2026-12-13",
+      "datePublished": "2008"
     },
     {
       "number": 2,
@@ -104,7 +105,7 @@
       "title": "Smart Brevity",
       "subtitle": "The Power of Saying More with Less",
       "author": "Jim VandeHei, Mike Allen & Roy Schwartz",
-      "description": "Readers give most messages under 30 seconds. The Axios and Politico co-founders show how to say more with less: picture one reader, decide the one thing that matters, and use a four-part shape — tease, first sentence, why it matters, go deeper — for emails, updates, meetings, talks and posts. The 2025 revised edition argues this is the scarce skill in an age of fractured attention and endless AI-generated text.",
+      "description": "Readers give most messages under 30 seconds. The Axios and Politico co-founders show how to say more with less: picture one reader, decide the one thing that matters, and use a four-part shape — tease, first sentence, why it matters, go deeper — for emails, updates, meetings, talks and posts. The revised edition argues this is the scarce skill in an age of fractured attention and endless AI-generated text.",
       "categories": [
         "strategy",
         "life"
@@ -160,7 +161,8 @@
       "coverStyle": "gold",
       "map": "books/smart-brevity/#knowledge-map",
       "flows": "books/smart-brevity/#interactive-flows",
-      "dateRead": "2026-10-23"
+      "dateRead": "2026-10-23",
+      "datePublished": "2022"
     },
     {
       "number": 3,
@@ -363,6 +365,7 @@
       "map": "books/thinking-fast-and-slow/#knowledge-map",
       "flows": "books/thinking-fast-and-slow/#interactive-flows",
       "dateRead": "2016-05-24",
+      "datePublished": "2011",
       "episodes": [
         {
           "num": 1,
@@ -457,7 +460,8 @@
       "coverStyle": "purple",
       "map": "books/the-lessons-of-history/#knowledge-map",
       "flows": "books/the-lessons-of-history/#interactive-flows",
-      "dateRead": "2026-08-17"
+      "dateRead": "2026-08-17",
+      "datePublished": "1968"
     },
     {
       "number": 5,
@@ -465,7 +469,7 @@
       "title": "The Symbolic Quest",
       "subtitle": "Basic Concepts of Analytical Psychology",
       "author": "Edward C. Whitmont",
-      "description": "Jungian analyst Edward Whitmont maps analytical psychology as a systematic framework: modern rationalism has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes and the Shadow, then the ego’s long alignment with the Self. The 1969 classic (Princeton Expanded Edition 1991) has 18 continuous chapters with no formal Parts, plus an Afterword that moves therapy beyond words and revises the anima/animus model.",
+      "description": "Jungian analyst Edward Whitmont maps analytical psychology as a systematic framework: modern rationalism has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes and the Shadow, then the ego’s long alignment with the Self. This classic has 18 continuous chapters with no formal Parts, plus an Afterword that moves therapy beyond words and revises the anima/animus model.",
       "categories": [
         "life",
         "systems"
@@ -567,6 +571,7 @@
       ],
       "coverStyle": "gold",
       "dateRead": "2026-03-31",
+      "datePublished": "1969",
       "episodes": [
         {
           "num": 1,
@@ -598,7 +603,10 @@
           "title": "Phases of Life and Living Symbolically",
           "ready": false
         }
-      ]
+      ],
+      "map": "books/the-symbolic-quest/#knowledge-map",
+      "mapLabel": "Mind Map",
+      "psycheMap": "books/the-symbolic-quest/#psyche-map"
     }
   ]
 }

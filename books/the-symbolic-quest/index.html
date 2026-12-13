@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Symbolic Quest — Hugo's Learning Center</title>
-<meta name="description" content="Learning guide to The Symbolic Quest: Basic Concepts of Analytical Psychology by Edward C. Whitmont — 14 memory hooks, all 18 chapters plus the 1991 Afterword, a Map of the Psyche, a Psychological Types matrix, and a planned 3-episode video series.">
+<meta name="description" content="Learning guide to The Symbolic Quest: Basic Concepts of Analytical Psychology by Edward C. Whitmont — 14 memory hooks, all 18 chapters plus the 1991 Afterword, an interactive mind map, a Map of the Psyche, a Psychological Types matrix, and a planned 3-episode video series.">
 <meta name="theme-color" content="#0d9488">
 <link rel="icon" type="image/png" sizes="64x64" href="../../assets/favicon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
@@ -32,20 +32,22 @@
     <div>
       <span class="eyebrow">Learning guide</span>
       <h1>The Symbolic Quest: Basic Concepts of Analytical Psychology</h1>
-      <div class="by">by Edward C. Whitmont · 1969 · 1991 Expanded Ed.</div>
+      <div class="by">by Edward C. Whitmont</div>
       <div class="hero-cats" id="heroCats">
         <span class="catlabel cat-life">Life &amp; Craft</span>
         <span class="catlabel cat-systems">Systems &amp; Mental Models</span>
       </div>
-      <p class="hero-desc" id="heroDesc">Whitmont’s clear map of Jung’s analytical psychology: modern life has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes, the Shadow, the inner other, and the long work of aligning the ego with the Self. The book runs as 18 continuous chapters, with no formal Parts, plus a 1991 Afterword that expands therapy beyond words and revises the gender model.</p>
+      <p class="hero-desc" id="heroDesc">Whitmont’s clear map of Jung’s analytical psychology: modern life has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes, the Shadow, the inner other, and the long work of aligning the ego with the Self. The book runs as 18 continuous chapters, with no formal Parts, plus an Afterword that expands therapy beyond words and revises the gender model.</p>
       <div class="stats">
         <span class="pill date-read"><b>Read Mar 31, 2026</b></span>
+        <span class="pill date-pub"><b>Published 1969</b></span>
         <span class="pill"><b>Intro + 18</b> chapters + Afterword</span>
         <span class="pill"><b>14</b> memory hooks</span>
         <span class="pill">Video: <b>In production · 6-episode series (~61 min)</b></span>
       </div>
       <div class="hero-actions">
-        <a class="btn primary" href="#psyche-map">🧭 Map of the Psyche</a>
+        <a class="btn primary" href="#knowledge-map">🗺 Open Mind Map</a>
+        <a class="btn secondary" href="#psyche-map">🧭 Map of the Psyche</a>
         <a class="btn secondary" href="#video">▶ Video Plan</a>
         <a class="btn secondary" href="#chapters">Read the Learning Guide</a>
       </div>
@@ -59,6 +61,7 @@
   <ol>
     <li><a href="#overview">Overview</a></li>
     <li><a href="#video">Video Plan</a></li>
+    <li><a href="#knowledge-map">Mind Map</a></li>
     <li><a href="#psyche-map">Map of the Psyche</a></li>
     <li><a href="#types-matrix">Types Matrix</a></li>
     <li><a href="#lenses">Two Lenses</a></li>
@@ -108,54 +111,199 @@
   </div>
 </section>
 
+<section id="knowledge-map">
+  <h2 class="sec">Mind Map</h2>
+  <p class="sec-sub">The Introduction, all 18 chapters and the 1991 Afterword on one page, grouped into the <b>3 arcs</b> and <b>6 planned episodes</b>. <b>Hover</b> (or <b>tap</b>) any node or line for a plain-English explanation and an example. <b>Click</b> a node to jump to — and open — its chapter.</p>
+  <div class="card viz-card">
+    <div class="mm-host" id="mindmap" data-viz="map" data-src="map.json"><noscript>The interactive mind map needs JavaScript. Use the learning guide below instead.</noscript></div>
+  </div>
+</section>
+
 <section id="psyche-map">
   <h2 class="sec">Map of the Psyche</h2>
-  <p class="sec-sub">A schematic, not an anatomy. The <b>Self</b> is both the <b>center</b> and the <b>circumference</b> of the whole psyche; the <b>Ego</b> is the center of <i>consciousness</i>. <b>Click or tap</b> a part of the diagram (or a legend card, or press Enter/Space on it) to light it up and open its inspector below.</p>
-  <div class="card psy-card">
-    <div class="psy-scroll"><svg class="psy-svg" viewBox="0 0 760 640" role="img" aria-labelledby="psyT psyD" xmlns="http://www.w3.org/2000/svg">
+  <p class="sec-sub">A schematic, not an anatomy. The <b>Self</b> is both the <b>center</b> and the <b>circumference</b> of the whole psyche; the <b>Ego</b> is the center of <i>consciousness</i>. <b>Hover or tap</b> a part of the diagram (or focus it and press Enter/Space) to pop out its meaning, an everyday cue and a jump to its chapter.</p>
+  <div class="card psy-card" id="psyCard">
+    <p class="psy-caption">Hover or tap any layer to inspect.</p>
+    <div class="psy-scroll"><svg class="psy-svg" viewBox="0 0 960 800" role="group" aria-labelledby="psyT psyD" xmlns="http://www.w3.org/2000/svg">
   <title id="psyT">Map of the Psyche</title>
-  <desc id="psyD">Schematic: the Self is both the center and the circumference of the whole psyche. Above the threshold of consciousness sit the Persona at the outer interface and the Ego at the center of consciousness. Below it sit the Shadow, the Complexes and the Anima/Animus, which bridges outward to the surrounding objective psyche.</desc>
-  <defs><marker id="psyArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8z" class="psy-arrowhead"/></marker></defs>
-  <g class="psy-part c-obj" data-part="objective" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Objective Psyche"><rect class="shape" x="10" y="58" width="740" height="574" rx="26" stroke-dasharray="8 6"/>
-    <text class="t-lbl" x="30" y="90">OBJECTIVE PSYCHE</text><text class="t-sub" x="30" y="112">collective unconscious · archetypes</text></g>
-  <g class="psy-world"><rect x="190" y="6" width="380" height="34" rx="17"/><text class="t-sub t-c" x="380" y="28">Outer world · other people · social roles</text>
-    <line x1="380" y1="40" x2="380" y2="92" class="psy-line" marker-end="url(#psyArrow)"/></g>
-  <g class="psy-part c-self" data-part="self" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Self"><circle class="shape" cx="380" cy="345" r="240"/>
-    <path class="psy-tick" d="M620 345 L634 345"/>
-    <text class="t-lbl" x="640" y="330">SELF</text><text class="t-sub" x="640" y="352">circumference</text><text class="t-sub" x="640" y="372">(the whole)</text></g>
-  <line class="psy-line dash" x1="146" y1="290" x2="614" y2="290"/>
-  <text class="t-sub" x="236" y="282">CONSCIOUS</text><text class="t-sub" x="236" y="312">UNCONSCIOUS</text>
-  <g class="psy-part c-persona" data-part="persona" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Persona"><path class="shape band" d="M175.1 220 A240 240 0 0 1 584.9 220"/>
-    <text class="t-lbl t-c" x="380" y="146" font-size="17">PERSONA</text></g>
-  <g class="psy-part c-ego" data-part="ego" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Ego"><ellipse class="shape" cx="380" cy="212" rx="104" ry="40"/>
-    <text class="t-lbl t-c" x="380" y="210">EGO</text><text class="t-sub t-c" x="380" y="230" font-size="14">center of consciousness</text></g>
-  <line class="psy-line dash" x1="380" y1="252" x2="380" y2="311"/>
-  <g class="psy-part c-self" data-part="self" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Self"><circle class="shape" cx="380" cy="345" r="34"/><path class="psy-cross" d="M380 311 V379 M346 345 H414"/>
-    <text class="t-lbl t-c t-halo" x="380" y="351" font-size="16">SELF</text><text class="t-sub t-c" x="380" y="402" font-size="14">center</text></g>
-  <g class="psy-part c-shadow" data-part="shadow" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Shadow"><ellipse class="shape" cx="238" cy="395" rx="78" ry="38"/>
-    <text class="t-lbl t-c" x="238" y="400" font-size="17">SHADOW</text></g>
-  <g class="psy-part c-complex" data-part="complex" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Complexes"><circle class="shape" cx="484" cy="372" r="21"/><circle class="shape" cx="522" cy="392" r="26"/><circle class="shape" cx="496" cy="426" r="17"/>
-    <text class="t-lbl t-c" x="496" y="466" font-size="16">COMPLEXES</text></g>
-  <g class="psy-part c-anima" data-part="anima" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect: Anima / Animus"><ellipse class="shape" cx="380" cy="538" rx="120" ry="30"/>
-    <text class="t-lbl t-c" x="380" y="544" font-size="17">ANIMA / ANIMUS</text>
-    <line class="psy-line" x1="300" y1="566" x2="270" y2="604" marker-end="url(#psyArrow)"/><line class="psy-line" x1="460" y1="566" x2="490" y2="604" marker-end="url(#psyArrow)"/>
-    <text class="t-sub t-c" x="380" y="616" font-size="14">bridge to the objective psyche</text></g>
+  <desc id="psyD">Interactive schematic of the psyche. The Objective Psyche (collective unconscious) surrounds everything. The Self is both the center and the circumference of the whole. Above the threshold of consciousness sit the Persona, the adaptive social mask facing the Outer World, and the Ego. Below it sit the Shadow, the Complexes and the Anima/Animus. Flow arrows show how the parts interact: social adaptation, projection, hijack by complexes, compensatory dreams and symbols, archetypal cores, and the Ego–Self axis.</desc>
+  <defs>
+    <marker id="ahMut" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-mut"/></marker>
+    <marker id="ahProj" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-proj"/></marker>
+    <marker id="ahHot" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-hot"/></marker>
+    <marker id="ahDream" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-dream"/></marker>
+    <marker id="ahArch" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-arch"/></marker>
+    <marker id="ahGold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-gold"/></marker>
+    <marker id="ahPersona" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10z" class="ah ah-persona"/></marker>
+  </defs>
+
+  <!-- Objective Psyche (collective unconscious) -->
+  <g class="psy-part c-obj" data-part="objective" data-flow="dreams archetype" role="button" tabindex="0" aria-label="Objective Psyche, collective unconscious">
+    <rect class="shape" x="8" y="80" width="944" height="712" rx="28"/>
+    <g class="riverbeds" aria-hidden="true">
+      <path d="M30 712 q40 -14 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/>
+      <path d="M30 742 q40 -14 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/>
+      <path d="M30 772 q40 -14 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/>
+    </g>
+    <text class="t-lbl fs18" x="30" y="114">OBJECTIVE PSYCHE</text>
+    <text class="t-sub" x="30" y="136">collective unconscious · shared substrate</text>
+    <text class="t-lbl t-end fs18" x="930" y="114">ARCHETYPES &amp; MYTHS</text>
+    <text class="t-sub t-end" x="930" y="136">Hero · Great Mother · Trickster · Wise Old Man</text>
+    <text class="t-sub t-c fs14" x="480" y="778">Archetypes are riverbeds, not pictures — collective patterns that channel personal experience</text>
+  </g>
+
+  <!-- Self: outer circumference -->
+  <g class="psy-part c-self" data-part="self" data-flow="axis" role="button" tabindex="0" aria-label="Self, the outer circumference of the whole psyche">
+    <circle class="shape ring" cx="480" cy="430" r="262"/>
+    <circle class="mandala-ring" cx="480" cy="430" r="250"/>
+    <g class="mandala-ticks" aria-hidden="true">
+      <path d="M742 430 h14 M735.9 559.5 l12.9 5.4 M665.3 615.3 l9.9 9.9 M545.5 733.9 l5.4 12.9 M414.5 733.9 l-5.4 12.9 M294.7 615.3 l-9.9 9.9 M224.1 559.5 l-12.9 5.4 M218 430 h-14 M224.1 300.5 l-12.9 -5.4 M294.7 244.7 l-9.9 -9.9 M414.5 126.1 l-5.4 -12.9"/>
+    </g>
+    <text class="t-lbl t-c fs16" x="480" y="718">SELF · center &amp; circumference · individuation</text>
+  </g>
+
+  <!-- Threshold of consciousness -->
+  <line class="psy-line dash" x1="222" y1="372" x2="738" y2="372"/>
+  <text class="t-zone t-end" x="748" y="366">CONSCIOUS</text>
+  <text class="t-zone t-end" x="748" y="386">UNCONSCIOUS</text>
+  <text class="t-zone" x="752" y="404">threshold</text>
+
+  <!-- Persona -->
+  <g class="psy-part c-persona" data-part="persona" data-flow="adapt" role="button" tabindex="0" aria-label="Persona, the adaptive social mask">
+    <path class="shape band" d="M257.2 294.5 A262 262 0 0 1 702.8 294.5"/>
+    <text class="t-lbl t-c t-halo fs17" x="480" y="222">PERSONA</text>
+    <text class="t-sub t-c t-halo fs13" x="480" y="242">adaptive social mask</text>
+  </g>
+
+  <!-- Ego -->
+  <g class="psy-part c-ego" data-part="ego" data-flow="adapt axis hijack dreams" role="button" tabindex="0" aria-label="Ego, center of consciousness">
+    <ellipse class="shape" cx="480" cy="290" rx="112" ry="38"/>
+    <text class="t-lbl t-c" x="480" y="290">EGO</text>
+    <text class="t-sub t-c fs13" x="480" y="311">center of consciousness</text>
+  </g>
+
+  <!-- Self: mandala center -->
+  <g class="psy-part c-self" data-part="self" data-flow="axis" role="button" tabindex="0" aria-label="Self, the center of the whole psyche">
+    <circle class="shape" cx="480" cy="430" r="46"/>
+    <g class="mandala" aria-hidden="true">
+      <circle cx="480" cy="430" r="36"/>
+      <path d="M480 388 L480 472 M438 430 L522 430 M450.3 400.3 L509.7 459.7 M509.7 400.3 L450.3 459.7"/>
+      <circle cx="480" cy="394" r="7"/><circle cx="480" cy="466" r="7"/><circle cx="444" cy="430" r="7"/><circle cx="516" cy="430" r="7"/>
+      <circle cx="454.5" cy="404.5" r="6"/><circle cx="505.5" cy="455.5" r="6"/><circle cx="505.5" cy="404.5" r="6"/><circle cx="454.5" cy="455.5" r="6"/>
+    </g>
+    <text class="t-lbl t-c t-halo fs15" x="480" y="436">SELF</text>
+    <text class="t-sub t-c fs13" x="480" y="498">center</text>
+  </g>
+
+  <!-- Shadow -->
+  <g class="psy-part c-shadow" data-part="shadow" data-flow="projS" role="button" tabindex="0" aria-label="Shadow, the unlived personality">
+    <ellipse class="shape" cx="340" cy="478" rx="86" ry="46"/>
+    <path class="half-dark" d="M340 432 A86 46 0 0 0 340 524 Z"/>
+    <path class="half-gold" d="M340 432 A86 46 0 0 1 340 524 Z"/>
+    <line class="half-split" x1="340" y1="432" x2="340" y2="524"/>
+    <text class="t-lbl t-c fs17" x="340" y="470">SHADOW</text>
+    <text class="t-sub t-c fs12" x="303" y="492">Dark</text>
+    <text class="t-sub t-c fs12" x="303" y="506">repressed</text>
+    <text class="t-sub t-c fs12" x="378" y="492">Golden</text>
+    <text class="t-sub t-c fs12" x="378" y="506">unlived gifts</text>
+  </g>
+
+  <!-- Complexes -->
+  <g class="psy-part c-complex" data-part="complex" data-flow="hijack archetype" role="button" tabindex="0" aria-label="Complexes, autonomous splinter psyches">
+    <circle class="shape shell" cx="600" cy="440" r="30"/><circle class="core" cx="600" cy="440" r="11"/>
+    <circle class="shape shell" cx="650" cy="470" r="38"/><circle class="core" cx="650" cy="470" r="14"/>
+    <circle class="shape shell" cx="604" cy="506" r="24"/><circle class="core" cx="604" cy="506" r="9"/>
+    <text class="t-lbl t-c fs16" x="632" y="540">COMPLEXES</text>
+  </g>
+
+  <!-- Anima / Animus -->
+  <g class="psy-part c-anima" data-part="anima" data-flow="projA" role="button" tabindex="0" aria-label="Anima and Animus, the inner other">
+    <ellipse class="shape" cx="480" cy="636" rx="126" ry="27"/>
+    <text class="t-lbl t-c fs17" x="480" y="634">ANIMA / ANIMUS</text>
+    <text class="t-sub t-c fs12" x="480" y="652">Logos ↔ Eros · bridge to the collective</text>
+  </g>
+
+  <!-- Inferior function bridge -->
+  <g class="psy-part c-inf" data-part="inferior" data-flow="" role="button" tabindex="0" aria-label="Inferior function, bridge to the unconscious">
+    <path class="bridge" d="M318 522 Q326 556 362 616"/>
+    <rect class="shape pill" x="232" y="566" width="132" height="24" rx="12"/>
+    <text class="t-sub t-c t-ink fs12" x="298" y="582">Inferior function</text>
+  </g>
+
+  <!-- ===== Flows ===== -->
+  <!-- Social adaptation: Outer World <-> Persona <-> Ego -->
+  <g class="psy-flow f-adapt" data-part="adapt" data-flow="adapt" role="button" tabindex="0" aria-label="Flow: social adaptation between Ego, Persona and Outer World">
+    <path class="flow-line" d="M604 96 L604 172" marker-start="url(#ahPersona)" marker-end="url(#ahPersona)"/>
+    <path class="flow-line" d="M640 240 L640 268" marker-start="url(#ahPersona)" marker-end="url(#ahPersona)"/>
+    <path class="flow-hit" d="M604 96 L604 172 M640 240 L640 268"/>
+  </g>
+  <!-- Projection: Shadow -> Outer World -->
+  <g class="psy-flow f-proj" data-part="projection" data-flow="projS projA" role="button" tabindex="0" aria-label="Flow: projection from Shadow and Anima/Animus onto the Outer World">
+    <path class="flow-line dashed" d="M258 456 C150 380 150 170 262 62" marker-end="url(#ahProj)"/>
+    <path class="flow-hit" d="M258 456 C150 380 150 170 262 62"/>
+  </g>
+  <!-- Projection: Anima/Animus -> Outer World -->
+  <g class="psy-flow f-proj" data-part="projection" data-flow="projS projA" role="button" tabindex="0" aria-label="Flow: projection from Anima/Animus onto the Outer World">
+    <path class="flow-line dashed" d="M744 590 C912 500 912 150 704 62" marker-end="url(#ahProj)"/>
+    <path class="flow-hit" d="M744 590 C912 500 912 150 704 62"/>
+  </g>
+  <!-- Hijack: Complexes -> Ego -->
+  <g class="psy-flow f-hot" data-part="hijack" data-flow="hijack" role="button" tabindex="0" aria-label="Flow: complexes hijack or possess the Ego">
+    <path class="flow-line" d="M604 412 C622 372 604 336 584 316" marker-end="url(#ahHot)"/>
+    <path class="flow-hit" d="M604 412 C622 372 604 336 584 316"/>
+  </g>
+  <!-- Compensatory dreams: Objective Psyche -> Ego -->
+  <g class="psy-flow f-dream" data-part="dreams" data-flow="dreams" role="button" tabindex="0" aria-label="Flow: compensatory dreams and symbols rising toward consciousness">
+    <path class="flow-line" d="M236 694 C150 600 176 380 366 306" marker-end="url(#ahDream)"/>
+    <path class="flow-line thin" d="M272 700 C196 620 214 440 372 330" marker-end="url(#ahDream)"/>
+    <path class="flow-hit" d="M236 694 C150 600 176 380 366 306 M272 700 C196 620 214 440 372 330"/>
+  </g>
+  <!-- Archetypal core fuels complexes -->
+  <g class="psy-flow f-arch" data-part="archetype" data-flow="archetype" role="button" tabindex="0" aria-label="Flow: archetypal core fuels the personal shell of complexes">
+    <path class="flow-line" d="M790 694 C770 620 720 560 684 504" marker-end="url(#ahArch)"/>
+    <path class="flow-hit" d="M790 694 C770 620 720 560 684 504"/>
+  </g>
+  <!-- Ego-Self axis -->
+  <g class="psy-flow f-axis" data-part="axis" data-flow="axis" role="button" tabindex="0" aria-label="Flow: the Ego–Self axis">
+    <path class="flow-line axis" d="M480 330 L480 382" marker-start="url(#ahGold)" marker-end="url(#ahGold)"/>
+    <path class="flow-hit" d="M480 330 L480 382"/>
+  </g>
+
+  <!-- Outer World strip (top) -->
+  <g class="psy-part c-world" data-part="world" data-flow="adapt projS projA" role="button" tabindex="0" aria-label="Outer World and relatedness">
+    <rect class="shape" x="170" y="10" width="620" height="52" rx="26"/>
+    <text class="t-lbl t-c fs17" x="480" y="34">OUTER WORLD &amp; RELATEDNESS</text>
+    <text class="t-sub t-c fs13" x="480" y="53">other people · social roles · relationships</text>
+  </g>
+
+  <!-- Flow pills -->
+  <g class="psy-pill c-persona" data-part="adapt" data-flow="adapt" role="button" tabindex="0" aria-label="Social adaptation"><rect x="330" y="112" width="128" height="24" rx="12"/><text class="t-c" x="394" y="128">Social adaptation</text></g>
+  <g class="psy-pill c-shadow" data-part="projection" data-flow="projS projA" role="button" tabindex="0" aria-label="Projection"><rect x="118" y="196" width="92" height="24" rx="12"/><text class="t-c" x="164" y="212">Projection</text></g>
+  <g class="psy-pill c-anima" data-part="projection" data-flow="projS projA" role="button" tabindex="0" aria-label="Projection"><rect x="800" y="300" width="92" height="24" rx="12"/><text class="t-c" x="846" y="316">Projection</text></g>
+  <g class="psy-pill c-complex" data-part="hijack" data-flow="hijack" role="button" tabindex="0" aria-label="Hijack / Possession"><rect x="612" y="566" width="142" height="24" rx="12"/><text class="t-c" x="683" y="582">Hijack / Possession</text></g>
+  <g class="psy-pill c-dream" data-part="dreams" data-flow="dreams" role="button" tabindex="0" aria-label="Compensatory dreams and symbols"><rect x="22" y="470" width="140" height="40" rx="12"/><text class="t-c" x="92" y="487">Compensatory</text><text class="t-c" x="92" y="502">dreams &amp; symbols ↑</text></g>
+  <g class="psy-pill c-arch" data-part="archetype" data-flow="archetype" role="button" tabindex="0" aria-label="Archetypal core"><rect x="768" y="612" width="172" height="24" rx="12"/><text class="t-c" x="854" y="628">Archetypal core fuels ↑</text></g>
+  <g class="psy-pill c-self" data-part="axis" data-flow="axis" role="button" tabindex="0" aria-label="Ego–Self axis"><rect x="362" y="344" width="104" height="24" rx="12"/><text class="t-c" x="414" y="360">Ego–Self axis</text></g>
+
+  <!-- 4-function compass badge -->
+  <g class="psy-part c-ego compass" data-part="compass" data-flow="" role="button" tabindex="0" aria-label="Four-function compass">
+    <rect class="shape" x="14" y="262" width="172" height="96" rx="12"/>
+    <text class="t-lbl t-c fs12" x="100" y="282">4-FUNCTION COMPASS</text>
+    <circle class="cmp-ring" cx="100" cy="322" r="22"/>
+    <path class="cmp-cross" d="M100 300 V344 M78 322 H122"/>
+    <text class="t-sub t-c fs10" x="100" y="297">Thinking</text>
+    <text class="t-sub t-c fs10" x="100" y="354">Feeling</text>
+    <text class="t-sub t-end fs10" x="75" y="326">Sensation</text>
+    <text class="t-sub fs10" x="125" y="326">Intuition</text>
+    <circle class="cmp-dom" cx="100" cy="300" r="4.5"/><circle class="cmp-aux" cx="122" cy="322" r="4"/>
+  </g>
 </svg></div>
-    <p class="psy-hint">Swipe sideways to see the full map.</p>
-    <div class="psy-inspector c-self" id="psyInspector" aria-live="polite">
-      <div class="ins-head"><span class="ins-kicker">Inspector</span><h3 id="insTitle">Pick a part of the map</h3></div>
-      <p id="insDef">Click any part of the diagram or a legend card to see what it is, how it shows up in everyday life, and which chapter to read.</p>
-      <p id="insCue" class="ins-cue" hidden></p>
-      <a class="btn primary ins-jump" id="insJump" href="#ch14" hidden>Jump to Chapter →</a>
-    </div>
-    <div class="psy-legend">
-      <button type="button" class="psy-leg c-self" data-part="self"><b>Self</b><span>The archetype of wholeness: both <b>center</b> and <b>circumference</b> of the entire psyche, conscious and unconscious. Appears as mandalas and sacred centers.</span><i>Cue: a sense of being part of something larger than your plans.</i></button>
-      <button type="button" class="psy-leg c-ego" data-part="ego"><b>Ego</b><span>The <b>central complex of identity</b> and the center of consciousness. It needs strength to face the unconscious.</span><i>Cue: “I” feels continuous, but can claim too much authority.</i></button>
-      <button type="button" class="psy-leg c-persona" data-part="persona"><b>Persona</b><span>The adaptive <b>social mask</b>, the interface with the outer world.</span><i>Cue: you feel hollow when the role is stripped away.</i></button>
-      <button type="button" class="psy-leg c-shadow" data-part="shadow"><b>Shadow</b><span>The <b>unlived personality</b>: dark impulses and golden potential.</span><i>Cue: disproportionate irritation at one trait in others.</i></button>
-      <button type="button" class="psy-leg c-complex" data-part="complex"><b>Complexes</b><span><b>Autonomous energy fields</b> with an archetypal core; when triggered, they have you.</span><i>Cue: an overreaction you do not recognize as yours.</i></button>
-      <button type="button" class="psy-leg c-anima" data-part="anima"><b>Anima / Animus</b><span>The inner “other” (1969 model: feminine in men, masculine in women) that bridges ego and the objective psyche.</span><i>Cue: mood-spells (anima) or rigid opinions (animus).</i></button>
-      <button type="button" class="psy-leg c-obj" data-part="objective"><b>Objective psyche</b><span>The shared, <b>transpersonal substrate</b> beneath personal history; the home of archetypes.</span><i>Cue: images that feel older and bigger than your biography.</i></button>
+    <div class="psy-pop" id="psyPop" role="dialog" aria-live="polite" aria-hidden="true" hidden>
+      <button type="button" class="pp-x" id="psyPopClose" aria-label="Close">×</button>
+      <div class="pp-head"><b id="psyPopTitle"></b><span class="pp-chip" id="psyPopChip"></span></div>
+      <p class="pp-def" id="psyPopDef"></p>
+      <div class="pp-cue"><span>Everyday cue</span><i id="psyPopCue"></i></div>
+      <a class="btn primary pp-jump" id="psyPopJump" href="#ch14">Jump to Chapter →</a>
     </div>
   </div>
 </section>
@@ -574,40 +722,108 @@
   <span>Learning notes based on <i>The Symbolic Quest</i> (1969; Princeton Expanded Edition 1991) by Edward C. Whitmont.</span>
 </div></footer>
 <script src="../../assets/site.js"></script>
+<script src="../../assets/viz.js"></script>
 <script>
 (function(){
-  // ---- Map of the Psyche: hover highlight + click/keyboard inspector
-  var legs=[].slice.call(document.querySelectorAll('.psy-leg')), parts=[].slice.call(document.querySelectorAll('.psy-svg [data-part]'));
+  // ---- Map of the Psyche: floating hover/tap pop-out card + flow highlighting
+  var psyCard=document.getElementById('psyCard'), pop=document.getElementById('psyPop');
+  var targets=[].slice.call(document.querySelectorAll('.psy-svg [data-part]'));
   var INFO={
-    self:{cls:'c-self',title:'Self',def:'The archetype of wholeness: both the center and the circumference of the entire psyche, conscious and unconscious. It appears as mandalas, sacred centers and the union of opposites.',cue:'A sense of being part of something larger than your plans.',href:'#ch14',btn:'Jump to Chapter 14 →'},
-    ego:{cls:'c-ego',title:'Ego',def:'The central complex of identity and the center of consciousness: the cluster of memories, agency and continuity that says “I”. It needs strength to face the unconscious.',cue:'“I” feels continuous, but can claim too much authority.',href:'#ch15',btn:'Jump to Chapter 15 →'},
-    persona:{cls:'c-persona',title:'Persona',def:'The adaptive social mask and the interface with the outer world. It is healthy as a role, and hollow when the ego rigidly identifies with it.',cue:'You feel hollow when the role is stripped away.',href:'#ch9',btn:'Jump to Chapter 9 →'},
-    shadow:{cls:'c-shadow',title:'Shadow',def:'The unlived personality: dark, unacceptable impulses and golden unlived potential. What we cannot own we meet in others.',cue:'Disproportionate irritation or moral outrage at one trait in others.',href:'#ch10',btn:'Jump to Chapter 10 →'},
-    complex:{cls:'c-complex',title:'Complexes',def:'Autonomous energy fields, splinter psyches built from a personal shell around an archetypal core. When triggered, the complex has you.',cue:'An overreaction you do not recognize as yours; afterward, “that wasn’t like me.”',href:'#ch4',btn:'Jump to Chapter 4 →'},
-    anima:{cls:'c-anima',title:'Anima / Animus',def:'The inner “other” that bridges the ego and the objective psyche. In the 1969 model: the feminine in men and the masculine in women; the 1991 Afterword loosens these labels.',cue:'Mood-spells and romantic projections (anima), or rigid opinions and a harsh inner critic (animus).',href:'#ch12',btn:'Jump to Chapter 12 →'},
-    objective:{cls:'c-obj',title:'Objective Psyche',def:'The collective unconscious: the shared, transpersonal substrate beneath personal history and the home of the archetypes. The ego encounters it rather than inventing it.',cue:'Images, moods or patterns that feel older and bigger than your biography.',href:'#ch3',btn:'Jump to Chapter 3 →'}
+    world:{cls:'c-world',chip:'Outer layer',title:'Outer World & Relatedness',def:'The world of other people, social roles and relationships. We meet it through the Persona, and we unknowingly project inner figures — Shadow, Anima/Animus — onto the people in it.',cue:'Notice when a stranger or colleague feels instantly magnetic or unbearable: something inner may be riding on them.',href:'#ch7',btn:'Jump to Chapter 7 →'},
+    persona:{cls:'c-persona',chip:'Consciousness',title:'Persona',def:'The adaptive social mask and the interface between the Ego and the outer world. It is healthy as a role you can change, and hollow when the ego rigidly identifies with it.',cue:'You feel hollow when the role is stripped away.',href:'#ch9',btn:'Jump to Chapter 9 →'},
+    ego:{cls:'c-ego',chip:'Consciousness',title:'Ego',def:'The central complex of identity and the center of consciousness: the cluster of memories, agency and continuity that says “I”. It needs strength to face the unconscious, and it is linked to the Self along the Ego–Self axis.',cue:'“I” feels continuous, but can claim too much authority.',href:'#ch15',btn:'Jump to Chapter 15 →'},
+    compass:{cls:'c-ego',chip:'Ch. 8 · Types',title:'4-Function Compass',def:'Consciousness orients through two attitudes (extraversion, introversion) and four functions: Thinking and Feeling (judging), Sensation and Intuition (perceiving). One function is Dominant, one or two are Auxiliary, and the opposite one is Inferior.',cue:'Under stress the inferior function erupts in clumsy, gripping ways.',href:'#ch8',btn:'Jump to Chapter 8 →'},
+    self:{cls:'c-self',chip:'Center & circumference',title:'Self',def:'The archetype of wholeness: both the center and the circumference of the entire psyche, conscious and unconscious. Individuation is the lifelong movement of the ego into right relationship with the Self.',cue:'A sense of being part of something larger than your plans; mandalas and sacred centers.',href:'#ch14',btn:'Jump to Chapter 14 →'},
+    shadow:{cls:'c-shadow',chip:'Personal unconscious',title:'Shadow',def:'The unlived personality: the Dark Shadow of repressed, unacceptable impulses and the Golden Shadow of unlived potential and gifts. What we cannot own we meet in others.',cue:'Disproportionate irritation or moral outrage at one trait in others.',href:'#ch10',btn:'Jump to Chapter 10 →'},
+    complex:{cls:'c-complex',chip:'Personal unconscious',title:'Complexes',def:'Autonomous splinter psyches: a personal shell of memories and feelings built around an archetypal core. When triggered, the complex has you and can briefly hijack the ego.',cue:'An overreaction you do not recognize as yours; afterward, “that wasn’t like me.”',href:'#ch4',btn:'Jump to Chapter 4 →'},
+    inferior:{cls:'c-inf',chip:'Bridge',title:'Inferior Function',def:'The least developed of the four functions, opposite the dominant one. It is clumsy and easily gripped by complexes, yet it is the bridge into the unconscious and the Shadow — and a source of renewal, especially in the second half of life.',cue:'The brilliant thinker who becomes childishly hurt, or the practical realist suddenly lost in wild hunches.',href:'#ch8',btn:'Jump to Chapter 8 →'},
+    anima:{cls:'c-anima',chip:'Threshold bridge',title:'Anima / Animus',def:'The inner “other” that bridges the ego and the objective psyche, carrying the Logos ↔ Eros polarity. In the 1969 model: the feminine in men and the masculine in women. The 1991 Afterword loosens these labels: everyone integrates unrealized potential of both the opposite gender and their own.',cue:'Mood-spells and romantic projections (anima), or rigid opinions and a harsh inner critic (animus).',href:'#ch12',btn:'Jump to Chapter 12 →'},
+    objective:{cls:'c-obj',chip:'Collective unconscious',title:'Objective Psyche',def:'The collective unconscious: the shared, transpersonal substrate beneath personal history and the home of the archetypes (Hero, Great Mother, Trickster, Wise Old Man). The ego encounters it rather than inventing it.',cue:'Images, moods or patterns that feel older and bigger than your biography.',href:'#ch3',btn:'Jump to Chapter 3 →'},
+    projection:{cls:'c-shadow',chip:'Flow · outward',title:'Projection',def:'Unconscious contents — the Shadow, the Anima/Animus — are seen in other people instead of in ourselves. Projection is how the inner cast first appears: out there, in the outer world.',cue:'When someone seems magical or monstrous, check which inner figure is standing on their shoulders.',href:'#ch7',btn:'Jump to Chapter 7 →'},
+    hijack:{cls:'c-complex',chip:'Flow · Complexes → Ego',title:'Hijack / Possession',def:'A triggered complex takes over the ego for a moment: emotion floods in, perspective narrows, and the person acts “out of character”. Noticing it afterwards is the first step to owning it.',cue:'“I don’t know what came over me.”',href:'#ch4',btn:'Jump to Chapter 4 →'},
+    dreams:{cls:'c-dream',chip:'Flow · upward',title:'Compensatory Dreams & Symbols',def:'Dreams and symbols rise from the objective psyche toward consciousness as a counterweight to the ego’s one-sided attitude. They are read in the dreamer’s own context, not with a fixed dictionary.',cue:'A strictly controlled person dreams of floods, wild animals or missed trains.',href:'#ch2',btn:'Jump to Chapter 2 →'},
+    archetype:{cls:'c-arch',chip:'Flow · Archetypes → Complexes',title:'Archetypal Core',def:'Every complex has an archetypal core that gives it its charge and typical pattern; personal experience builds the shell of memories and feelings around it.',cue:'A mother complex carries the universal Great Mother pattern coloured by one’s own mother.',href:'#ch5',btn:'Jump to Chapter 5 →'},
+    adapt:{cls:'c-persona',chip:'Flow · two-way',title:'Social Adaptation',def:'The Ego adapts to the outer world through the Persona: it takes on roles, meets expectations and presents a workable face, while staying free to take the mask off.',cue:'Switching smoothly between professional, parent and friend — without becoming any one role.',href:'#ch9',btn:'Jump to Chapter 9 →'},
+    axis:{cls:'c-self',chip:'Flow · two-way',title:'Ego–Self Axis',def:'The living connection between the Ego, center of consciousness, and the Self, center of the whole. When the ego cuts itself off, estrangement follows; individuation relativizes the ego so it serves the Self.',cue:'Emptiness, compulsion or burnout can signal a strained axis.',href:'#ch16',btn:'Jump to Chapter 16 →'}
   };
-  var ins=document.getElementById('psyInspector'), sel=null;
-  function hl(p,on){ parts.forEach(function(g){ if(g.getAttribute('data-part')===p) g.classList.toggle('hl',on); }); legs.forEach(function(l){ if(l.getAttribute('data-part')===p) l.classList.toggle('hl',on); }); }
-  function select(p){
-    var d=INFO[p]; if(!d) return; sel=p;
-    parts.forEach(function(g){ var on=g.getAttribute('data-part')===p; g.classList.toggle('pin',on); g.setAttribute('aria-pressed',String(on)); });
-    legs.forEach(function(l){ var on=l.getAttribute('data-part')===p; l.classList.toggle('pin',on); l.setAttribute('aria-pressed',String(on)); });
-    ins.className='psy-inspector '+d.cls;
-    document.getElementById('insTitle').textContent=d.title;
-    document.getElementById('insDef').textContent=d.def;
-    var c=document.getElementById('insCue'); c.hidden=false; c.innerHTML=''; var b=document.createElement('b'); b.textContent='Everyday cue: '; c.appendChild(b); c.appendChild(document.createTextNode(d.cue));
-    var j=document.getElementById('insJump'); j.hidden=false; j.setAttribute('href',d.href); j.textContent=d.btn;
+  var flows={};
+  [].forEach.call(document.querySelectorAll('.psy-flow'),function(f){ keys(f).forEach(function(k){ (flows[k]=flows[k]||[]).push(f); }); });
+  function setFlow(k,on){ (flows[k]||[]).forEach(function(f){ f.classList.toggle('on',on); }); }
+  var cur=null, pinned=false, timer=null, anchorEl=null;
+  function keys(el){ return (el.getAttribute('data-flow')||'').split(/\s+/).filter(Boolean); }
+  function highlight(p,el){
+    var fk=keys(el);
+    targets.forEach(function(t){
+      var tp=t.getAttribute('data-part'), on = tp===p || keys(t).some(function(k){return fk.indexOf(k)>=0;});
+      t.classList.toggle('hl',on); t.classList.toggle('dim',!on);
+    });
+    Object.keys(flows).forEach(function(k){ setFlow(k,fk.indexOf(k)>=0); });
+    psyCard.classList.add('has-focus');
   }
-  function bind(el){
+  function clearHl(){
+    targets.forEach(function(t){ t.classList.remove('hl','dim','pin'); if(t.hasAttribute('aria-pressed')) t.setAttribute('aria-pressed','false'); });
+    Object.keys(flows).forEach(function(k){ setFlow(k,false); });
+    psyCard.classList.remove('has-focus');
+  }
+  function place(el){
+    var cr=psyCard.getBoundingClientRect(), r=el.getBoundingClientRect();
+    var pw=pop.offsetWidth, ph=pop.offsetHeight, m=8, gap=12;
+    var cx=r.left+r.width/2-cr.left, top=r.top-cr.top, bot=r.bottom-cr.top;
+    var x, y, side;
+    var rightSpace=cr.width-(r.right-cr.left), leftSpace=r.left-cr.left;
+    if(rightSpace>=pw+gap+m){ x=r.right-cr.left+gap; y=(top+bot)/2-ph/2; side='right'; }
+    else if(leftSpace>=pw+gap+m){ x=leftSpace-pw-gap; y=(top+bot)/2-ph/2; side='left'; }
+    else if(cr.height-bot>=ph+gap+m){ x=cx-pw/2; y=bot+gap; side='bottom'; }
+    else { x=cx-pw/2; y=top-ph-gap; side='top'; }
+    x=Math.max(m,Math.min(x,cr.width-pw-m)); y=Math.max(m,Math.min(y,cr.height-ph-m));
+    pop.style.left=Math.round(x)+'px'; pop.style.top=Math.round(y)+'px'; pop.setAttribute('data-side',side);
+  }
+  function open(p,el,pin){
+    var d=INFO[p]; if(!d) return;
+    clearTimeout(timer); cur=p; anchorEl=el; pinned=!!pin;
+    pop.className='psy-pop '+d.cls+(pinned?' pinned':'');
+    document.getElementById('psyPopTitle').textContent=d.title;
+    document.getElementById('psyPopChip').textContent=d.chip||'';
+    document.getElementById('psyPopDef').textContent=d.def;
+    document.getElementById('psyPopCue').textContent=d.cue;
+    var j=document.getElementById('psyPopJump'); j.setAttribute('href',d.href); j.textContent=d.btn;
+    pop.hidden=false; pop.setAttribute('aria-hidden','false');
+    highlight(p,el);
+    if(pinned){ targets.forEach(function(t){ if(t.getAttribute('data-part')===p){ t.classList.add('pin'); t.setAttribute('aria-pressed','true'); } }); }
+    place(el);
+    requestAnimationFrame(function(){ pop.classList.add('on'); });
+  }
+  function close(){
+    clearTimeout(timer); cur=null; pinned=false; anchorEl=null;
+    pop.classList.remove('on','pinned'); pop.setAttribute('aria-hidden','true');
+    setTimeout(function(){ if(!cur) pop.hidden=true; },160);
+    clearHl();
+  }
+  function scheduleClose(){ if(pinned) return; clearTimeout(timer); timer=setTimeout(function(){ if(!pinned) close(); },120); }
+  function cancelClose(){ clearTimeout(timer); }
+  targets.forEach(function(el){
     var p=el.getAttribute('data-part');
-    el.addEventListener('mouseenter',function(){hl(p,true);}); el.addEventListener('mouseleave',function(){hl(p,false);});
-    el.addEventListener('focus',function(){hl(p,true);}); el.addEventListener('blur',function(){hl(p,false);});
-    el.addEventListener('click',function(){ select(p); });
-    el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); select(p); } });
-  }
-  legs.forEach(bind); parts.forEach(bind);
-  document.getElementById('insJump').addEventListener('click',function(){ var t=document.querySelector(this.getAttribute('href')); if(t&&t.tagName==='DETAILS') t.open=true; });
+    el.setAttribute('aria-pressed','false');
+    el.addEventListener('pointerenter',function(e){ if(e.pointerType==='touch') return; if(pinned && cur===p) return; if(pinned) return; open(p,el,false); });
+    el.addEventListener('pointerleave',function(e){ if(e.pointerType==='touch') return; scheduleClose(); });
+    el.addEventListener('focus',function(){ if(!pinned) open(p,el,false); });
+    el.addEventListener('blur',function(){ setTimeout(function(){ if(!pinned && !pop.contains(document.activeElement) && !(document.activeElement && document.activeElement.closest && document.activeElement.closest('.psy-svg [data-part]'))) close(); },0); });
+    el.addEventListener('click',function(e){
+      e.stopPropagation();
+      if(pinned && cur===p){ close(); return; }
+      open(p,el,true);
+    });
+    el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); if(pinned && cur===p) close(); else open(p,el,true); } });
+  });
+  pop.addEventListener('pointerenter',cancelClose);
+  pop.addEventListener('pointerleave',function(e){ if(e.pointerType!=='touch') scheduleClose(); });
+  pop.addEventListener('focusin',cancelClose);
+  document.getElementById('psyPopClose').addEventListener('click',function(e){ e.stopPropagation(); var a=anchorEl; close(); if(a && a.focus) try{a.focus({preventScroll:true});}catch(x){} });
+  document.getElementById('psyPopJump').addEventListener('click',function(){ var t=document.querySelector(this.getAttribute('href')); if(t&&t.tagName==='DETAILS') t.open=true; close(); });
+  document.addEventListener('pointerdown',function(e){ if(cur && !pop.contains(e.target) && !(e.target.closest && e.target.closest('.psy-svg [data-part]'))) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && cur) close(); });
+  window.addEventListener('resize',function(){ if(cur && anchorEl) place(anchorEl); });
+  var sc=psyCard.querySelector('.psy-scroll'); if(sc) sc.addEventListener('scroll',function(){ if(cur && anchorEl) place(anchorEl); },{passive:true});
 
   // ---- Psychological Types explorer
   var cells=[].slice.call(document.querySelectorAll('.type-cell'));

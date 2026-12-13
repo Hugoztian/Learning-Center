@@ -142,6 +142,8 @@
 .hero .hero-attrib{margin:0 0 16px;font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--teal-d);font-weight:600}
 
 .rcard .meta .date-read{color:var(--ink);font-weight:600}
+.rcard .meta .date-pub{color:var(--teal-d);font-weight:600;white-space:nowrap}
+.rcard .meta .date-read{white-space:nowrap}
 
 /* ===== Books stat card: hover/click book picker popover ===== */
 .stat-books{position:relative;cursor:pointer;transition:border-color .18s,box-shadow .18s}
@@ -372,3 +374,8 @@ body[data-page=hub] .statstrip{margin-top:20px}
   .header-quotes .hero-quote{color:#7b4f18; -webkit-text-fill-color:#7b4f18}
   :root[data-theme=dark] .header-quotes .hero-quote{color:#d4b26f; -webkit-text-fill-color:#d4b26f}
 }
+
+/* Published date pills on book pages */
+.pill.date-read,.pill.date-pub{white-space:nowrap}
+.pill.date-pub{border-color:color-mix(in srgb,var(--teal) 45%,var(--line));background:var(--teal-soft)}
+.pill.date-pub b{color:var(--teal-d)}

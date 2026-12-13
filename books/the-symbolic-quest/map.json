@@ -1,0 +1,312 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "The Symbolic Quest knowledge map for assets/viz.js. Six pillars, one per planned video episode, covering the Introduction, all 18 chapters and the 1991 Afterword; click any node to jump to its chapter.",
+ "root": {
+  "id": "root",
+  "label": [
+   "The Symbolic",
+   "Quest"
+  ],
+  "title": "The Symbolic Quest",
+  "chip": "Intro + 18 Chapters + Afterword",
+  "anchor": "#overview",
+  "explain": "Jungian analyst Edward C. Whitmont maps analytical psychology as a systematic framework: modern rationalism repressed our instinct for symbols, and the way back runs through dreams, complexes, archetypes and the Shadow to the ego’s long alignment with the Self.",
+  "example": "“A sign points; a symbol reaches.”"
+ },
+ "pillars": [
+  {
+   "id": "symbolic",
+   "label": [
+    "Symbolic",
+    "Mind"
+   ],
+   "title": "The Symbolic Mind & the Unconscious",
+   "chip": "Arc I · Intro + Ch. 1–3 · Ep. 1",
+   "anchor": "#intro",
+   "side": "left",
+   "explain": "Why symbols matter, how dreams compensate the conscious attitude, and the shared objective psyche beneath personal history.",
+   "example": "A dream that arrives as a counterweight to a one-sided waking view.",
+   "link": "Arc I opens with the Introduction and Chapters 1–3.",
+   "children": [
+    {
+     "id": "meaning",
+     "label": "Drive for Meaning",
+     "title": "Drive for Meaning",
+     "anchor": "#intro",
+     "explain": "Modern rationalism repressed the human drive for meaning; symbols bring it back. When we starve the symbolizing instinct, it returns as symptoms.",
+     "example": "A restless emptiness that no achievement seems to fill.",
+     "link": "Introduction."
+    },
+    {
+     "id": "signsymbol",
+     "label": "Sign vs. Symbol",
+     "title": "Sign vs. Symbol",
+     "anchor": "#ch1",
+     "explain": "A sign points to a known thing; a symbol reaches toward something still unfolding and carries more meaning than we can fully explain.",
+     "example": "A red traffic light is a sign; a dream image of a bridge is a symbol.",
+     "link": "Chapter 1 · The Symbolic Approach."
+    },
+    {
+     "id": "dreams",
+     "label": "Dreams Compensate",
+     "title": "Dreams Compensate",
+     "anchor": "#ch2",
+     "explain": "The unconscious is a partner that corrects the ego’s one-sidedness. Dreams are read in context, not with a fixed dream dictionary.",
+     "example": "Someone who prides themselves on total self-control dreams of a flood.",
+     "link": "Chapter 2 · The Approach to the Unconscious."
+    },
+    {
+     "id": "objective",
+     "label": "Objective Psyche",
+     "title": "Objective Psyche",
+     "anchor": "#ch3",
+     "explain": "The collective unconscious is a shared, transpersonal substrate. Psychic reality is discovered, not invented, and has its own laws.",
+     "example": "Images and patterns that feel older and bigger than your biography.",
+     "link": "Chapter 3 · The Objective Psyche."
+    }
+   ]
+  },
+  {
+   "id": "myth",
+   "label": [
+    "Complexes",
+    "& Myth"
+   ],
+   "title": "Complexes, Archetypes & Personal Myth",
+   "chip": "Arc I · Ch. 4–7 · Ep. 2",
+   "anchor": "#ch4",
+   "side": "left",
+   "explain": "How autonomous complexes grip us, how archetypes and myths shape our personal story, and how what we cannot own gets projected.",
+   "example": "“I don’t know what came over me.”",
+   "link": "Chapters 4–7 of Arc I.",
+   "children": [
+    {
+     "id": "complex",
+     "label": "Complexes",
+     "title": "Complexes",
+     "anchor": "#ch4",
+     "explain": "Autonomous splinter psyches: a personal shell around an archetypal core. You cannot get rid of them, but you can notice when one is running the show.",
+     "example": "An overreaction out of proportion to the trigger, felt in the body.",
+     "link": "Chapter 4 · The Complex."
+    },
+    {
+     "id": "archetypes",
+     "label": "Archetypes & Myths",
+     "title": "Archetypes & Myths",
+     "anchor": "#ch5",
+     "explain": "Archetypes are innate predispositions, riverbeds rather than pictures. Myths are collective dreams, a shared dream-language.",
+     "example": "An ancient hero story that describes your own week.",
+     "link": "Chapter 5 · Archetypes and Myths."
+    },
+    {
+     "id": "personalmyth",
+     "label": "Individual Myth",
+     "title": "Individual Myth",
+     "anchor": "#ch6",
+     "explain": "Each person lives out a story. Read teleologically, a symptom is a signpost to the growth that story needs next.",
+     "example": "Ask what story you are living and what it needs next.",
+     "link": "Chapter 6 · Archetypes and the Individual Myth."
+    },
+    {
+     "id": "projection",
+     "label": "Projection",
+     "title": "Projection",
+     "anchor": "#ch7",
+     "explain": "Archetypes meet early caregivers and are later projected onto others. What you can’t own, you project.",
+     "example": "When someone seems magical or monstrous, check which inner figure stands on their shoulders.",
+     "link": "Chapter 7 · Archetypes and Personal Psychology."
+    }
+   ]
+  },
+  {
+   "id": "cast",
+   "label": [
+    "Types &",
+    "Shadow"
+   ],
+   "title": "Types, Persona & Shadow",
+   "chip": "Arc II · Ch. 8–10 · Ep. 3",
+   "anchor": "#ch8",
+   "side": "left",
+   "explain": "The inner cast begins with how we orient (psychological types), the mask we wear for the world (Persona) and the unlived personality (Shadow).",
+   "example": "Your inferior function is the bridge to the unconscious.",
+   "link": "Chapters 8–10 open Arc II.",
+   "children": [
+    {
+     "id": "types",
+     "label": "Psychological Types",
+     "title": "Psychological Types",
+     "anchor": "#ch8",
+     "explain": "Two attitudes (extraversion, introversion) and four functions (thinking, feeling, sensation, intuition), with dominant, auxiliary and inferior functions.",
+     "example": "Under stress the inferior function erupts in clumsy, gripping ways.",
+     "link": "Chapter 8 · Psychological Types."
+    },
+    {
+     "id": "persona",
+     "label": "Persona",
+     "title": "Persona",
+     "anchor": "#ch9",
+     "explain": "The adaptive social mask and interface with the outer world. Healthy as a costume you can change; a cage when the ego rigidly identifies with it.",
+     "example": "Feeling hollow when the role is stripped away.",
+     "link": "Chapter 9 · The Persona."
+    },
+    {
+     "id": "shadow",
+     "label": "Shadow",
+     "title": "Shadow",
+     "anchor": "#ch10",
+     "explain": "The unlived personality: dark, unacceptable impulses and golden unlived potential. What we cannot own we meet in others.",
+     "example": "Disproportionate irritation at one trait in someone else.",
+     "link": "Chapter 10 · The Shadow."
+    }
+   ]
+  },
+  {
+   "id": "related",
+   "label": [
+    "Anima &",
+    "Animus"
+   ],
+   "title": "Relatedness, Anima & Animus",
+   "chip": "Arc II · Ch. 11–13 · Ep. 4",
+   "anchor": "#ch11",
+   "side": "right",
+   "explain": "Logos and Eros as universal polarities, and the inner “other” that bridges the ego and the objective psyche.",
+   "example": "Instant fascination with a stranger often carries a projection.",
+   "link": "Chapters 11–13 close Arc II.",
+   "children": [
+    {
+     "id": "logoseross",
+     "label": "Logos & Eros",
+     "title": "Logos & Eros",
+     "anchor": "#ch11",
+     "explain": "Logos divides and distinguishes; Eros joins and relates. Both live in everyone, and trouble starts when one is exiled.",
+     "example": "Pure analysis without relationship, or pure relating without discernment.",
+     "link": "Chapter 11 · Male and Female."
+    },
+    {
+     "id": "anima",
+     "label": "Anima",
+     "title": "Anima",
+     "anchor": "#ch12",
+     "explain": "In the 1969 model, the inner feminine in men: a source of soul-depth when integrated, or mood-spells and fascination when unconscious.",
+     "example": "Romantic projections onto a fascinating stranger.",
+     "link": "Chapter 12 · The Anima."
+    },
+    {
+     "id": "animus",
+     "label": "Animus",
+     "title": "Animus",
+     "anchor": "#ch13",
+     "explain": "In the 1969 model, the inner masculine in women: her own capacity for discernment, which can harden into rigid opinions and a harsh inner judge.",
+     "example": "The animus is not a man in her head, but unclaimed discernment.",
+     "link": "Chapter 13 · The Animus."
+    },
+    {
+     "id": "gender91",
+     "label": "1991 Gender Revision",
+     "title": "1991 Gender Revision",
+     "anchor": "#afterword",
+     "explain": "The 1991 Afterword loosens the old labels: everyone must integrate unrealized potential of both the opposite gender and their own.",
+     "example": "Anima and animus read as inner figures, not fixed by sex.",
+     "link": "1991 Afterword."
+    }
+   ]
+  },
+  {
+   "id": "selfego",
+   "label": [
+    "Self &",
+    "Ego"
+   ],
+   "title": "The Self & the Ego",
+   "chip": "Arc III · Ch. 14–16 · Ep. 5",
+   "anchor": "#ch14",
+   "side": "right",
+   "explain": "The Self as archetype of wholeness, the ego as the central complex of identity, and what happens when the two become estranged.",
+   "example": "The ego is a good servant and a terrible king.",
+   "link": "Chapters 14–16 open Arc III.",
+   "children": [
+    {
+     "id": "self",
+     "label": "The Self",
+     "title": "The Self",
+     "anchor": "#ch14",
+     "explain": "The archetype of wholeness: both center and circumference of the whole psyche, conscious and unconscious.",
+     "example": "Mandalas and sacred centers; a sense of belonging to something larger.",
+     "link": "Chapter 14 · The Self."
+    },
+    {
+     "id": "ego",
+     "label": "Ego Complex",
+     "title": "Ego Complex",
+     "anchor": "#ch15",
+     "explain": "The ego is the central complex of identity and the center of consciousness. Individuation strengthens it so it can serve something larger.",
+     "example": "“I” feels continuous, but can claim too much authority.",
+     "link": "Chapter 15 · The Complex of Identity: The Ego."
+    },
+    {
+     "id": "estranged",
+     "label": "Ego-Self Estrangement",
+     "title": "Ego-Self Estrangement",
+     "anchor": "#ch16",
+     "explain": "When the ego tries to run everything alone it splits from the Self. Emptiness, compulsions or the body refusing to go on can be signals.",
+     "example": "A high achiever who optimizes every hour and stops feeling much at all.",
+     "link": "Chapter 16 · The Ego-Self Estrangement."
+    }
+   ]
+  },
+  {
+   "id": "phases",
+   "label": [
+    "Life Phases",
+    "& Therapy"
+   ],
+   "title": "Life Phases, Therapy & the Symbolic Life",
+   "chip": "Arc III · Ch. 17–18 + Afterword · Ep. 6",
+   "anchor": "#ch17",
+   "side": "right",
+   "explain": "How the task changes across life, how teleological therapy supports individuation, and how wholeness is lived in the world.",
+   "example": "First half builds the ego; the second half serves the Self.",
+   "link": "Chapters 17–18 and the 1991 Afterword close Arc III.",
+   "children": [
+    {
+     "id": "firsthalf",
+     "label": "First Half of Life",
+     "title": "First Half of Life",
+     "anchor": "#ch17",
+     "explain": "Childhood and youth form the ego; the first half of adult life focuses on outward adaptation: career, family, standing.",
+     "example": "Building competence and a place in the world.",
+     "link": "Chapter 17 · Ego Development and the Phases of Life."
+    },
+    {
+     "id": "secondhalf",
+     "label": "Second Half of Life",
+     "title": "Second Half of Life",
+     "anchor": "#ch17",
+     "explain": "External achievements lose their power to create meaning. The task turns inward: relaxing the persona, developing the inferior function, re-aligning with the Self.",
+     "example": "“What was it all for?” at midlife.",
+     "link": "Chapter 17 · Ego Development and the Phases of Life."
+    },
+    {
+     "id": "therapy",
+     "label": "Teleological Therapy",
+     "title": "Teleological Therapy",
+     "anchor": "#ch18",
+     "explain": "Therapy asks what wholeness a symptom is growing toward. The goal is individuation, not perfection: a continuing conversation with yourself.",
+     "example": "Reductive: “nothing but a fear.” Teleological: “what is trying to be seen?”",
+     "link": "Chapter 18 · Therapy."
+    },
+    {
+     "id": "afterword",
+     "label": "1991 Afterword",
+     "title": "1991 Afterword",
+     "anchor": "#afterword",
+     "explain": "Therapy expands beyond words; the gender model is revised; individuation is lived through body, relationships and the world.",
+     "example": "Wholeness is lived, not only understood.",
+     "link": "Afterword (1991 Princeton Expanded Edition)."
+    }
+   ]
+  }
+ ]
+}

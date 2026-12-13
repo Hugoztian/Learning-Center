@@ -4,7 +4,7 @@
 .hook-part small{font-family:var(--sans);font-size:.76rem;font-weight:600;color:var(--mut);letter-spacing:.04em}
 .hook-group{scroll-margin-top:80px}
 .arc-head{margin-top:26px;scroll-margin-top:84px}
-#video,#psyche-map,#types-matrix,#lenses,#hooks,#chapters,#cues,#recap,#drills{scroll-margin-top:80px}
+#video,#knowledge-map,#psyche-map,#types-matrix,#lenses,#hooks,#chapters,#cues,#recap,#drills{scroll-margin-top:80px}
 .ex.one{grid-template-columns:1fr}
 .ex-note{margin:10px 0 0;color:var(--mut);font-size:.92rem}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -145,3 +145,78 @@
 .try-body p{margin:0;background:var(--gold-soft);border-radius:8px;padding:10px 12px}
 #quiz,#trythis{scroll-margin-top:80px}
 @media (max-width:620px){.ep-list li{flex-direction:column;gap:0}.types-table td{padding:3px}.type-cell{padding:7px 8px;font-size:.84rem}}
+
+/* ===== Map of the Psyche v2: richer layers, animated flows, floating pop-out card ===== */
+.psy-card{position:relative}
+.psy-caption{margin:0 0 8px;font-size:.84rem;color:var(--mut);text-align:center}
+.psy-svg{max-width:960px;min-width:680px}
+.psy-svg .t-end{text-anchor:end}
+.psy-svg .t-ink{fill:var(--ink)}
+.psy-svg .t-zone{font-size:12px;font-weight:700;letter-spacing:.12em;fill:var(--mut)}
+.c-world{--c:var(--pc5,#4d7c2a)}.c-inf{--c:var(--pc1,#a9781f)}.c-dream{--c:var(--teal)}.c-arch{--c:var(--pc4,#7c4dab)}
+.psy-svg .psy-part,.psy-svg .psy-pill{cursor:pointer;outline:none}
+.psy-part.c-world .shape{fill:color-mix(in srgb,var(--c) 12%,var(--panel));stroke:var(--c);stroke-width:2}
+.psy-part.c-obj .shape{stroke:color-mix(in srgb,var(--mut) 55%,transparent);stroke-dasharray:8 6}
+.psy-part.c-self circle.ring{fill:color-mix(in srgb,var(--gold) 5%,var(--panel));stroke:var(--gold);stroke-width:3}
+.mandala-ring{fill:none;stroke:color-mix(in srgb,var(--gold) 45%,transparent);stroke-width:1.2;stroke-dasharray:2 7;pointer-events:none}
+.mandala-ticks{fill:none;stroke:var(--gold);stroke-width:1.6;pointer-events:none}
+.mandala{fill:none;stroke:color-mix(in srgb,var(--gold) 70%,transparent);stroke-width:1.2;pointer-events:none}
+.riverbeds{fill:none;stroke:color-mix(in srgb,var(--mut) 28%,transparent);stroke-width:2;pointer-events:none}
+.half-dark{fill:color-mix(in srgb,var(--ink) 38%,transparent);pointer-events:none}
+.half-gold{fill:color-mix(in srgb,var(--gold) 38%,transparent);pointer-events:none}
+.half-split{stroke:var(--pc3,#b4472f);stroke-width:1.2;stroke-dasharray:3 3;pointer-events:none}
+.psy-part.c-complex .core{fill:var(--pc4,#7c4dab);stroke:none;pointer-events:none}
+.psy-part.c-complex .shell{stroke-dasharray:5 3}
+.bridge{fill:none;stroke:var(--pc1,#a9781f);stroke-width:3;stroke-dasharray:2 5;stroke-linecap:round;pointer-events:none}
+.psy-part.c-inf .pill{fill:color-mix(in srgb,var(--c) 14%,var(--panel));stroke:var(--c);stroke-width:1.5}
+.compass .cmp-ring{fill:none;stroke:var(--pc0,var(--teal));stroke-width:1.5;pointer-events:none}
+.compass .cmp-cross{stroke:color-mix(in srgb,var(--pc0,var(--teal)) 60%,transparent);stroke-width:1.2;pointer-events:none}
+.compass .cmp-dom{fill:var(--pc0,var(--teal));pointer-events:none}
+.compass .cmp-aux{fill:none;stroke:var(--pc0,var(--teal));stroke-width:2;pointer-events:none}
+.psy-svg .psy-part text,.psy-svg .psy-pill text{pointer-events:none}
+
+/* flows */
+.psy-flow{--fc:var(--mut)}
+.f-adapt{--fc:var(--pc2,#4f5bd5)}.f-proj{--fc:var(--pc3,#b4472f)}.f-hot{--fc:var(--pc3,#b4472f)}.f-dream{--fc:var(--teal)}.f-arch{--fc:var(--pc4,#7c4dab)}.f-axis{--fc:var(--gold)}
+.flow-line{fill:none;stroke:var(--fc);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:9 7;animation:psyFlow 1.4s linear infinite;opacity:.9;pointer-events:none}
+.flow-line.thin{stroke-width:1.8;opacity:.6}
+.flow-line.dashed{stroke-dasharray:7 6}
+.flow-line.axis{stroke-width:3.4}
+.flow-hit{fill:none;stroke:transparent;stroke-width:18;pointer-events:stroke}
+.ah{stroke:none}.ah-mut{fill:var(--mut)}.ah-proj{fill:var(--pc3,#b4472f)}.ah-hot{fill:var(--pc3,#b4472f)}.ah-dream{fill:var(--teal)}.ah-arch{fill:var(--pc4,#7c4dab)}.ah-gold{fill:var(--gold)}.ah-persona{fill:var(--pc2,#4f5bd5)}
+@keyframes psyFlow{to{stroke-dashoffset:-32}}
+@media (prefers-reduced-motion:reduce){.flow-line{animation:none}}
+.psy-pill rect{fill:var(--panel);stroke:var(--c);stroke-width:1.5;transition:fill .15s}
+.psy-pill text{font-size:12.5px;font-weight:700;fill:var(--c);dominant-baseline:auto}
+.psy-pill:hover rect,.psy-pill.hl rect{fill:color-mix(in srgb,var(--c) 16%,var(--panel))}
+
+/* highlight / dim when a target is active */
+.psy-card.has-focus .psy-svg [data-part].dim{opacity:.38;transition:opacity .15s}
+.psy-svg [data-part]{transition:opacity .15s}
+.psy-part.hl .shape,.psy-part.pin .shape{stroke-width:4.5;fill:color-mix(in srgb,var(--c) 26%,var(--panel))}
+.psy-part.hl .shape.band,.psy-part.pin .shape.band{stroke-width:24;fill:none}
+.psy-part.c-self.hl circle.ring,.psy-part.c-self.pin circle.ring{stroke-width:6}
+.psy-flow.on .flow-line{stroke-width:4.2;opacity:1;animation-duration:.7s}
+.psy-svg .psy-part:focus-visible .shape,.psy-svg .psy-pill:focus-visible rect{stroke-width:5;filter:drop-shadow(0 0 4px var(--teal))}
+
+/* floating pop-out card */
+.psy-pop{--c:var(--teal);position:absolute;left:0;top:0;z-index:30;width:min(320px,calc(100% - 16px));background:var(--panel);color:var(--ink);border:1px solid color-mix(in srgb,var(--c) 45%,var(--line));border-top:5px solid var(--c);border-radius:14px;padding:12px 38px 13px 15px;box-shadow:0 16px 44px rgba(30,20,5,.26),0 2px 6px rgba(30,20,5,.12);opacity:0;transform:translateY(4px) scale(.98);transition:opacity .14s ease,transform .14s ease;font-size:.9rem;line-height:1.5;pointer-events:auto}
+:root[data-theme=dark] .psy-pop{box-shadow:0 16px 44px rgba(0,0,0,.6),0 2px 6px rgba(0,0,0,.4)}
+.psy-pop.on{opacity:1;transform:none}
+.psy-pop[hidden]{display:none}
+.pp-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 6px}
+.pp-head b{font-family:var(--serif);font-size:1.12rem;color:var(--ink)}
+.pp-chip{font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,var(--line));border-radius:999px;padding:1px 8px;white-space:nowrap}
+.pp-def{margin:0 0 8px}
+.pp-cue{margin:0 0 10px;padding:7px 10px;border-radius:9px;background:color-mix(in srgb,var(--c) 9%,var(--panel2));font-size:.85rem;color:var(--mut)}
+.pp-cue span{display:block;font-size:.64rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:1px}
+.pp-cue i{font-style:normal}
+.pp-jump{display:inline-flex;padding:6px 12px;font-size:.84rem;flex:0 0 auto}
+.pp-x{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--mut);font-size:1.05rem;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.psy-pop.pinned .pp-x{display:inline-flex}
+.pp-x:hover{color:var(--ink);border-color:var(--c)}
+@media (prefers-reduced-motion:reduce){.psy-pop{transition:none}}
+@media (max-width:620px){.psy-svg{min-width:640px}.psy-pop{font-size:.86rem;width:min(290px,calc(100% - 16px))}}
+.psy-svg .t-lbl.fs18{font-size:18px}.psy-svg .t-lbl.fs17{font-size:17px}.psy-svg .t-lbl.fs16{font-size:16px}.psy-svg .t-lbl.fs15{font-size:15px}.psy-svg .t-lbl.fs12{font-size:12px;letter-spacing:.08em}
+.psy-svg .t-sub.fs14{font-size:14px}.psy-svg .t-sub.fs13{font-size:13px}.psy-svg .t-sub.fs12{font-size:12px}.psy-svg .t-sub.fs10{font-size:10.5px}
+.psy-flow.hl .flow-line,.psy-flow.pin .flow-line{stroke-width:4.2;opacity:1;animation-duration:.7s}

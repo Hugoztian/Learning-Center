@@ -26,6 +26,13 @@
       if(/^(unknown|n\/?a|none|\?+|tbd)$/i.test(s)) return 'Read: Unknown';
       return /^read\b/i.test(s) ? s : 'Read '+s;
     }
+    // Publication dates display as the 4-digit year of first publication only (no month/day).
+    function formatDatePublished(d){
+      if(!d) return '';
+      var s=String(d).trim();
+      var m=s.match(/(\d{4})/);
+      return 'Published '+(m?m[1]:s);
+    }
     function dateSortKey(b){
       var s=String(b.dateRead||'').trim();
       var m=s.match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
@@ -90,10 +97,10 @@
           + '<div class="rcard-top">'+cover+'<div class="rcard-main"><div class="cats">'+(b.categories||[]).map(catLabel).join('')+'</div>'
           + '<h3><a href="'+href+'">'+esc(fullTitle(b))+'</a></h3><div class="by">'+esc(b.author||'')+'</div></div></div>'
           + '<p class="desc">'+esc(b.description||'')+'</p>'
-          + '<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')+'<span class="m">'+esc(b.chaptersLabel||((b.chapters||'')+' chapters'))+'</span>'
+          + '<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')+(b.datePublished?'<span class="m date-pub">'+esc(formatDatePublished(b.datePublished))+'</span>':'')+'<span class="m">'+esc(b.chaptersLabel||((b.chapters||'')+' chapters'))+'</span>'
           + (b.video&&b.video.length?'<span class="m">Video '+esc(b.video.length)+'</span>':'')
           + '<span class="m">'+(b.hooks||[]).length+' memory hooks</span>'+badge(b)+'</div>'
-          + '<div class="rcard-actions"><a class="btn primary" href="'+href+'">Open Learning Guide</a>'+vid+(b.map?'<a class="btn tertiary" href="'+esc(b.map)+'">🗺 Knowledge Map</a>':'')+'</div>'
+          + '<div class="rcard-actions"><a class="btn primary" href="'+href+'">Open Learning Guide</a>'+vid+(b.map?'<a class="btn tertiary" href="'+esc(b.map)+'">🗺 '+esc(b.mapLabel||'Knowledge Map')+'</a>':'')+(b.psycheMap?'<a class="btn tertiary" href="'+esc(b.psycheMap)+'">🧭 Map of the Psyche</a>':'')+'</div>'
           + '</article>';
       }
       function renderLibrary(){
