@@ -18,7 +18,7 @@
   <a class="brand" href="./"><img src="assets/seal.png" alt="Great Library seal in a teal ring"><span>Hugo's Learning Center<small>The Great Library</small></span></a>
   <nav class="topnav" aria-label="Main">
     <a href="#library" data-view-link="library">Library</a>
-    <a href="#hooks" data-view-link="hooks">Memory Hooks</a>
+    <a href="#hooks" data-view-link="hooks">Memory Hooks<span class="cnt" id="hookNavCount"></span></a>
     <button class="iconbtn" id="themeBtn" type="button">🌙 Dark</button>
   </nav>
 </div></header>
@@ -26,14 +26,13 @@
 <section class="hero"><div class="wrap wide">
   <div class="hero-grid">
     <div>
-      <h1 class="hero-quote">“True glory consists in doing what deserves to be written; in writing what deserves to be read.”</h1>
+      <h1 class="hero-quote">True glory consists in doing what deserves to be written; in writing what deserves to be read.</h1>
       <p class="hero-attrib">— Pliny the Elder</p>
-      <p class="lead">Learning guides for every book I read — chapter by chapter, built around sticky memory hooks, clear definitions, everyday and investing examples, visual cheat sheets, and a learning video.</p>
     </div>
     <img class="seal" src="assets/seal.png" alt="">
   </div>
   <div class="statstrip" id="statstrip" aria-label="Library statistics">
-    <div class="stat"><b data-stat="books">–</b><span>Books</span></div>
+    <div class="stat stat-books" id="booksStat"><button type="button" class="stat-open" id="booksStatBtn" aria-haspopup="true" aria-expanded="false" aria-controls="booksPop" aria-label="Books — show the book list"><b data-stat="books">–</b><span>Books</span><span class="stat-chev" aria-hidden="true"></span></button><div class="books-pop" id="booksPop" hidden><div class="books-pop-in"><div class="books-pop-head">Jump to a book</div><ul class="books-pop-list" id="booksPopList"></ul></div></div></div>
     <div class="stat"><b data-stat="categories">–</b><span>Categories</span></div>
     <div class="stat"><b data-stat="videos">–</b><span>Videos Ready</span></div>
     <div class="stat"><b data-stat="hooks">–</b><span>Memory Hooks</span></div>
@@ -41,11 +40,6 @@
 </div></section>
 
 <section class="block"><div class="wrap wide">
-  <div class="viewtabs" role="tablist" aria-label="Views">
-    <button role="tab" type="button" data-view="library" aria-selected="true" aria-controls="view-library">Library</button>
-    <button role="tab" type="button" data-view="hooks" aria-selected="false" aria-controls="view-hooks">Memory Hooks Review<span class="cnt" id="hookTabCount"></span></button>
-  </div>
-
   <div id="view-library" role="tabpanel">
     <div class="filters" aria-label="Filter books">
       <div class="filter-row">

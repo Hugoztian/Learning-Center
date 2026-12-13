@@ -118,7 +118,14 @@
 }
 
 @media (max-width:620px){
-  .topnav [data-view-link]{display:none}
+  /* keep the single Library | Memory Hooks switcher visible on mobile (the duplicate pill bar was removed) */
+  /* single Library | Memory Hooks switcher stays visible on phones: brand on row 1 with the theme button, switcher on row 2 */
+  body[data-page=hub] .topbar .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:6px;row-gap:2px}
+  body[data-page=hub] .topnav{display:contents}
+  body[data-page=hub] .topnav .iconbtn{margin-left:auto}
+  body[data-page=hub] .topnav [data-view-link]{order:3;padding:5px 10px;font-size:.86rem}
+  body[data-page=hub] .topnav [data-view-link="library"]{margin-left:-4px}
+  body[data-page=hub] .topnav [data-view-link="hooks"]{margin-right:auto}
   .topbar .wrap{gap:8px}
   .brand span{font-size:1.02rem}
 }
@@ -135,3 +142,58 @@
 .hero .hero-attrib{margin:0 0 16px;font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--teal-d);font-weight:600}
 
 .rcard .meta .date-read{color:var(--ink);font-weight:600}
+
+/* ===== Books stat card: hover/click book picker popover ===== */
+.stat-books{position:relative;cursor:pointer;transition:border-color .18s,box-shadow .18s}
+.stat-books .stat-open{display:flex;align-items:baseline;gap:10px;flex:1;min-width:0;border:0;background:transparent;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.stat-books .stat-open:focus-visible{outline:2px solid var(--teal);outline-offset:6px;border-radius:6px}
+.stat-books .stat-chev{margin-left:auto;align-self:center;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:translateY(-2px) rotate(45deg);transition:transform .2s,border-color .2s;flex:0 0 auto}
+.stat-books:hover,.stat-books.open{border-color:color-mix(in srgb,var(--teal) 55%,var(--line))}
+.stat-books:hover .stat-chev,.stat-books.open .stat-chev{border-color:var(--teal-d)}
+.stat-books.open .stat-chev{transform:translateY(2px) rotate(225deg)}
+.books-pop{position:absolute;top:100%;left:0;z-index:60;padding-top:10px;width:max-content;min-width:100%;max-width:min(380px,calc(100vw - 44px));
+  opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s;pointer-events:none}
+.books-pop:before{content:"";position:absolute;left:0;right:0;top:0;height:12px} /* zero-gap hover bridge */
+.stat-books.open .books-pop{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .16s ease,transform .16s ease,visibility 0s}
+.books-pop-in{background:var(--panel);color:var(--ink);border:1px solid color-mix(in srgb,var(--teal) 35%,var(--line));border-radius:14px;
+  box-shadow:0 18px 48px rgba(40,28,8,.22),0 3px 10px rgba(40,28,8,.10);overflow:hidden}
+:root[data-theme=dark] .books-pop-in{box-shadow:0 18px 48px rgba(0,0,0,.6),0 3px 10px rgba(0,0,0,.4)}
+.books-pop-head{padding:10px 14px 8px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--teal-d);border-bottom:1px solid var(--line);background:var(--panel2)}
+.books-pop-list{list-style:none;margin:0;padding:6px;max-height:min(60vh,420px);overflow:auto}
+.books-pop-item{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;width:100%;border:1px solid transparent;background:transparent;color:var(--ink);
+  font:inherit;text-align:left;padding:8px 10px;border-radius:10px;cursor:pointer}
+.books-pop-item:hover,.books-pop-item:focus-visible{background:var(--teal-soft);border-color:color-mix(in srgb,var(--teal) 40%,transparent);outline:none}
+.books-pop-item .bp-n{font-family:var(--serif);font-weight:700;color:var(--teal-d);font-size:1rem;line-height:1.3}
+.books-pop-item .bp-t{display:block;font-family:var(--serif);font-weight:600;font-size:1rem;line-height:1.25}
+.books-pop-item .bp-m{display:block;font-size:.8rem;color:var(--mut);margin-top:2px;line-height:1.35}
+.books-pop-item .bp-m .bp-d{color:var(--gold);font-weight:600}
+@media (max-width:760px){
+  /* right-hand column on the 2-col mobile stat strip: anchor the menu to the right edge so it never overflows */
+  .statstrip .stat-books:nth-child(even) .books-pop{left:auto;right:0}
+}
+
+/* ===== Chosen book highlight pulse (~2.2s) ===== */
+.rcard.book-highlight{position:relative;animation:bookHighlight 2.2s ease-out both}
+@keyframes bookHighlight{
+  0%{border-color:var(--teal);box-shadow:0 0 0 0 color-mix(in srgb,var(--teal) 55%,transparent),0 0 0 0 color-mix(in srgb,var(--gold) 0%,transparent),var(--shadow)}
+  15%{border-color:var(--teal);box-shadow:0 0 0 6px color-mix(in srgb,var(--teal) 32%,transparent),0 0 34px 6px color-mix(in srgb,var(--gold) 45%,transparent),var(--shadow);transform:translateY(-3px)}
+  45%{border-color:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 30%,transparent),0 0 26px 4px color-mix(in srgb,var(--teal) 40%,transparent),var(--shadow)}
+  70%{border-color:var(--teal);box-shadow:0 0 0 6px color-mix(in srgb,var(--teal) 22%,transparent),0 0 30px 4px color-mix(in srgb,var(--gold) 30%,transparent),var(--shadow)}
+  100%{border-color:var(--line);box-shadow:0 0 0 0 transparent,0 0 0 0 transparent,var(--shadow);transform:none}
+}
+@media (prefers-reduced-motion: reduce){
+  .rcard.book-highlight{animation:none;border-color:var(--teal);box-shadow:0 0 0 5px color-mix(in srgb,var(--teal) 35%,transparent),var(--shadow)}
+  .books-pop{transition:none}
+}
+
+/* top-nav view switcher: dynamic hook count + balanced spacing now that the duplicate pill bar is gone */
+.topnav [data-view-link] .cnt{font-weight:500;opacity:.75;font-size:.85em;margin-left:3px}
+body[data-page=hub] .block{padding-top:30px}
+@media (max-width:620px){
+  body[data-page=hub] .block{padding-top:22px}
+  .topnav{gap:2px}
+  .topbar .brand{min-width:0}
+}
+
+/* Apple-style tracking for the hub epigraph (overrides earlier hub rule) */
+.hero h1.hero-quote{letter-spacing:-0.028em;line-height:1.14}

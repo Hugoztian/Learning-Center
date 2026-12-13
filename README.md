@@ -46,7 +46,7 @@ A book can list one or more category ids. Pill colors are defined in `assets/hub
      "chapters": 10,
      "chaptersLabel": "Intro + 9 chapters",
      "guideStatus": "ready",
-     "video": { "status": "production", "length": "15–20 min" },
+     "video": { "status": "production", "length": "MM:SS" },
      "hooks": [
        { "n": 1, "label": "Chapter 1 · Title", "hook": "Sticky memory hook.", "anchor": "#ch1" }
      ]

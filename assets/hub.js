@@ -47,7 +47,7 @@
       var hookTotal = books.reduce(function(n,b){ return n+(b.hooks||[]).length; },0);
       var stats={ books:books.length, categories:Object.keys(usedCats).length, videos:books.filter(videoReady).length, hooks:hookTotal };
       Object.keys(stats).forEach(function(k){ var el=document.querySelector('[data-stat="'+k+'"]'); if(el) el.textContent=stats[k]; });
-      $('hookTabCount').textContent = hookTotal ? '('+hookTotal+')' : '';
+      $('hookNavCount').textContent = hookTotal ? ' ('+hookTotal+')' : '';
 
       // ---- category pills
       function countIn(id){ return books.filter(function(b){ return (b.categories||[]).indexOf(id)>=0; }).length; }
@@ -141,18 +141,79 @@
         renderLibrary();
       });
 
-      // ---- views (Library | Memory Hooks Review), reflected in the URL hash
+      // ---- views (Library | Memory Hooks), reflected in the URL hash
       function setView(v, push){
         v = v==='hooks' ? 'hooks' : 'library';
         $('view-library').hidden = v!=='library';
         $('view-hooks').hidden = v!=='hooks';
-        document.querySelectorAll('.viewtabs [data-view]').forEach(function(b){ b.setAttribute('aria-selected', String(b.dataset.view===v)); });
         document.querySelectorAll('[data-view-link]').forEach(function(a){ a.classList.toggle('active', a.dataset.viewLink===v); });
         if(push) history.replaceState(null,'', v==='hooks' ? '#hooks' : '#library');
       }
-      document.querySelectorAll('.viewtabs [data-view]').forEach(function(b){ b.addEventListener('click', function(){ setView(b.dataset.view, true); }); });
       document.querySelectorAll('[data-view-link]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); setView(a.dataset.viewLink, true); window.scrollTo({top:0,behavior:'smooth'}); }); });
       window.addEventListener('hashchange', function(){ setView(location.hash==='#hooks'?'hooks':'library', false); });
+
+
+      // ---- Books stat card: hover/click/focus popover listing every book (same order as the grid)
+      (function(){
+        var stat=$('booksStat'), btn=$('booksStatBtn'), pop=$('booksPop'), list=$('booksPopList');
+        if(!stat || !btn || !pop || !list) return;
+        pop.hidden=false;
+        list.innerHTML = books.map(function(b){
+          var d=formatDateRead(b.dateRead);
+          return '<li role="none"><button type="button" class="books-pop-item" data-jump="'+esc(b.slug)+'">'
+            + '<span class="bp-n">#'+esc(b.number)+'</span><span><span class="bp-t">'+esc(fullTitle(b))+'</span>'
+            + '<span class="bp-m">'+esc(b.author||'')+(d?' · <span class="bp-d">'+esc(d)+'</span>':'')+'</span></span></button></li>';
+        }).join('');
+        var closeTimer=null, pinned=false, hoverOpened=false, suppressFocusOpen=false;
+        function isOpen(){ return stat.classList.contains('open'); }
+        function open(){ clearTimeout(closeTimer); stat.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+        function close(){ clearTimeout(closeTimer); pinned=false; hoverOpened=false; stat.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+        function scheduleClose(){ clearTimeout(closeTimer); closeTimer=setTimeout(function(){ if(!pinned && !stat.contains(document.activeElement)) close(); }, 220); }
+        var canHover = window.matchMedia && matchMedia('(hover: hover)').matches;
+        stat.addEventListener('mouseenter', function(){ if(canHover){ if(!isOpen()) hoverOpened=true; open(); } });
+        stat.addEventListener('mouseleave', function(){ if(canHover) scheduleClose(); });
+        stat.addEventListener('click', function(e){
+          if(e.target.closest('[data-jump]')) return;
+          // a click right after hover opened it keeps it open (pinned); a further click toggles closed
+          if(isOpen() && !hoverOpened){ close(); return; }
+          pinned=true; hoverOpened=false; open();
+        });
+        btn.addEventListener('keydown', function(e){
+          if(e.key==='ArrowDown' || e.key==='Down'){ e.preventDefault(); pinned=true; open(); var f=list.querySelector('.books-pop-item'); if(f) f.focus(); }
+        });
+        list.addEventListener('keydown', function(e){
+          var items=[].slice.call(list.querySelectorAll('.books-pop-item')), i=items.indexOf(document.activeElement);
+          if(e.key==='ArrowDown' || e.key==='Down'){ e.preventDefault(); items[Math.min(items.length-1,i+1)].focus(); }
+          else if(e.key==='ArrowUp' || e.key==='Up'){ e.preventDefault(); if(i<=0) btn.focus(); else items[i-1].focus(); }
+        });
+        document.addEventListener('keydown', function(e){ if(e.key==='Escape' && isOpen()){ close(); suppressFocusOpen=true; btn.focus(); suppressFocusOpen=false; } });
+        document.addEventListener('pointerdown', function(e){ if(isOpen() && !stat.contains(e.target)) close(); });
+        stat.addEventListener('focusin', function(e){ if(!suppressFocusOpen && e.target.matches && e.target.matches(':focus-visible')) { pinned=true; open(); } });
+        stat.addEventListener('focusout', function(e){ if(!stat.contains(e.relatedTarget)) close(); });
+
+        function jumpTo(slug){
+          close();
+          if(location.hash==='#hooks') setView('library', true);
+          var sel='.rcard[data-slug="'+(window.CSS&&CSS.escape?CSS.escape(slug):slug.replace(/"/g,''))+'"]';
+          var card=document.querySelector(sel);
+          if(!card){
+            // a category/search/video filter is hiding it: reset to All so the card is in the DOM
+            state.cat='all'; state.q=''; state.video='all'; $('search').value='';
+            document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
+            renderLibrary();
+            card=document.querySelector(sel);
+          }
+          if(!card) return;
+          var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+          card.scrollIntoView({behavior: reduce?'auto':'smooth', block:'center'});
+          document.querySelectorAll('.rcard.book-highlight').forEach(function(c){ c.classList.remove('book-highlight'); });
+          void card.offsetWidth;
+          card.classList.add('book-highlight');
+          clearTimeout(card._hlTimer);
+          card._hlTimer=setTimeout(function(){ card.classList.remove('book-highlight'); }, 2300);
+        }
+        list.addEventListener('click', function(e){ var b=e.target.closest('[data-jump]'); if(b){ e.preventDefault(); jumpTo(b.dataset.jump); } });
+      })();
 
       renderLibrary(); renderHooks();
       setView(location.hash==='#hooks' ? 'hooks' : 'library', false);

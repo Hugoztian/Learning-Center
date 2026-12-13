@@ -235,3 +235,72 @@ footer img{width:30px;height:30px;vertical-align:middle;margin-right:8px}
 @media (max-width:620px){
   body[data-book] .topnav > a{display:none}
 }
+
+/* ===== Calm left-to-right brand shimmer (Hugo's Learning Center / The Great Library) =====
+   5.9s cycle: an unhurried sweep across the letters (~0-62%), then a calm rest (~62-100%). */
+.brand > span{
+  --shim-base:#2a2620; --shim-mid:#c88b2e; --shim-hi:#e3ae4f;
+  line-height:1.22; padding:.06em .06em .16em; margin:-.06em -.06em -.16em; /* room for descenders (g) */
+  background-image:linear-gradient(100deg,var(--shim-base) 0%,var(--shim-base) 40%,var(--shim-mid) 47%,var(--shim-hi) 50%,var(--shim-mid) 53%,var(--shim-base) 60%,var(--shim-base) 100%);
+  background-size:260% 100%; background-repeat:no-repeat; background-position:100% 0;
+  -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
+  animation:brandShimmer 5.9s cubic-bezier(.45,.05,.55,.95) infinite;
+}
+.brand > span > small{
+  --shim-base:#7a6c52; --shim-mid:#b8822a; --shim-hi:#d9a244;
+  line-height:1.45; padding:.04em .06em .12em; margin:-.04em -.06em -.12em;
+  background-image:linear-gradient(100deg,var(--shim-base) 0%,var(--shim-base) 40%,var(--shim-mid) 47%,var(--shim-hi) 50%,var(--shim-mid) 53%,var(--shim-base) 60%,var(--shim-base) 100%);
+  background-size:260% 100%; background-repeat:no-repeat; background-position:100% 0;
+  -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
+  animation:brandShimmer 5.9s cubic-bezier(.45,.05,.55,.95) infinite;
+}
+:root[data-theme=dark] .brand > span{
+  --shim-base:rgba(235,229,217,.62); --shim-mid:#f6e7c4; --shim-hi:#ffffff;
+}
+:root[data-theme=dark] .brand > span > small{
+  --shim-base:rgba(214,206,188,.55); --shim-mid:#f1dfb8; --shim-hi:#ffffff;
+}
+@keyframes brandShimmer{
+  0%{background-position:100% 0}
+  62%{background-position:0% 0}
+  100%{background-position:0% 0}
+}
+@media (prefers-reduced-motion: reduce){
+  .brand > span, .brand > span > small{
+    animation:none; background-image:none; -webkit-background-clip:border-box; background-clip:border-box;
+    -webkit-text-fill-color:currentColor;
+  }
+  .brand > span{color:var(--ink)}
+  .brand > span > small{color:var(--mut)}
+}
+
+/* ===== Apple-style typography (SF Pro on Apple devices, self-hosted Inter elsewhere) ===== */
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/inter-latin.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:italic;font-weight:400 700;font-display:swap;src:url("fonts/inter-italic-latin.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:italic;font-weight:400 700;font-display:swap;src:url("fonts/inter-italic-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{
+  --font-display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",system-ui,sans-serif;
+  --font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",system-ui,sans-serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --serif:var(--font-display); /* legacy alias: headings & display text now use the Apple display stack */
+  --sans:var(--font-sans);
+  --mono:var(--font-mono);
+}
+body{font-family:var(--font-sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,h5{font-family:var(--font-display);letter-spacing:-0.018em;line-height:1.16}
+h1{font-weight:700;letter-spacing:-0.028em;line-height:1.12}
+h2{font-weight:700;line-height:1.15}
+h3,h4{font-weight:600}
+.brand{font-family:var(--font-display);letter-spacing:-0.018em}
+.brand small{font-family:var(--font-sans)}
+.hero h1.hero-quote{font-family:var(--font-display);font-weight:700;letter-spacing:-0.028em;line-height:1.14}
+.hero .hero-attrib{font-family:var(--font-sans);font-style:normal;font-weight:500;letter-spacing:-0.006em;margin:0}
+.book-hero h1,.book-hero .bt{font-family:var(--font-display);letter-spacing:-0.028em;line-height:1.12}
+.section-head h2{letter-spacing:-0.018em}
+.rcard h3,.rcard h3 a{font-family:var(--font-display);letter-spacing:-0.018em;line-height:1.18}
+code,kbd,samp,pre{font-family:var(--font-mono)}
