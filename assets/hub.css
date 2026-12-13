@@ -312,3 +312,55 @@ body[data-page=hub] .statstrip{margin-top:24px}
   .hero-purpose{margin-top:14px;font-size:.96rem;line-height:1.5}
   body[data-page=hub] .statstrip{margin-top:20px}
 }
+
+/* ===== Header quote rotator: the 3 rotating quotes (Pliny the Elder / Francis Bacon / Umberto Eco) now live in the
+   center of the sticky top bar, between the brand block and the Library | Memory Hooks nav ===== */
+.header-quotes{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;text-align:center}
+.header-quotes .quote-stack{width:100%}
+.header-quotes .quote-slide{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.header-quotes .hero-quote{margin:0;font-family:var(--font-display);font-weight:600;letter-spacing:-0.014em;line-height:1.26;text-wrap:pretty}
+.header-quotes .hero-attrib{margin:1px 0 0;font-family:var(--font-sans);font-style:normal;font-weight:500;font-size:.72rem;letter-spacing:.01em;line-height:1.3;color:var(--teal-d);white-space:nowrap}
+.header-quotes .quote-dots{justify-content:center;gap:5px;margin-top:4px}
+.header-quotes .quote-dot{position:relative;width:5px;height:5px}
+.header-quotes .quote-dot[aria-selected=true]{width:14px}
+.header-quotes .quote-dot:before{content:"";position:absolute;inset:-6px -4px} /* larger invisible tap/click target */
+.header-quotes .quote-dot:focus-visible{outline-offset:2px}
+
+/* desktop (>=1024px): quote sits in the middle column between brand and nav; header stays compact (~72px) */
+@media (min-width:1024px){
+  body[data-page=hub] .topbar .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:22px;height:72px}
+  body[data-page=hub] .topbar .brand{justify-self:start;white-space:nowrap}
+  body[data-page=hub] .topbar .brand span, body[data-page=hub] .topbar .topnav a, body[data-page=hub] .topbar .iconbtn{white-space:nowrap}
+  body[data-page=hub] .topbar .topnav{justify-self:end;margin-left:0}
+  .header-quotes{justify-self:center;width:min(100%,640px);padding:4px 0 3px}
+  .header-quotes .hero-quote{display:block;max-width:100%;font-size:clamp(.92rem,1.08vw,1.02rem)}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  /* slightly tighter side gaps so the Bacon quote still fits on 2 lines down to 1024px */
+  body[data-page=hub] .topbar .wrap{column-gap:12px}
+  .header-quotes{width:100%}
+  .header-quotes .hero-quote{font-size:.92rem}
+}
+
+/* tablet / mobile (<1024px): quote gets its own compact, centered row below the brand/nav row */
+@media (max-width:1023px){
+  body[data-page=hub] .topbar .wrap{flex-wrap:wrap;height:auto;padding-top:9px;padding-bottom:8px;row-gap:6px}
+  .header-quotes{order:5;flex:1 0 100%;width:100%;padding:7px 4px 0;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+  .header-quotes .hero-quote{font-size:.98rem;max-width:60ch}
+}
+@media (max-width:620px){
+  body[data-page=hub] .topbar .wrap{row-gap:2px;padding-bottom:7px}
+  .header-quotes{margin-top:5px;padding-top:7px}
+  .header-quotes .hero-quote{font-size:.93rem;line-height:1.3;max-width:44ch}
+  .header-quotes .hero-attrib{font-size:.7rem}
+}
+
+/* ===== Hub hero after the quotes moved to the header: purpose line + stat pills with balanced rhythm ===== */
+body[data-page=hub] .hero{padding:34px 0 32px}
+body[data-page=hub] .hero .hero-purpose{margin:0;max-width:66ch;font-size:1.08rem;line-height:1.55}
+body[data-page=hub] .statstrip{margin-top:20px}
+@media (max-width:620px){
+  body[data-page=hub] .hero{padding:24px 0 24px}
+  body[data-page=hub] .hero .hero-purpose{font-size:.97rem;line-height:1.5}
+  body[data-page=hub] .statstrip{margin-top:16px}
+}

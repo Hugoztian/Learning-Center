@@ -16,6 +16,27 @@
 <body data-page="hub">
 <header class="topbar"><div class="wrap wide">
   <a class="brand" href="./"><img src="assets/seal.png" alt="Great Library seal in a teal ring"><span>Hugo's Learning Center<small>The Great Library</small></span></a>
+  <div class="quote-rotator header-quotes" id="quoteRotator" aria-roledescription="carousel" aria-label="Quotes about books">
+    <div class="quote-stack">
+      <figure class="quote-slide is-active" data-quote="0" aria-hidden="false">
+        <h1 class="hero-quote">True glory consists in doing what deserves to be written; in writing what deserves to be read.</h1>
+        <p class="hero-attrib">— Pliny the Elder</p>
+      </figure>
+      <figure class="quote-slide" data-quote="1" aria-hidden="true">
+        <p class="hero-quote">Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.</p>
+        <p class="hero-attrib">— Francis Bacon</p>
+      </figure>
+      <figure class="quote-slide" data-quote="2" aria-hidden="true">
+        <p class="hero-quote">Books are not made to be believed, but to be subjected to inquiry.</p>
+        <p class="hero-attrib">— Umberto Eco</p>
+      </figure>
+    </div>
+    <div class="quote-dots" role="tablist" aria-label="Choose a quote">
+      <button type="button" role="tab" class="quote-dot" data-goto="0" aria-selected="true" aria-label="Quote 1 of 3: Pliny the Elder"></button>
+      <button type="button" role="tab" class="quote-dot" data-goto="1" aria-selected="false" aria-label="Quote 2 of 3: Francis Bacon"></button>
+      <button type="button" role="tab" class="quote-dot" data-goto="2" aria-selected="false" aria-label="Quote 3 of 3: Umberto Eco"></button>
+    </div>
+  </div>
   <nav class="topnav" aria-label="Main">
     <a href="#library" data-view-link="library">Library</a>
     <a href="#hooks" data-view-link="hooks">Memory Hooks<span class="cnt" id="hookNavCount"></span></a>
@@ -25,30 +46,7 @@
 
 <section class="hero"><div class="wrap wide">
   <div class="hero-grid">
-    <div>
-      <div class="quote-rotator" id="quoteRotator" aria-roledescription="carousel" aria-label="Quotes about books">
-        <div class="quote-stack">
-          <figure class="quote-slide is-active" data-quote="0" aria-hidden="false">
-            <h1 class="hero-quote">True glory consists in doing what deserves to be written; in writing what deserves to be read.</h1>
-            <p class="hero-attrib">— Pliny the Elder</p>
-          </figure>
-          <figure class="quote-slide" data-quote="1" aria-hidden="true">
-            <p class="hero-quote">Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.</p>
-            <p class="hero-attrib">— Francis Bacon</p>
-          </figure>
-          <figure class="quote-slide" data-quote="2" aria-hidden="true">
-            <p class="hero-quote">Books are not made to be believed, but to be subjected to inquiry.</p>
-            <p class="hero-attrib">— Umberto Eco</p>
-          </figure>
-        </div>
-        <div class="quote-dots" role="tablist" aria-label="Choose a quote">
-          <button type="button" role="tab" class="quote-dot" data-goto="0" aria-selected="true" aria-label="Quote 1 of 3: Pliny the Elder"></button>
-          <button type="button" role="tab" class="quote-dot" data-goto="1" aria-selected="false" aria-label="Quote 2 of 3: Francis Bacon"></button>
-          <button type="button" role="tab" class="quote-dot" data-goto="2" aria-selected="false" aria-label="Quote 3 of 3: Umberto Eco"></button>
-        </div>
-      </div>
-      <p class="hero-purpose">My personal library of distilled book guides, memory hooks, and explainer videos — built to remember what matters and put it to work.</p>
-    </div>
+    <p class="hero-purpose">My personal library of distilled book guides, memory hooks, and explainer videos — built to remember what matters and put it to work.</p>
   </div>
   <div class="statstrip" id="statstrip" aria-label="Library statistics">
     <div class="stat stat-books" id="booksStat"><button type="button" class="stat-open" id="booksStatBtn" aria-haspopup="true" aria-expanded="false" aria-controls="booksPop" aria-label="Books — show the book list"><b id="stat-books" data-stat="books">–</b><span>Books</span><span class="stat-chev" aria-hidden="true"></span></button><div class="books-pop" id="booksPop" hidden><div class="books-pop-in"><div class="books-pop-head">Jump to a book</div><ul class="books-pop-list" id="booksPopList"></ul></div></div></div>

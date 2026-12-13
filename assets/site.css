@@ -305,8 +305,8 @@ h3,h4{font-weight:600}
 .rcard h3,.rcard h3 a{font-family:var(--font-display);letter-spacing:-0.018em;line-height:1.18}
 code,kbd,samp,pre{font-family:var(--font-mono)}
 
-/* ===== Epigraph quote shimmer (hub hero): same left-to-right sweep, 3.9s cycle, starts 0.9s after the header title ===== */
-.hero .hero-quote{
+/* ===== Epigraph quote shimmer (hub hero; now the header quote rotator): same left-to-right sweep, 3.9s cycle, starts 0.9s after the header title ===== */
+.hero .hero-quote, .header-quotes .hero-quote{
   --shim-base:#2a2620; --shim-mid:#c88b2e; --shim-hi:#e3ae4f;
   display:inline-block; max-width:100%;
   padding:.04em .08em .14em; margin-top:calc(10px - .04em); margin-bottom:calc(8px - .14em); margin-left:-.08em; /* room for descenders (g, y) */
@@ -315,12 +315,15 @@ code,kbd,samp,pre{font-family:var(--font-mono)}
   -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
   animation:brandShimmer 3.9s cubic-bezier(.45,.05,.55,.95) .9s infinite backwards;
 }
-:root[data-theme=dark] .hero .hero-quote{
+:root[data-theme=dark] .hero .hero-quote, :root[data-theme=dark] .header-quotes .hero-quote{
   --shim-base:rgba(235,229,217,.66); --shim-mid:#f6e7c4; --shim-hi:#ffffff;
 }
 @media (prefers-reduced-motion: reduce){
-  .hero .hero-quote{
+  .hero .hero-quote, .header-quotes .hero-quote{
     animation:none; background-image:none; -webkit-background-clip:border-box; background-clip:border-box;
     -webkit-text-fill-color:currentColor; color:var(--ink);
   }
 }
+
+/* header quote shimmer: drop the old hero box margins, keep a little room for descenders (g, y) */
+.header-quotes .hero-quote{display:block;margin:.02em 0 0;padding:.02em .08em .1em}
