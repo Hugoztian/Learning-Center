@@ -1,0 +1,102 @@
+{
+  "site": "Hugo's Learning Center",
+  "note": "Single source of truth for the hub. See README.md for how to add a book.",
+  "categories": [
+    {
+      "id": "systems",
+      "label": "Systems & Mental Models"
+    },
+    {
+      "id": "investing",
+      "label": "Investing & Finance"
+    },
+    {
+      "id": "ai",
+      "label": "AI & Technology"
+    },
+    {
+      "id": "strategy",
+      "label": "Strategy & Leadership"
+    },
+    {
+      "id": "history",
+      "label": "History & Philosophy"
+    },
+    {
+      "id": "life",
+      "label": "Life & Craft"
+    }
+  ],
+  "books": [
+    {
+      "number": 1,
+      "slug": "thinking-in-systems",
+      "title": "Thinking in Systems",
+      "subtitle": "A Primer",
+      "author": "Donella H. Meadows",
+      "description": "Learn to see the hidden structure behind recurring problems: stocks and flows, feedback loops, delays, and the traps that lock people into outcomes nobody wants. Meadows then ranks the 12 places to intervene in a system, from tweaking numbers up to changing goals and mindsets. It matters because the same patterns show up in markets, companies, supply chains and everyday habits.",
+      "categories": [
+        "systems",
+        "strategy"
+      ],
+      "href": "books/thinking-in-systems/",
+      "cover": "books/thinking-in-systems/cover.jpg",
+      "status": "available",
+      "chapters": 8,
+      "chaptersLabel": "Intro + 7 chapters",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production",
+        "length": "15–20 min"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Introduction · The Systems Lens",
+          "hook": "Structure drives behavior.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "Chapter 1 · The Basics",
+          "hook": "Stocks, flows, loops, and real purpose.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 3,
+          "label": "Chapter 2 · The Systems Zoo",
+          "hook": "Delays create wobble; limits force a turn.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 4,
+          "label": "Chapter 3 · Why Systems Work So Well",
+          "hook": "Resilience, self-organization, and hierarchy.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 5,
+          "label": "Chapter 4 · Why Systems Surprise Us",
+          "hook": "Nonlinear shifts, bottlenecks, and local logic.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 6,
+          "label": "Chapter 5 · The Eight System Traps",
+          "hook": "Spot the trap, then rewire the structure.",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 7,
+          "label": "Chapters 6–7 · Leverage Points & Dancing with Systems",
+          "hook": "Push where a small shift moves the whole system — and dance with it.",
+          "anchor": "#ch6"
+        }
+      ],
+      "coverStyle": "teal",
+      "map": "books/thinking-in-systems/#knowledge-map",
+      "flows": "books/thinking-in-systems/#interactive-flows",
+      "dateRead": "2026-12-13"
+    }
+  ]
+}

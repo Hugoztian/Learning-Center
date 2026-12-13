@@ -1,0 +1,321 @@
+{
+  "schema": "learning-center-map/1",
+  "note": "Reusable knowledge-map data. Each book folder can ship its own map.json; assets/viz.js renders it. Pillars default to left side for the first half, right side for the rest.",
+  "root": {
+    "id": "root",
+    "label": [
+      "Thinking in",
+      "Systems"
+    ],
+    "title": "Thinking in Systems",
+    "chip": "Intro · The Systems Lens",
+    "anchor": "#intro",
+    "explain": "A system's behavior comes mainly from its own structure — its parts, connections and purpose — not just from the last event that triggered it.",
+    "example": "A Slinky bounces because of its springy coils; a rock dropped the same way just thuds."
+  },
+  "pillars": [
+    {
+      "id": "basics",
+      "label": [
+        "Basics"
+      ],
+      "title": "The Basics",
+      "chip": "Ch 1 · The Basics",
+      "anchor": "#ch1",
+      "side": "left",
+      "explain": "Every system has elements, interconnections and a purpose, and it moves through time via stocks, flows and feedback loops.",
+      "example": "A football team: players and ball (elements), rules and passes (interconnections), winning games (purpose).",
+      "link": "Chapter 1 gives you the vocabulary for everything else in the book.",
+      "children": [
+        {
+          "id": "stocks",
+          "label": "Stocks & Flows",
+          "title": "Stocks & Flows",
+          "explain": "A stock is anything you can count right now; inflows add to it and outflows drain it. Stocks change slowly, which gives a system momentum.",
+          "example": "A bathtub: the water level is the stock, the faucet is the inflow, the drain is the outflow. Cash in a bank account works the same way.",
+          "link": "Stocks are what the flows fill and drain."
+        },
+        {
+          "id": "balancing",
+          "label": "Balancing Loop",
+          "title": "Balancing Loop",
+          "explain": "A feedback loop that pulls a stock toward a goal and keeps it stable.",
+          "example": "A thermostat: the room gets too warm, the AC cools it, and shuts off at 22 °C.",
+          "link": "Balancing loops are how systems hold steady."
+        },
+        {
+          "id": "reinforcing",
+          "label": "Reinforcing Loop",
+          "title": "Reinforcing Loop",
+          "explain": "A feedback loop that amplifies change, driving exponential growth or collapse.",
+          "example": "Compound interest in a portfolio grows on itself; a bank run is the same loop running in reverse.",
+          "link": "Reinforcing loops are how systems snowball."
+        },
+        {
+          "id": "purpose",
+          "label": "Real Purpose",
+          "title": "Judge Purpose by Behavior",
+          "explain": "A system's real purpose is what it actually produces, not what its mission statement says.",
+          "example": "An app that says it 'brings people together' but rewards outrage is really capturing attention.",
+          "link": "Purpose is the hardest part to see and the most decisive."
+        }
+      ]
+    },
+    {
+      "id": "zoo",
+      "label": [
+        "Systems",
+        "Zoo"
+      ],
+      "title": "A Brief Visit to the Systems Zoo",
+      "chip": "Ch 2 · The Systems Zoo",
+      "anchor": "#ch2",
+      "side": "left",
+      "explain": "Recurring patterns — the 'animals' — explain much of the chaos in daily life and business: delays cause wobble, and growth always meets a limit.",
+      "example": "Boom-and-bust swings in semiconductors, housing and supply chains.",
+      "link": "Chapter 2 shows loops with delays and limits at work.",
+      "children": [
+        {
+          "id": "delays",
+          "label": "Delays & Oscillation",
+          "title": "Delays Cause Oscillation",
+          "explain": "When there is a wait between an action and its result, people over-correct and the system wobbles up and down.",
+          "example": "Hotel shower: hot water takes ten seconds to arrive, so you crank it up, get scalded, twist it cold, then freeze. A car dealer over-orders the same way.",
+          "link": "Delays in a balancing loop make the stock overshoot."
+        },
+        {
+          "id": "limits",
+          "label": "Limits to Growth",
+          "title": "Limits to Growth",
+          "explain": "No reinforcing loop grows forever; every growth engine eventually hits a limit.",
+          "example": "A fishery grows until it runs out of fish or of breeding stock.",
+          "link": "A limit eventually stops every growth loop."
+        },
+        {
+          "id": "regen",
+          "label": "Regeneration Rate",
+          "title": "Regeneration Rate",
+          "explain": "A renewable resource lasts forever only if you harvest it more slowly than it regrows.",
+          "example": "Pull fish out faster than baby fish can grow back and the breeding population collapses.",
+          "link": "Renewable limits depend on the regeneration rate."
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "label": [
+        "Why Systems",
+        "Work So Well"
+      ],
+      "title": "Why Systems Work So Well",
+      "chip": "Ch 3 · Why Systems Work So Well",
+      "anchor": "#ch3",
+      "side": "left",
+      "explain": "Great systems last because of resilience, self-organization and hierarchy.",
+      "example": "Your body, a forest and a healthy company all have these three superpowers.",
+      "link": "Chapter 3 explains what keeps a system alive.",
+      "children": [
+        {
+          "id": "resilience",
+          "label": "Resilience",
+          "title": "Resilience",
+          "explain": "The ability to absorb a shock and bounce back. People often trade it away for short-term efficiency.",
+          "example": "A hospital at 100% bed capacity looks efficient — until one storm snaps it. Spare inventory or cash is resilience.",
+          "link": "Resilience comes from overlapping feedback loops and spare buffers."
+        },
+        {
+          "id": "selforg",
+          "label": "Self-organization",
+          "title": "Self-organization",
+          "explain": "A system's ability to create new structure and adapt without a central boss. You protect its conditions rather than micromanage it.",
+          "example": "Ants build ventilated underground cities from simple chemical trails; markets and open-source software evolve the same way.",
+          "link": "Self-organization lets systems learn and evolve."
+        },
+        {
+          "id": "subopt",
+          "label": "Suboptimization",
+          "title": "Suboptimization",
+          "explain": "When a subsystem forgets the whole and optimizes only for itself, the whole system suffers.",
+          "example": "A sales team promising impossible delivery dates to hit its quarterly bonus, crushing engineering and driving customers away.",
+          "link": "Hierarchy works only while subsystems serve the whole."
+        }
+      ]
+    },
+    {
+      "id": "surprise",
+      "label": [
+        "Why Systems",
+        "Surprise Us"
+      ],
+      "title": "Why Systems Surprise Us",
+      "chip": "Ch 4 · Why Systems Surprise Us",
+      "anchor": "#ch4",
+      "side": "left",
+      "explain": "Smart, well-meaning people get blindsided because our brains assume straight lines, fixed limits and clear boundaries.",
+      "example": "A traffic jam that appears out of nowhere on a busy highway.",
+      "link": "Chapter 4 lists the mental blind spots.",
+      "children": [
+        {
+          "id": "tipping",
+          "label": "Tipping Points",
+          "title": "Nonlinearity & Tipping Points",
+          "explain": "Real systems have thresholds where a small extra push causes a big change; cause and effect are not proportional.",
+          "example": "Jenga: pull one block, nothing; pull the tenth, total collapse. Add 10 cars to a highway at 90% capacity and you get a five-mile jam.",
+          "link": "Linear intuition fails near thresholds."
+        },
+        {
+          "id": "bounded",
+          "label": "Bounded Rationality",
+          "title": "Bounded Rationality",
+          "explain": "People rarely break systems because they are stupid or evil; they make logical choices from the limited information and incentives right in front of them.",
+          "example": "Every fisherman buys a bigger boat as fish get scarce — and together they empty the ocean.",
+          "link": "Locally logical choices can create system-wide messes."
+        },
+        {
+          "id": "limiting",
+          "label": "Limiting Factors",
+          "title": "Shifting Limiting Factors",
+          "explain": "Growth is held back by whichever input is scarcest; clear one bottleneck and another becomes the new limit.",
+          "example": "A houseplant dying in a dark closet needs sunlight, not more water. Hiring engineers will not help if regulatory approval is the real constraint.",
+          "link": "Find the bottleneck before you add resources."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "label": [
+        "8 System",
+        "Traps"
+      ],
+      "title": "The Eight System Traps",
+      "chip": "Ch 5 · System Traps",
+      "anchor": "#ch5",
+      "side": "right",
+      "explain": "When a system's structure locks everyone into an outcome nobody wants, it is a trap. The eight traps fall into three buckets: stuck and slipping, races to the bottom, and broken fixes and incentives.",
+      "example": "Ask which of the three buckets your own recurring frustration belongs to.",
+      "link": "Chapter 5 names each trap and the way out.",
+      "children": [
+        {
+          "id": "policy",
+          "label": "Policy Resistance",
+          "title": "Policy Resistance",
+          "explain": "Everyone pulls in opposite directions, so the harder you push, the harder the system pushes back. Escape: unite around a higher goal.",
+          "example": "Widen a highway to ease traffic, more people choose to drive, and congestion returns.",
+          "link": "Trap 1 · Stuck & Slipping"
+        },
+        {
+          "id": "commons",
+          "label": "Tragedy of Commons",
+          "title": "Tragedy of the Commons",
+          "explain": "Each person gets all the benefit of taking more, while the damage is shared by everyone. Escape: clear limits or shared rules.",
+          "example": "An ocean fishery, a shared kitchen or a noisy group chat.",
+          "link": "Trap 3 · Races to the Bottom"
+        },
+        {
+          "id": "burden",
+          "label": "Shifting the Burden",
+          "title": "Shifting the Burden",
+          "explain": "A quick fix relieves the symptom while weakening the real cure. Escape: rebuild the underlying capacity.",
+          "example": "Three energy drinks to survive poor sleep make you sleep worse tonight, so you need four tomorrow.",
+          "link": "Trap 6 · Broken Fixes & Incentives"
+        },
+        {
+          "id": "rules",
+          "label": "Rule Beating",
+          "title": "Rule Beating & the Wrong Goal",
+          "explain": "You get what you measure, not what you meant. Escape: redesign the metric so winning it achieves the true purpose.",
+          "example": "A call center rewards short calls, so agents hang up on customers.",
+          "link": "Traps 7 & 8 · Broken Fixes & Incentives"
+        }
+      ]
+    },
+    {
+      "id": "leverage",
+      "label": [
+        "12 Leverage",
+        "Points"
+      ],
+      "title": "The 12 Leverage Points",
+      "chip": "Ch 6 · Leverage Points",
+      "anchor": "#ch6",
+      "side": "right",
+      "explain": "Meadows ranks 12 places to intervene in a system, from tweaking numbers (weak) up to changing paradigms (strong).",
+      "example": "Stop arguing over #12 (numbers) when you can change #6 (information), #5 (rules) or #3 (the goal).",
+      "link": "Chapter 6 ranks where to push.",
+      "children": [
+        {
+          "id": "numbers",
+          "label": "Numbers (#12)",
+          "title": "Parameters — the weakest lever",
+          "explain": "Taxes, subsidies and standards are easy to argue about but rarely change how a system behaves.",
+          "example": "Tweaking a tax rate by 2% — or one degree on a thermostat — never turns a gas furnace into solar power.",
+          "link": "Lowest-leverage end of the ladder."
+        },
+        {
+          "id": "dutch",
+          "label": "Dutch Meter (#6)",
+          "title": "Information Flows — the Dutch Meter",
+          "explain": "Giving decision-makers real-time feedback right where they act can change behavior with no rules or prices.",
+          "example": "In 1970s Dutch homes a meter in the front hallway (not the basement) cut electricity use by about 30%.",
+          "link": "Point 6 · feedback that people can see."
+        },
+        {
+          "id": "goalsrules",
+          "label": "Rules & Goals",
+          "title": "Rules & Goals (#5 – #3)",
+          "explain": "Incentives, laws and the purpose of the system are powerful levers because everything else bends around them.",
+          "example": "Make basketball assists worth two points and the whole sport changes; shift a company's goal from this quarter's profit to delighting customers for twenty years.",
+          "link": "Points 5, 4 and 3."
+        },
+        {
+          "id": "paradigms",
+          "label": "Paradigms",
+          "title": "Paradigms (#2 – #1)",
+          "explain": "The unspoken mindset a system arises from — and the strongest lever of all, realizing no mindset is the whole truth.",
+          "example": "'Growth is good' is a paradigm; staying humble enough to drop it when reality disagrees is leverage point #1.",
+          "link": "Points 2 and 1 · the top of the ladder."
+        }
+      ]
+    },
+    {
+      "id": "dance",
+      "label": [
+        "Dancing with",
+        "Systems"
+      ],
+      "title": "Dancing with Systems",
+      "chip": "Ch 7 · Living in a World of Systems",
+      "anchor": "#ch7",
+      "side": "right",
+      "explain": "You cannot predict or control a living system like a remote-control car — you learn its rhythm and work with it.",
+      "example": "Paddling a canoe down a river: feel the current and adjust your stroke.",
+      "link": "Chapter 7 closes with habits for living in systems.",
+      "children": [
+        {
+          "id": "beat",
+          "label": "Get the Beat",
+          "title": "Get the Beat",
+          "explain": "Watch how the system actually behaves before you jump in to fix it.",
+          "example": "Learn how a team, family or habit really works before changing it.",
+          "link": "Observe first."
+        },
+        {
+          "id": "models",
+          "label": "Mental Models",
+          "title": "Expose Your Mental Models",
+          "explain": "Say your assumptions out loud so other people can catch your blind spots.",
+          "example": "Writing down why you expect a stock to rise lets someone challenge the assumption early.",
+          "link": "Make assumptions visible."
+        },
+        {
+          "id": "matters",
+          "label": "Honor What Matters",
+          "title": "Honor What's Important, Not Just What's Countable",
+          "explain": "Revenue, clicks and test scores are easy to count; trust, curiosity and integrity are not — yet they hold everything together.",
+          "example": "Do not let a spreadsheet metric crowd out trust with customers.",
+          "link": "Measure what you actually care about."
+        }
+      ]
+    }
+  ]
+}

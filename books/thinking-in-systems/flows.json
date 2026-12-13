@@ -1,0 +1,562 @@
+{
+  "schema": "learning-center-flows/1",
+  "note": "Reusable interactive-flow data. assets/viz.js simulates each mode type (balancing, reinforcing, delay, limits) from these parameters.",
+  "diagram": {
+    "common": {
+      "inflow": {
+        "title": "Inflow",
+        "chip": "Ch 1 · Stocks & Flows",
+        "explain": "What flows in and fills the stock. Anything that adds to the level counts as an inflow.",
+        "example": "The faucet filling a bathtub; salary arriving in your bank account; new customers joining."
+      },
+      "stock": {
+        "title": "Stock",
+        "chip": "Ch 1 · Stocks & Flows",
+        "explain": "Anything you can count or measure right now. Stocks change slowly, so they act as shock absorbers and give a system momentum.",
+        "example": "Water in a tub, cash in an account, inventory in a warehouse, trust in a relationship."
+      },
+      "outflow": {
+        "title": "Outflow",
+        "chip": "Ch 1 · Stocks & Flows",
+        "explain": "What drains the stock. Slamming the faucet shut does not empty the tub instantly, because the outflow only drains at its own rate.",
+        "example": "The drain in the tub; spending from your account; customers leaving."
+      },
+      "feedback": {
+        "title": "Feedback loop",
+        "chip": "Ch 1 · Feedback Loops",
+        "explain": "The stock's level sends information back to change its own flow.",
+        "example": "Room temperature tells the AC when to switch on."
+      },
+      "delay": {
+        "title": "Delay",
+        "chip": "Ch 2 · Delays",
+        "explain": "A wait between measuring the stock and the flow responding. Delays are why systems wobble.",
+        "example": "Ten seconds for hot water to reach the shower; weeks for new cars to ship to a dealer."
+      },
+      "limit": {
+        "title": "Limit",
+        "chip": "Ch 2 · Limits to Growth",
+        "explain": "A boundary the stock cannot keep growing past.",
+        "example": "The size of a fish pond or the regeneration rate of a forest."
+      }
+    }
+  },
+  "modes": [
+    {
+      "id": "balancing",
+      "tab": "Balancing Loop",
+      "sub": "Thermostat",
+      "type": "balancing",
+      "loop": "B",
+      "loopLabel": "Balancing Loop",
+      "delayLabel": "no delay",
+      "caption": "A balancing loop closes the gap between the stock and its goal, so the stock converges smoothly on the target — like a thermostat holding a room at 22 °C.",
+      "params": {
+        "goal": 100,
+        "s0": 10,
+        "tau": 7,
+        "T": 40,
+        "ymax": 110
+      },
+      "goalLabel": "Goal (target)",
+      "yLabel": "Stock level",
+      "tips": {
+        "feedback": {
+          "title": "Balancing loop (B)",
+          "chip": "Ch 1 · Feedback Loops",
+          "explain": "The bigger the gap between the stock and its goal, the more the inflow pushes. As the gap closes the push fades, so the stock settles at the goal.",
+          "example": "A thermostat: room too cold → heater on; at 22 °C → heater off."
+        },
+        "inflow": {
+          "title": "Inflow (heater)",
+          "chip": "Ch 1 · Stocks & Flows",
+          "explain": "In this mode the inflow is steered by the gap to the goal: big gap, big inflow; no gap, no inflow.",
+          "example": "The heater adds heat while the room is below 22 °C."
+        },
+        "delay": {
+          "title": "No delay here",
+          "chip": "Ch 2 · Delays",
+          "explain": "The loop sees the stock instantly, so there is no over-correction. Switch to the Delay tab to see what a wait does.",
+          "example": "A thermostat with a fast sensor."
+        }
+      },
+      "regions": [
+        {
+          "from": 0,
+          "to": 10,
+          "title": "Big gap, fast change",
+          "explain": "When the stock is far from the goal, the loop pushes hard, so the stock moves quickly."
+        },
+        {
+          "from": 10,
+          "to": 24,
+          "title": "Slowing as the gap closes",
+          "explain": "Every step closes part of the gap, so each step is smaller than the last — a smooth, bending curve."
+        },
+        {
+          "from": 24,
+          "to": 40,
+          "title": "Equilibrium",
+          "explain": "The gap is almost zero, so the push is almost zero. The stock sits on the goal until something disturbs it."
+        }
+      ],
+      "annotations": [
+        {
+          "at": 3,
+          "label": "Big gap",
+          "pos": "below",
+          "title": "Big gap, fast change",
+          "chip": "Ch 1 · Balancing Loop",
+          "explain": "Far from the goal, the loop pushes hard.",
+          "example": "A freezing room warms fastest in the first minutes."
+        },
+        {
+          "at": 32,
+          "label": "Equilibrium",
+          "pos": "below",
+          "title": "Equilibrium",
+          "chip": "Ch 1 · Balancing Loop",
+          "explain": "The stock has converged on the goal and stays there.",
+          "example": "The room holds at 22 °C."
+        }
+      ]
+    },
+    {
+      "id": "reinforcing",
+      "tab": "Reinforcing Loop",
+      "sub": "Compound Growth",
+      "type": "reinforcing",
+      "loop": "R",
+      "loopLabel": "Reinforcing Loop",
+      "delayLabel": "no delay",
+      "caption": "A reinforcing loop feeds on itself: the bigger the stock, the bigger the inflow. Growth looks slow, then explodes — the classic J-curve of compound interest.",
+      "params": {
+        "s0": 5,
+        "rate": 0.13,
+        "T": 30,
+        "ymax": 260
+      },
+      "goalLabel": null,
+      "yLabel": "Stock level",
+      "tips": {
+        "feedback": {
+          "title": "Reinforcing loop (R)",
+          "chip": "Ch 1 · Feedback Loops",
+          "explain": "More stock produces more inflow, which produces even more stock. Left alone it grows exponentially — or, run backward, collapses.",
+          "example": "Compound interest in a portfolio; a bank run in reverse."
+        },
+        "inflow": {
+          "title": "Inflow (growth)",
+          "chip": "Ch 1 · Stocks & Flows",
+          "explain": "Here the inflow is proportional to the stock, so it keeps getting bigger.",
+          "example": "Interest earned on a balance that already includes earlier interest."
+        },
+        "outflow": {
+          "title": "Outflow",
+          "chip": "Ch 1 · Stocks & Flows",
+          "explain": "Growth wins as long as the outflow stays smaller than the loop's inflow.",
+          "example": "Fees and withdrawals against compounding returns."
+        },
+        "delay": {
+          "title": "No delay here",
+          "chip": "Ch 2 · Delays",
+          "explain": "This curve has no waiting time; the J-shape comes purely from growth feeding on itself.",
+          "example": "A snowball gathering snow as it rolls."
+        }
+      },
+      "regions": [
+        {
+          "from": 0,
+          "to": 12,
+          "title": "Looks slow at first",
+          "explain": "A small stock produces a small inflow, so early growth is easy to dismiss."
+        },
+        {
+          "from": 12,
+          "to": 22,
+          "title": "Accelerating",
+          "explain": "Each doubling arrives sooner in absolute terms. The curve bends sharply upward."
+        },
+        {
+          "from": 22,
+          "to": 30,
+          "title": "Explosive growth",
+          "explain": "The curve is now nearly vertical. In real systems, this is where a limit usually appears."
+        }
+      ],
+      "annotations": [
+        {
+          "at": 6,
+          "label": "Slow start",
+          "pos": "below",
+          "title": "Slow start",
+          "chip": "Ch 1 · Reinforcing Loop",
+          "explain": "Early compounding barely moves the needle.",
+          "example": "The first few years of an investment look unremarkable."
+        },
+        {
+          "at": 27,
+          "label": "J-curve",
+          "pos": "above",
+          "title": "The J-curve",
+          "chip": "Ch 1 · Reinforcing Loop",
+          "explain": "Late growth is huge compared with early growth.",
+          "example": "Compound interest, viral spread, or a bank run."
+        }
+      ]
+    },
+    {
+      "id": "delay",
+      "tab": "Delay → Oscillation",
+      "sub": "Shower / Dealership",
+      "type": "delay",
+      "loop": "B",
+      "loopLabel": "Balancing Loop + Delay",
+      "delayLabel": "DELAY",
+      "caption": "The same balancing loop, but you only see the result after a delay. You keep pushing, overshoot the target, then over-correct — a wobble around the goal that slowly dies out.",
+      "params": {
+        "goal": 60,
+        "s0": 10,
+        "k": 0.25,
+        "delay": 5,
+        "T": 60,
+        "ymax": 110
+      },
+      "goalLabel": "Target",
+      "yLabel": "Stock level",
+      "tips": {
+        "feedback": {
+          "title": "Balancing loop with a delay",
+          "chip": "Ch 2 · Delays",
+          "explain": "The loop still pulls toward the target, but it reacts to old information, so the push continues after the goal has been reached.",
+          "example": "You keep the hot tap open while the water is still cold at the shower head."
+        },
+        "delay": {
+          "title": "Delay",
+          "chip": "Ch 2 · Delays",
+          "explain": "The information about the stock arrives late. The longer the delay, the bigger the overshoot and the longer the wobble.",
+          "example": "Shower: ten seconds for hot water to arrive. Car dealership: weeks for the order to ship, so the dealer over-orders, then halts orders when the lot floods."
+        },
+        "inflow": {
+          "title": "Inflow (your adjustment)",
+          "chip": "Ch 2 · Delays",
+          "explain": "You adjust the inflow based on the stock you saw a moment ago, not the one that exists now.",
+          "example": "Cranking the hot handle all the way up because nothing has happened yet."
+        },
+        "stock": {
+          "title": "Stock (water temperature / inventory)",
+          "chip": "Ch 2 · Delays",
+          "explain": "The stock keeps rising after you have already pushed enough, then sinks below the target when you over-correct.",
+          "example": "Scalding shower, then freezing; a full car lot, then an empty one."
+        }
+      },
+      "regions": [
+        {
+          "from": 0,
+          "to": 5,
+          "title": "Delay lag",
+          "explain": "For the first moments nothing seems to happen, because the result of your action has not arrived yet. This is when people over-push."
+        },
+        {
+          "from": 5,
+          "to": 30,
+          "title": "Overshoot and undershoot",
+          "explain": "Old information keeps the push going past the target, then reverses past it again. Each swing is smaller than the last."
+        },
+        {
+          "from": 30,
+          "to": 60,
+          "title": "Settling down",
+          "explain": "Damping shrinks the swings, so the stock eventually rests near the target."
+        }
+      ],
+      "annotations": [
+        {
+          "at": "peak",
+          "label": "Overshoot peak",
+          "pos": "above",
+          "title": "Overshoot peak",
+          "chip": "Ch 2 · Oscillation",
+          "explain": "The stock sails past the target because the loop was reacting to the past.",
+          "example": "The scalding-hot shower; a car lot overflowing with cars."
+        },
+        {
+          "at": "trough",
+          "label": "Undershoot",
+          "pos": "below",
+          "title": "Undershoot",
+          "chip": "Ch 2 · Oscillation",
+          "explain": "The correction overshoots in the other direction.",
+          "example": "Twisting the tap to cold; the dealer stops ordering and the lot runs dry."
+        },
+        {
+          "at": 2.5,
+          "label": "Delay lag",
+          "pos": "below",
+          "title": "Delay lag",
+          "chip": "Ch 2 · Delays",
+          "explain": "No visible result yet, so you keep pushing.",
+          "example": "Waiting for the water to warm up."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "tab": "Limits to Growth",
+      "sub": "Renewable Overshoot",
+      "type": "limits",
+      "loop": "R",
+      "loopLabel": "Reinforcing Loop → Limit",
+      "delayLabel": "no delay",
+      "showLimit": true,
+      "caption": "A renewable resource grows quickly, then slows as it nears its limit. Harvest below its regeneration rate and it stabilizes; harvest faster and it collapses.",
+      "params": {
+        "r": 0.25,
+        "K": 100,
+        "s0": 8,
+        "T": 60,
+        "startHarvest": 24,
+        "ymax": 110
+      },
+      "goalLabel": "Limit (carrying capacity)",
+      "yLabel": "Stock level (fish)",
+      "variants": [
+        {
+          "id": "sustainable",
+          "label": "Sustainable harvest",
+          "params": {
+            "quota": 4
+          },
+          "caption": "Harvest 4 per period — below the pond's best regeneration rate of about 6. The stock settles at a lower, steady level.",
+          "regions": [
+            {
+              "from": 0,
+              "to": 14,
+              "title": "Reinforcing growth",
+              "explain": "A small population breeds quickly, so growth feeds on itself."
+            },
+            {
+              "from": 14,
+              "to": 24,
+              "title": "Limit starts to bite",
+              "explain": "Crowding and scarce food slow growth as the stock nears capacity."
+            },
+            {
+              "from": 24,
+              "to": 60,
+              "title": "Stable at a lower level",
+              "explain": "Harvest is below the regeneration rate, so the stock regrows what you take and holds steady."
+            }
+          ],
+          "annotations": [
+            {
+              "at": 24,
+              "label": "Harvest begins",
+              "pos": "above",
+              "title": "Harvest begins",
+              "chip": "Ch 2 · Limits to Growth",
+              "explain": "People start taking fish out of the pond.",
+              "example": "The fishery opens."
+            },
+            {
+              "at": 50,
+              "label": "Stabilizes",
+              "pos": "below",
+              "title": "Stabilizes",
+              "chip": "Ch 2 · Regeneration Rate",
+              "explain": "Regrowth balances the harvest; the system is sustainable.",
+              "example": "Catch 4 a week, 4 grow back."
+            }
+          ]
+        },
+        {
+          "id": "overharvest",
+          "label": "Overharvest",
+          "params": {
+            "quota": 8
+          },
+          "caption": "Harvest 8 per period — above the best regeneration rate of about 6. The stock slides faster and faster to zero, and the renewable resource becomes a dead one.",
+          "regions": [
+            {
+              "from": 0,
+              "to": 14,
+              "title": "Reinforcing growth",
+              "explain": "A small population breeds quickly, so growth feeds on itself."
+            },
+            {
+              "from": 14,
+              "to": 24,
+              "title": "Limit starts to bite",
+              "explain": "Crowding slows growth as the stock nears capacity."
+            },
+            {
+              "from": 24,
+              "to": 60,
+              "title": "Harvest outruns regeneration",
+              "explain": "You take fish faster than they can regrow, so there are fewer breeders next period, so even less regrowth. The decline accelerates."
+            }
+          ],
+          "annotations": [
+            {
+              "at": 24,
+              "label": "Harvest begins",
+              "pos": "above",
+              "title": "Harvest begins",
+              "chip": "Ch 2 · Limits to Growth",
+              "explain": "People start taking fish out of the pond.",
+              "example": "The fishery opens."
+            },
+            {
+              "at": "end",
+              "label": "Collapse",
+              "pos": "above",
+              "title": "Collapse",
+              "chip": "Ch 2 · Regeneration Rate",
+              "explain": "The breeding population is gone, so the stock cannot recover even if harvesting stops.",
+              "example": "Pulling fish out faster than baby fish can grow back."
+            }
+          ]
+        }
+      ],
+      "tips": {
+        "feedback": {
+          "title": "Reinforcing loop meets a limit",
+          "chip": "Ch 2 · Limits to Growth",
+          "explain": "Growth feeds on itself until a limit starts to push back. After that, what happens depends on how fast the resource regenerates versus how fast it is used.",
+          "example": "Fish breed, so there are more fish — until the pond is full."
+        },
+        "limit": {
+          "title": "Limit / regeneration",
+          "chip": "Ch 2 · Regeneration Rate",
+          "explain": "The balancing loop that stops growth. Harvest below the regeneration rate and the resource lasts forever; above it, the breeding stock collapses.",
+          "example": "A fishery, a forest or your own daily energy."
+        },
+        "outflow": {
+          "title": "Outflow (harvest)",
+          "chip": "Ch 2 · Regeneration Rate",
+          "explain": "This is what you take out. Compared with the regeneration rate, it decides whether the stock stabilizes or collapses.",
+          "example": "Fish caught each week."
+        },
+        "delay": {
+          "title": "No delay here",
+          "chip": "Ch 2 · Delays",
+          "explain": "This curve shows limits alone; delays would add overshoot on top.",
+          "example": "Fish counts that are only known a year late would add wobble."
+        }
+      }
+    }
+  ],
+  "leverage": {
+    "title": "12 Leverage Points",
+    "tiers": [
+      {
+        "id": 1,
+        "label": "Tier 1 · Numbers & Plumbing",
+        "short": "Numbers & Plumbing"
+      },
+      {
+        "id": 2,
+        "label": "Tier 2 · Feedback Loops",
+        "short": "Feedback Loops"
+      },
+      {
+        "id": 3,
+        "label": "Tier 3 · Information, Rules & Self-Organization",
+        "short": "Info, Rules & Self-Org"
+      },
+      {
+        "id": 4,
+        "label": "Tier 4 · Goals & Paradigms",
+        "short": "Goals & Paradigms"
+      }
+    ],
+    "anchor": "#leverage",
+    "points": [
+      {
+        "rank": 1,
+        "tier": 4,
+        "label": "Transcending paradigms",
+        "explain": "The strongest lever of all: realizing every worldview is just a mental model, never the whole truth, and staying humble enough to drop your assumptions when reality shows you something better.",
+        "example": "'Growth is good' and 'you can own land' are paradigms; seeing that no paradigm is the whole truth keeps you free to change."
+      },
+      {
+        "rank": 2,
+        "tier": 4,
+        "label": "The paradigm",
+        "explain": "The deep, unspoken mindset out of which the system's goals, rules and structure arise.",
+        "example": "A shared belief such as 'growth is good' produces goals like maximizing this quarter's profit."
+      },
+      {
+        "rank": 3,
+        "tier": 4,
+        "label": "The goal of the system",
+        "explain": "The purpose the whole system points at. Change the goal and every part bends toward it.",
+        "example": "Shift a company's goal from 'maximize this quarter's profit' to 'delight customers for twenty years'."
+      },
+      {
+        "rank": 4,
+        "tier": 3,
+        "label": "Self-organization",
+        "explain": "The power to add, change or evolve the system's own structure.",
+        "example": "Protect diversity and freedom to experiment, like ants, markets and open-source software."
+      },
+      {
+        "rank": 5,
+        "tier": 3,
+        "label": "Rules",
+        "explain": "Incentives, laws and constraints that shape what people do.",
+        "example": "Make basketball assists worth two points and the whole sport transforms overnight."
+      },
+      {
+        "rank": 6,
+        "tier": 3,
+        "label": "Information flows",
+        "explain": "Giving decision-makers real-time feedback right where they act.",
+        "example": "1970s Dutch homes: identical houses, but where the electric meter sat in the front hallway instead of the basement, residents used about 30% less electricity, with no lecture, fine or price change.",
+        "highlight": "★ Dutch meters ≈ −30%"
+      },
+      {
+        "rank": 7,
+        "tier": 2,
+        "label": "Slowing reinforcing loops",
+        "explain": "Weaken a growth loop that would otherwise snowball out of control.",
+        "example": "Progressive taxes; stock-market circuit breakers that pause panic selling."
+      },
+      {
+        "rank": 8,
+        "tier": 2,
+        "label": "Strengthening balancing loops",
+        "explain": "Make the stabilizing feedback stronger.",
+        "example": "Independent audits, health checkups or safety brakes."
+      },
+      {
+        "rank": 9,
+        "tier": 1,
+        "label": "Delay lengths",
+        "explain": "Shorten or lengthen delays relative to the rate of change.",
+        "example": "Shorten shipping times so a dealer's orders arrive before panic over-ordering sets in."
+      },
+      {
+        "rank": 10,
+        "tier": 1,
+        "label": "Physical structure",
+        "explain": "The physical stocks-and-flows layout of the system. Powerful but slow and costly to change.",
+        "example": "Rebuilding roads."
+      },
+      {
+        "rank": 11,
+        "tier": 1,
+        "label": "Buffer sizes",
+        "explain": "How large stabilizing stocks are relative to the flows through them.",
+        "example": "Holding more cash or inventory."
+      },
+      {
+        "rank": 12,
+        "tier": 1,
+        "label": "Numbers (parameters)",
+        "explain": "The easiest and most-argued-over lever, and usually the weakest.",
+        "example": "Tweaking a tax rate by 2%. People spend 90% of their energy arguing about numbers, yet the system usually keeps acting the same."
+      }
+    ]
+  }
+}

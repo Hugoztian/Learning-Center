@@ -1,0 +1,158 @@
+/* Hugo's Learning Center — hub: stats, category filters, search, video filter, Memory Hooks Review.
+   Everything is driven by data/books.json; video readiness also follows each book's video/status.json. */
+(function(){
+  if(document.body.dataset.page!=='hub') return;
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function norm(s){ return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,"'"); }
+  var $=function(id){return document.getElementById(id);};
+
+  fetch('data/books.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('books.json '+r.status); return r.json(); }).then(function(data){
+    var cats = data.categories||[];
+    var catById={}; cats.forEach(function(c){ catById[c.id]=c; });
+    var books = (data.books||[]).filter(function(b){ return b.status!=='planned'; });
+
+    function catLabel(id){ var c=catById[id]; return '<span class="catlabel cat-'+esc(c?id:'other')+'">'+esc(c?c.label:id)+'</span>'; }
+    function videoReady(b){ return !!(b.video && b.video.status==='ready'); }
+    function fullTitle(b){ return b.title+(b.subtitle?': '+b.subtitle:''); }
+    var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    function formatDateRead(d){
+      if(!d) return '';
+      var s=String(d).trim();
+      var m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      if(m) return 'Read '+MONTHS[parseInt(m[2],10)-1]+' '+parseInt(m[3],10)+', '+m[1];
+      m=s.match(/^(\d{4})-(\d{2})$/);
+      if(m) return 'Read '+MONTHS[parseInt(m[2],10)-1]+' '+m[1];
+      if(/^\d{4}$/.test(s)) return 'Read '+s;
+      return /^read\b/i.test(s) ? s : 'Read '+s;
+    }
+    function dateSortKey(b){
+      var s=String(b.dateRead||'').trim();
+      var m=s.match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
+      return m ? (m[1]+'-'+(m[2]||'00')+'-'+(m[3]||'00')) : '0000-00-00';
+    }
+    books.sort(function(a,b){ var k=dateSortKey(b).localeCompare(dateSortKey(a)); return k!==0 ? k : (b.number||0)-(a.number||0); });
+
+    // Live video status: a book's video/status.json overrides the JSON flag once the MP4 is dropped in.
+    var statusChecks = books.map(function(b){
+      if(!b.href) return Promise.resolve();
+      return fetch(b.href+'video/status.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(s){
+        if(s && typeof s.ready==='boolean'){ b.video=b.video||{}; b.video.status = s.ready ? 'ready' : (b.video.status||'production'); }
+      }).catch(function(){});
+    });
+
+    return Promise.all(statusChecks).then(function(){
+      // ---- stats
+      var usedCats={}; books.forEach(function(b){ (b.categories||[]).forEach(function(c){ usedCats[c]=1; }); });
+      var hookTotal = books.reduce(function(n,b){ return n+(b.hooks||[]).length; },0);
+      var stats={ books:books.length, categories:Object.keys(usedCats).length, videos:books.filter(videoReady).length, hooks:hookTotal };
+      Object.keys(stats).forEach(function(k){ var el=document.querySelector('[data-stat="'+k+'"]'); if(el) el.textContent=stats[k]; });
+      $('hookTabCount').textContent = hookTotal ? '('+hookTotal+')' : '';
+
+      // ---- category pills
+      function countIn(id){ return books.filter(function(b){ return (b.categories||[]).indexOf(id)>=0; }).length; }
+      function pillHtml(active, withCounts){
+        var all='<button type="button" class="catpill" data-cat="all" aria-pressed="'+(active==='all')+'">All'+(withCounts?' <span class="k">'+books.length+'</span>':'')+'</button>';
+        return all + cats.map(function(c){
+          return '<button type="button" class="catpill cat-'+esc(c.id)+'" data-cat="'+esc(c.id)+'" aria-pressed="'+(active===c.id)+'"><span class="dot"></span>'+esc(c.label)+(withCounts?' <span class="k">'+countIn(c.id)+'</span>':'')+'</button>';
+        }).join('');
+      }
+
+      var state={ cat:'all', q:'', video:'all', hcat:'all', hq:'' };
+
+      function bookText(b){
+        return norm([fullTitle(b), b.author, b.dateRead||'', formatDateRead(b.dateRead), b.description, (b.categories||[]).map(function(c){return catById[c]?catById[c].label:c;}).join(' '), (b.hooks||[]).map(function(h){return h.hook+' '+h.label;}).join(' ')].join(' '));
+      }
+      function matches(b){
+        if(state.cat!=='all' && (b.categories||[]).indexOf(state.cat)<0) return false;
+        if(state.video==='ready' && !videoReady(b)) return false;
+        var terms=norm(state.q).split(/\s+/).filter(Boolean), t=bookText(b);
+        return terms.every(function(w){ return t.indexOf(w)>=0; });
+      }
+      function badge(b){
+        if(videoReady(b)) return '<span class="badge ready">Guide Ready · Video Ready</span>';
+        if(b.video && b.video.status==='production') return '<span class="badge">Guide Ready · Video in Production</span>';
+        return '<span class="badge ready">Guide Ready</span>';
+      }
+      function card(b){
+        var href=esc(b.href||'#');
+        var isImg=/\.(jpe?g|png|webp|avif)$/i.test(b.cover||'');
+        var cssCover='<div class="cover c-'+esc(b.coverStyle||b.cover||'teal')+'"><span class="ca">'+esc(b.author||'')+'</span><span class="ct">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
+        var cover = isImg ? '<img class="cover-img" src="'+esc(b.cover)+'" alt="Cover of '+esc(fullTitle(b))+'" width="332" height="500" loading="lazy" data-fallback="'+esc(cssCover)+'">' : cssCover;
+        var vid = videoReady(b)
+          ? '<a class="btn secondary" href="'+href+'#video">▶ Watch Video</a>'
+          : '<a class="btn secondary pending" href="'+href+'#video" title="The video is still being produced">▶ Watch Video <small>(soon)</small></a>';
+        return '<article class="rcard" data-slug="'+esc(b.slug)+'">'
+          + '<div class="rcard-top">'+cover+'<div class="rcard-main"><div class="cats">'+(b.categories||[]).map(catLabel).join('')+'</div>'
+          + '<h3><a href="'+href+'">'+esc(fullTitle(b))+'</a></h3><div class="by">'+esc(b.author||'')+'</div></div></div>'
+          + '<p class="desc">'+esc(b.description||'')+'</p>'
+          + '<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')+'<span class="m">'+esc(b.chaptersLabel||((b.chapters||'')+' chapters'))+'</span>'
+          + (b.video&&b.video.length?'<span class="m">Video '+esc(b.video.length)+'</span>':'')
+          + '<span class="m">'+(b.hooks||[]).length+' memory hooks</span>'+badge(b)+'</div>'
+          + '<div class="rcard-actions"><a class="btn primary" href="'+href+'">Open Learning Guide</a>'+vid+(b.map?'<a class="btn tertiary" href="'+esc(b.map)+'">🗺 Knowledge Map</a>':'')+'</div>'
+          + '</article>';
+      }
+      function renderLibrary(){
+        $('catpills').innerHTML = pillHtml(state.cat, true);
+        var list=books.filter(matches);
+        $('grid').innerHTML = list.length ? list.map(card).join('')
+          : '<div class="empty">'+(state.video==='ready' && !books.some(videoReady) && !state.q && state.cat==='all' ? 'No videos are ready yet — the first learning video is in production.' : 'No books match these filters.')+'</div>';
+        var filtered = state.cat!=='all' || state.q || state.video!=='all';
+        $('resultsCount').textContent = 'Showing '+list.length+' of '+books.length+' book'+(books.length===1?'':'s');
+        $('clearFilters').hidden = !filtered;
+        // subtle hint only while the library is small and unfiltered
+        $('addHint').hidden = !(books.length<4 && !filtered);
+        [].forEach.call(document.querySelectorAll('img.cover-img[data-fallback]'),function(im){ im.addEventListener('error',function(){ var t=document.createElement('div'); t.innerHTML=im.getAttribute('data-fallback'); im.replaceWith(t.firstChild); },{once:true}); });
+      }
+
+      function renderHooks(){
+        $('hookCatpills').innerHTML = pillHtml(state.hcat, false);
+        var terms=norm(state.hq).split(/\s+/).filter(Boolean), shown=0;
+        var html = books.map(function(b){
+          if(state.hcat!=='all' && (b.categories||[]).indexOf(state.hcat)<0) return '';
+          var hs=(b.hooks||[]).filter(function(h){ var t=norm(h.hook+' '+h.label+' '+fullTitle(b)+' '+b.author); return terms.every(function(w){return t.indexOf(w)>=0;}); });
+          if(!hs.length) return '';
+          shown+=hs.length;
+          var primary=(b.categories||[])[0]||'other';
+          return '<div class="review-group"><h3><a href="'+esc(b.href)+'#hooks">'+esc(fullTitle(b))+'</a><span class="by">'+esc(b.author||'')+'</span>'+(b.categories||[]).map(catLabel).join('')+'</h3>'
+            + '<div class="review-grid">'+hs.map(function(h){
+                return '<a class="rcard-hook cat-'+esc(primary)+'" href="'+esc(b.href)+(h.anchor||'#hooks')+'"><span class="lbl"><span class="n">'+esc(h.n)+'</span>'+esc(h.label||'')+'</span>'
+                  + '<span class="hk">“'+esc(h.hook)+'”</span><span class="ft"><span>'+esc(b.title)+'</span><span class="go">Open chapter →</span></span></a>';
+              }).join('')+'</div></div>';
+        }).join('');
+        $('hookReview').innerHTML = html || '<div class="empty">No memory hooks match.</div>';
+      }
+
+      // ---- events
+      $('catpills').addEventListener('click', function(e){ var b=e.target.closest('[data-cat]'); if(b){ state.cat=b.dataset.cat; renderLibrary(); } });
+      $('hookCatpills').addEventListener('click', function(e){ var b=e.target.closest('[data-cat]'); if(b){ state.hcat=b.dataset.cat; renderHooks(); } });
+      $('search').addEventListener('input', function(){ state.q=this.value; renderLibrary(); });
+      $('hookSearch').addEventListener('input', function(){ state.hq=this.value; renderHooks(); });
+      document.querySelectorAll('.seg [data-video]').forEach(function(btn){
+        btn.addEventListener('click', function(){ state.video=btn.dataset.video; document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x===btn)); }); renderLibrary(); });
+      });
+      $('clearFilters').addEventListener('click', function(){
+        state.cat='all'; state.q=''; state.video='all'; $('search').value='';
+        document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
+        renderLibrary();
+      });
+
+      // ---- views (Library | Memory Hooks Review), reflected in the URL hash
+      function setView(v, push){
+        v = v==='hooks' ? 'hooks' : 'library';
+        $('view-library').hidden = v!=='library';
+        $('view-hooks').hidden = v!=='hooks';
+        document.querySelectorAll('.viewtabs [data-view]').forEach(function(b){ b.setAttribute('aria-selected', String(b.dataset.view===v)); });
+        document.querySelectorAll('[data-view-link]').forEach(function(a){ a.classList.toggle('active', a.dataset.viewLink===v); });
+        if(push) history.replaceState(null,'', v==='hooks' ? '#hooks' : '#library');
+      }
+      document.querySelectorAll('.viewtabs [data-view]').forEach(function(b){ b.addEventListener('click', function(){ setView(b.dataset.view, true); }); });
+      document.querySelectorAll('[data-view-link]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); setView(a.dataset.viewLink, true); window.scrollTo({top:0,behavior:'smooth'}); }); });
+      window.addEventListener('hashchange', function(){ setView(location.hash==='#hooks'?'hooks':'library', false); });
+
+      renderLibrary(); renderHooks();
+      setView(location.hash==='#hooks' ? 'hooks' : 'library', false);
+    });
+  }).catch(function(err){
+    var g=$('grid'); if(g) g.innerHTML='<div class="empty">Could not load the library list.</div>';
+  });
+})();

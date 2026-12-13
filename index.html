@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hugo's Learning Center</title>
+<meta name="description" content="Hugo Tian's personal learning center: book learning guides, memory hooks, and learning videos, organized by category.">
+<meta name="theme-color" content="#0d9488">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/hub.css">
+<script>(function(){try{var t=localStorage.getItem('books-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+</head>
+<body data-page="hub">
+<header class="topbar"><div class="wrap wide">
+  <a class="brand" href="./"><img src="assets/seal.png" alt="Great Library seal in a teal ring"><span>Hugo's Learning Center<small>The Great Library</small></span></a>
+  <nav class="topnav" aria-label="Main">
+    <a href="#library" data-view-link="library">Library</a>
+    <a href="#hooks" data-view-link="hooks">Memory Hooks</a>
+    <button class="iconbtn" id="themeBtn" type="button">🌙 Dark</button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap wide">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Personal learning center</span>
+      <h1 class="hero-quote">“True glory consists in doing what deserves to be written; in writing what deserves to be read.”</h1>
+      <p class="hero-attrib">— Pliny the Elder</p>
+      <p class="lead">Learning guides for every book I read — chapter by chapter, built around sticky memory hooks, clear definitions, everyday and investing examples, visual cheat sheets, and a learning video.</p>
+    </div>
+    <img class="seal" src="assets/seal.png" alt="">
+  </div>
+  <div class="statstrip" id="statstrip" aria-label="Library statistics">
+    <div class="stat"><b data-stat="books">–</b><span>Books</span></div>
+    <div class="stat"><b data-stat="categories">–</b><span>Categories</span></div>
+    <div class="stat"><b data-stat="videos">–</b><span>Videos Ready</span></div>
+    <div class="stat"><b data-stat="hooks">–</b><span>Memory Hooks</span></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap wide">
+  <div class="viewtabs" role="tablist" aria-label="Views">
+    <button role="tab" type="button" data-view="library" aria-selected="true" aria-controls="view-library">Library</button>
+    <button role="tab" type="button" data-view="hooks" aria-selected="false" aria-controls="view-hooks">Memory Hooks Review<span class="cnt" id="hookTabCount"></span></button>
+  </div>
+
+  <div id="view-library" role="tabpanel">
+    <div class="filters" aria-label="Filter books">
+      <div class="filter-row">
+        <label class="searchbox"><input id="search" type="search" placeholder="Search title, author, description, category, memory hooks…" aria-label="Search books" autocomplete="off"></label>
+        <div class="seg" role="group" aria-label="Video filter">
+          <button type="button" data-video="all" aria-pressed="true">All</button>
+          <button type="button" data-video="ready" aria-pressed="false">Video Ready</button>
+        </div>
+      </div>
+      <div class="catpills" id="catpills" role="group" aria-label="Category filter"></div>
+    </div>
+    <div class="results-line"><span id="resultsCount"></span><button class="linkbtn" type="button" id="clearFilters" hidden>Clear filters</button></div>
+    <div class="grid" id="grid"><noscript>Please enable JavaScript to load the library, or open <a href="books/thinking-in-systems/">Thinking in Systems</a>.</noscript></div>
+    <div class="addhint" id="addHint" hidden><span>＋</span><span><b>Add next book:</b> add an entry to <code>data/books.json</code> and a folder under <code>books/</code> — see README.</span></div>
+  </div>
+
+  <div id="view-hooks" role="tabpanel" hidden>
+    <div class="section-head"><h2>Memory Hooks Review</h2><span class="sub">Every book's mental models on one page — a 2-minute review of the whole library.</span></div>
+    <div class="review-tools">
+      <label class="searchbox"><input id="hookSearch" type="search" placeholder="Search memory hooks…" aria-label="Search memory hooks" autocomplete="off"></label>
+      <div class="catpills" id="hookCatpills" role="group" aria-label="Filter hooks by category"></div>
+    </div>
+    <div id="hookReview"></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap wide">
+  <span><img src="assets/seal.png" alt="">Hugo's Learning Center · The Great Library</span>
+  <span>Learning notes, not a substitute for the original books.</span>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/hub.js"></script>
+</body>
+</html>
