@@ -764,18 +764,69 @@
     Object.keys(flows).forEach(function(k){ setFlow(k,false); });
     psyCard.classList.remove('has-focus');
   }
+  /* ---- Non-occluding placement.
+     A hit-map of every interactive shape (in SVG units) is built once from the real SVG geometry (fill/stroke + pointer-events).
+     Every hover/pin scores a grid of candidate pop-out positions (card corners, outer margins, above/below the card) by how much
+     interactive area they cover: Ego is protected absolutely, primary nodes heavily, the hovered node moderately,
+     and distance to the hovered node is only a tie-breaker. */
+  var CELL=10, GW=96, GH=80, occW=null, occWho=null, svgEl=psyCard.querySelector('.psy-svg'), scrollEl=psyCard.querySelector('.psy-scroll');
+  function buildOcc(){
+    var sr=svgEl.getBoundingClientRect(); if(!sr.width) return false;
+    var sc=sr.width/960; occW=new Float32Array(GW*GH); occWho=new Int16Array(GW*GH); for(var q=0;q<occWho.length;q++) occWho[q]=-1;
+    targets.forEach(function(t,ti){
+      var part=t.getAttribute('data-part'), cls=t.getAttribute('class')||'';
+      var wt = part==='ego'?1000 : (part==='objective'||t.querySelector('circle.ring'))?0.1 : /psy-flow/.test(cls)?2 : /psy-pill/.test(cls)?8 : 10;
+      [].forEach.call(t.querySelectorAll('rect,circle,ellipse,path,line,polygon,polyline'),function(g){
+        var cs=getComputedStyle(g), pe=cs.pointerEvents; if(pe==='none') return;
+        var painted=(pe==='auto'||pe==='visiblePainted'||pe==='painted'||pe==='visible');
+        var doFill = pe==='fill'||pe==='all'||pe==='visibleFill'||pe==='visible'||(painted && cs.fill!=='none');
+        var sw=parseFloat(cs.strokeWidth)||0;
+        var doStroke = pe==='stroke'||pe==='all'||pe==='visibleStroke'||pe==='visible'||(painted && cs.stroke!=='none' && sw>0);
+        if(!doFill && !doStroke) return;
+        var b=g.getBoundingClientRect(), pad=sw/2+2;
+        var x0=Math.max(0,Math.floor(((b.left-sr.left)/sc-pad)/CELL)), x1=Math.min(GW-1,Math.floor(((b.right-sr.left)/sc+pad)/CELL));
+        var y0=Math.max(0,Math.floor(((b.top-sr.top)/sc-pad)/CELL)), y1=Math.min(GH-1,Math.floor(((b.bottom-sr.top)/sc+pad)/CELL));
+        var m=g.getScreenCTM(); if(!m) return; m=m.inverse();
+        for(var cy=y0;cy<=y1;cy++) for(var cx=x0;cx<=x1;cx++){
+          var k=cy*GW+cx; if(occW[k]>=wt) continue;
+          var pt=new DOMPoint(sr.left+(cx*CELL+CELL/2)*sc,sr.top+(cy*CELL+CELL/2)*sc).matrixTransform(m);
+          if((doFill && g.isPointInFill(pt)) || (doStroke && g.isPointInStroke(pt))){ occW[k]=wt; occWho[k]=ti; }
+        }
+      });
+    });
+    return true;
+  }
   function place(el){
-    var cr=psyCard.getBoundingClientRect(), r=el.getBoundingClientRect();
-    var pw=pop.offsetWidth, ph=pop.offsetHeight, m=8, gap=12;
-    var cx=r.left+r.width/2-cr.left, top=r.top-cr.top, bot=r.bottom-cr.top;
-    var x, y, side;
-    var rightSpace=cr.width-(r.right-cr.left), leftSpace=r.left-cr.left;
-    if(rightSpace>=pw+gap+m){ x=r.right-cr.left+gap; y=(top+bot)/2-ph/2; side='right'; }
-    else if(leftSpace>=pw+gap+m){ x=leftSpace-pw-gap; y=(top+bot)/2-ph/2; side='left'; }
-    else if(cr.height-bot>=ph+gap+m){ x=cx-pw/2; y=bot+gap; side='bottom'; }
-    else { x=cx-pw/2; y=top-ph-gap; side='top'; }
-    x=Math.max(m,Math.min(x,cr.width-pw-m)); y=Math.max(m,Math.min(y,cr.height-ph-m));
-    pop.style.left=Math.round(x)+'px'; pop.style.top=Math.round(y)+'px'; pop.setAttribute('data-side',side);
+    if(!el) return;
+    if(!occW && !buildOcc()) return;
+    var cr=psyCard.getBoundingClientRect(), sr=svgEl.getBoundingClientRect(), scr=scrollEl.getBoundingClientRect(), sc=sr.width/960;
+    var vw=document.documentElement.clientWidth, vh=window.innerHeight, m=8, topMin=76;
+    pop.style.left='0px'; pop.style.top='0px';
+    var pw=pop.offsetWidth, ph=pop.offsetHeight;
+    var hr=el.getBoundingClientRect(), hx=hr.left+hr.width/2, hy=hr.top+hr.height/2, hpart=el.getAttribute('data-part');
+    var egoEl=document.querySelector('.psy-svg [data-part=ego]'), eg=egoEl.getBoundingClientRect(), egoPad=8;
+    var xmin=Math.max(m,cr.left-24), xmax=Math.min(vw-pw-m,cr.right-pw+24); if(xmax<xmin){ xmin=xmax=Math.max(m,Math.min(vw-pw-m,cr.left)); }
+    var ymin=Math.max(topMin,cr.top-ph-8), ymax=Math.min(vh-ph-m,cr.bottom+8); if(ymax<ymin){ ymin=ymax=Math.max(m,Math.min(ymin,vh-ph-m)); }
+    var best=null, STEP=22, SS=18;
+    function cand(x,y){
+      var cost=0;
+      if(x<eg.right+egoPad && x+pw>eg.left-egoPad && y<eg.bottom+egoPad && y+ph>eg.top-egoPad) cost+=1e6;
+      for(var yy=y+SS/2; yy<y+ph; yy+=SS){
+        for(var xx=x+SS/2; xx<x+pw; xx+=SS){
+          if(xx<scr.left||xx>scr.right||yy<scr.top||yy>scr.bottom) continue;
+          var u=Math.floor((xx-sr.left)/sc/CELL), v=Math.floor((yy-sr.top)/sc/CELL);
+          if(u<0||v<0||u>=GW||v>=GH) continue;
+          var k=v*GW+u, w=occW[k]; if(!w) continue;
+          cost+=w; if(w>0.5 && targets[occWho[k]].getAttribute('data-part')===hpart) cost+=12;
+        }
+      }
+      cost+=Math.hypot(x+pw/2-hx,y+ph/2-hy)*0.1;
+      if(!best||cost<best.cost) best={x:x,y:y,cost:cost};
+    }
+    for(var y=ymin;y<=ymax+0.5;y+=STEP) for(var x=xmin;x<=xmax+0.5;x+=STEP) cand(x,y);
+    cand(xmax,ymin); cand(xmin,ymin); cand(xmax,ymax); cand(xmin,ymax);
+    pop.style.left=Math.round(best.x-cr.left)+'px'; pop.style.top=Math.round(best.y-cr.top)+'px';
+    pop.setAttribute('data-cost',String(Math.round(best.cost)));
   }
   function open(p,el,pin){
     var d=INFO[p]; if(!d) return;
@@ -798,7 +849,7 @@
     setTimeout(function(){ if(!cur) pop.hidden=true; },160);
     clearHl();
   }
-  function scheduleClose(){ if(pinned) return; clearTimeout(timer); timer=setTimeout(function(){ if(!pinned) close(); },120); }
+  function scheduleClose(){ if(pinned) return; clearTimeout(timer); timer=setTimeout(function(){ if(!pinned) close(); },160); }
   function cancelClose(){ clearTimeout(timer); }
   targets.forEach(function(el){
     var p=el.getAttribute('data-part');
@@ -821,7 +872,8 @@
   document.getElementById('psyPopJump').addEventListener('click',function(){ var t=document.querySelector(this.getAttribute('href')); if(t&&t.tagName==='DETAILS') t.open=true; close(); });
   document.addEventListener('pointerdown',function(e){ if(cur && !pop.contains(e.target) && !(e.target.closest && e.target.closest('.psy-svg [data-part]'))) close(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape' && cur) close(); });
-  window.addEventListener('resize',function(){ if(cur && anchorEl) place(anchorEl); });
+  window.addEventListener('resize',function(){ occW=null; if(cur && anchorEl) place(anchorEl); });
+  var scRaf=0; window.addEventListener('scroll',function(){ if(!cur||!anchorEl||scRaf) return; scRaf=requestAnimationFrame(function(){ scRaf=0; place(anchorEl); }); },{passive:true});
   var sc=psyCard.querySelector('.psy-scroll'); if(sc) sc.addEventListener('scroll',function(){ if(cur && anchorEl) place(anchorEl); },{passive:true});
 
   // ---- Psychological Types explorer

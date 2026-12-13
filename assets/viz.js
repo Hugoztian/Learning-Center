@@ -23,23 +23,78 @@ var Pop=(function(){
     else if(c.hint){ s+='<div class="vp-hint">'+esc(c.hint)+'</div>'; }
     return s;
   }
-  function place(pt,rect){
-    var vw=document.documentElement.clientWidth, vh=window.innerHeight, m=8;
-    n.style.maxWidth=Math.min(340,vw-2*m)+'px'; n.style.left='0px'; n.style.top='0px';
-    var w=n.offsetWidth, h=n.offsetHeight, x, y;
-    if(rect){ x=rect.left+rect.width/2-w/2; y=rect.bottom+10; if(y+h>vh-m) y=rect.top-h-10; }
-    else { x=pt.x+16; y=pt.y+18; if(x+w>vw-m) x=pt.x-w-16; if(y+h>vh-m) y=pt.y-h-16; }
-    x=clamp(x,m,Math.max(m,vw-w-m)); y=clamp(y,m,Math.max(m,vh-h-m));
-    n.style.left=Math.round(x)+'px'; n.style.top=Math.round(y)+'px';
+  /* Non-occluding placement: a hit-map of every interactive target (.vz-t) around the chart is sampled once per chart/scroll position,
+     then a grid of candidate positions is scored by the interactive area each would cover (central hubs and the hovered target weigh most;
+     distance is only a tie-breaker). The tooltip therefore opens outward into free space instead of sitting on nodes, bars or points. */
+  var hm=null;
+  function hostOf(el,pt){
+    var e=el; if(!e && pt){ try{ e=document.elementFromPoint(pt.x,pt.y); }catch(x){} }
+    return (e && e.closest && e.closest('.mm-host,.viz-card,[data-viz]')) || null;
+  }
+  function buildMap(host){
+    var vw=document.documentElement.clientWidth, vh=window.innerHeight, C=20;
+    var hr=host?host.getBoundingClientRect():{left:0,top:0,right:vw,bottom:vh,width:vw,height:vh};
+    var x0=Math.max(0,Math.floor(hr.left-380)), x1=Math.min(vw,Math.ceil(hr.right+380)), y0=Math.max(0,Math.floor(hr.top-260)), y1=Math.min(vh,Math.ceil(hr.bottom+260));
+    var cols=Math.max(1,Math.ceil((x1-x0)/C)), rows=Math.max(1,Math.ceil((y1-y0)/C));
+    var w=new Float32Array(cols*rows), own=new Array(cols*rows);
+    var ccx=(hr.left+hr.right)/2, ccy=(hr.top+hr.bottom)/2, rad=0.35*Math.max(hr.right-hr.left,hr.bottom-hr.top)||1;
+    var pe=n.style.pointerEvents; n.style.pointerEvents='none';
+    for(var j=0;j<rows;j++) for(var i=0;i<cols;i++){
+      var px=x0+i*C+C/2, py=y0+j*C+C/2, e=document.elementFromPoint(px,py), t=e&&e.closest?e.closest('.vz-t'):null;
+      if(!t) continue;
+      var wt=t.classList.contains('edge-hit')?0.4:10, c=Math.max(0,1-Math.hypot(px-ccx,py-ccy)/rad);
+      w[j*cols+i]=wt*(1+2*c); own[j*cols+i]=t;
+    }
+    n.style.pointerEvents=pe;
+    /* thin or small targets (dots, bars, labels) can slip between the sampling points, so also mark every cell their rectangle touches */
+    [].forEach.call((host||document).querySelectorAll('.vz-t'),function(t){
+      if(t.classList.contains('edge-hit')) return;
+      var r=t.getBoundingClientRect(); if(r.width<=0||r.height<=0||r.right<x0||r.left>x1||r.bottom<y0||r.top>y1) return;
+      var i0=Math.max(0,Math.floor((r.left-x0)/C)), i1=Math.min(cols-1,Math.floor((r.right-x0)/C)), j0=Math.max(0,Math.floor((r.top-y0)/C)), j1=Math.min(rows-1,Math.floor((r.bottom-y0)/C));
+      for(var j=j0;j<=j1;j++) for(var i=i0;i<=i1;i++){
+        var c=Math.max(0,1-Math.hypot(x0+i*C+C/2-ccx,y0+j*C+C/2-ccy)/rad), v=10*(1+2*c), k=j*cols+i;
+        if(w[k]<v){ w[k]=v; own[k]=t; }
+      }
+    });
+    return {host:host,x0:x0,y0:y0,C:C,cols:cols,rows:rows,w:w,own:own,key:[vw,vh,Math.round(window.scrollX),Math.round(window.scrollY)].join('|'),last:null,lastEl:null};
+  }
+  function place(pt,rect,el){
+    var vw=document.documentElement.clientWidth, vh=window.innerHeight, m=8, top0=72;
+    n.style.maxWidth=Math.min(320,vw-2*m)+'px'; n.style.left='0px'; n.style.top='0px';
+    var w=n.offsetWidth, h=n.offsetHeight;
+    var ax=rect?rect.left+rect.width/2:pt.x, ay=rect?rect.top+rect.height/2:pt.y;
+    var host=hostOf(el,rect?{x:ax,y:ay}:pt), key=[vw,vh,Math.round(window.scrollX),Math.round(window.scrollY)].join('|');
+    if(!hm || hm.host!==host || hm.key!==key) hm=buildMap(host);
+    var narrow=vw<700, xlo=narrow?m:Math.max(m,ax-w-300), xhi=narrow?vw-w-m:Math.min(vw-w-m,ax+300), ylo=narrow?top0:Math.max(top0,ay-h-260), yhi=narrow?vh-h-m:Math.min(vh-h-m,ay+260);
+    if(xhi<xlo){ xlo=xhi=clamp(ax-w/2,m,Math.max(m,vw-w-m)); } if(yhi<ylo){ ylo=yhi=clamp(ay-h/2,m,Math.max(m,vh-h-m)); }
+    var best=null, step=narrow?16:20, SS=narrow?12:10;
+    function cost(x,y){
+      var c=0;
+      for(var yy=y+SS/2; yy<y+h; yy+=SS) for(var xx=x+SS/2; xx<x+w; xx+=SS){
+        var i=Math.floor((xx-hm.x0)/hm.C), j=Math.floor((yy-hm.y0)/hm.C);
+        if(i<0||j<0||i>=hm.cols||j>=hm.rows) continue;
+        var k=j*hm.cols+i, v=hm.w[k]; if(!v) continue; c+=v; if(el && hm.own[k]===el) c+=20;
+      }
+      if(rect){ if(x<rect.right+10 && x+w>rect.left-10 && y<rect.bottom+10 && y+h>rect.top-10) c+=400; }
+      else if(x<pt.x+16 && x+w>pt.x-16 && y<pt.y+16 && y+h>pt.y-16) c+=400;
+      return c+Math.hypot(x+w/2-ax,y+h/2-ay)*0.06;
+    }
+    function tryAt(x,y){ x=clamp(x,m,Math.max(m,vw-w-m)); y=clamp(y,m,Math.max(m,vh-h-m)); var c=cost(x,y); if(!best||c<best.c) best={x:x,y:y,c:c}; }
+    for(var y=ylo;y<=yhi+0.5;y+=step) for(var x=xlo;x<=xhi+0.5;x+=step) tryAt(x,y);
+    tryAt(xlo,ylo); tryAt(xhi,ylo); tryAt(xlo,yhi); tryAt(xhi,yhi);
+    if(!rect && hm.last && hm.lastEl===el && n.classList.contains('on')){ var pc=cost(hm.last.x,hm.last.y); if(pc<=best.c+4) best={x:hm.last.x,y:hm.last.y,c:pc}; }
+    hm.last={x:best.x,y:best.y}; hm.lastEl=el;
+    n.style.left=Math.round(best.x)+'px'; n.style.top=Math.round(best.y)+'px';
   }
   function show(c,o){
-    o=o||{}; cur.pinned=!!o.pinned; cur.go=c.go||null; cur.onHide=o.onHide||null; cur.sy=window.scrollY; cur.t=Date.now();
+    o=o||{}; cur.pinned=!!o.pinned; cur.el=o.el||null; cur.go=c.go||null; cur.onHide=o.onHide||null; cur.sy=window.scrollY; cur.t=Date.now();
     n.innerHTML=render(c,cur.pinned); n.classList.toggle('pinned',cur.pinned);
-    place(o.pt,o.rect||null); n.classList.add('on'); n.setAttribute('aria-hidden','false');
+    place(o.pt,o.rect||null,o.el||null); n.classList.add('on'); n.setAttribute('aria-hidden','false');
   }
-  function move(pt){ if(!cur.pinned && n.classList.contains('on')) place(pt,null); }
+  function move(pt){ if(!cur.pinned && n.classList.contains('on')) place(pt,null,cur.el); }
   function hide(force){
     if(cur.pinned && !force) return;
+    if(force) hm=null;
     var cb=cur.onHide; cur.pinned=false; cur.onHide=null; cur.go=null;
     n.classList.remove('on','pinned'); n.setAttribute('aria-hidden','true'); if(cb) cb();
   }
@@ -68,10 +123,10 @@ var pinnedEl=null;
 function bindTip(g,o){
   g.classList.add('vz-t');
   function content(pin){ var c=o.content(); if(pin && o.go){ c.go=o.go; c.goLabel=o.goLabel; } return c; }
-  g.addEventListener('pointerenter',function(e){ if(e.pointerType==='touch') return; if(o.enter) o.enter(); Pop.show(content(false),o.anchor==='rect'?{rect:g.getBoundingClientRect()}:{pt:{x:e.clientX,y:e.clientY}}); });
+  g.addEventListener('pointerenter',function(e){ if(e.pointerType==='touch') return; if(o.enter) o.enter(); Pop.show(content(false),o.anchor==='rect'?{rect:g.getBoundingClientRect(),el:g}:{pt:{x:e.clientX,y:e.clientY},el:g}); });
   g.addEventListener('pointermove',function(e){ if(e.pointerType==='touch'||o.anchor==='rect') return; Pop.move({x:e.clientX,y:e.clientY}); });
   g.addEventListener('pointerleave',function(e){ if(e.pointerType==='touch') return; if(o.leave) o.leave(); Pop.hide(); });
-  g.addEventListener('focus',function(){ if(o.enter) o.enter(); Pop.show(content(false),{rect:g.getBoundingClientRect()}); });
+  g.addEventListener('focus',function(){ if(o.enter) o.enter(); Pop.show(content(false),{rect:g.getBoundingClientRect(),el:g}); });
   g.addEventListener('blur',function(){ if(pinnedEl!==g){ if(o.leave) o.leave(); Pop.hide(); } });
   g.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ') && o.go){ e.preventDefault(); Pop.hide(true); if(o.leave) o.leave(); o.go(); } });
   g.addEventListener('click',function(e){
@@ -79,7 +134,7 @@ function bindTip(g,o){
     if(touch){
       if(pinnedEl===g){ Pop.hide(true); if(o.go) o.go(); return; }
       if(o.enter) o.enter(); pinnedEl=g;
-      Pop.show(content(true),{rect:g.getBoundingClientRect(),pinned:true,onHide:function(){ if(pinnedEl===g) pinnedEl=null; if(o.leave) o.leave(); }});
+      Pop.show(content(true),{rect:g.getBoundingClientRect(),el:g,pinned:true,onHide:function(){ if(pinnedEl===g) pinnedEl=null; if(o.leave) o.leave(); }});
     } else if(o.go){ Pop.hide(true); if(o.leave) o.leave(); o.go(); }
   });
 }
