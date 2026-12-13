@@ -1,5 +1,6 @@
 {
-  "ready": false,
+  "ready": true,
   "file": "thinking-in-systems.mp4",
-  "note": "Set ready to true after adding thinking-in-systems.mp4 here; the page then shows the player."
+  "length": "17:56",
+  "note": "Thinking in Systems 1080p learning video is live."
 }
