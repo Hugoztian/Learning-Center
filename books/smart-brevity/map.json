@@ -1,0 +1,300 @@
+{
+  "schema": "learning-center-map/1",
+  "note": "Smart Brevity knowledge map for assets/viz.js. Six pillars = the six learning segments; click any node to jump to its segment.",
+  "root": {
+    "id": "root",
+    "label": [
+      "Smart",
+      "Brevity"
+    ],
+    "title": "Smart Brevity",
+    "chip": "Seg 1 · The Big Idea",
+    "anchor": "#seg1",
+    "explain": "Say more with less: decide the one thing that matters, put it first, explain why it matters, and let readers choose to go deeper.",
+    "example": "“Brevity is confidence. Length is fear.” — the book’s core line."
+  },
+  "pillars": [
+    {
+      "id": "big",
+      "label": [
+        "The Big Idea"
+      ],
+      "title": "The Big Idea",
+      "chip": "Seg 1 · The Big Idea",
+      "anchor": "#seg1",
+      "side": "left",
+      "explain": "We’re drowning in words; readers skim. Padding moves the work onto the reader, while brevity shows you did the thinking.",
+      "example": "A 600-word email gets about 26 seconds before the reader swipes away.",
+      "link": "Segment 1 explains why brevity matters.",
+      "children": [
+        {
+          "id": "overload",
+          "label": "Attention Overload",
+          "title": "Attention Overload",
+          "explain": "Readers spend under 30 seconds on most content, and an interruption can cost 20+ minutes of full focus.",
+          "example": "Your inbox: you read the subject and first line, then decide in five seconds.",
+          "link": "The problem Smart Brevity solves."
+        },
+        {
+          "id": "fear",
+          "label": "Fear Drives Padding",
+          "title": "Fear Drives Padding",
+          "explain": "We pad out of fear — of leaving something out, sounding simple, or looking lazy.",
+          "example": "Adding a disclaimer, three paragraphs of background and a hedge before the ask.",
+          "link": "Why smart people write long."
+        },
+        {
+          "id": "origin",
+          "label": "Politico → Axios",
+          "title": "Politico → Axios",
+          "explain": "The authors built Politico, then Axios around short, scannable stories, then took it inside companies with Axios HQ.",
+          "example": "Axios stories: a tease, one sentence, Why it matters, Go deeper.",
+          "link": "Where the method came from."
+        },
+        {
+          "id": "notshallow",
+          "label": "Brief ≠ Shallow",
+          "title": "Brief ≠ Shallow",
+          "explain": "Brevity is depth without drag. Short is the result of hard thinking, not a substitute for it.",
+          "example": "Keep the one caveat that changes the decision; cut the five that don’t.",
+          "link": "The guardrail."
+        }
+      ]
+    },
+    {
+      "id": "reader",
+      "label": [
+        "Reader First"
+      ],
+      "title": "Put the Reader First",
+      "chip": "Seg 2 · Reader First",
+      "anchor": "#seg2",
+      "side": "left",
+      "explain": "Picture one real person and decide the one thing they must remember before you write.",
+      "example": "Same outage, two notes: impact for the CEO, cause and fix for engineering.",
+      "link": "Segment 2 is the thinking that comes before writing.",
+      "children": [
+        {
+          "id": "onereader",
+          "label": "One Real Reader",
+          "title": "One Real Reader",
+          "explain": "Write for a named person, not “stakeholders” — your writing gets warmer and sharper.",
+          "example": "Maria in Finance, reading on her phone between meetings.",
+          "link": "Who exactly is this for?"
+        },
+        {
+          "id": "threeq",
+          "label": "Three Questions",
+          "title": "Three Questions",
+          "explain": "What do they know? What do they care about? What one thing must stick?",
+          "example": "Don’t explain what they’ve lived; lead with money, risk or deadlines they care about.",
+          "link": "The reader check."
+        },
+        {
+          "id": "worthy",
+          "label": "Worthy of Attention",
+          "title": "Worthy of Attention",
+          "explain": "Ask whether each line is worth this person’s limited time right now. If not, cut it or move it behind a link.",
+          "example": "A spotlight sweeps the draft; only two sentences stay lit.",
+          "link": "The attention test."
+        },
+        {
+          "id": "compass",
+          "label": "10-Word Compass",
+          "title": "10-Word Compass",
+          "explain": "Write your point in ten words or fewer before drafting. Can’t? You’re still thinking.",
+          "example": "“Pick Vendor B by Friday to save 20 percent.”",
+          "link": "The habit to start this week."
+        }
+      ]
+    },
+    {
+      "id": "formula",
+      "label": [
+        "4-Part Formula"
+      ],
+      "title": "The Four-Part Formula",
+      "chip": "Seg 3 · The Formula",
+      "anchor": "#seg3",
+      "side": "left",
+      "explain": "An upside-down pyramid: tease, first sentence, why it matters, and the option to go deeper.",
+      "example": "CRM Vendor B email: 186 words → 92, with the decision on top.",
+      "link": "Segment 3 is the engine of the book.",
+      "children": [
+        {
+          "id": "tease",
+          "label": "Tease",
+          "title": "Tease",
+          "explain": "Six words or fewer, specific and conversational — your subject line or headline.",
+          "example": "“Q3 budget is 10% short” vs. “Update regarding Q3 planning considerations.”",
+          "link": "Part 1 of 4."
+        },
+        {
+          "id": "lede",
+          "label": "First Sentence",
+          "title": "First Sentence",
+          "explain": "One direct sentence (the lede) that stands alone. If they stop here, they still got it.",
+          "example": "“I recommend Vendor B — I need your OK by Friday.”",
+          "link": "Part 2 of 4."
+        },
+        {
+          "id": "why",
+          "label": "Why It Matters",
+          "title": "Why It Matters",
+          "explain": "Context tied to risk, opportunity, a deadline or money.",
+          "example": "“Missing Friday loses the 20% discount — about $48,000.”",
+          "link": "Part 3 of 4."
+        },
+        {
+          "id": "deeper",
+          "label": "Go Deeper",
+          "title": "Go Deeper",
+          "explain": "Background, data and links at the bottom, clearly marked, for whoever wants them.",
+          "example": "“Go deeper: full comparison · pricing sheet · contract.”",
+          "link": "Part 4 of 4."
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "label": [
+        "Words & Layout"
+      ],
+      "title": "Strong Words, Clean Layout",
+      "chip": "Seg 4 · Words & Layout",
+      "anchor": "#seg4",
+      "side": "right",
+      "explain": "Concrete words, short sentences and a layout built for skimmers.",
+      "example": "“Leverage synergies going forward” → “Merging teams saves $2M a year.”",
+      "link": "Segment 4 makes every line easier to read.",
+      "children": [
+        {
+          "id": "strong",
+          "label": "Strong Words",
+          "title": "Strong Words",
+          "explain": "Short, concrete, active words you can picture or measure.",
+          "example": "“Cut,” “doubled,” “Friday,” “$2 million.”",
+          "link": "Choose words you can picture."
+        },
+        {
+          "id": "cutlist",
+          "label": "Cut the Clutter",
+          "title": "Cut the Clutter",
+          "explain": "Drop jargon, adverbs, warm-ups and passive voice.",
+          "example": "“It was decided” → “We decided.”",
+          "link": "What to delete."
+        },
+        {
+          "id": "axioms",
+          "label": "Bold Signposts",
+          "title": "Bold Signposts",
+          "explain": "Axioms such as Why it matters, The big picture, By the numbers, What’s next, The bottom line.",
+          "example": "A skimmer jumps from bold label to bold label and still gets the note.",
+          "link": "Road signs for the eye."
+        },
+        {
+          "id": "aloud",
+          "label": "Read It Aloud",
+          "title": "Read It Aloud",
+          "explain": "If you’d never say it that way to a colleague, rewrite it.",
+          "example": "You stumble on “in order to facilitate” — change it to “to run.”",
+          "link": "The self-edit test."
+        }
+      ]
+    },
+    {
+      "id": "everywhere",
+      "label": [
+        "Use It Everywhere"
+      ],
+      "title": "Using It Everywhere",
+      "chip": "Seg 5 · Everywhere",
+      "anchor": "#seg5",
+      "side": "right",
+      "explain": "The same shape works for email, leadership updates, newsletters, meetings, talks, posts and charts.",
+      "example": "Meeting close: Decision · Owner · Deadline.",
+      "link": "Segment 5 tours every format.",
+      "children": [
+        {
+          "id": "email",
+          "label": "Email & Chat",
+          "title": "Email & Chat",
+          "explain": "Write for the phone: tease, first sentence and why it matters on one screen; make the ask unmissable.",
+          "example": "“Can you approve the $1,200 design invoice today?”",
+          "link": "The everyday format."
+        },
+        {
+          "id": "leaders",
+          "label": "Leadership Updates",
+          "title": "Leadership Updates",
+          "explain": "Pick a few priorities and repeat them until your team can say them back.",
+          "example": "“We’re pausing new hiring through Q1 to hit our cash goal without layoffs.”",
+          "link": "Repeat until it sticks."
+        },
+        {
+          "id": "meetings",
+          "label": "Meetings & Talks",
+          "title": "Meetings & Talks",
+          "explain": "Goal-first agenda; close with decision, owner, deadline. Talks: one big idea, 3–5 points, open and close with it.",
+          "example": "“Decide: cut the $40K trade show?”",
+          "link": "Spoken Smart Brevity."
+        },
+        {
+          "id": "inclusive",
+          "label": "Visuals & Inclusion",
+          "title": "Visuals & Inclusion",
+          "explain": "Chart titles state the takeaway; plain structured writing helps second-language, neurodivergent and screen-reader users.",
+          "example": "“Asia revenue doubled in 2025,” not “Revenue by region.”",
+          "link": "Clarity is a kindness."
+        }
+      ]
+    },
+    {
+      "id": "pitfalls",
+      "label": [
+        "Pitfalls & Start"
+      ],
+      "title": "Pitfalls and Your First Step",
+      "chip": "Seg 6 · Pitfalls",
+      "anchor": "#seg6",
+      "side": "right",
+      "explain": "Avoid going too curt, too simplistic or skipping the thinking — then start with one sentence first.",
+      "example": "Too long / too curt / just right: the Priya request.",
+      "link": "Segment 6 keeps brevity human.",
+      "children": [
+        {
+          "id": "curt",
+          "label": "Too Curt",
+          "title": "Too Curt",
+          "explain": "Brevity can tip into cold. Keep warmth for sensitive or personal messages.",
+          "example": "“Priya — take Thursday’s call.” lands like an order.",
+          "link": "Trap 1."
+        },
+        {
+          "id": "simplistic",
+          "label": "Short ≠ Simplistic",
+          "title": "Short ≠ Simplistic",
+          "explain": "Cutting words is not cutting nuance; keep the caveat that changes the decision.",
+          "example": "Keep “pending legal review” if it really could block the launch.",
+          "link": "Trap 2."
+        },
+        {
+          "id": "ai",
+          "label": "AI-Era Edge",
+          "title": "AI-Era Edge",
+          "explain": "The 2025 revised edition: with fractured attention and endless AI text, knowing what’s worth saying is the scarce skill.",
+          "example": "Use AI to tighten and format — bring the point yourself.",
+          "link": "Why it matters more now."
+        },
+        {
+          "id": "firststep",
+          "label": "One Sentence First",
+          "title": "One Sentence First",
+          "explain": "For one week, write the one-sentence point before drafting any important message.",
+          "example": "A sticky note on your monitor: “1 sentence first.”",
+          "link": "Your first step."
+        }
+      ]
+    }
+  ]
+}

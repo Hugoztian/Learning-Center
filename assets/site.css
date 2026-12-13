@@ -45,7 +45,7 @@ p{margin:0 0 1em}
 .eyebrow{display:inline-block;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-d);font-weight:700;margin-bottom:10px}
 .hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem)}
 .hero p.lead{font-size:1.15rem;color:var(--mut);max-width:620px}
-.hero .seal{width:190px;height:190px;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18))}
+.hero .seal{width:190px;height:190px;aspect-ratio:1/1;object-fit:contain;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18))}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 12px;font-size:.85rem;color:var(--mut)}
 .pill b{color:var(--ink)}
@@ -216,7 +216,7 @@ footer img{width:30px;height:30px;vertical-align:middle;margin-right:8px}
   .topnav a{padding:6px 6px;font-size:.84rem}
   .iconbtn{padding:0 9px;font-size:.84rem}
   .hero-grid{grid-template-columns:1fr}
-  .hero .seal{width:120px;order:-1}
+  .hero .seal{width:120px;height:120px;aspect-ratio:1/1;object-fit:contain;order:-1}
   .book-hero-grid{grid-template-columns:92px 1fr;gap:18px}
   .book-hero .cover{width:92px;height:136px;padding:10px 8px 10px 14px}
   .book-hero .cover .ct{font-size:.9rem}

@@ -97,6 +97,70 @@
       "map": "books/thinking-in-systems/#knowledge-map",
       "flows": "books/thinking-in-systems/#interactive-flows",
       "dateRead": "2026-12-13"
+    },
+    {
+      "number": 2,
+      "slug": "smart-brevity",
+      "title": "Smart Brevity",
+      "subtitle": "The Power of Saying More with Less",
+      "author": "Jim VandeHei, Mike Allen & Roy Schwartz",
+      "description": "Readers give most messages under 30 seconds. The Axios and Politico co-founders show how to say more with less: picture one reader, decide the one thing that matters, and use a four-part shape — tease, first sentence, why it matters, go deeper — for emails, updates, meetings, talks and posts. The 2025 revised edition argues this is the scarce skill in an age of fractured attention and endless AI-generated text.",
+      "categories": [
+        "strategy",
+        "life"
+      ],
+      "href": "books/smart-brevity/",
+      "cover": "books/smart-brevity/cover.jpg",
+      "status": "available",
+      "chapters": 6,
+      "chaptersLabel": "6 segments",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "17:51"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Segment 1 · The Big Idea",
+          "hook": "Being brief shows confidence; padding shows fear.",
+          "anchor": "#seg1"
+        },
+        {
+          "n": 2,
+          "label": "Segment 2 · Put the Reader First",
+          "hook": "One reader, one thing to remember.",
+          "anchor": "#seg2"
+        },
+        {
+          "n": 3,
+          "label": "Segment 3 · The Four-Part Formula",
+          "hook": "Tease, first sentence, why it matters, go deeper.",
+          "anchor": "#seg3"
+        },
+        {
+          "n": 4,
+          "label": "Segment 4 · Strong Words, Clean Layout",
+          "hook": "Concrete words, short sentences, easy to scan.",
+          "anchor": "#seg4"
+        },
+        {
+          "n": 5,
+          "label": "Segment 5 · Using It Everywhere",
+          "hook": "Same shape for email, meetings, talks and posts.",
+          "anchor": "#seg5"
+        },
+        {
+          "n": 6,
+          "label": "Segment 6 · Pitfalls and Your First Step",
+          "hook": "Think before you write; don’t cut the warmth.",
+          "anchor": "#seg6"
+        }
+      ],
+      "coverStyle": "gold",
+      "map": "books/smart-brevity/#knowledge-map",
+      "flows": "books/smart-brevity/#interactive-flows",
+      "dateRead": "2026-10-23"
     }
   ]
 }

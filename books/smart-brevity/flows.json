@@ -1,0 +1,498 @@
+{
+  "schema": "learning-center-flows/1",
+  "note": "Smart Brevity interactives for assets/viz.js: data-viz=\"message\" (attention & message flow) and data-viz=\"ladder\" (priority ladder).",
+  "attention": {
+    "label": "Reader’s attention budget (0–60 s)",
+    "seconds": 26,
+    "max": 60
+  },
+  "message": {
+    "modes": [
+      {
+        "tab": "Wall of text",
+        "sub": "Overload",
+        "type": "wall",
+        "pointAt": 60,
+        "anchor": "#seg1",
+        "caption": "The classic update: warm-up, history, details — and the decision and deadline buried at the bottom. The reader’s eye skims the top in an F-shape, then leaves long before the point arrives.",
+        "pointExplain": "The reader gives most messages under 30 seconds. Here the decision only appears after about a minute of reading, so most readers never reach it.",
+        "pointExample": "“…so, in summary, we need a decision by Friday” — sentence 14 of 15.",
+        "blocks": [
+          {
+            "label": "Warm-up",
+            "lines": 2,
+            "kind": "filler",
+            "title": "Warm-up / throat-clearing",
+            "explain": "Friendly filler before the point. It feels polite but spends the reader’s best seconds on nothing.",
+            "example": "“Hope everyone had a great weekend! I just wanted to reach out and touch base…”",
+            "anchor": "#seg4"
+          },
+          {
+            "label": "History & background",
+            "lines": 4,
+            "kind": "filler",
+            "title": "History lesson",
+            "explain": "The writer’s journey, in the order they lived it. Useful to a few readers — so it belongs behind a Go deeper link.",
+            "example": "“As many of you know, over the past several months our team has been exploring…”",
+            "anchor": "#seg3"
+          },
+          {
+            "label": "Vendor A, B, C details",
+            "lines": 5,
+            "kind": "filler",
+            "title": "Every detail, equally weighted",
+            "explain": "Three vendors compared paragraph by paragraph. With no signposts, the reader can’t tell what matters.",
+            "example": "Pricing tiers, onboarding steps and support hours for all three vendors in prose.",
+            "anchor": "#seg3"
+          },
+          {
+            "label": "Buried: the decision",
+            "lines": 1,
+            "kind": "buried",
+            "title": "The point, buried",
+            "explain": "The one thing the reader needed — the recommendation — appears near the end, after their attention has run out.",
+            "example": "“…which is why I’d lean toward Vendor B, which saves 20%.”",
+            "anchor": "#seg3"
+          },
+          {
+            "label": "Buried: Friday deadline",
+            "lines": 1,
+            "kind": "buried",
+            "title": "The ask, buried",
+            "explain": "The deadline is the action item, yet it hides in the second-to-last line. Missed deadlines start here.",
+            "example": "“…and we’d need sign-off by Friday to launch in March.”",
+            "anchor": "#seg3"
+          }
+        ]
+      },
+      {
+        "tab": "Smart Brevity",
+        "sub": "Inverted pyramid",
+        "type": "pyramid",
+        "pointAt": 3,
+        "anchor": "#seg3",
+        "caption": "The four-part formula puts the most important thing on top. Even a 3-second skim delivers the point; every layer below is optional, in order of value.",
+        "pointExplain": "The tease and first sentence carry the point, so a reader who stops after three seconds still knows what is new and what you need.",
+        "pointExample": "Tease: “Pick Vendor B by Friday?” First sentence: “I recommend Vendor B — I need your OK by Friday.”",
+        "layers": [
+          {
+            "label": "Tease",
+            "sub": "≤ 6 words, specific, conversational",
+            "title": "1 · The tease",
+            "explain": "Your subject line, headline or title. Six words or fewer, specific, and written the way you would say it out loud.",
+            "example": "“Q3 budget is 10% short” — not “Update regarding Q3 planning considerations.”",
+            "anchor": "#seg3"
+          },
+          {
+            "label": "First sentence",
+            "sub": "One direct line that stands alone",
+            "title": "2 · The first sentence (lede)",
+            "explain": "One direct sentence that tells the reader what is new or what you need. If they stop here, they still got the point.",
+            "example": "“We’re $400K short for Q3 and need to cut one of three projects by Friday.”",
+            "anchor": "#seg3"
+          },
+          {
+            "label": "Why it matters",
+            "sub": "Risk · opportunity · deadline · money",
+            "title": "3 · Context: Why it matters",
+            "explain": "Connect the news to the reader’s world: a risk, an opportunity, a deadline or money.",
+            "example": "“Why it matters: Missing Friday loses the 20% discount — about $48,000.”",
+            "anchor": "#seg3"
+          },
+          {
+            "label": "Go deeper",
+            "sub": "Links, attachments, bullets",
+            "title": "4 · Option to go deeper",
+            "explain": "Everything else goes at the bottom, clearly marked. The curious can dig in; everyone else can stop with a clear conscience.",
+            "example": "“Go deeper: full vendor comparison · pricing sheet · contract draft.”",
+            "anchor": "#seg3"
+          }
+        ]
+      },
+      {
+        "tab": "Interruption cost",
+        "sub": "Recovery curve",
+        "type": "curve",
+        "T": 30,
+        "anchor": "#seg1",
+        "caption": "One ping can cost more than 20 minutes of full focus. A bloated message drags the reader down for longer; a scannable one lets them get the point and get back to work.",
+        "ticks": [
+          0,
+          10,
+          20,
+          30
+        ],
+        "series": [
+          {
+            "cls": "bad",
+            "points": [
+              [
+                0,
+                96
+              ],
+              [
+                5,
+                96
+              ],
+              [
+                5.4,
+                22
+              ],
+              [
+                8,
+                34
+              ],
+              [
+                12,
+                52
+              ],
+              [
+                16,
+                66
+              ],
+              [
+                20,
+                78
+              ],
+              [
+                24,
+                88
+              ],
+              [
+                28,
+                95
+              ],
+              [
+                30,
+                96
+              ]
+            ]
+          },
+          {
+            "cls": "good",
+            "points": [
+              [
+                0,
+                96
+              ],
+              [
+                5,
+                96
+              ],
+              [
+                5.4,
+                60
+              ],
+              [
+                7,
+                84
+              ],
+              [
+                9,
+                94
+              ],
+              [
+                12,
+                96
+              ],
+              [
+                30,
+                96
+              ]
+            ]
+          }
+        ],
+        "notes": [
+          {
+            "t": 1,
+            "v": 103,
+            "label": "Deep focus",
+            "cls": ""
+          },
+          {
+            "t": 6.2,
+            "v": 14,
+            "label": "Ping! Long message",
+            "cls": "bad"
+          },
+          {
+            "t": 18,
+            "v": 104,
+            "label": "Scannable note: back in ~4 min",
+            "cls": "good",
+            "mobLabel": "Scannable: ~4 min"
+          }
+        ],
+        "bracket": {
+          "from": 5,
+          "to": 28,
+          "label": "20+ minutes to fully refocus"
+        },
+        "zones": [
+          {
+            "from": 0,
+            "to": 5,
+            "title": "Deep focus",
+            "chip": "Attention",
+            "explain": "The reader is in flow on their own work — the most valuable state you can interrupt.",
+            "example": "Writing a plan, reviewing code, analyzing numbers."
+          },
+          {
+            "from": 5,
+            "to": 9,
+            "title": "The interruption",
+            "chip": "Attention",
+            "bad": true,
+            "explain": "Every message is an interruption. A long, unclear one makes the reader stop, parse and decide for you.",
+            "example": "A 600-word email with the ask hidden in paragraph four."
+          },
+          {
+            "from": 9,
+            "to": 28,
+            "title": "The long climb back",
+            "chip": "Attention",
+            "bad": true,
+            "explain": "Research the authors cite suggests it can take more than 20 minutes to fully refocus after a distraction. Clear, short messages shrink this cost.",
+            "example": "You answer the email, then spend the next quarter hour finding your place again."
+          },
+          {
+            "from": 28,
+            "to": 30,
+            "title": "Back to full focus",
+            "chip": "Attention",
+            "explain": "With a scannable note (dashed line), the reader gets the point in seconds and returns to deep work much sooner.",
+            "example": "Tease + first sentence + Why it matters, read in under 30 seconds."
+          }
+        ]
+      },
+      {
+        "tab": "Before → After",
+        "sub": "Compression",
+        "type": "compress",
+        "anchor": "#examples",
+        "caption": "The CRM Vendor B email: same facts, half the words. Padding (red) is cut, the core (teal) moves to the top, and background (purple) moves behind a Go deeper link.",
+        "bars": [
+          {
+            "label": "Before",
+            "total": 129,
+            "segments": [
+              {
+                "label": "Warm-up",
+                "short": "Warm-up",
+                "words": 12,
+                "kind": "pad",
+                "explain": "Greeting and throat-clearing before any news.",
+                "example": "“Hope everyone had a great weekend…”"
+              },
+              {
+                "label": "History of the evaluation",
+                "short": "History",
+                "words": 30,
+                "kind": "pad",
+                "explain": "The writer’s timeline of meetings and demos.",
+                "example": "“Back in October we started looking at…”"
+              },
+              {
+                "label": "Three vendors in prose",
+                "short": "Vendor details",
+                "words": 40,
+                "kind": "pad",
+                "explain": "Every vendor’s details at equal weight, with no signposts.",
+                "example": "Vendor A pricing, Vendor C onboarding, support hours…"
+              },
+              {
+                "label": "Decision, deadline, savings, launch",
+                "short": "Point",
+                "words": 33,
+                "kind": "core",
+                "explain": "The only part the reader truly needed — at the very end.",
+                "example": "“…Vendor B saves 20%, decision by Friday, launch in March.”"
+              },
+              {
+                "label": "Sign-off",
+                "short": "Sign-off",
+                "words": 14,
+                "kind": "pad",
+                "explain": "A long closing that repeats nothing new.",
+                "example": "“Let me know if you have any questions or concerns…”"
+              }
+            ]
+          },
+          {
+            "label": "After",
+            "total": 64,
+            "from": 129,
+            "badge": "−50%",
+            "segments": [
+              {
+                "label": "Tease",
+                "short": "Tease",
+                "words": 5,
+                "kind": "core",
+                "explain": "Subject line that states the ask.",
+                "example": "“Pick Vendor B by Friday?”"
+              },
+              {
+                "label": "First sentence",
+                "short": "Lede",
+                "words": 13,
+                "kind": "core",
+                "explain": "The recommendation and the deadline in one line.",
+                "example": "“I recommend we sign with Vendor B — I need your OK by Friday.”"
+              },
+              {
+                "label": "Why it matters",
+                "short": "Why",
+                "words": 16,
+                "kind": "core",
+                "explain": "The stakes: savings and launch date.",
+                "example": "“It’s 20% cheaper than our current tool and lets us launch in March.”"
+              },
+              {
+                "label": "By the numbers (3 bullets)",
+                "short": "Numbers",
+                "words": 18,
+                "kind": "core",
+                "explain": "Cost, setup time and support — scannable bullets.",
+                "example": "• Cost: −20% • Setup: 6 weeks • Support: 24/7"
+              },
+              {
+                "label": "Go deeper links",
+                "short": "Go deeper",
+                "words": 12,
+                "kind": "more",
+                "explain": "The full comparison and history, one tap away for anyone who wants it.",
+                "example": "“Go deeper: full comparison · pricing sheet · contract.”"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ladder": {
+    "title": "Smart Brevity priority ladder",
+    "hint": "Hover (or tap) a habit for why it matters and an example. Longer bar = more impact on whether your message is read and acted on. Learning Center ranking, built from the book’s advice.",
+    "anchor": "#segments",
+    "groups": [
+      {
+        "id": "think",
+        "label": "Think first",
+        "color": 0
+      },
+      {
+        "id": "structure",
+        "label": "Structure",
+        "color": 2
+      },
+      {
+        "id": "words",
+        "label": "Words & layout",
+        "color": 1
+      },
+      {
+        "id": "tone",
+        "label": "Tone & habit",
+        "color": 4
+      }
+    ],
+    "items": [
+      {
+        "label": "Know your one point (≤10 words)",
+        "score": 98,
+        "group": "think",
+        "anchor": "#seg2",
+        "explain": "Everything else depends on it. If you can’t say it in ten words, you’re still thinking — not ready to write.",
+        "example": "“Pick Vendor B by Friday to save 20%.”"
+      },
+      {
+        "label": "Picture one real reader",
+        "score": 94,
+        "group": "think",
+        "anchor": "#seg2",
+        "explain": "Write for a person, not “stakeholders.” Ask what they know, what they care about, and the one thing to stick.",
+        "example": "Maria in Finance, reading on her phone between meetings."
+      },
+      {
+        "label": "Lead with a strong first sentence",
+        "score": 92,
+        "group": "structure",
+        "anchor": "#seg3",
+        "explain": "One direct line that stands alone. Many readers stop here — make sure they still got it.",
+        "example": "“We’re $400K short for Q3 and need to cut one project by Friday.”"
+      },
+      {
+        "label": "Say why it matters",
+        "score": 88,
+        "group": "structure",
+        "anchor": "#seg3",
+        "explain": "Tie the news to risk, opportunity, a deadline or money — the reader’s world, not yours.",
+        "example": "“Missing Friday loses the 20% discount — about $48,000.”"
+      },
+      {
+        "label": "Tease in six words or fewer",
+        "score": 82,
+        "group": "structure",
+        "anchor": "#seg3",
+        "explain": "A specific, conversational subject line decides whether the message gets opened at all.",
+        "example": "“Q3 budget is 10% short.”"
+      },
+      {
+        "label": "Cut warm-ups and throat-clearing",
+        "score": 76,
+        "group": "words",
+        "anchor": "#seg4",
+        "explain": "Start with the news. Warm-ups spend the reader’s best seconds on nothing.",
+        "example": "Delete “I just wanted to reach out to touch base…”"
+      },
+      {
+        "label": "Strong, concrete words",
+        "score": 72,
+        "group": "words",
+        "anchor": "#seg4",
+        "explain": "Short, active words you can picture or measure beat vague corporate words.",
+        "example": "“Doubled,” “Friday,” “$2 million” — not “leverage synergies going forward.”"
+      },
+      {
+        "label": "Bold signposts (axioms)",
+        "score": 68,
+        "group": "structure",
+        "anchor": "#seg3",
+        "explain": "Why it matters · The big picture · By the numbers · What’s next · The bottom line · Go deeper — road signs for skimmers.",
+        "example": "A skimmer jumps from bold label to bold label and still gets the whole note."
+      },
+      {
+        "label": "3–5 bullets + white space",
+        "score": 64,
+        "group": "words",
+        "anchor": "#seg4",
+        "explain": "Design for the eye: a few bullets, short paragraphs, room to breathe.",
+        "example": "Three bullets under “By the numbers” instead of a 12-line paragraph."
+      },
+      {
+        "label": "Go deeper at the bottom",
+        "score": 58,
+        "group": "structure",
+        "anchor": "#seg3",
+        "explain": "Keep the detail — just move it below, clearly marked, for whoever wants it.",
+        "example": "“Go deeper: full vendor comparison · pricing sheet.”"
+      },
+      {
+        "label": "Keep the warmth",
+        "score": 54,
+        "group": "tone",
+        "anchor": "#seg6",
+        "explain": "Brief is not cold. For sensitive or personal messages, keep a greeting, a reason and a thank-you.",
+        "example": "“Hi Priya — could you cover Thursday’s call? Thank you, I owe you one.”"
+      },
+      {
+        "label": "Read it aloud before sending",
+        "score": 50,
+        "group": "tone",
+        "anchor": "#seg4",
+        "explain": "If you would never say it that way to a colleague, rewrite it until you would.",
+        "example": "“It was decided that…” sounds odd aloud → “We decided…”"
+      }
+    ]
+  }
+}
