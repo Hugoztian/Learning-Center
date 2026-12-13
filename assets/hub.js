@@ -300,8 +300,8 @@
   });
 })();
 
-/* Hugo's Learning Center — hub hero quote rotator (Pliny the Elder / Francis Bacon / Umberto Eco).
-   Crossfades every ~9.5s; pauses while hovered or focused; indicator dots (click / arrow keys) switch anytime.
+/* Hugo's Learning Center — hub header quote rotator (Pliny the Elder / Francis Bacon / Umberto Eco / Wendell Phillips / Carlos Ruiz Zafón).
+   Crossfades every ~4.75s; pauses while hovered or focused; indicator dots (click / arrow keys) switch anytime.
    Slides share one grid cell, so the rotator keeps the height of the tallest quote and switching never shifts the layout. */
 (function(){
   if(document.body.dataset.page!=='hub') return;
@@ -309,7 +309,7 @@
   var slides=[].slice.call(root.querySelectorAll('.quote-slide'));
   var dots=[].slice.call(root.querySelectorAll('.quote-dot'));
   if(slides.length<2) return;
-  var INTERVAL=9500, idx=0, timer=null, paused=false;
+  var INTERVAL=4750, idx=0, timer=null, paused=false;
   var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function show(n){
     idx=(n+slides.length)%slides.length;

@@ -1,0 +1,76 @@
+/* The Symbolic Quest page extras (Book #5). Uses shared design tokens from assets/site.css and viz.css (--pc0..--pc6). */
+.hook-groups{display:grid;gap:22px}
+.hook-part{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-size:1.12rem;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--teal-d)}
+.hook-part small{font-family:var(--sans);font-size:.76rem;font-weight:600;color:var(--mut);letter-spacing:.04em}
+.hook-group{scroll-margin-top:80px}
+.arc-head{margin-top:26px;scroll-margin-top:84px}
+#video,#psyche-map,#types-matrix,#lenses,#hooks,#chapters,#cues,#recap,#drills{scroll-margin-top:80px}
+.ex.one{grid-template-columns:1fr}
+.ex-note{margin:10px 0 0;color:var(--mut);font-size:.92rem}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba-card{position:relative;border-radius:12px;padding:30px 14px 10px;font-size:.93rem;border:1px solid var(--line);background:var(--panel2);min-width:0;overflow-wrap:anywhere}
+.ba-card p{margin:0 0 8px}
+.ba-card.bad{border-left:4px solid var(--pc3,#b4472f);color:var(--mut)}
+.ba-card.good{border-left:4px solid var(--teal);background:color-mix(in srgb,var(--teal) 7%,var(--panel2))}
+.ba-card b{color:var(--ink)}.ba-card.good b{color:var(--teal-d)}
+.ba-lbl{position:absolute;top:8px;left:14px;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.ba-card.bad .ba-lbl{color:var(--pc3,#b4472f)}.ba-card.good .ba-lbl{color:var(--teal-d)}
+.lens{margin-top:14px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--pc2,#4f5bd5) 8%,var(--panel));border:1px solid color-mix(in srgb,var(--pc2,#4f5bd5) 35%,var(--line))}
+.lens h5{margin:0 0 6px;font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pc2,#4f5bd5)}
+.lens ul{margin:0;padding-left:20px}.lens li{margin:3px 0;font-size:.95rem}
+.recap-list{margin:0;padding-left:22px}
+.drill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.drill{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.drill h4{font-size:1.08rem;margin:0 0 6px}.drill h4 .tn{color:var(--teal-d);margin-right:6px}
+.drill p{font-size:.95rem;margin:0 0 8px}
+.drill details summary{cursor:pointer;color:var(--teal-d);font-weight:600;font-size:.9rem}
+.drill details p{margin-top:6px;padding:8px 10px;background:var(--teal-soft);border-radius:8px}
+.cmp-wrap{overflow-x:auto}
+
+/* Map of the Psyche (theme-aware: every colour comes from CSS variables) */
+.psy-card{padding:16px}
+.psy-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.psy-svg{display:block;width:100%;min-width:600px;max-width:760px;height:auto;margin:0 auto}
+.psy-svg text{font-family:var(--sans);fill:var(--ink)}
+.psy-svg .t-lbl{font-size:20px;font-weight:700;letter-spacing:.05em}
+.psy-svg .t-sub{font-size:15px;fill:var(--mut)}
+.psy-svg .t-c{text-anchor:middle}
+.psy-svg .t-halo{paint-order:stroke;stroke:var(--panel);stroke-width:6px;stroke-linejoin:round}
+.psy-part{--c:var(--mut)}
+.c-self{--c:var(--gold)}.c-ego{--c:var(--pc0)}.c-persona{--c:var(--pc2)}.c-shadow{--c:var(--pc3)}.c-complex{--c:var(--pc4)}.c-anima{--c:var(--pc6)}.c-obj{--c:var(--mut)}
+.psy-part .shape{fill:color-mix(in srgb,var(--c) 14%,var(--panel));stroke:var(--c);stroke-width:2.5;transition:stroke-width .18s,fill .18s}
+.psy-part .shape.band{fill:none;stroke-width:18;stroke:color-mix(in srgb,var(--c) 70%,var(--panel));stroke-linecap:round}
+.psy-part.c-self circle.shape:first-of-type{fill:color-mix(in srgb,var(--c) 6%,var(--panel2))}
+.psy-part.c-obj .shape{fill:color-mix(in srgb,var(--mut) 7%,var(--panel2))}
+.psy-part.hl .shape,.psy-part.pin .shape{stroke-width:5;fill:color-mix(in srgb,var(--c) 28%,var(--panel))}
+.psy-part.hl .shape.band,.psy-part.pin .shape.band{stroke-width:24;fill:none}
+.psy-world rect{fill:var(--panel2);stroke:var(--line);stroke-width:1.5}
+.psy-line{stroke:var(--mut);stroke-width:2;fill:none}.psy-line.dash{stroke-dasharray:6 6}
+.psy-arrowhead{fill:var(--mut)}
+.psy-tick{stroke:var(--gold);stroke-width:2;fill:none}
+.psy-cross{stroke:var(--gold);stroke-width:2;fill:none}
+.psy-hint{display:none;margin:6px 0 0;font-size:.82rem;color:var(--mut);text-align:center}
+.psy-legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:14px}
+.psy-leg{--c:var(--mut);text-align:left;font:inherit;color:var(--ink);cursor:pointer;background:var(--panel2);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;transition:background .15s,border-color .15s}
+.psy-leg b{font-family:var(--serif);font-size:1.02rem;color:var(--ink)}
+.psy-leg span{font-size:.88rem;line-height:1.45}
+.psy-leg i{font-size:.8rem;color:var(--mut);font-style:normal}
+.psy-leg:hover,.psy-leg.hl,.psy-leg.pin{background:color-mix(in srgb,var(--c) 14%,var(--panel2));border-color:var(--c)}
+.psy-leg:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+
+/* Types matrix */
+.types-table{table-layout:fixed;min-width:640px}
+.types-table th,.types-table td{vertical-align:top;font-size:.9rem}
+.types-table th small{display:block;font-weight:400;color:var(--mut);font-size:.76rem;margin-top:2px}
+.types-table .grp{text-align:center;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem}
+.types-table .grp.j{color:var(--pc2)}.types-table .grp.p{color:var(--pc5)}
+.types-table tbody th{width:15%;text-align:left}
+.fn-stack{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.fn{border-radius:12px;padding:10px 14px;border:1px solid var(--line);background:var(--panel2);border-top:4px solid var(--teal)}
+.fn.aux{border-top-color:var(--pc2)}.fn.inf{border-top-color:var(--pc3)}
+.fn p{margin:0;font-size:.92rem}
+.fn-lbl{display:block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
+.cues-table td:first-child{width:20%}
+.cues-table{min-width:560px}
+@media (max-width:760px){.fn-stack{grid-template-columns:1fr}}
+@media (max-width:620px){.ba{grid-template-columns:1fr}.psy-hint{display:block}.psy-card{padding:12px}}

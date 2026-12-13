@@ -288,7 +288,7 @@ body[data-page=hub] .hero .hero-quote{max-width:36ch}
 /* categories pop-out shares .books-pop base styles; reveal it when the Categories pill is open */
 .stat-cats.open .cats-pop{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .16s ease,transform .16s ease,visibility 0s}
 
-/* ===== Hub hero quote rotator: Pliny the Elder / Francis Bacon / Umberto Eco (crossfade every ~9.5s) ===== */
+/* ===== Hub hero quote rotator: Pliny the Elder / Francis Bacon / Umberto Eco (crossfade every ~4.75s) ===== */
 .quote-rotator{position:relative}
 .quote-stack{display:grid}
 .quote-slide{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .8s ease,transform .8s ease,visibility 0s linear .8s;pointer-events:none}
@@ -317,9 +317,9 @@ body[data-page=hub] .statstrip{margin-top:24px}
    center of the sticky top bar, between the brand block and the Library | Memory Hooks nav ===== */
 .header-quotes{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;text-align:center}
 .header-quotes .quote-stack{width:100%}
-.header-quotes .quote-slide{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.header-quotes .hero-quote{margin:0;font-family:var(--font-display);font-weight:600;letter-spacing:-0.014em;line-height:1.26;text-wrap:pretty}
-.header-quotes .hero-attrib{margin:1px 0 0;font-family:var(--font-sans);font-style:normal;font-weight:500;font-size:.72rem;letter-spacing:.01em;line-height:1.3;color:var(--teal-d);white-space:nowrap}
+.header-quotes .quote-slide{display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:left}
+.header-quotes .hero-quote{margin:0;text-align:left;font-family:var(--font-display);font-weight:600;letter-spacing:-0.014em;line-height:1.26;text-wrap:pretty}
+.header-quotes .hero-attrib{margin:1px 0 0;align-self:stretch;text-align:right;font-family:var(--font-sans);font-style:normal;font-weight:500;font-size:.72rem;letter-spacing:.01em;line-height:1.3;color:var(--teal-d);white-space:nowrap}
 .header-quotes .quote-dots{justify-content:center;gap:5px;margin-top:4px}
 .header-quotes .quote-dot{position:relative;width:5px;height:5px}
 .header-quotes .quote-dot[aria-selected=true]{width:14px}
@@ -332,13 +332,13 @@ body[data-page=hub] .statstrip{margin-top:24px}
   body[data-page=hub] .topbar .brand{justify-self:start;white-space:nowrap}
   body[data-page=hub] .topbar .brand span, body[data-page=hub] .topbar .topnav a, body[data-page=hub] .topbar .iconbtn{white-space:nowrap}
   body[data-page=hub] .topbar .topnav{justify-self:end;margin-left:0}
-  .header-quotes{justify-self:center;width:min(100%,640px);padding:4px 0 3px}
+  .header-quotes{justify-self:center;width:min(90%,576px);padding:4px 0 3px}
   .header-quotes .hero-quote{display:block;max-width:100%;font-size:clamp(.92rem,1.08vw,1.02rem)}
 }
 @media (min-width:1024px) and (max-width:1279px){
   /* slightly tighter side gaps so the Bacon quote still fits on 2 lines down to 1024px */
   body[data-page=hub] .topbar .wrap{column-gap:12px}
-  .header-quotes{width:100%}
+  .header-quotes{width:90%}
   .header-quotes .hero-quote{font-size:.92rem}
 }
 
@@ -363,4 +363,12 @@ body[data-page=hub] .statstrip{margin-top:20px}
   body[data-page=hub] .hero{padding:24px 0 24px}
   body[data-page=hub] .hero .hero-purpose{font-size:.97rem;line-height:1.5}
   body[data-page=hub] .statstrip{margin-top:16px}
+}
+
+/* ===== Header quotes: antique bronze (light) / champagne-gold (dark) ink with a warm-gold shimmer sweep ===== */
+.header-quotes .hero-quote{--shim-base:#7b4f18; --shim-mid:#c98c2b; --shim-hi:#d9a441}
+:root[data-theme=dark] .header-quotes .hero-quote{--shim-base:#d4b26f; --shim-mid:#f0d58a; --shim-hi:#fff2c6}
+@media (prefers-reduced-motion: reduce){
+  .header-quotes .hero-quote{color:#7b4f18; -webkit-text-fill-color:#7b4f18}
+  :root[data-theme=dark] .header-quotes .hero-quote{color:#d4b26f; -webkit-text-fill-color:#d4b26f}
 }

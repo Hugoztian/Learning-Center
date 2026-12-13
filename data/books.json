@@ -457,7 +457,133 @@
       "coverStyle": "purple",
       "map": "books/the-lessons-of-history/#knowledge-map",
       "flows": "books/the-lessons-of-history/#interactive-flows",
-      "dateRead": "unknown"
+      "dateRead": "2026-08-17"
+    },
+    {
+      "number": 5,
+      "slug": "the-symbolic-quest",
+      "title": "The Symbolic Quest",
+      "subtitle": "Basic Concepts of Analytical Psychology",
+      "author": "Edward C. Whitmont",
+      "description": "Jungian analyst Edward Whitmont maps analytical psychology as a systematic framework: modern rationalism has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes and the Shadow, then the ego’s long alignment with the Self. The 1969 classic (Princeton Expanded Edition 1991) has 18 continuous chapters with no formal Parts, plus an Afterword that moves therapy beyond words and revises the anima/animus model.",
+      "categories": [
+        "life",
+        "systems"
+      ],
+      "href": "books/the-symbolic-quest/",
+      "cover": "books/the-symbolic-quest/cover.jpg",
+      "status": "available",
+      "chapters": 20,
+      "chaptersLabel": "Intro + 18 chapters + Afterword",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Chapter 1 · The Symbolic Approach",
+          "hook": "A sign points; a symbol reaches.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 2,
+          "label": "Chapter 2 · The Approach to the Unconscious",
+          "hook": "Dreams compensate; context beats any dictionary.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 3,
+          "label": "Chapter 3 · The Objective Psyche",
+          "hook": "Beneath your biography lies a shared floor.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 4,
+          "label": "Chapter 4 · The Complex",
+          "hook": "The complex has you.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 5,
+          "label": "Chapter 5 · Archetypes and Myths",
+          "hook": "Archetypes are riverbeds, not pictures.",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 6,
+          "label": "Chapter 6 · Archetypes and the Individual Myth",
+          "hook": "Your symptom is a signpost to growth.",
+          "anchor": "#ch6"
+        },
+        {
+          "n": 7,
+          "label": "Chapter 7 · Archetypes and Personal Psychology",
+          "hook": "What you can’t own, you project.",
+          "anchor": "#ch7"
+        },
+        {
+          "n": 8,
+          "label": "Chapter 8 · Psychological Types",
+          "hook": "Your inferior function is the bridge.",
+          "anchor": "#ch8"
+        },
+        {
+          "n": 9,
+          "label": "Chapter 9 · The Persona",
+          "hook": "Wear the mask; don’t become it.",
+          "anchor": "#ch9"
+        },
+        {
+          "n": 10,
+          "label": "Chapter 10 · The Shadow",
+          "hook": "The shadow holds both your dirt and your gold.",
+          "anchor": "#ch10"
+        },
+        {
+          "n": 11,
+          "label": "Chapter 11 · Male and Female",
+          "hook": "Logos divides, Eros joins — everyone needs both.",
+          "anchor": "#ch11"
+        },
+        {
+          "n": 12,
+          "label": "Chapters 12–13 · The Anima & The Animus",
+          "hook": "The inner other leads you in — 1969 labels, 1991 loosened.",
+          "anchor": "#ch12"
+        },
+        {
+          "n": 13,
+          "label": "Chapters 14–16 · The Self, the Ego & Their Estrangement",
+          "hook": "Ego is the center of awareness; the Self is center and circle of the whole.",
+          "anchor": "#ch14"
+        },
+        {
+          "n": 14,
+          "label": "Chapters 17–18 + Afterword · Life Phases & Therapy",
+          "hook": "First half builds the ego; the second half serves the Self.",
+          "anchor": "#ch17"
+        }
+      ],
+      "coverStyle": "gold",
+      "dateRead": "unknown",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "The Hidden Architecture of the Psyche",
+          "ready": false
+        },
+        {
+          "num": 2,
+          "title": "The Inner Cast of Characters",
+          "ready": false
+        },
+        {
+          "num": 3,
+          "title": "The Quest for Wholeness",
+          "ready": false
+        }
+      ]
     }
   ]
 }
