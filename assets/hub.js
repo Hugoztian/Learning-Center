@@ -23,6 +23,7 @@
       m=s.match(/^(\d{4})-(\d{2})$/);
       if(m) return 'Read '+MONTHS[parseInt(m[2],10)-1]+' '+m[1];
       if(/^\d{4}$/.test(s)) return 'Read '+s;
+      if(/^(unknown|n\/?a|none|\?+|tbd)$/i.test(s)) return 'Read: Unknown';
       return /^read\b/i.test(s) ? s : 'Read '+s;
     }
     function dateSortKey(b){

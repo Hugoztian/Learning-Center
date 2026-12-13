@@ -1,0 +1,306 @@
+{
+  "schema": "learning-center-map/1",
+  "note": "The Lessons of History knowledge map for assets/viz.js. Six pillars covering all 13 chapters; click any node to jump to its part.",
+  "root": {
+    "id": "root",
+    "label": [
+      "The Lessons",
+      "of History"
+    ],
+    "title": "The Lessons of History",
+    "chip": "13 Chapters · 6 Parts",
+    "anchor": "#overview",
+    "explain": "After 40 years writing the 11-volume Story of Civilization, Will and Ariel Durant distilled 5,000 years of human history into 13 short essays on what endures and what repeats.",
+    "example": "“Human nature changes with geological leisureliness; the stage and tools change, the actors stay the same.”"
+  },
+  "pillars": [
+    {
+      "id": "stage",
+      "label": [
+        "Humility &",
+        "The Earth"
+      ],
+      "title": "Humility & The Earth",
+      "chip": "Part 1 · Ch. 1–2",
+      "anchor": "#p1",
+      "side": "left",
+      "explain": "History is fragmentary and biased, so we read it with humility. Geography is the matrix of civilization, until technology redraws the map.",
+      "example": "Oceanic navigation shifted power from Mediterranean ports to Atlantic empires; aviation shifted it again.",
+      "link": "Chapters 1–2 set the limits of historical knowledge and the physical stage.",
+      "children": [
+        {
+          "id": "hesitations",
+          "label": "Historical Humility",
+          "title": "Historical Humility",
+          "explain": "Most history is guessing and the rest is prejudice. The historian simplifies a vast sea of facts into usable patterns, never iron laws.",
+          "example": "Treat historical analogies as probabilities and base rates, not guarantees.",
+          "link": "Chapter 1 · Hesitations."
+        },
+        {
+          "id": "matrix",
+          "label": "Geography as Matrix",
+          "title": "Geography as Matrix",
+          "explain": "Climate, rivers, coastlines, and soil decide where early wealth and cities can form.",
+          "example": "Mesopotamia, Egypt, and the Yangtze grew along navigable rivers and fertile basins.",
+          "link": "Chapter 2 · History and the Earth."
+        },
+        {
+          "id": "techmap",
+          "label": "Technology Rewrites Maps",
+          "title": "Technology Rewrites Maps",
+          "explain": "As transport and technology advance, geography loses its monopoly and trade routes migrate.",
+          "example": "Railways, steamships, and fiber-optic cables turned once-remote cities into global hubs.",
+          "link": "How tools overcome terrain."
+        },
+        {
+          "id": "character_earth",
+          "label": "Human Will vs. Terrain",
+          "title": "Human Will vs. Terrain",
+          "explain": "Geography offers possibilities; human character and organization decide whether they are seized.",
+          "example": "Resource-poor islands like Venice, Britain, and Singapore outperformed resource-rich neighbors.",
+          "link": "Why terrain is not destiny."
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "label": [
+        "Biology, Race",
+        "& Character"
+      ],
+      "title": "Biology, Race & Character",
+      "chip": "Part 2 · Ch. 3–5",
+      "anchor": "#p2",
+      "side": "left",
+      "explain": "History is a fragment of biology. Competition, natural inequality, and slow-changing human instincts drive institutions far more than theory.",
+      "example": "Freedom and equality pull in opposite directions: leave people free and unequal results grow.",
+      "link": "Chapters 3–5 examine the biological and psychological constants of human nature.",
+      "children": [
+        {
+          "id": "competition",
+          "label": "Competition & Selection",
+          "title": "Competition & Selection",
+          "explain": "Life is competition—individual, group, and national. Cooperation exists primarily to make groups stronger competitors.",
+          "example": "Firms cooperate inside a team so the team can outcompete rivals in the market.",
+          "link": "Biological Lesson 1."
+        },
+        {
+          "id": "freedom_eq",
+          "label": "Freedom vs. Equality",
+          "title": "Freedom vs. Equality",
+          "explain": "Nature smiles at the union of freedom and equality: freedom multiplies unequal outcomes; enforcing equality restricts freedom.",
+          "example": "Every society negotiates a moving balance between open markets and safety nets.",
+          "link": "Biological Lesson 2."
+        },
+        {
+          "id": "culture_race",
+          "label": "Culture Over Race",
+          "title": "Culture Over Race",
+          "explain": "Civilization is not the monopoly of any race; geography, trade, and cultural exchange create great eras across continents.",
+          "example": "Egypt, China, India, Islam, and Europe each led the world in different centuries.",
+          "link": "Chapter 4 · Race and History."
+        },
+        {
+          "id": "innovators",
+          "label": "Innovators & Conservatives",
+          "title": "Innovators & Conservatives",
+          "explain": "Society needs radical minds to invent and conservative minds to preserve what works; progress comes from their friction.",
+          "example": "A healthy company pairs bold product builders with disciplined risk managers.",
+          "link": "Chapter 5 · Character and History."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "label": [
+        "Morals &",
+        "Religion"
+      ],
+      "title": "Morals & Religion",
+      "chip": "Part 3 · Ch. 6–7",
+      "anchor": "#p3",
+      "side": "left",
+      "explain": "Moral codes adapt to economic eras (hunting, agriculture, industry). Religion gives hope to the poor and moral restraint to society.",
+      "example": "Large families were an economic asset on farms and became a financial cost in industrial cities.",
+      "link": "Chapters 6–7 explain the invisible glue holding societies together.",
+      "children": [
+        {
+          "id": "three_stages",
+          "label": "Three Moral Stages",
+          "title": "Three Moral Stages",
+          "explain": "Hunting prized courage and pugnacity; agriculture prized thrift, family, and obedience; industry prizes mobility, autonomy, and skepticism.",
+          "example": "When the economy shifts faster than old habits, every generation calls the next one decadent.",
+          "link": "Chapter 6 · Morals and History."
+        },
+        {
+          "id": "moral_lag",
+          "label": "Sins vs. Era Shifts",
+          "title": "Sins vs. Era Shifts",
+          "explain": "Much of what looks like moral decay is the friction of an old moral code meeting a new economic reality.",
+          "example": "Urbanization and the industrial factory dissolved village customs within two generations.",
+          "link": "Why moral codes evolve."
+        },
+        {
+          "id": "religion_role",
+          "label": "Religion as Stabilizer",
+          "title": "Religion as Stabilizer",
+          "explain": "Even a skeptical historian must admit religion has been the most durable source of comfort, community, and moral restraint.",
+          "example": "“There is no significant example in history of a society successfully maintaining moral life without the aid of religion.”",
+          "link": "Chapter 7 · Religion and History."
+        },
+        {
+          "id": "faith_cycle",
+          "label": "Cycle of Skepticism",
+          "title": "Cycle of Skepticism",
+          "explain": "When prosperity and science erode faith, a vacuum opens; history alternates between ages of faith and ages of reason.",
+          "example": "Enlightenment skepticism followed religious wars, then romantic and ideological movements filled the void.",
+          "link": "Pendulum of belief."
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "label": [
+        "Economics &",
+        "Socialism"
+      ],
+      "title": "Economics & Socialism",
+      "chip": "Part 4 · Ch. 8–9",
+      "anchor": "#p4",
+      "side": "right",
+      "explain": "Concentration of wealth is natural and recurring. When it grows extreme, history restores balance through either peaceful reform or violent revolution.",
+      "example": "Solon cancelled debts and reformed Athens peacefully; Rome ignored reform and fell into civil war.",
+      "link": "Chapters 8–9 trace the heartbeat of economic history.",
+      "children": [
+        {
+          "id": "concentration",
+          "label": "Wealth Concentration",
+          "title": "Wealth Concentration",
+          "explain": "Practical ability is distributed unequally, so in any open economy wealth naturally gravitates to a capable minority.",
+          "example": "Power-law returns in commerce, land, and modern tech platforms.",
+          "link": "Chapter 8 · Economics and History."
+        },
+        {
+          "id": "redistribution",
+          "label": "Reform or Revolution",
+          "title": "Reform or Revolution",
+          "explain": "When concentration reaches a critical point, either legislation redistributes wealth peacefully or revolution redistributes poverty violently.",
+          "example": "Solon’s Athens (594 BCE) vs. the French Revolution (1789).",
+          "link": "The economic heartbeat."
+        },
+        {
+          "id": "socialism_limits",
+          "label": "Socialism’s Trade-Off",
+          "title": "Socialism’s Trade-Off",
+          "explain": "Pure state socialism has repeatedly appeared in history (Egypt, Inca, Rome, Song China) and usually stumbles on incentives and bureaucracy.",
+          "example": "Wang Anshi’s 11th-century reforms in Song China faced administrative friction and rollback.",
+          "link": "Chapter 9 · Socialism and History."
+        },
+        {
+          "id": "synthesis",
+          "label": "Fear-Driven Synthesis",
+          "title": "Fear-Driven Synthesis",
+          "explain": "Capitalism and socialism borrow from each other under pressure: capitalism adopts safety nets; socialism adopts market incentives.",
+          "example": "Modern mixed economies combine private enterprise with progressive taxation and social insurance.",
+          "link": "Convergence in practice."
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "label": [
+        "Government",
+        "& War"
+      ],
+      "title": "Government & War",
+      "chip": "Part 5 · Ch. 10–11",
+      "anchor": "#p5",
+      "side": "right",
+      "explain": "Democracy is the finest yet hardest form of government to sustain. War is a constant of history, driven by the same acquisitiveness as individuals.",
+      "example": "In 3,421 years of recorded history, the Durants count only 268 years without war.",
+      "link": "Chapters 10–11 examine power, regimes, and conflict.",
+      "children": [
+        {
+          "id": "democracy_fragile",
+          "label": "Democracy’s Price",
+          "title": "Democracy’s Price",
+          "explain": "Democracy requires widespread education, civic restraint, and economic breadth; when polarization or chaos rises, crowds trade liberty for order.",
+          "example": "Plato’s cycle: excess liberty breeds disorder, which invites a strongman.",
+          "link": "Chapter 10 · Government and History."
+        },
+        {
+          "id": "minority_rule",
+          "label": "Minority Rule",
+          "title": "Minority Rule",
+          "explain": "In almost every regime, an organized minority governs; the real difference is whether that minority is accountable and open to new talent.",
+          "example": "Open elites renew themselves; closed oligarchies ossify and invite overthrow.",
+          "link": "The reality of governance."
+        },
+        {
+          "id": "war_constant",
+          "label": "War as Constant",
+          "title": "War as Constant",
+          "explain": "States behave like individuals without a police force above them—driven by pride, security, resources, and prestige.",
+          "example": "Peace is an unstable equilibrium maintained only by acknowledged supremacy or equal power.",
+          "link": "Chapter 11 · History and War."
+        },
+        {
+          "id": "supra_order",
+          "label": "Price of Peace",
+          "title": "Price of Peace",
+          "explain": "Lasting peace requires either a credible balance of power or shared institutions strong enough to arbitrate disputes.",
+          "example": "Post-1945 trade and alliance architectures reduced great-power wars for decades.",
+          "link": "How equilibrium holds."
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "label": [
+        "Growth, Decay",
+        "& Progress"
+      ],
+      "title": "Growth, Decay & Progress",
+      "chip": "Part 6 · Ch. 12–13",
+      "anchor": "#p6",
+      "side": "right",
+      "explain": "Civilizations are not doomed by biology—they falter when leaders fail new challenges. Yet even when empires fall, their heritage passes forward.",
+      "example": "Greece and Rome fell politically, yet their law, philosophy, and art still shape the modern world.",
+      "link": "Chapters 12–13 ask whether history goes in circles or climbs upward.",
+      "children": [
+        {
+          "id": "challenge",
+          "label": "Challenge & Response",
+          "title": "Challenge & Response",
+          "explain": "Civilizations decline not from inevitable old age, but when political or intellectual leadership fails to meet a new crisis.",
+          "example": "Firms and empires alike stumble when yesterday’s winning playbook blinds them to a new threat.",
+          "link": "Chapter 12 · Growth and Decay."
+        },
+        {
+          "id": "no_doom",
+          "label": "No Inevitable Death",
+          "title": "No Inevitable Death",
+          "explain": "Renewal is possible if a society stays adaptable, educates its young, and attracts fresh energy.",
+          "example": "Nations that reform institutions before crisis avoid sudden collapse.",
+          "link": "Why decay is not fate."
+        },
+        {
+          "id": "progress_def",
+          "label": "Control of Environment",
+          "title": "Control of Environment",
+          "explain": "If progress means greater happiness, it is hard to prove; if it means increasing control over our environment and heritage, progress is real.",
+          "example": "Medicine, literacy, sanitation, and shared knowledge have expanded human possibility.",
+          "link": "Chapter 13 · Is Progress Real?"
+        },
+        {
+          "id": "heritage",
+          "label": "The Living Heritage",
+          "title": "The Living Heritage",
+          "explain": "Education is the transmission of civilization. Every generation stands on the shoulders of the thinkers, builders, and artists before it.",
+          "example": "“History is, above all else, the creation and recording of that heritage.”",
+          "link": "The book’s closing lesson."
+        }
+      ]
+    }
+  ]
+}

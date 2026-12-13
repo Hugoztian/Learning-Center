@@ -1,0 +1,386 @@
+{
+  "schema": "learning-center-flows/1",
+  "note": "The Lessons of History interactives for assets/viz.js: data-viz=\"flows\" (historical cycles & forces) and data-viz=\"ladder\" (Durant's hierarchy of historical forces).",
+  "diagram": {
+    "common": {
+      "inflow": {
+        "title": "Accumulating Force (Inflow)",
+        "chip": "Historical driver",
+        "explain": "The compounding engine—capital returns, talent, institutional prestige, or imperial expansion—that builds a stock over decades.",
+        "example": "Trade profits, land acquisition, or compounding market share."
+      },
+      "stock": {
+        "title": "Civilizational Stock",
+        "chip": "What builds up",
+        "explain": "The accumulated condition of a society: wealth concentration, social trust, institutional capacity, or imperial reach.",
+        "example": "Share of national wealth held by the top elite, or civic cohesion."
+      },
+      "outflow": {
+        "title": "Corrective / Eroding Force (Outflow)",
+        "chip": "Counter-pressure",
+        "explain": "The counter-force that drains or redistributes the stock: taxation, reform, competition, inflation, war, or institutional decay.",
+        "example": "Progressive taxes, debt relief, or disruptive new rivals."
+      },
+      "feedback": {
+        "title": "Historical Feedback Loop",
+        "chip": "Cycle engine",
+        "explain": "How the current state of society triggers political, economic, or cultural reactions that either amplify or reverse the trend.",
+        "example": "Extreme inequality sparks either Solon-style reform or popular revolt."
+      },
+      "delay": {
+        "title": "Generational / Institutional Delay",
+        "chip": "Lag",
+        "explain": "Laws, morals, and elites react slowly—often decades after economic or technological reality has already shifted.",
+        "example": "Agrarian moral codes persisting long after cities industrialize."
+      },
+      "limit": {
+        "title": "Carrying Capacity / Social Tolerance",
+        "chip": "Boundary",
+        "explain": "Every empire, economy, and regime hits a ceiling—fiscal, ecological, or political—beyond which further expansion backfires.",
+        "example": "Overstretched borders and exhausted treasuries in late Rome."
+      }
+    }
+  },
+  "modes": [
+    {
+      "tab": "Wealth concentration",
+      "sub": "Reinforcing loop (R)",
+      "type": "reinforcing",
+      "loop": "R",
+      "loopLabel": "Compounding advantage",
+      "yLabel": "Concentration",
+      "caption": "In Chapter 8, the Durants call wealth concentration natural and inevitable: unequal practical ability compounds over time, pulling capital and influence toward a minority unless a counter-force intervenes.",
+      "params": {
+        "s0": 15,
+        "rate": 0.145,
+        "T": 14,
+        "ymax": 110
+      },
+      "regions": [
+        {
+          "from": 0,
+          "to": 6,
+          "title": "Early open competition",
+          "explain": "Broad participation and moderate gaps while new markets or frontiers are still expanding."
+        },
+        {
+          "from": 6,
+          "to": 14,
+          "title": "Compounding concentration",
+          "explain": "Capital, talent, and scale reinforce each other—widening the gap faster than ordinary wages can match."
+        }
+      ],
+      "annotations": [
+        {
+          "at": 2,
+          "label": "Open start",
+          "pos": "above",
+          "title": "Broad starting base",
+          "explain": "Early commercial eras reward initiative across many small players.",
+          "example": "Early Roman smallholders or early frontier commerce."
+        },
+        {
+          "at": 11.5,
+          "label": "Critical tension",
+          "pos": "below",
+          "title": "Critical point of concentration",
+          "explain": "When a small minority holds too much of the wealth, political stability frays and redistribution pressure spikes.",
+          "example": "Athens before Solon (594 BCE); France before 1789."
+        }
+      ],
+      "tips": {
+        "stock": {
+          "title": "Wealth Concentration",
+          "chip": "Chapter 8",
+          "explain": "The share of capital, land, and leverage controlled by the most capable or advantaged minority.",
+          "example": "Durant notes this repeats in every commercial civilization from Athens to modern capitalism."
+        },
+        "feedback": {
+          "title": "Reinforcing Advantage",
+          "chip": "Loop R",
+          "explain": "Capital earns returns, buys better information, and shapes rules—accelerating further accumulation.",
+          "example": "Scale advantages and compounding returns in finance and trade."
+        }
+      }
+    },
+    {
+      "tab": "Peaceful reform",
+      "sub": "Balancing loop (B)",
+      "type": "balancing",
+      "loop": "B",
+      "loopLabel": "Reform restores balance",
+      "yLabel": "Social stability",
+      "goalLabel": "Sustainable equilibrium",
+      "caption": "The Durants’ preferred outcome (Chapter 8): wise statesmanship like Solon in Athens or progressive legislation relieves pressure peacefully—bringing society back toward a workable balance between freedom and equality.",
+      "params": {
+        "s0": 20,
+        "goal": 82,
+        "tau": 3.5,
+        "T": 16,
+        "ymax": 100
+      },
+      "regions": [
+        {
+          "from": 0,
+          "to": 5,
+          "title": "Reform window",
+          "explain": "Leaders acknowledge strain early and adjust taxes, debt relief, or access before anger turns violent."
+        },
+        {
+          "from": 5,
+          "to": 16,
+          "title": "Renewed legitimacy",
+          "explain": "The economy stays productive while citizens regain a stake in the system."
+        }
+      ],
+      "annotations": [
+        {
+          "at": 1.5,
+          "label": "Solon’s reforms",
+          "pos": "below",
+          "title": "Timely legislative relief",
+          "explain": "Solon cancelled crippling debts and opened civic participation without destroying Athens’ commercial engine.",
+          "example": "Athens (594 BCE) avoided civil war and entered its golden age."
+        },
+        {
+          "at": 11,
+          "label": "Mixed-economy balance",
+          "pos": "below",
+          "title": "Working equilibrium",
+          "explain": "Capitalism and social safety nets co-exist in creative tension.",
+          "example": "Progressive taxes plus open enterprise."
+        }
+      ],
+      "tips": {
+        "stock": {
+          "title": "Social Stability & Legitimacy",
+          "chip": "Chapters 8–10",
+          "explain": "Public trust that the economic and political order is fair enough to defend rather than overturn.",
+          "example": "Stable democracies survive by reforming before resentment boils over."
+        }
+      }
+    },
+    {
+      "tab": "Pendulum & delay",
+      "sub": "Oscillation (B + delay)",
+      "type": "delay",
+      "loop": "B",
+      "loopLabel": "Delayed reaction",
+      "delayLabel": "LAG",
+      "yLabel": "Liberty ↔ Order",
+      "goalLabel": "Balanced center",
+      "caption": "In Chapters 6, 7, and 10, history swings like a pendulum: excess liberty breeds disorder, which triggers an overcorrection toward authoritarian order—and vice versa—because societies react late.",
+      "params": {
+        "s0": 20,
+        "goal": 55,
+        "k": 0.42,
+        "delay": 2.4,
+        "T": 24,
+        "ymax": 105
+      },
+      "regions": [
+        {
+          "from": 0,
+          "to": 7,
+          "title": "Swing toward license / excess",
+          "explain": "Old restraints weaken; freedom expands rapidly until norms fray."
+        },
+        {
+          "from": 7,
+          "to": 16,
+          "title": "Backlash toward order",
+          "explain": "Weary of chaos, citizens accept strict authority or orthodoxy—often overshooting the center."
+        }
+      ],
+      "annotations": [
+        {
+          "at": "peak",
+          "label": "Overshoot",
+          "pos": "above",
+          "title": "Excess triggers backlash",
+          "explain": "When reform arrives too late, the correction swings past the center into rigidity or reaction.",
+          "example": "French Revolution (1789) → Reign of Terror → Napoleon’s empire."
+        },
+        {
+          "at": "trough",
+          "label": "Overcorrection",
+          "pos": "below",
+          "title": "Counter-swing",
+          "explain": "Rigid control eventually provokes a new push for freedom and skepticism.",
+          "example": "Puritan austerity → Restoration excess; Victorian restraint → 20th-century liberalization."
+        }
+      ],
+      "tips": {
+        "delay": {
+          "title": "Generational Lag",
+          "chip": "Chapters 6 & 10",
+          "explain": "Elites and institutions recognize change slowly, causing late, oversized corrections.",
+          "example": "Ignoring grievances until a moderate reform is no longer enough."
+        }
+      }
+    },
+    {
+      "tab": "Growth & decay",
+      "sub": "Challenge & limits",
+      "type": "limits",
+      "loop": "R",
+      "loopLabel": "Expansion vs. capacity",
+      "showLimit": true,
+      "yLabel": "Civilizational vitality",
+      "goalLabel": "Institutional capacity",
+      "caption": "In Chapter 12, civilizations are not doomed by biology—they decline when leadership and institutions fail to adapt to new challenges. Compare adaptive renewal against overextension.",
+      "params": {
+        "s0": 25,
+        "r": 0.35,
+        "K": 85,
+        "startHarvest": 6,
+        "quota": 11,
+        "T": 24,
+        "ymax": 105
+      },
+      "variants": [
+        {
+          "label": "Adaptive leadership",
+          "params": {
+            "quota": 5.5
+          },
+          "caption": "When leadership meets new challenges—reforming laws, absorbing talent, and controlling fiscal drain—a civilization stabilizes at high vitality."
+        },
+        {
+          "label": "Failed response",
+          "params": {
+            "quota": 11.5
+          },
+          "caption": "When elites grow rigid, wars drain the treasury, and civic trust erodes faster than institutions can regenerate, vitality overshoots and declines."
+        }
+      ],
+      "annotations": [
+        {
+          "at": 5.5,
+          "label": "New challenge",
+          "pos": "above",
+          "title": "The decisive test",
+          "explain": "Every civilization faces shocks—trade shifts, demographic change, external rivals, or fiscal strain.",
+          "example": "Rome’s transition from city-state republic to Mediterranean empire."
+        },
+        {
+          "at": "end",
+          "label": "Outcome",
+          "pos": "below",
+          "title": "Renewal or decline",
+          "explain": "The outcome depends on whether leaders adapt—not on any biological law of inevitable death.",
+          "example": "Even when a state fades, its cultural heritage passes to its successors."
+        }
+      ]
+    }
+  ],
+  "ladder": {
+    "title": "Durant’s hierarchy of historical forces",
+    "hint": "Hover (or tap) a force for what it shapes and a historical example. Longer bar = slower-changing, deeper bedrock force in the Durants’ synthesis.",
+    "anchor": "#chapters",
+    "groups": [
+      {
+        "id": "bedrock",
+        "label": "Bedrock constants",
+        "color": 4
+      },
+      {
+        "id": "economic",
+        "label": "Economic & social",
+        "color": 0
+      },
+      {
+        "id": "cultural",
+        "label": "Moral & cultural",
+        "color": 1
+      },
+      {
+        "id": "political",
+        "label": "Political & events",
+        "color": 2
+      }
+    ],
+    "items": [
+      {
+        "label": "Human nature & biology",
+        "score": 98,
+        "group": "bedrock",
+        "anchor": "#p2",
+        "explain": "Instincts—competition, acquisitiveness, pride, tribal loyalty, and love of kin—change with geological slowness.",
+        "example": "Modern investors react to fear and greed almost identically to merchants in ancient Athens."
+      },
+      {
+        "label": "Geography & climate",
+        "score": 92,
+        "group": "bedrock",
+        "anchor": "#p1",
+        "explain": "Rivers, oceans, soil, and climate set the opening stage of every civilization, yielding only slowly to new transport technology.",
+        "example": "Britain’s island moat and sea lanes shaped centuries of trade and defense."
+      },
+      {
+        "label": "Concentration of wealth",
+        "score": 86,
+        "group": "economic",
+        "anchor": "#p4",
+        "explain": "Unequal practical ability naturally concentrates capital; the recurring cycle of concentration and redistribution is the heartbeat of history.",
+        "example": "From Solon’s Athens to Roman latifundia to modern capital markets."
+      },
+      {
+        "label": "Cultural & intellectual heritage",
+        "score": 82,
+        "group": "cultural",
+        "anchor": "#p6",
+        "explain": "Accumulated science, law, art, and education outlive individual empires and form the real substance of human progress.",
+        "example": "Greek philosophy and Roman law survived the fall of both states by two millennia."
+      },
+      {
+        "label": "Moral codes & family norms",
+        "score": 76,
+        "group": "cultural",
+        "anchor": "#p3",
+        "explain": "Morals shift across eras—hunting, agricultural, industrial—as economic incentives change what virtues a society needs.",
+        "example": "Thrift and large families were prized on farms; autonomy and mobility rose in cities."
+      },
+      {
+        "label": "Religion & shared myth",
+        "score": 72,
+        "group": "cultural",
+        "anchor": "#p3",
+        "explain": "Gives consolation to the suffering and moral restraint to society; rises and recedes in long cycles alongside prosperity and skepticism.",
+        "example": "Medieval Christendom, Islamic Golden Age, and secular ideological revivals."
+      },
+      {
+        "label": "Technology & trade routes",
+        "score": 68,
+        "group": "economic",
+        "anchor": "#p1",
+        "explain": "New tools and routes redraw geography’s power map faster than laws or customs can adjust.",
+        "example": "Oceanic ships bypassed Venice; railways and container shipping remade inland trade."
+      },
+      {
+        "label": "War & balance of power",
+        "score": 62,
+        "group": "political",
+        "anchor": "#p5",
+        "explain": "Conflict is a recurring constant among sovereign states; peace holds only when power is balanced or arbitrated.",
+        "example": "Only 268 of 3,421 recorded years in the Durants’ count were free of war."
+      },
+      {
+        "label": "Political regimes & laws",
+        "score": 55,
+        "group": "political",
+        "anchor": "#p5",
+        "explain": "Monarchy, oligarchy, and democracy rise and fall more quickly than culture or human nature; democracy demands the highest civic maturity.",
+        "example": "Rome moved from kingdom to republic to empire while Roman instincts stayed recognizable."
+      },
+      {
+        "label": "Individual leaders & genius",
+        "score": 48,
+        "group": "political",
+        "anchor": "#p2",
+        "explain": "Great individuals do not rewrite human nature alone, but at decisive moments they catalyze ideas and meet historical challenges.",
+        "example": "Solon, Pericles, Augustus, or modern founders who turn a window of opportunity into institutions."
+      }
+    ]
+  }
+}

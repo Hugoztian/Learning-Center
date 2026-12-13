@@ -219,6 +219,69 @@
       "map": "books/thinking-fast-and-slow/#knowledge-map",
       "flows": "books/thinking-fast-and-slow/#interactive-flows",
       "dateRead": "2016-05-24"
+    },
+    {
+      "number": 4,
+      "slug": "the-lessons-of-history",
+      "title": "The Lessons of History",
+      "author": "Will & Ariel Durant",
+      "description": "After spending forty years writing their eleven-volume Story of Civilization, Will and Ariel Durant distilled 5,000 years of human history into thirteen crisp essays. Across geography, biology, morals, religion, economics, government, war, and decay, they reveal what stays constant in human nature—and why the same cycles of wealth concentration, institutional lag, and renewal keep repeating in markets, politics, and leadership.",
+      "categories": [
+        "history",
+        "strategy"
+      ],
+      "href": "books/the-lessons-of-history/",
+      "cover": "books/the-lessons-of-history/cover.jpg",
+      "status": "available",
+      "chapters": 13,
+      "chaptersLabel": "13 chapters (6 parts)",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production",
+        "length": "15–20 min"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part 1 · Ch. 1–2 · Humility & The Earth",
+          "hook": "Geography is the matrix; technology rewrites the map.",
+          "anchor": "#p1"
+        },
+        {
+          "n": 2,
+          "label": "Part 2 · Ch. 3–5 · Biology, Race & Character",
+          "hook": "Freedom and equality are eternal enemies; character shifts slowly.",
+          "anchor": "#p2"
+        },
+        {
+          "n": 3,
+          "label": "Part 3 · Ch. 6–7 · Morals & Religion",
+          "hook": "Morals follow the economy; religion comforts and stabilizes the crowd.",
+          "anchor": "#p3"
+        },
+        {
+          "n": 4,
+          "label": "Part 4 · Ch. 8–9 · Economics & Socialism",
+          "hook": "Wealth concentrates naturally; history swings between concentration and redistribution.",
+          "anchor": "#p4"
+        },
+        {
+          "n": 5,
+          "label": "Part 5 · Ch. 10–11 · Government & War",
+          "hook": "Democracy is the hardest form to keep; peace is an unstable equilibrium.",
+          "anchor": "#p5"
+        },
+        {
+          "n": 6,
+          "label": "Part 6 · Ch. 12–13 · Growth, Decay & Progress",
+          "hook": "Civilizations fade when leaders fail new challenges—yet the heritage survives.",
+          "anchor": "#p6"
+        }
+      ],
+      "coverStyle": "purple",
+      "map": "books/the-lessons-of-history/#knowledge-map",
+      "flows": "books/the-lessons-of-history/#interactive-flows",
+      "dateRead": "unknown"
     }
   ]
 }
