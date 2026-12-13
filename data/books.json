@@ -180,45 +180,221 @@
       "chaptersLabel": "5 parts · 38 chapters",
       "guideStatus": "ready",
       "video": {
-        "status": "production",
-        "length": "5 eps · ~73 min"
+        "status": "ready",
+        "length": "5 eps · 1:14:11"
       },
       "hooks": [
         {
           "n": 1,
-          "label": "Part I · Two Systems",
-          "hook": "A fast, automatic mind runs most of your life and builds confident stories from whatever it sees.",
+          "label": "Part I · Two Systems · System 1 runs most of your life, and System 2 is lazy",
+          "hook": "Autopilot drives; the pilot naps.",
           "anchor": "#part1"
         },
         {
           "n": 2,
-          "label": "Part II · Heuristics & Biases",
-          "hook": "Anchors, vivid memories, and good stories beat statistics.",
-          "anchor": "#part2"
+          "label": "Part I · Two Systems · Cognitive ease and repetition",
+          "hook": "Familiar feels true. Check anyway.",
+          "anchor": "#part1"
         },
         {
           "n": 3,
-          "label": "Part III · Overconfidence",
-          "hook": "Feeling sure is not evidence; trust intuition only where it was earned.",
-          "anchor": "#part3"
+          "label": "Part I · Two Systems · Confidence comes from a tidy story, not the evidence",
+          "hook": "Ask what's missing from the story.",
+          "anchor": "#part1"
         },
         {
           "n": 4,
-          "label": "Part IV · Choices & Prospect Theory",
-          "hook": "Losses hurt about twice as much as equal gains please.",
-          "anchor": "#part4"
+          "label": "Part I · Two Systems · Halo effect",
+          "hook": "One good trait isn't every trait.",
+          "anchor": "#part1"
         },
         {
           "n": 5,
-          "label": "Part V · Two Selves",
-          "hook": "You live in the moment but choose by memory.",
+          "label": "Part I · Two Systems · Substitution",
+          "hook": "Easy answer? Find the swap.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Part II · Heuristics and Biases · Law of small numbers",
+          "hook": "Small samples, big swings.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 7,
+          "label": "Part II · Heuristics and Biases · Anchoring",
+          "hook": "Name your number first.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 8,
+          "label": "Part II · Heuristics and Biases · Availability",
+          "hook": "Memorable isn't common.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 9,
+          "label": "Part II · Heuristics and Biases · Representativeness and base rates",
+          "hook": "Base rate before the story.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 10,
+          "label": "Part II · Heuristics and Biases · Conjunction fallacy (Linda)",
+          "hook": "More detail, less likely.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 11,
+          "label": "Part II · Heuristics and Biases · Regression to the mean",
+          "hook": "Hot streaks cool down.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Part III · Overconfidence · Narrative fallacy and hindsight bias",
+          "hook": "The past only looks obvious.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 13,
+          "label": "Part III · Overconfidence · Outcome bias",
+          "hook": "Judge the decision, not the dice.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 14,
+          "label": "Part III · Overconfidence · Formulas and structured judgment beat gut feel",
+          "hook": "Score it, don't feel it.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 15,
+          "label": "Part III · Overconfidence · Expert intuition needs a regular world and fast feedback",
+          "hook": "A gut needs a practice field.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 16,
+          "label": "Part III · Overconfidence · Outside view vs. planning fallacy",
+          "hook": "Plan from how it usually goes.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 17,
+          "label": "Part III · Overconfidence · Premortem",
+          "hook": "Imagine the failure first.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 18,
+          "label": "Part IV · Choices · Reference points",
+          "hook": "It's the change, not the total.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 19,
+          "label": "Part IV · Choices · Risk-seeking when facing a loss",
+          "hook": "Behind on a bet? You'll gamble.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 20,
+          "label": "Part IV · Choices · Endowment effect",
+          "hook": "Mine feels worth more.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 21,
+          "label": "Part IV · Choices · Possibility effect: lotteries and insurance",
+          "hook": "Tiny odds feel big.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 22,
+          "label": "Part IV · Choices · Framing",
+          "hook": "Flip the frame before you choose.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 23,
+          "label": "Part IV · Choices · Risk policies and broad framing",
+          "hook": "Decide once, apply often.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 24,
+          "label": "Part IV · Choices · Sunk cost",
+          "hook": "Spent is spent.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 25,
+          "label": "Part IV · Choices · Preference reversals",
+          "hook": "Compared with what?",
+          "anchor": "#part4"
+        },
+        {
+          "n": 26,
+          "label": "Part V · Two Selves · Peak-end rule",
+          "hook": "Endings write the memory.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 27,
+          "label": "Part V · Two Selves · Duration neglect",
+          "hook": "Memory has no clock.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 28,
+          "label": "Part V · Two Selves · Time use and experienced well-being",
+          "hook": "Happiness lives in your calendar.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 29,
+          "label": "Part V · Two Selves · Focusing illusion and adaptation",
+          "hook": "You'll stop noticing it.",
           "anchor": "#part5"
         }
       ],
       "coverStyle": "teal",
       "map": "books/thinking-fast-and-slow/#knowledge-map",
       "flows": "books/thinking-fast-and-slow/#interactive-flows",
-      "dateRead": "2016-05-24"
+      "dateRead": "2016-05-24",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Two Systems",
+          "ready": true,
+          "duration": "15:51"
+        },
+        {
+          "num": 2,
+          "title": "Heuristics & Biases",
+          "ready": true,
+          "duration": "14:36"
+        },
+        {
+          "num": 3,
+          "title": "Overconfidence",
+          "ready": true,
+          "duration": "13:35"
+        },
+        {
+          "num": 4,
+          "title": "Choices & Prospect Theory",
+          "ready": true,
+          "duration": "16:19"
+        },
+        {
+          "num": 5,
+          "title": "Two Selves",
+          "ready": true,
+          "duration": "13:49"
+        }
+      ]
     },
     {
       "number": 4,

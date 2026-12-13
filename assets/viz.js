@@ -805,15 +805,23 @@ function Kahneman(host,D){
   if(window.ResizeObserver){ var t; new ResizeObserver(function(){ clearTimeout(t); t=setTimeout(function(){ var w=Math.floor(wrap.clientWidth); if(w && Math.abs(w-builtW)>20) render(false); },120); }).observe(wrap); }
 }
 
-/* ---------- multi-episode video series player (data-viz="episodes", data-src=".../video/status.json") ---------- */
+/* ---------- multi-episode video series player (data-viz="episodes", data-src=".../video/status.json") ----------
+   Deep links: ?ep=N (1-indexed) selects episode N on load. Continuous playback: "Auto-play next" (on by default)
+   shows a 3-second "Up next" countdown when a live video ends and the next episode is ready; after the last
+   episode playback simply stops (never loops back to Episode 1). */
 function Episodes(host,D){
   var eps=D.episodes||[], dir=(host.dataset.src||'').replace(/[^/]*$/,''), ei=0, readyN=eps.filter(function(e){ return e.ready&&e.file; }).length;
-  host.innerHTML='<div class="ep-top"><div class="vz-tabs ep-tabs" role="tablist" aria-label="Episodes"></div><span class="ep-total">'+esc(D.total||(eps.length+' episodes'))+' · <b>'+readyN+'</b> of '+eps.length+' ready</span></div><div class="ep-panel" role="tabpanel" aria-live="polite"></div>';
-  var tabs=host.querySelector('.ep-tabs'), panel=host.querySelector('.ep-panel');
+  var autoNext=true, cdTimer=null, cdTick=null, cdNext=-1;
+  host.innerHTML='<div class="ep-top"><div class="vz-tabs ep-tabs" role="tablist" aria-label="Episodes"></div><div class="ep-top-right"><label class="ep-auto" title="When an episode ends, play the next ready episode after a 3-second countdown"><input type="checkbox" class="ep-auto-cb" checked> Auto-play next</label><span class="ep-total">'+esc(D.total||(eps.length+' episodes'))+' · <b>'+readyN+'</b> of '+eps.length+' ready</span></div></div><div class="ep-panel" role="tabpanel" aria-live="polite"></div>';
+  var tabs=host.querySelector('.ep-tabs'), panel=host.querySelector('.ep-panel'), autoCb=host.querySelector('.ep-auto-cb');
   eps.forEach(function(e,i){ var b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.id='ep-tab-'+(i+1); b.setAttribute('aria-selected',String(i===0)); b.innerHTML=esc('Ep. '+(e.n||i+1)+' '+e.title)+'<small>'+esc([e.chapters,e.length].filter(Boolean).join(' · '))+'</small>'; b.addEventListener('click',function(){ set(i); }); tabs.appendChild(b); });
   tabs.addEventListener('keydown',function(ev){ if(ev.key!=='ArrowRight'&&ev.key!=='ArrowLeft') return; ev.preventDefault(); var n=(ei+(ev.key==='ArrowRight'?1:-1)+eps.length)%eps.length; set(n); tabs.children[n].focus(); });
+  function isReady(e){ return !!(e&&e.ready&&e.file); }
+  function num(i){ return eps[i].n||i+1; }
+  // next episode strictly after i that is ready; -1 if none (no wrap-around)
+  function nextReady(i){ for(var k=i+1;k<eps.length;k++){ if(isReady(eps[k])) return k; } return -1; }
   function render(){
-    var e=eps[ei], n=e.n||ei+1, ready=!!(e.ready&&e.file), st=ready?'Ready to watch':(e.statusLabel||D.statusLabel||'In Production (Offline Review)');
+    var e=eps[ei], n=e.n||ei+1, ready=isReady(e), st=ready?'Ready to watch':(e.statusLabel||D.statusLabel||'In Production (Offline Review)');
     var frame=ready ? '<video controls preload="metadata" playsinline poster="'+esc(D.poster||'')+'"><source src="'+esc(dir+e.file)+'" type="video/mp4"></video>'
       : '<span class="badge">'+esc('Episode '+n+(e.length?' · '+e.length:''))+'</span><div class="ep-ph"><span class="ep-num">'+n+'</span><span class="ep-ph-t">'+esc(e.title)+'</span><span class="ep-ph-s">'+esc([e.part,e.chapters].filter(Boolean).join(' · '))+'</span></div>';
     panel.innerHTML='<div class="video-card ep-card"><div class="video-frame ep-frame">'+frame+'</div><div class="video-info"><span class="status'+(ready?' ready':'')+'">'+esc(st)+'</span><h3>Episode '+n+' · '+esc(e.title)+'</h3><div class="ep-meta">'+esc([e.part,e.chapters,e.length].filter(Boolean).join(' · '))+'</div><div class="hookline"><b>Memory hook</b>“'+esc(e.hook)+'”</div>'
@@ -821,10 +829,63 @@ function Episodes(host,D){
       +(!ready&&e.note?'<p class="ep-note">'+esc(e.note)+'</p>':'')
       +(e.anchor?'<a class="btn secondary ep-go" href="'+esc(e.anchor)+'">Read '+esc(e.part||'this part')+' in the guide →</a>':'')+'</div></div>';
     var go=panel.querySelector('.ep-go'); if(go) go.addEventListener('click',function(ev){ ev.preventDefault(); jump(e.anchor); });
+    var v=panel.querySelector('video'); if(v) v.addEventListener('ended', onEnded);
   }
-  function set(i){ ei=i; [].forEach.call(tabs.children,function(b,k){ b.setAttribute('aria-selected',String(k===i)); b.tabIndex=k===i?0:-1; }); render(); }
-  set(0);
-  host.__episodes={setEp:set,count:eps.length};
+  function set(i){ cancelCountdown(); ei=i; [].forEach.call(tabs.children,function(b,k){ b.setAttribute('aria-selected',String(k===i)); b.tabIndex=k===i?0:-1; }); render(); }
+
+  // ---- continuous playback
+  function cancelCountdown(){
+    if(cdTimer){ clearTimeout(cdTimer); cdTimer=null; }
+    if(cdTick){ clearInterval(cdTick); cdTick=null; }
+    cdNext=-1;
+    var ov=panel.querySelector('.ep-upnext'); if(ov) ov.remove();
+  }
+  function onEnded(){
+    if(!autoNext) return;
+    var ni=nextReady(ei);
+    if(ni<0) return; // last episode (or nothing ready after it): stop cleanly, never loop
+    startCountdown(ni);
+  }
+  function startCountdown(ni){
+    cancelCountdown();
+    var frame=panel.querySelector('.ep-frame'); if(!frame) return;
+    cdNext=ni;
+    var e=eps[ni], left=3;
+    var ov=document.createElement('div'); ov.className='ep-upnext'; ov.setAttribute('role','status'); ov.setAttribute('aria-live','polite');
+    ov.innerHTML='<div class="ep-upnext-box"><span class="ep-upnext-k">Up next</span><span class="ep-upnext-t"></span><div class="ep-upnext-btns"><button type="button" class="ep-un-play">▶ Play now</button><button type="button" class="ep-un-cancel">Cancel</button></div></div>';
+    frame.appendChild(ov);
+    var t=ov.querySelector('.ep-upnext-t');
+    function paint(){ t.textContent='Ep '+num(ni)+' · '+e.title+' in '+left+'s…'; }
+    paint();
+    cdTick=setInterval(function(){ left=Math.max(1,left-1); paint(); },1000);
+    cdTimer=setTimeout(function(){ advance(); },3000);
+    ov.querySelector('.ep-un-play').addEventListener('click',function(){ advance(); });
+    ov.querySelector('.ep-un-cancel').addEventListener('click',function(){ cancelCountdown(); });
+  }
+  function syncUrl(i){
+    try{ var u=new URL(location.href); u.searchParams.set('ep',String(num(i))); history.replaceState(history.state,'',u.pathname+u.search+u.hash); }catch(e){}
+  }
+  function advance(){
+    var ni=cdNext; cancelCountdown();
+    if(ni<0 || !isReady(eps[ni])) return;
+    set(ni); syncUrl(ni);
+    var v=panel.querySelector('video');
+    if(v){ try{ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }catch(e){} }
+  }
+  autoCb.addEventListener('change',function(){ autoNext=autoCb.checked; if(!autoNext) cancelCountdown(); });
+
+  // Deep link: ?ep=N (1-indexed) selects that episode on load, e.g. ?ep=4#video
+  function fromQuery(){
+    var q=null; try{ q=new URLSearchParams(location.search).get('ep'); }catch(e){}
+    if(q==null || !/^\d+$/.test(String(q).trim())) return -1;
+    var n=parseInt(q,10);
+    for(var i=0;i<eps.length;i++){ if((eps[i].n||i+1)===n) return i; }
+    return -1;
+  }
+  var qi=fromQuery();
+  set(qi>=0?qi:0);
+  window.addEventListener('popstate',function(){ var k=fromQuery(); if(k>=0) set(k); });
+  host.__episodes={setEp:set,count:eps.length,cancelCountdown:cancelCountdown,isCountingDown:function(){ return cdNext>=0; }};
 }
 
 function init(){

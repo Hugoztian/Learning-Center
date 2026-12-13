@@ -79,8 +79,12 @@
         var isImg=/\.(jpe?g|png|webp|avif)$/i.test(b.cover||'');
         var cssCover='<div class="cover c-'+esc(b.coverStyle||b.cover||'teal')+'"><span class="ca">'+esc(b.author||'')+'</span><span class="ct">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
         var cover = isImg ? '<img class="cover-img" src="'+esc(b.cover)+'" alt="Cover of '+esc(fullTitle(b))+'" width="332" height="500" loading="lazy" data-fallback="'+esc(cssCover)+'">' : cssCover;
-        var vid = videoReady(b)
-          ? '<a class="btn secondary" href="'+href+'#video">▶ Watch Video</a>'
+        // Multi-episode series keep ONE button: "▶ Watch Video · N eps" once ready, "▶ Watch Video (soon)" until then.
+        var eps = Array.isArray(b.episodes) ? b.episodes.filter(function(e){ return e && e.num!=null; }) : [];
+        var multi = eps.length>1;
+        var ready = multi ? (videoReady(b) && eps.every(function(e){ return e.ready===true; })) : videoReady(b);
+        var vid = ready
+          ? '<a class="btn secondary" href="'+href+'#video">▶ Watch Video'+(multi?' · '+eps.length+' eps':'')+'</a>'
           : '<a class="btn secondary pending" href="'+href+'#video" title="The video is still being produced">▶ Watch Video <small>(soon)</small></a>';
         return '<article class="rcard" data-slug="'+esc(b.slug)+'">'
           + '<div class="rcard-top">'+cover+'<div class="rcard-main"><div class="cats">'+(b.categories||[]).map(catLabel).join('')+'</div>'

@@ -49,3 +49,9 @@
 .anchor-alias{display:block;position:relative;top:-84px;visibility:hidden;height:0}
 #video-series,#learning-guide,#examples,#cheat-sheet,#drills,#memory-hooks{scroll-margin-top:80px}
 @media (max-width:620px){.cmp-wrap{overflow-x:auto}.cheat-table{font-size:.88rem}}
+
+/* 29 memory hooks grouped by the book's 5 parts */
+.hook-groups{display:grid;gap:22px}
+.hook-part{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-size:1.12rem;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--teal-d)}
+.hook-part small{font-family:var(--sans);font-size:.76rem;font-weight:600;color:var(--mut);letter-spacing:.04em}
+.hook-group{scroll-margin-top:80px}

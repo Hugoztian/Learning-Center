@@ -1,11 +1,11 @@
 {
-  "ready": false,
+  "ready": true,
   "series": true,
-  "status": "production",
-  "total": "5 episodes · ~73 min",
+  "status": "ready",
+  "total": "5 episodes · 1:14:11",
   "poster": "cover.jpg",
-  "statusLabel": "In Production (Offline Review)",
-  "note": "5-episode series in production with Solo Video Maker; each MP4 stays under 100 MiB and goes live only after Hugo approves it offline.",
+  "statusLabel": "Ready to watch",
+  "note": "All 5 episodes are live; each MP4 is under 100 MiB.",
   "episodes": [
     {
       "id": "ep1",
@@ -13,19 +13,19 @@
       "title": "Two Systems",
       "part": "Part I",
       "chapters": "Ch. 1–9",
-      "length": "~17 min",
+      "length": "15:51",
       "hook": "A fast, automatic mind runs most of your life and builds confident stories from whatever it sees.",
-      "ready": false,
-      "status": "production",
+      "ready": true,
+      "status": "ready",
       "file": "ep1-two-systems.mp4",
       "anchor": "#part1",
-      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
       "covers": [
         "2 + 2 vs. 17 × 24: feel the two systems switch on",
         "Bat-and-ball puzzle and the lazy controller",
         "Cognitive ease, the illusory-truth effect and the 2017 priming caution",
         "WYSIATI, the halo effect and substitution (“Do I like its app?”)"
-      ]
+      ],
+      "duration": "15:51"
     },
     {
       "id": "ep2",
@@ -33,19 +33,19 @@
       "title": "Heuristics & Biases",
       "part": "Part II",
       "chapters": "Ch. 10–18",
-      "length": "~14 min",
+      "length": "14:36",
       "hook": "Anchors, vivid memories, and good stories beat statistics.",
-      "ready": false,
-      "status": "production",
+      "ready": true,
+      "status": "ready",
       "file": "ep2-heuristics-and-biases.mp4",
       "anchor": "#part2",
-      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
       "covers": [
         "Small schools and the law of small numbers",
         "The anchoring wheel and the “$2,400 now $1,499” laptop",
         "Availability: plane crash vs. an 8-hour drive",
         "Linda, Tom W and base rates; regression to the mean"
-      ]
+      ],
+      "duration": "14:36"
     },
     {
       "id": "ep3",
@@ -53,19 +53,19 @@
       "title": "Overconfidence",
       "part": "Part III",
       "chapters": "Ch. 19–24",
-      "length": "~12 min",
+      "length": "13:35",
       "hook": "Feeling sure is not evidence; trust intuition only where it was earned.",
-      "ready": false,
-      "status": "production",
+      "ready": true,
+      "status": "ready",
       "file": "ep3-overconfidence.mp4",
       "anchor": "#part3",
-      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
       "covers": [
         "Hindsight, narrative and outcome bias",
         "The illusion of stock-picking skill; formulas beat gut feel",
         "When expert intuition works (chess, firefighting) and when it doesn’t",
         "Outside view, the 2-year → 8-year curriculum, and the premortem"
-      ]
+      ],
+      "duration": "13:35"
     },
     {
       "id": "ep4",
@@ -73,19 +73,19 @@
       "title": "Choices & Prospect Theory",
       "part": "Part IV",
       "chapters": "Ch. 25–34",
-      "length": "~18 min",
+      "length": "16:19",
       "hook": "Losses hurt about twice as much as equal gains please.",
-      "ready": false,
-      "status": "production",
+      "ready": true,
+      "status": "ready",
       "file": "ep4-choices.mp4",
       "anchor": "#part4",
-      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
       "covers": [
         "The coin-toss bet: win $150 / lose $100",
         "The S-curve, reference points and ~2× loss aversion",
         "Endowment effect, fourfold pattern and rare events",
         "Risk policies, framing, sunk costs and preference reversals"
-      ]
+      ],
+      "duration": "16:19"
     },
     {
       "id": "ep5",
@@ -93,19 +93,19 @@
       "title": "Two Selves",
       "part": "Part V",
       "chapters": "Ch. 35–38",
-      "length": "~12 min",
+      "length": "13:49",
       "hook": "You live in the moment but choose by memory.",
-      "ready": false,
-      "status": "production",
+      "ready": true,
+      "status": "ready",
       "file": "ep5-two-selves.mp4",
       "anchor": "#part5",
-      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
       "covers": [
         "The cold-water trial: peak-end rule and duration neglect",
         "The memory-erasing holiday thought experiment",
         "Focusing illusion: “Nothing in life is as important as you think…”",
         "What held up (2017/2023) and the 4 slow-down triggers"
-      ]
+      ],
+      "duration": "13:49"
     }
   ]
 }

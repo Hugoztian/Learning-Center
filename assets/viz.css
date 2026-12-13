@@ -345,3 +345,18 @@
 .ep-note{color:var(--mut);font-size:.9rem;margin:8px 0 0}
 .ep-go{margin-top:12px}
 .ep-card .hookline{margin:6px 0 4px}
+
+/* episode series: auto-play toggle + "up next" countdown */
+.ep-top-right{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
+.ep-auto{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;color:var(--mut);cursor:pointer;user-select:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--panel)}
+.ep-auto:hover{border-color:var(--teal)}
+.ep-auto input{accent-color:var(--teal);width:14px;height:14px;margin:0;cursor:pointer}
+.ep-upnext{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:14px;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.25) 60%,rgba(0,0,0,.05));z-index:3}
+.ep-upnext-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;background:rgba(11,18,16,.88);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 14px;color:#fff;max-width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.ep-upnext-k{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5eead4}
+.ep-upnext-t{font-size:.95rem;font-weight:600}
+.ep-upnext-btns{display:inline-flex;gap:6px}
+.ep-upnext-btns button{font:inherit;font-size:.82rem;font-weight:600;border-radius:8px;padding:5px 11px;cursor:pointer;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff}
+.ep-upnext-btns .ep-un-play{background:#0d9488;border-color:#0d9488}
+.ep-upnext-btns button:hover{filter:brightness(1.15)}
+@media (max-width:620px){ .ep-upnext{padding:8px} .ep-upnext-box{padding:8px 10px} .ep-upnext-t{font-size:.86rem} }
