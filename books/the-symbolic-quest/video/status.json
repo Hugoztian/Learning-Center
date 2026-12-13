@@ -1,7 +1,131 @@
 {
-  "ready": false,
-  "status": "production",
-  "file": "the-symbolic-quest.mp4",
-  "episodes": 6,
-  "note": "In production · 6-episode series (~61 min): Ep. 1 The Symbolic Mind and the Unconscious, Ep. 2 Complexes, Archetypes and Your Personal Myth, Ep. 3 Psychological Types, Persona and Shadow, Ep. 4 Relatedness, Anima and Animus, Ep. 5 The Self and the Complex of Identity, Ep. 6 Phases of Life and Living Symbolically. No MP4 published yet."
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "total": "6 episodes · 58:36",
+  "poster": "cover.jpg",
+  "statusLabel": "Ready to watch",
+  "note": "All 6 episodes are live; each MP4 is under 100 MiB.",
+  "episodes": [
+    {
+      "id": "ep1",
+      "n": 1,
+      "title": "The Symbolic Mind and the Unconscious",
+      "part": "Arc I · The Hidden Architecture of the Psyche",
+      "chapters": "Intro + Ch. 1–3",
+      "length": "11:15",
+      "hook": "A sign points to what we already know; a symbol points to what we don’t know yet.",
+      "ready": true,
+      "status": "ready",
+      "file": "ep1-the-symbolic-mind-and-the-unconscious.mp4",
+      "anchor": "#intro",
+      "covers": [
+        "The repressed drive for meaning; sign versus symbol",
+        "Symbolic hypotheses and wholeness through symbols",
+        "The approach to the unconscious: no dream dictionary, Jung’s method",
+        "The objective psyche"
+      ],
+      "duration": "11:15"
+    },
+    {
+      "id": "ep2",
+      "n": 2,
+      "title": "Complexes, Archetypes and Your Personal Myth",
+      "part": "Arc I · The Hidden Architecture of the Psyche",
+      "chapters": "Ch. 4–7",
+      "length": "10:38",
+      "hook": "When the reaction is bigger than the event, a complex is talking.",
+      "ready": true,
+      "status": "ready",
+      "file": "ep2-complexes-archetypes-and-your-personal-myth.mp4",
+      "anchor": "#ch4",
+      "covers": [
+        "The complex: when the complex has you; shell and core",
+        "Archetypes and myths",
+        "Archetypes and your individual myth",
+        "Archetypes and personal psychology; projection"
+      ],
+      "duration": "10:38"
+    },
+    {
+      "id": "ep3",
+      "n": 3,
+      "title": "Psychological Types, Persona and Shadow",
+      "part": "Arc II · The Inner Cast of Characters",
+      "chapters": "Ch. 8–10",
+      "length": "10:45",
+      "hook": "What you can’t stand in others often lives, unlived, in you.",
+      "ready": true,
+      "status": "ready",
+      "file": "ep3-psychological-types-persona-and-shadow.mp4",
+      "anchor": "#ch8",
+      "covers": [
+        "Two attitudes; the four functions",
+        "Dominant, auxiliary and inferior: the inferior function in real life",
+        "The persona",
+        "The shadow, shadow projection and living with the shadow"
+      ],
+      "duration": "10:45"
+    },
+    {
+      "id": "ep4",
+      "n": 4,
+      "title": "Relatedness, Anima and Animus",
+      "part": "Arc II · The Inner Cast of Characters",
+      "chapters": "Ch. 11–13 + 1991 gender revision",
+      "length": "9:55",
+      "hook": "Logos separates; Eros connects. Everyone needs both.",
+      "ready": true,
+      "status": "ready",
+      "file": "ep4-relatedness-anima-and-animus.mp4",
+      "anchor": "#ch11",
+      "covers": [
+        "Logos and Eros; a culture that leans one way",
+        "The anima and the animus",
+        "When projections meet",
+        "A tension in the 1969 model and Whitmont’s 1991 revision"
+      ],
+      "duration": "9:55"
+    },
+    {
+      "id": "ep5",
+      "n": 5,
+      "title": "The Self and the Complex of Identity",
+      "part": "Arc III · The Quest for Wholeness",
+      "chapters": "Ch. 14–16",
+      "length": "8:34",
+      "hook": "The ego is the center of what you know; the Self is the center of all you are.",
+      "ready": true,
+      "status": "ready",
+      "file": "ep5-the-self-and-the-complex-of-identity.mp4",
+      "anchor": "#ch14",
+      "covers": [
+        "The Self and how the Self appears",
+        "The ego as a complex; why a strong ego matters",
+        "The ego-Self estrangement",
+        "Relativizing the ego"
+      ],
+      "duration": "8:34"
+    },
+    {
+      "id": "ep6",
+      "n": 6,
+      "title": "Phases of Life and Living Symbolically",
+      "part": "Arc III · The Quest for Wholeness",
+      "chapters": "Ch. 17–18 + 1991 Afterword",
+      "length": "7:29",
+      "hook": "First half of life: build the ego. Second half: put it in service of the Self.",
+      "ready": true,
+      "status": "ready",
+      "file": "ep6-phases-of-life-and-living-symbolically.mp4",
+      "anchor": "#ch17",
+      "covers": [
+        "Childhood and youth: forming the ego; the first half of adult life",
+        "The second half of life: turning inward",
+        "Therapy: symptoms as signals; dreams and transference",
+        "The 1991 Afterword: beyond words; individuation in the world; series recap"
+      ],
+      "duration": "7:29"
+    }
+  ]
 }

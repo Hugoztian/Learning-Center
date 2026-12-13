@@ -481,7 +481,8 @@
       "chaptersLabel": "Intro + 18 chapters + Afterword",
       "guideStatus": "ready",
       "video": {
-        "status": "production"
+        "status": "ready",
+        "length": "6 eps · 58:36"
       },
       "hooks": [
         {
@@ -576,32 +577,38 @@
         {
           "num": 1,
           "title": "The Symbolic Mind and the Unconscious",
-          "ready": false
+          "ready": true,
+          "duration": "11:15"
         },
         {
           "num": 2,
           "title": "Complexes, Archetypes and Your Personal Myth",
-          "ready": false
+          "ready": true,
+          "duration": "10:38"
         },
         {
           "num": 3,
           "title": "Psychological Types, Persona and Shadow",
-          "ready": false
+          "ready": true,
+          "duration": "10:45"
         },
         {
           "num": 4,
           "title": "Relatedness, Anima and Animus",
-          "ready": false
+          "ready": true,
+          "duration": "9:55"
         },
         {
           "num": 5,
           "title": "The Self and the Complex of Identity",
-          "ready": false
+          "ready": true,
+          "duration": "8:34"
         },
         {
           "num": 6,
           "title": "Phases of Life and Living Symbolically",
-          "ready": false
+          "ready": true,
+          "duration": "7:29"
         }
       ],
       "map": "books/the-symbolic-quest/#knowledge-map",
