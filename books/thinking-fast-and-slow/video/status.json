@@ -1,0 +1,111 @@
+{
+  "ready": false,
+  "series": true,
+  "status": "production",
+  "total": "5 episodes · ~73 min",
+  "poster": "cover.jpg",
+  "statusLabel": "In Production (Offline Review)",
+  "note": "5-episode series in production with Solo Video Maker; each MP4 stays under 100 MiB and goes live only after Hugo approves it offline.",
+  "episodes": [
+    {
+      "id": "ep1",
+      "n": 1,
+      "title": "Two Systems",
+      "part": "Part I",
+      "chapters": "Ch. 1–9",
+      "length": "~17 min",
+      "hook": "A fast, automatic mind runs most of your life and builds confident stories from whatever it sees.",
+      "ready": false,
+      "status": "production",
+      "file": "ep1-two-systems.mp4",
+      "anchor": "#part1",
+      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
+      "covers": [
+        "2 + 2 vs. 17 × 24: feel the two systems switch on",
+        "Bat-and-ball puzzle and the lazy controller",
+        "Cognitive ease, the illusory-truth effect and the 2017 priming caution",
+        "WYSIATI, the halo effect and substitution (“Do I like its app?”)"
+      ]
+    },
+    {
+      "id": "ep2",
+      "n": 2,
+      "title": "Heuristics & Biases",
+      "part": "Part II",
+      "chapters": "Ch. 10–18",
+      "length": "~14 min",
+      "hook": "Anchors, vivid memories, and good stories beat statistics.",
+      "ready": false,
+      "status": "production",
+      "file": "ep2-heuristics-and-biases.mp4",
+      "anchor": "#part2",
+      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
+      "covers": [
+        "Small schools and the law of small numbers",
+        "The anchoring wheel and the “$2,400 now $1,499” laptop",
+        "Availability: plane crash vs. an 8-hour drive",
+        "Linda, Tom W and base rates; regression to the mean"
+      ]
+    },
+    {
+      "id": "ep3",
+      "n": 3,
+      "title": "Overconfidence",
+      "part": "Part III",
+      "chapters": "Ch. 19–24",
+      "length": "~12 min",
+      "hook": "Feeling sure is not evidence; trust intuition only where it was earned.",
+      "ready": false,
+      "status": "production",
+      "file": "ep3-overconfidence.mp4",
+      "anchor": "#part3",
+      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
+      "covers": [
+        "Hindsight, narrative and outcome bias",
+        "The illusion of stock-picking skill; formulas beat gut feel",
+        "When expert intuition works (chess, firefighting) and when it doesn’t",
+        "Outside view, the 2-year → 8-year curriculum, and the premortem"
+      ]
+    },
+    {
+      "id": "ep4",
+      "n": 4,
+      "title": "Choices & Prospect Theory",
+      "part": "Part IV",
+      "chapters": "Ch. 25–34",
+      "length": "~18 min",
+      "hook": "Losses hurt about twice as much as equal gains please.",
+      "ready": false,
+      "status": "production",
+      "file": "ep4-choices.mp4",
+      "anchor": "#part4",
+      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
+      "covers": [
+        "The coin-toss bet: win $150 / lose $100",
+        "The S-curve, reference points and ~2× loss aversion",
+        "Endowment effect, fourfold pattern and rare events",
+        "Risk policies, framing, sunk costs and preference reversals"
+      ]
+    },
+    {
+      "id": "ep5",
+      "n": 5,
+      "title": "Two Selves",
+      "part": "Part V",
+      "chapters": "Ch. 35–38",
+      "length": "~12 min",
+      "hook": "You live in the moment but choose by memory.",
+      "ready": false,
+      "status": "production",
+      "file": "ep5-two-selves.mp4",
+      "anchor": "#part5",
+      "note": "Rendering offline for Hugo’s review — will appear here once approved.",
+      "covers": [
+        "The cold-water trial: peak-end rule and duration neglect",
+        "The memory-erasing holiday thought experiment",
+        "Focusing illusion: “Nothing in life is as important as you think…”",
+        "What held up (2017/2023) and the 4 slow-down triggers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Thinking, Fast and Slow interactives for assets/viz.js: data-viz=\"kahneman\" (4-mode visual) and data-viz=\"ladder\" (decision-hygiene priority ladder).",
+ "kahneman": {
+  "modes": [
+   {
+    "tab": "Prospect Theory S-Curve",
+    "sub": "Losses loom ~2× larger",
+    "type": "value",
+    "lambda": 2,
+    "alpha": 0.65,
+    "range": 500,
+    "anchor": "#part4",
+    "caption": "Value is felt as a change from a reference point ($0), not as total wealth. Gains flatten out (diminishing sensitivity) and the loss side is about twice as steep — so −$100 hurts roughly twice as much as +$100 pleases. Drag the slider to compare.",
+    "noteGain": "Flattens: the second $250 adds less joy than the first (diminishing sensitivity).",
+    "noteLoss": "Steeper: a loss stings ~2×.",
+    "ref": {
+     "title": "Reference point ($0)",
+     "readout": "Usually the status quo, what you paid, or what you expected",
+     "explain": "Prospect theory’s first idea: we feel changes, not levels. The same $1M balance feels great if it was $900K yesterday and awful if it was $1.1M.",
+     "example": "Your purchase price becomes the reference point for a stock — which is why selling below it feels like admitting a loss.",
+     "anchor": "#part4"
+    },
+    "gains": {
+     "title": "Gains: concave curve",
+     "explain": "Each extra dollar of gain adds less pleasure. With a curve like this, a sure gain beats a gamble with the same expected value — people become risk averse for gains.",
+     "example": "Sure $900 vs. 90% chance of $1,000: most take the sure $900.",
+     "anchor": "#part4"
+    },
+    "losses": {
+     "title": "Losses: steeper, convex curve",
+     "explain": "Losses hurt about twice as much as equal gains please, and the curve is convex — so people gamble to avoid a sure loss (risk seeking for losses).",
+     "example": "Sure −$900 vs. 90% chance of −$1,000: most gamble.",
+     "anchor": "#part4"
+    }
+   },
+   {
+    "tab": "Fourfold Pattern",
+    "sub": "Probability × gains/losses",
+    "type": "fourfold",
+    "anchor": "#part4",
+    "caption": "Combine the S-curve with probability weighting (we overweight small chances and underweight near-certainties) and you get four predictable risk attitudes. Teal = risk averse, red = risk seeking.",
+    "cols": [
+     {
+      "id": "gain",
+      "label": "Gains",
+      "title": "Gains column",
+      "explain": "Outcomes that would be gains relative to your reference point.",
+      "example": "Winning a lawsuit, a lottery, a profitable trade."
+     },
+     {
+      "id": "loss",
+      "label": "Losses",
+      "title": "Losses column",
+      "explain": "Outcomes that would be losses relative to your reference point.",
+      "example": "Losing a lawsuit, a house fire, a losing position."
+     }
+    ],
+    "rows": [
+     {
+      "id": "high",
+      "label": "High probability",
+      "short": "High probability",
+      "sub": "Certainty effect",
+      "title": "High probability (certainty effect)",
+      "explain": "A 95% chance is felt as much less than certain, so the missing 5% looms large.",
+      "example": "95% chance to win feels like a 5% chance to be disappointed."
+     },
+     {
+      "id": "low",
+      "label": "Low probability",
+      "short": "Low probability",
+      "sub": "Possibility effect",
+      "title": "Low probability (possibility effect)",
+      "explain": "A 5% chance is felt as much more than 5%: the mere possibility gets overweighted.",
+      "example": "A 1-in-a-million jackpot feels like a real chance."
+     }
+    ],
+    "cells": [
+     {
+      "row": "high",
+      "col": "gain",
+      "mode": "averse",
+      "bet": "95% chance to win $10,000",
+      "feeling": "Fear of disappointment",
+      "behavior": "→ RISK AVERSE",
+      "example": "Accept a lower sure settlement",
+      "title": "High probability × Gains",
+      "explain": "With a near-certain win, people pay to remove the small chance of getting nothing — they lock it in.",
+      "anchor": "#part4"
+     },
+     {
+      "row": "high",
+      "col": "loss",
+      "mode": "seeking",
+      "bet": "95% chance to lose $10,000",
+      "feeling": "Hope to avoid the loss",
+      "behavior": "→ RISK SEEKING",
+      "example": "Reject a fair settlement; hold the loser",
+      "title": "High probability × Losses",
+      "explain": "Facing a near-certain loss, people gamble on the slim hope of escaping it — often making things worse.",
+      "anchor": "#part4"
+     },
+     {
+      "row": "low",
+      "col": "gain",
+      "mode": "seeking",
+      "bet": "5% chance to win $10,000",
+      "feeling": "Hope of a large gain",
+      "behavior": "→ RISK SEEKING",
+      "example": "Buy lottery tickets",
+      "title": "Low probability × Gains",
+      "explain": "Small chances of big gains are overweighted, so people pay more than the expected value for a ticket.",
+      "anchor": "#part4"
+     },
+     {
+      "row": "low",
+      "col": "loss",
+      "mode": "averse",
+      "bet": "5% chance to lose $10,000",
+      "feeling": "Fear of a large loss",
+      "behavior": "→ RISK AVERSE",
+      "example": "Buy insurance and extended warranties",
+      "title": "Low probability × Losses",
+      "explain": "Small chances of big losses are overweighted, so people overpay to remove them — e.g. a $40 kettle warranty.",
+      "anchor": "#part4"
+     }
+    ]
+   },
+   {
+    "tab": "System 1 → System 2",
+    "sub": "4 slow-down triggers",
+    "type": "handoff",
+    "anchor": "#part1",
+    "caption": "System 1 always answers first. Most of the time its default is fine. The skill is noticing the four situations where you should hand the question to slow, effortful System 2.",
+    "triggersTitle": "Slow down if…",
+    "triggersAlt": "…but slow down if:",
+    "noTrigger": "no trigger",
+    "yesTrigger": "checked",
+    "input": {
+     "title": "A question or situation",
+     "sub": "“Should I buy this stock?” · “How likely is that?”",
+     "explain": "Every judgment starts with System 1 — automatically, before you decide to think.",
+     "example": "A headline: “Shares soar 20% after new product launch.”",
+     "anchor": "#part1"
+    },
+    "s1": {
+     "title": "System 1 · Fast",
+     "sub": "Automatic, effortless, always on",
+     "lines": [
+      "2 + 2, reading a face",
+      "Builds a coherent story (WYSIATI)",
+      "Swaps in an easier question"
+     ],
+     "explain": "Fast, intuitive and usually right in familiar situations — but it jumps to conclusions, ignores missing information and answers easier questions.",
+     "example": "Bat and ball: “10 cents!” (wrong — it’s 5 cents).",
+     "anchor": "#part1"
+    },
+    "s2": {
+     "title": "System 2 · Slow",
+     "sub": "Effortful, deliberate, lazy",
+     "lines": [
+      "17 × 24, checking the logic",
+      "Base rates and the outside view",
+      "Checklists, side-by-side comparisons"
+     ],
+     "explain": "Can follow rules, do arithmetic and question System 1’s story — but it is lazy and must be called in deliberately.",
+     "example": "Writing down the base rate before reading the exciting story.",
+     "anchor": "#part1"
+    },
+    "triggers": [
+     {
+      "title": "High stakes",
+      "explain": "Big, hard-to-reverse decisions deserve System 2 — even if your gut feels sure.",
+      "example": "Putting a large share of savings into one stock.",
+      "anchor": "#part3"
+     },
+     {
+      "title": "Numbers & probabilities",
+      "explain": "System 1 is bad at statistics: it ignores base rates, sample size and regression.",
+      "example": "“90% survival” vs. “10% mortality” — the same number.",
+      "anchor": "#part2"
+     },
+     {
+      "title": "A suspiciously neat story",
+      "explain": "Coherence creates confidence. When everything fits perfectly, ask what you are not seeing.",
+      "example": "A CEO hero story that explains every past success.",
+      "anchor": "#part3"
+     },
+     {
+      "title": "Tired, rushed or emotional",
+      "explain": "When System 2 is busy or depleted, System 1’s answers go through unchecked.",
+      "example": "Trading late at night after a big loss.",
+      "anchor": "#part1"
+     }
+    ],
+    "out1": {
+     "title": "Quick default answer",
+     "sub": "Fine for routine, familiar choices",
+     "explain": "Most of life runs on System 1 defaults — and that is efficient. Just don’t use them for the triggers.",
+     "example": "Choosing lunch, driving home, reading a friend’s mood.",
+     "anchor": "#part1"
+    },
+    "out2": {
+     "title": "Checked, slower answer",
+     "sub": "Base rate → adjust → premortem",
+     "explain": "System 2 starts from the outside view, adjusts for the specifics, and asks how it could fail.",
+     "example": "“Similar companies grew 8%; ours maybe 12%; here’s how it could go wrong.”",
+     "anchor": "#part3"
+    }
+   },
+   {
+    "tab": "Peak-End Rule",
+    "sub": "Cold-water trial",
+    "type": "peakend",
+    "T": 90,
+    "anchor": "#part5",
+    "yLabel": "Discomfort (0–10)",
+    "caption": "In the cold-hand study, people held a hand in 14 °C water for 60 s, and — separately — for 60 s followed by 30 s as the water warmed by about 1 °C. Asked which to repeat, most chose the longer trial: memory keeps the peak and the end and ignores duration.",
+    "zones": [
+     {
+      "from": 0,
+      "to": 60,
+      "label": "Both trials: 60 s at 14 °C",
+      "title": "0–60 s: identical in both trials",
+      "explain": "Both trials share the same 60 seconds of painfully cold water.",
+      "example": "Same peak discomfort (≈8/10) in both."
+     },
+     {
+      "from": 60,
+      "to": 90,
+      "label": "B only: +30 s, slightly warmer",
+      "title": "60–90 s: Trial B only",
+      "explain": "Trial B adds 30 more seconds of discomfort — but the water warms by about 1 °C, so it ends less badly.",
+      "example": "More total pain, yet a better memory."
+     }
+    ],
+    "series": [
+     {
+      "id": "A",
+      "short": "A · 60 s",
+      "label": "Trial A — 60 s cold",
+      "points": [
+       [
+        0,
+        3
+       ],
+       [
+        8,
+        6.8
+       ],
+       [
+        20,
+        7.5
+       ],
+       [
+        40,
+        7.9
+       ],
+       [
+        60,
+        8
+       ]
+      ],
+      "explain": "Shorter and less total pain — but it ends at its worst moment, so it is remembered as worse.",
+      "example": "A holiday that ends with a lost passport."
+     },
+     {
+      "id": "B",
+      "short": "B · 90 s",
+      "label": "Trial B — 60 s cold + 30 s slightly warmer",
+      "points": [
+       [
+        0,
+        3
+       ],
+       [
+        8,
+        6.8
+       ],
+       [
+        20,
+        7.5
+       ],
+       [
+        40,
+        7.9
+       ],
+       [
+        60,
+        8
+       ],
+       [
+        70,
+        7.3
+       ],
+       [
+        80,
+        6.8
+       ],
+       [
+        90,
+        6.3
+       ]
+      ],
+      "explain": "Longer and more total pain, but the ending is gentler — so the remembering self prefers it.",
+      "example": "A long dinner that ends with a great dessert."
+     }
+    ],
+    "marks": [
+     {
+      "t": 60,
+      "p": 8,
+      "label": "Peak 8 = A’s end",
+      "title": "The peak (and A’s ending)",
+      "explain": "Both trials peak at about 8/10. Trial A ends right there, at its worst.",
+      "example": "Remembered pain ≈ (peak + end) ÷ 2 = 8.0"
+     },
+     {
+      "t": 90,
+      "p": 6.3,
+      "label": "B ends at 6.3",
+      "dy": 22,
+      "anchorText": "end",
+      "title": "Trial B’s ending",
+      "explain": "Ending a little less badly pulls the whole memory down.",
+      "example": "Remembered pain ≈ (8 + 6.3) ÷ 2 ≈ 7.2"
+     }
+    ],
+    "bars": [
+     {
+      "key": "rem",
+      "title": "What memory keeps: (peak + end) ÷ 2",
+      "max": 10,
+      "explain": "The remembering self scores an episode by its peak and its end — this is what drives the choice.",
+      "example": "Most people chose to repeat Trial B."
+     },
+     {
+      "key": "total",
+      "title": "What you actually felt: total pain-seconds",
+      "explain": "The experiencing self’s total — B is clearly worse, yet duration is neglected.",
+      "example": "Duration neglect."
+     }
+    ]
+   }
+  ]
+ },
+ "ladder": {
+  "title": "Debiasing & decision-hygiene priority ladder",
+  "anchor": "#learning-guide",
+  "hint": "Hover (or tap) a bar for what it means and an example. Longer bar = more impact on decision quality.",
+  "groups": [
+   {
+    "id": "process",
+    "label": "Decision process",
+    "color": 0
+   },
+   {
+    "id": "money",
+    "label": "Risk & money",
+    "color": 3
+   },
+   {
+    "id": "habit",
+    "label": "Personal habits",
+    "color": 1
+   }
+  ],
+  "items": [
+   {
+    "label": "Run a premortem",
+    "score": 95,
+    "group": "process",
+    "anchor": "#part3",
+    "explain": "Before committing, imagine it is a year later and the decision failed. Write down why. It legitimises doubt and surfaces risks optimism hides.",
+    "example": "“Our biggest position fell 40% — why?” → customer concentration, debt, a key person leaving."
+   },
+   {
+    "label": "Start from the base rate",
+    "score": 93,
+    "group": "process",
+    "anchor": "#part3",
+    "explain": "Take the outside view first: how did similar cases turn out? Then adjust for specifics.",
+    "example": "Most small-cap turnarounds fail; start there, not with the exciting story."
+   },
+   {
+    "label": "Check portfolio quarterly, not daily",
+    "score": 88,
+    "group": "money",
+    "anchor": "#part4",
+    "explain": "Daily checking shows many small losses that loss aversion magnifies; a broad frame calms bad trades.",
+    "example": "Set a calendar review every quarter; delete the price app."
+   },
+   {
+    "label": "Adopt a risk policy",
+    "score": 85,
+    "group": "money",
+    "anchor": "#part4",
+    "explain": "Decide rules once (position size, warranties, small bets) instead of agonising case by case.",
+    "example": "“No single stock above 15%; never buy extended warranties.”"
+   },
+   {
+    "label": "Use a simple scoring checklist",
+    "score": 82,
+    "group": "process",
+    "anchor": "#part3",
+    "explain": "Score 4–6 factors independently, add them up, and only then consult intuition.",
+    "example": "Rate moat, management, balance sheet, valuation 1–5 each before deciding."
+   },
+   {
+    "label": "Compare options side by side",
+    "score": 78,
+    "group": "process",
+    "anchor": "#part4",
+    "explain": "Single evaluations follow emotion; joint evaluation reveals what really matters. Ask “Compared with what?”",
+    "example": "Put two phones (or two stocks) in one table before choosing."
+   },
+   {
+    "label": "Ask “Would I buy it today?”",
+    "score": 75,
+    "group": "money",
+    "anchor": "#part4",
+    "explain": "Ignore the purchase price (sunk cost) and ownership (endowment) — judge the position fresh.",
+    "example": "Down 30% and you wouldn’t buy it now? Then don’t hold it to break even."
+   },
+   {
+    "label": "Get independent views first",
+    "score": 72,
+    "group": "process",
+    "anchor": "#part1",
+    "explain": "Collect judgments before discussion so errors don’t correlate and the first speaker doesn’t anchor everyone.",
+    "example": "Team members write their estimates before the meeting."
+   },
+   {
+    "label": "Write your estimate first",
+    "score": 68,
+    "group": "habit",
+    "anchor": "#part2",
+    "explain": "Commit to your own number before you see an asking price or forecast, then adjust deliberately.",
+    "example": "Value the house yourself before reading the listing price."
+   },
+   {
+    "label": "Expect regression to the mean",
+    "score": 64,
+    "group": "habit",
+    "anchor": "#part2",
+    "explain": "After an extreme result, predict something closer to average — and don’t invent causes.",
+    "example": "Don’t buy last year’s top fund just because it topped the chart."
+   },
+   {
+    "label": "Reframe: kept vs. lost",
+    "score": 60,
+    "group": "habit",
+    "anchor": "#part4",
+    "explain": "Restate a choice in both frames to see if your preference flips.",
+    "example": "“Keeps 90% of jobs” = “cuts 10% of jobs.”"
+   },
+   {
+    "label": "Sleep on it when tired",
+    "score": 55,
+    "group": "habit",
+    "anchor": "#part1",
+    "explain": "Fatigue, hunger and strong emotion let System 1 run unchecked; delay big decisions.",
+    "example": "No trades after 11 pm or right after a big loss."
+   }
+  ]
+ }
+}

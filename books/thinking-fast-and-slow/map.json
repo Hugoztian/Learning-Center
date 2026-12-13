@@ -1,0 +1,290 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Thinking, Fast and Slow knowledge map for assets/viz.js. Five pillars = the five parts / episodes; click any node to jump to its part.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Thinking,",
+   "Fast & Slow"
+  ],
+  "title": "Thinking, Fast and Slow",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "A fast, automatic System 1 runs most of your life and builds confident stories from whatever it sees; a slow, effortful System 2 can check it — but is lazy and must be called in deliberately.",
+  "example": "“Nothing in life is as important as you think it is while you are thinking about it.”"
+ },
+ "pillars": [
+  {
+   "id": "p1",
+   "label": [
+    "Two Systems"
+   ],
+   "title": "Two Systems",
+   "chip": "Part I · Two Systems",
+   "anchor": "#part1",
+   "explain": "System 1 is fast, automatic and effortless; System 2 is slow, effortful and lazy. Most judgments are System 1’s, endorsed without a check.",
+   "example": "2 + 2 answers itself; 17 × 24 makes your pupils dilate.",
+   "link": "Part I introduces the two characters.",
+   "children": [
+    {
+     "id": "s12",
+     "label": "System 1 vs 2",
+     "title": "System 1 vs. System 2",
+     "explain": "System 1 reads faces, finishes phrases and drives an empty road on autopilot. System 2 does sums, compares options and follows rules — slowly.",
+     "example": "Bat and ball cost $1.10; the bat costs $1 more. System 1 shouts “10 cents”; the answer is 5 cents.",
+     "link": "The book’s two characters."
+    },
+    {
+     "id": "lazy",
+     "label": "Lazy Controller",
+     "title": "The Lazy Controller",
+     "explain": "System 2 is effortful, so it tends to endorse System 1’s answer instead of checking it. Busy, tired or distracted people check even less.",
+     "example": "Approving a trade at the end of a long day without re-reading the numbers.",
+     "link": "Why errors slip through."
+    },
+    {
+     "id": "ease",
+     "label": "Cognitive Ease",
+     "title": "Cognitive Ease",
+     "explain": "Familiar, clear, repeated things feel true and safe. Ease breeds trust and liking; strain switches on System 2.",
+     "example": "A rumour heard three times feels like a fact (illusory-truth effect).",
+     "link": "Why familiar feels true."
+    },
+    {
+     "id": "wysiati",
+     "label": "WYSIATI",
+     "title": "What You See Is All There Is",
+     "explain": "System 1 builds the best story from the information at hand and ignores what is missing. Confidence depends on coherence, not on how much you know.",
+     "example": "One glowing article about a company and you feel you “understand” it.",
+     "link": "Jumping to conclusions."
+    },
+    {
+     "id": "subst",
+     "label": "Substitution",
+     "title": "Substitution",
+     "explain": "Faced with a hard question, System 1 quietly answers an easier one and you don’t notice the swap.",
+     "example": "“Is this company a good investment?” becomes “Do I like its app?”",
+     "link": "Answering an easier question."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "label": [
+    "Heuristics",
+    "& Biases"
+   ],
+   "title": "Heuristics & Biases",
+   "chip": "Part II · Heuristics & Biases",
+   "anchor": "#part2",
+   "explain": "Mental shortcuts that usually work but err predictably: we trust small samples, anchor on random numbers, judge by what comes to mind and ignore base rates.",
+   "example": "A random wheel number (10 vs. 65) shifts people’s estimates of an unrelated figure.",
+   "link": "Part II catalogues the shortcuts.",
+   "children": [
+    {
+     "id": "small",
+     "label": "Small Numbers",
+     "title": "The Law of Small Numbers",
+     "explain": "Small samples swing to extremes, so we see patterns and causes in what is mostly noise.",
+     "example": "The best and worst-performing schools are both disproportionately small schools.",
+     "link": "Randomness looks meaningful."
+    },
+    {
+     "id": "anchor",
+     "label": "Anchoring",
+     "title": "Anchoring",
+     "explain": "Any number you consider before estimating pulls your estimate toward it — even when it is obviously irrelevant.",
+     "example": "“Was $2,400, now $1,499” makes $1,499 feel cheap.",
+     "link": "The pull of the first number."
+    },
+    {
+     "id": "avail",
+     "label": "Availability",
+     "title": "Availability & Cascades",
+     "explain": "We judge how common or risky something is by how easily examples come to mind. Media coverage can snowball into an availability cascade.",
+     "example": "After a plane crash, people drive 8 hours instead — a far riskier choice.",
+     "link": "Vivid beats frequent."
+    },
+    {
+     "id": "base",
+     "label": "Base-Rate Neglect",
+     "title": "Base Rates, Tom W & Linda",
+     "explain": "A vivid description (representativeness) overrides the statistics. Adding detail makes a story more plausible but less probable (Linda).",
+     "example": "“Linda is a bank teller and feminist” feels likelier than “bank teller” — it can’t be.",
+     "link": "Stories beat statistics."
+    },
+    {
+     "id": "regress",
+     "label": "Regression to Mean",
+     "title": "Regression to the Mean",
+     "explain": "Extreme results are partly luck, so the next result tends to be closer to average. We invent causes for what is just regression.",
+     "example": "Last year’s top fund is usually ordinary this year.",
+     "link": "Success = talent + luck."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Overconfidence"
+   ],
+   "title": "Overconfidence",
+   "chip": "Part III · Overconfidence",
+   "anchor": "#part3",
+   "explain": "We understand the past less than we think, predict the future worse than we think, and feel sure where no skill exists.",
+   "example": "Stock pickers’ year-to-year rankings barely correlate — yet they feel skilled.",
+   "link": "Part III is about the limits of knowing.",
+   "children": [
+    {
+     "id": "hind",
+     "label": "Hindsight & Narrative",
+     "title": "Hindsight & the Narrative Fallacy",
+     "explain": "After the fact, outcomes look inevitable and we build neat stories that overrate skill and underrate luck. We judge decisions by results (outcome bias).",
+     "example": "“Everyone knew the bubble would burst” — after it burst.",
+     "link": "The illusion of understanding."
+    },
+    {
+     "id": "skill",
+     "label": "Illusion of Skill",
+     "title": "The Illusion of Validity & Skill",
+     "explain": "Confidence comes from a coherent story, not from accuracy. In noisy fields like stock picking, much apparent skill is luck.",
+     "example": "25 advisers’ yearly rankings: average correlation ≈ 0.01 — essentially chance.",
+     "link": "Feeling sure ≠ being right."
+    },
+    {
+     "id": "formula",
+     "label": "Formulas > Intuition",
+     "title": "Formulas vs. Intuition",
+     "explain": "Simple, consistent scoring rules beat expert judgment in noisy environments, because humans are inconsistent.",
+     "example": "Scoring a candidate on 6 traits beats a 20-minute “gut feel” interview.",
+     "link": "Algorithms beat gut feel."
+    },
+    {
+     "id": "expert",
+     "label": "Earned Intuition",
+     "title": "When Expert Intuition Works",
+     "explain": "Trust intuition only in regular environments with lots of practice and fast feedback — chess, firefighting — not markets or long-range politics.",
+     "example": "A fire commander senses danger; a pundit forecasting an election does not.",
+     "link": "Intuition is recognition."
+    },
+    {
+     "id": "outside",
+     "label": "Outside View",
+     "title": "Outside View, Planning Fallacy & Premortem",
+     "explain": "Plans focus on the best case (inside view). Start from how similar projects actually went, then run a premortem on why yours failed.",
+     "example": "A curriculum planned for 2 years took 8 — similar teams’ record predicted it.",
+     "link": "Base rates and premortems."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Choices",
+    "& Risk"
+   ],
+   "title": "Choices & Risk",
+   "chip": "Part IV · Choices & Prospect Theory",
+   "anchor": "#part4",
+   "explain": "Prospect theory: we judge gains and losses from a reference point, losses hurt about twice as much as gains please, and we overweight small probabilities.",
+   "example": "Most people refuse a coin toss that pays $150 on heads and costs $100 on tails.",
+   "link": "Part IV is how we really choose.",
+   "children": [
+    {
+     "id": "loss",
+     "label": "Loss Aversion",
+     "title": "Prospect Theory & Loss Aversion",
+     "explain": "Outcomes are felt as gains or losses from a reference point, with diminishing sensitivity, and losses loom ~2× larger.",
+     "example": "A $100 loss stings about as much as a $200 gain pleases.",
+     "link": "The S-shaped value curve."
+    },
+    {
+     "id": "endow",
+     "label": "Endowment Effect",
+     "title": "The Endowment Effect",
+     "explain": "Owning something makes giving it up feel like a loss, so we demand more to sell than we’d pay to buy.",
+     "example": "Mug owners asked about twice what buyers would pay.",
+     "link": "Ownership inflates value."
+    },
+    {
+     "id": "four",
+     "label": "Fourfold Pattern",
+     "title": "The Fourfold Pattern & Rare Events",
+     "explain": "High vs. low probability × gains vs. losses produces four risk attitudes — and vivid rare events get overweighted.",
+     "example": "We buy lottery tickets and overpriced extended warranties.",
+     "link": "Certainty & possibility effects."
+    },
+    {
+     "id": "frame",
+     "label": "Narrow Framing",
+     "title": "Narrow Framing & Risk Policies",
+     "explain": "Judging each risk in isolation makes us too cautious; broad frames and pre-set policies fix it.",
+     "example": "Check long-term investments quarterly, not daily.",
+     "link": "Think like a trader."
+    },
+    {
+     "id": "sunk",
+     "label": "Sunk Cost & Regret",
+     "title": "Keeping Score: Sunk Costs & Regret",
+     "explain": "We keep mental accounts, hate closing them at a loss, throw good money after bad, and fear the regret of action.",
+     "example": "Averaging down on a falling share just to “get back to even.”",
+     "link": "Mental accounts."
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "label": [
+    "Two Selves"
+   ],
+   "title": "Two Selves",
+   "chip": "Part V · Two Selves",
+   "anchor": "#part5",
+   "explain": "An experiencing self lives each moment; a remembering self keeps score and makes the choices — using peaks and endings, not totals.",
+   "example": "People chose to repeat a longer cold-water trial because it ended less badly.",
+   "link": "Part V and the conclusions.",
+   "children": [
+    {
+     "id": "selves",
+     "label": "Two Selves",
+     "title": "Experiencing vs. Remembering Self",
+     "explain": "The experiencing self answers “How is it now?”; the remembering self answers “How was it?” — and it makes the decisions.",
+     "example": "A great concert “ruined” by a screech at the end.",
+     "link": "Who decides."
+    },
+    {
+     "id": "peakend",
+     "label": "Peak-End Rule",
+     "title": "Peak-End Rule & Duration Neglect",
+     "explain": "Memory rates an experience by its most intense moment and its end; how long it lasted barely counts.",
+     "example": "60 s cold + 30 s slightly warmer is remembered as better than 60 s cold.",
+     "link": "The cold-water trial."
+    },
+    {
+     "id": "story",
+     "label": "Life as a Story",
+     "title": "Life as a Story",
+     "explain": "We care about the story of our life, especially its ending, more than the sum of its moments.",
+     "example": "Would you take a holiday if every photo and memory were erased afterwards?",
+     "link": "Plan your endings."
+    },
+    {
+     "id": "focus",
+     "label": "Focusing Illusion",
+     "title": "The Focusing Illusion",
+     "explain": "Whatever you are thinking about seems more important to happiness than it really is.",
+     "example": "Midwesterners imagine Californians are happier because of the weather — they aren’t.",
+     "link": "Nothing is as important as you think."
+    },
+    {
+     "id": "held",
+     "label": "What Held Up",
+     "title": "What Held Up (2011 → 2023)",
+     "explain": "Ch. 4 behavioural priming and ego depletion failed to replicate; the core of System 1/2, heuristics and prospect theory stands. 2023: happiness keeps rising with income for most people.",
+     "example": "Kahneman’s 2017 note: he placed too much faith in underpowered priming studies.",
+     "link": "Science updates."
+    }
+   ]
+  }
+ ]
+}

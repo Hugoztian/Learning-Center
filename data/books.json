@@ -161,6 +161,64 @@
       "map": "books/smart-brevity/#knowledge-map",
       "flows": "books/smart-brevity/#interactive-flows",
       "dateRead": "2026-10-23"
+    },
+    {
+      "number": 3,
+      "slug": "thinking-fast-and-slow",
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "description": "Nobel laureate Daniel Kahneman shows that a fast, automatic System 1 runs most of your life, building confident stories from whatever it sees, while a slow, lazy System 2 rarely checks it. Across 38 chapters he maps the predictable errors that follow — anchoring, availability, overconfidence, loss aversion, framing and the peak-end rule — and how to slow down when it matters, from everyday choices to investing.",
+      "categories": [
+        "systems",
+        "investing",
+        "strategy"
+      ],
+      "href": "books/thinking-fast-and-slow/",
+      "cover": "books/thinking-fast-and-slow/cover.jpg",
+      "status": "available",
+      "chapters": 38,
+      "chaptersLabel": "5 parts · 38 chapters",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production",
+        "length": "5 eps · ~73 min"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part I · Two Systems",
+          "hook": "A fast, automatic mind runs most of your life and builds confident stories from whatever it sees.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Part II · Heuristics & Biases",
+          "hook": "Anchors, vivid memories, and good stories beat statistics.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 3,
+          "label": "Part III · Overconfidence",
+          "hook": "Feeling sure is not evidence; trust intuition only where it was earned.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 4,
+          "label": "Part IV · Choices & Prospect Theory",
+          "hook": "Losses hurt about twice as much as equal gains please.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 5,
+          "label": "Part V · Two Selves",
+          "hook": "You live in the moment but choose by memory.",
+          "anchor": "#part5"
+        }
+      ],
+      "coverStyle": "teal",
+      "map": "books/thinking-fast-and-slow/#knowledge-map",
+      "flows": "books/thinking-fast-and-slow/#interactive-flows",
+      "dateRead": "2016-05-24"
     }
   ]
 }
