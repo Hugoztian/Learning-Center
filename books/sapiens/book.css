@@ -100,3 +100,8 @@
   .web-hint{display:inline}
   .mm-host.mm-web{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
 }
+/* Docked explanation card for the spider-web map: sits below the map, never over a node */
+.web-dock-slot{margin-top:12px}
+.web-dock-slot:empty{display:none}
+.vizpop.web-dock{position:static;width:auto;max-width:none;transform:none;pointer-events:auto;box-shadow:var(--shadow)}
+.mm-host.mm-web g.node.tapped rect,.mm-host.mm-web g.node.tapped circle{stroke-width:3.5;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--teal) 70%,transparent))}

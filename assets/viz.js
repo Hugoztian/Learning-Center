@@ -14,12 +14,13 @@ function reduced(){ return !!(window.matchMedia && matchMedia('(prefers-reduced-
 var Pop=(function(){
   var n=document.createElement('div'); n.className='vizpop'; n.id='vizPop'; n.setAttribute('role','tooltip'); document.body.appendChild(n);
   var cur={pinned:false,go:null,onHide:null,sy:0};
+  var dockClose=false;
   function render(c,pinned){
     var s='<div class="vp-head"><b>'+esc(c.title)+'</b>'+(c.chip?'<span class="vp-chip" style="--c:'+esc(c.color||'var(--teal)')+'">'+esc(c.chip)+'</span>':'')+'</div>';
     if(c.readout) s+='<div class="vp-read">'+esc(c.readout)+'</div>';
     if(c.explain) s+='<p class="vp-exp">'+esc(c.explain)+'</p>';
     if(c.example) s+='<div class="vp-ex"><span>'+esc(c.exLabel||'Example')+'</span>'+esc(c.example)+'</div>';
-    if(pinned){ s+='<div class="vp-actions">'+(c.go?'<button type="button" class="vp-go">'+esc(c.goLabel||'Jump to chapter →')+'</button>':'')+'<button type="button" class="vp-x">Close</button></div>'; }
+    if(pinned||dockClose){ s+='<div class="vp-actions">'+(c.go?'<button type="button" class="vp-go">'+esc(c.goLabel||'Jump to chapter →')+'</button>':'')+'<button type="button" class="vp-x">Close</button></div>'; }
     else if(c.hint){ s+='<div class="vp-hint">'+esc(c.hint)+'</div>'; }
     return s;
   }
@@ -58,12 +59,68 @@ var Pop=(function(){
     });
     return {host:host,x0:x0,y0:y0,C:C,cols:cols,rows:rows,w:w,own:own,key:[vw,vh,Math.round(window.scrollX),Math.round(window.scrollY)].join('|'),last:null,lastEl:null};
   }
+  /* ---- opt-in behaviour for spider-web maps (host.mm-web) only ---- */
+  function isWeb(host){ return !!(host && host.classList && host.classList.contains('mm-web')); }
+  function rectsOf(host,sel){ return [].map.call(host.querySelectorAll(sel),function(t){ return t.getBoundingClientRect(); }).filter(function(r){ return r.width>0 && r.height>0; }); }
+  function nodeRects(host){ return [].map.call(host.querySelectorAll('g.node'),function(g){ return (g.querySelector('rect,circle')||g).getBoundingClientRect(); }); }
+  function hits(x,y,w,h,list,pad){ pad=pad||0; for(var i=0;i<list.length;i++){ var r=list[i]; if(x<r.right+pad && x+w>r.left-pad && y<r.bottom+pad && y+h>r.top-pad) return true; } return false; }
+  var dockHost=null, spacer=null;
+  function undock(){
+    if(!dockHost) return;
+    n.classList.remove('web-dock'); n.style.position=''; n.style.width=''; n.style.maxWidth=''; n.style.left=''; n.style.top='';
+    if(n.parentNode!==document.body) document.body.appendChild(n);
+    if(spacer && spacer.parentNode) spacer.parentNode.removeChild(spacer);
+    spacer=null; dockHost=null; dockClose=false;
+  }
+  /* Docked card: sits in normal flow directly below the map card, so it can never cover a node. */
+  function dock(host,pinned){
+    var card=host.closest('.viz-card')||host;
+    if(dockHost!==host){
+      undock();
+      dockHost=host;
+      spacer=document.createElement('div'); spacer.className='web-dock-slot';
+      card.parentNode.insertBefore(spacer,card.nextSibling);
+      spacer.appendChild(n);
+    }
+    dockClose=!pinned;
+    if(!pinned && !n.querySelector('.vp-x')){ var a=document.createElement('div'); a.className='vp-actions'; a.innerHTML='<button type="button" class="vp-x">Close</button>'; n.appendChild(a); }
+    n.classList.add('web-dock'); n.classList.toggle('pinned',true);
+    n.style.position='static'; n.style.left=''; n.style.top=''; n.style.width='auto'; n.style.maxWidth='none';
+  }
+  /* Web placement: scan the whole viewport on a fine grid; a spot that touches any node is rejected.
+     Among node-free spots prefer ones that also miss the part labels, then the closest to the node. */
+  function placeWeb(rect,pt,el,host){
+    var vw=document.documentElement.clientWidth, vh=window.innerHeight, m=8;
+    n.style.maxWidth=Math.min(320,vw-2*m)+'px'; n.style.left='0px'; n.style.top='0px';
+    var w=n.offsetWidth, h=n.offsetHeight;
+    var ax=rect?rect.left+rect.width/2:pt.x, ay=rect?rect.top+rect.height/2:pt.y;
+    var nodes=nodeRects(host), labs=rectsOf(host,'.web-label text');
+    if(vw<=640){ return false; }
+    var best=null, bestLab=null, step=6;
+    for(var y=m; y<=vh-h-m+0.5; y+=step) for(var x=m; x<=vw-w-m+0.5; x+=step){
+      if(hits(x,y,w,h,nodes,6)) continue;
+      var d=Math.hypot(x+w/2-ax,y+h/2-ay);
+      if(!best||d<best.d) best={x:x,y:y,d:d};
+      if(!hits(x,y,w,h,labs,4) && (!bestLab||d<bestLab.d)) bestLab={x:x,y:y,d:d};
+    }
+    var pick=bestLab||best;
+    if(!pick) return false;
+    n.style.left=Math.round(pick.x)+'px'; n.style.top=Math.round(pick.y)+'px';
+    return true;
+  }
   function place(pt,rect,el){
     var vw=document.documentElement.clientWidth, vh=window.innerHeight, m=8, top0=72;
     n.style.maxWidth=Math.min(320,vw-2*m)+'px'; n.style.left='0px'; n.style.top='0px';
     var w=n.offsetWidth, h=n.offsetHeight;
     var ax=rect?rect.left+rect.width/2:pt.x, ay=rect?rect.top+rect.height/2:pt.y;
-    var host=hostOf(el,rect?{x:ax,y:ay}:pt), key=[vw,vh,Math.round(window.scrollX),Math.round(window.scrollY)].join('|');
+    var host=hostOf(el,rect?{x:ax,y:ay}:pt);
+    if(isWeb(host)){
+      if(dockHost && dockHost!==host) undock();
+      if(placeWeb(rect,pt,el,host)){ if(dockHost) undock(); return; }
+      dock(host,cur.pinned); return;
+    }
+    if(dockHost) undock();
+    var key=[vw,vh,Math.round(window.scrollX),Math.round(window.scrollY)].join('|');
     if(!hm || hm.host!==host || hm.key!==key) hm=buildMap(host);
     var narrow=vw<700, xlo=narrow?m:Math.max(m,ax-w-300), xhi=narrow?vw-w-m:Math.min(vw-w-m,ax+300), ylo=narrow?top0:Math.max(top0,ay-h-260), yhi=narrow?vh-h-m:Math.min(vh-h-m,ay+260);
     if(xhi<xlo){ xlo=xhi=clamp(ax-w/2,m,Math.max(m,vw-w-m)); } if(yhi<ylo){ ylo=yhi=clamp(ay-h/2,m,Math.max(m,vh-h-m)); }
@@ -88,6 +145,7 @@ var Pop=(function(){
   }
   function show(c,o){
     o=o||{}; cur.pinned=!!o.pinned; cur.el=o.el||null; cur.go=c.go||null; cur.onHide=o.onHide||null; cur.sy=window.scrollY; cur.t=Date.now();
+    dockClose=false;
     n.innerHTML=render(c,cur.pinned); n.classList.toggle('pinned',cur.pinned);
     place(o.pt,o.rect||null,o.el||null); n.classList.add('on'); n.setAttribute('aria-hidden','false');
   }
@@ -96,16 +154,17 @@ var Pop=(function(){
     if(cur.pinned && !force) return;
     if(force) hm=null;
     var cb=cur.onHide; cur.pinned=false; cur.onHide=null; cur.go=null;
-    n.classList.remove('on','pinned'); n.setAttribute('aria-hidden','true'); if(cb) cb();
+    n.classList.remove('on','pinned'); n.setAttribute('aria-hidden','true'); if(dockHost) undock(); if(cb) cb();
   }
   n.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
+    if(dockHost && !cur.pinned && b.classList.contains('vp-x')){ hide(true); return; }
     if(Date.now()-(cur.t||0)<450) return; /* ignore the ghost click that follows the tap which opened the popover */
     if(b.classList.contains('vp-go') && cur.go){ var g=cur.go; hide(true); g(); } else if(b.classList.contains('vp-x')){ hide(true); }
   });
   document.addEventListener('pointerdown',function(e){ if(cur.pinned && !n.contains(e.target) && !(e.target.closest && e.target.closest('.vz-t'))) hide(true); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(true); });
-  window.addEventListener('scroll',function(){ if(n.classList.contains('on') && Math.abs(window.scrollY-cur.sy)>36) hide(true); },{passive:true});
+  window.addEventListener('scroll',function(){ if(dockHost) return; if(n.classList.contains('on') && Math.abs(window.scrollY-cur.sy)>36) hide(true); },{passive:true});
   return {show:show,move:move,hide:hide,node:n,isOn:function(){return n.classList.contains('on');}};
 })();
 
@@ -134,7 +193,8 @@ function bindTip(g,o){
     if(touch){
       if(pinnedEl===g){ Pop.hide(true); if(o.go) o.go(); return; }
       if(o.enter) o.enter(); pinnedEl=g;
-      Pop.show(content(true),{rect:g.getBoundingClientRect(),el:g,pinned:true,onHide:function(){ if(pinnedEl===g) pinnedEl=null; if(o.leave) o.leave(); }});
+      var wh=g.closest('.mm-host'); if(wh && wh.classList.contains('mm-web')){ [].forEach.call(wh.querySelectorAll('g.node.tapped'),function(q){ q.classList.remove('tapped'); }); g.classList.add('tapped'); }
+      Pop.show(content(true),{rect:g.getBoundingClientRect(),el:g,pinned:true,onHide:function(){ if(pinnedEl===g) pinnedEl=null; g.classList.remove('tapped'); if(o.leave) o.leave(); }});
     } else if(o.go){ Pop.hide(true); if(o.leave) o.leave(); o.go(); }
   });
 }
