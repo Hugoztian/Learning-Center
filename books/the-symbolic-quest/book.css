@@ -221,3 +221,46 @@
 .psy-svg .t-lbl.fs18{font-size:18px}.psy-svg .t-lbl.fs17{font-size:17px}.psy-svg .t-lbl.fs16{font-size:16px}.psy-svg .t-lbl.fs15{font-size:15px}.psy-svg .t-lbl.fs12{font-size:12px;letter-spacing:.08em}
 .psy-svg .t-sub.fs14{font-size:14px}.psy-svg .t-sub.fs13{font-size:13px}.psy-svg .t-sub.fs12{font-size:12px}.psy-svg .t-sub.fs10{font-size:10.5px}
 .psy-flow.hl .flow-line,.psy-flow.pin .flow-line{stroke-width:4.2;opacity:1;animation-duration:.7s}
+
+/* ===== Map of the Psyche v3: gear & machinery styling + slow rotation (Symbolic Quest only) ===== */
+/* blueprint grid and rivets */
+.psy-svg .bp-bg{pointer-events:none}
+.psy-svg .bp-grid{fill:none;stroke:color-mix(in srgb,var(--teal) 11%,transparent);stroke-width:.6}
+.psy-svg .bp-grid-major{stroke:color-mix(in srgb,var(--teal) 16%,transparent);stroke-width:.9}
+.psy-svg .rivets{pointer-events:none}
+.psy-svg .rivets circle{fill:color-mix(in srgb,var(--panel) 70%,var(--mut));stroke:color-mix(in srgb,var(--mut) 80%,transparent);stroke-width:1}
+.psy-svg .rivets-persona circle{fill:color-mix(in srgb,var(--panel) 75%,var(--pc2,#4f5bd5));stroke:color-mix(in srgb,var(--pc2,#4f5bd5) 80%,var(--panel))}
+.psy-svg .node-rim{fill:none;stroke-width:1.1;stroke-dasharray:2 3;pointer-events:none}
+.psy-svg .rim-ego{stroke:color-mix(in srgb,var(--teal) 60%,transparent)}
+.psy-svg .rim-shadow{stroke:color-mix(in srgb,var(--pc3,#b4472f) 55%,transparent)}
+
+/* gears */
+.psy-svg .gear{stroke-linejoin:round}
+.psy-svg .gear-teeth{pointer-events:none}
+.psy-svg .ring-teeth{fill:color-mix(in srgb,var(--gold) 22%,var(--panel));stroke:var(--gold);stroke-width:1.3;stroke-linejoin:round}
+.psy-svg .gear-spin{pointer-events:none}
+.psy-svg .fly-rim{fill:none;stroke:color-mix(in srgb,var(--gold) 55%,transparent);stroke-width:1.2}
+.psy-svg .self-hub{fill:color-mix(in srgb,var(--gold) 6%,var(--panel));stroke:color-mix(in srgb,var(--gold) 45%,transparent);stroke-width:1;pointer-events:none}
+.psy-svg .mandala circle{fill:color-mix(in srgb,var(--gold) 8%,var(--panel))}
+.psy-part.c-complex .shell{stroke-dasharray:none;stroke-linejoin:round}
+
+/* chain / drive-shaft look on the flow links: the moving dashes read as chain links */
+.psy-svg .flow-line.chain{stroke-linecap:butt;stroke-dasharray:7 3 2 3}
+.psy-svg .flow-line.chain.thin{stroke-dasharray:5 3 1.5 3}
+@keyframes psyChain{to{stroke-dashoffset:-30}}
+.psy-svg .flow-line.chain{animation-name:psyChain}
+
+/* rotation: each gear turns around its own centre */
+.psy-svg .gear-c1,.psy-svg .gear-c2,.psy-svg .gear-c3,.psy-svg .gear-spin,.psy-svg .self-gear{transform-box:fill-box;transform-origin:center}
+@keyframes sqCW{to{transform:rotate(360deg)}}
+@keyframes sqCCW{to{transform:rotate(-360deg)}}
+/* Complexes: middle large gear (12 teeth) clockwise 36 s; the two smaller 8-tooth gears counter-clockwise 24 s (speed ∝ 1/teeth) */
+.psy-svg .gear-c1{animation:sqCCW 24s linear infinite}
+.psy-svg .gear-c2{animation:sqCW 36s linear infinite}
+.psy-svg .gear-c3{animation:sqCCW 24s linear infinite}
+/* Self: central flywheel gear + spokes + 8 nodes clockwise 48 s; outer ring gear counter-clockwise 120 s */
+.psy-svg .spin-self,.psy-svg .self-gear{animation:sqCW 48s linear infinite}
+.psy-svg .spin-outer{animation:sqCCW 120s linear infinite}
+@media (prefers-reduced-motion:reduce){
+  .psy-svg .gear-c1,.psy-svg .gear-c2,.psy-svg .gear-c3,.psy-svg .gear-spin,.psy-svg .self-gear,.psy-svg .flow-line.chain{animation:none}
+}
