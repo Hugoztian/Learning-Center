@@ -1,0 +1,120 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Sapiens knowledge map, Part Four. Pillars = this part’s chapter groups; children = their core concepts. The whole-book data is in map.json.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Part Four",
+   "Scientific"
+  ],
+  "title": "Part Four: The Scientific Revolution (Chapters 14–17)",
+  "chip": "Part Four · Chapters 14–17",
+  "anchor": "#part7",
+  "explain": "The Scientific Revolution: Chapters 14–17.",
+  "example": "Scientific Revolution (about 500 years ago): Admission of ignorance, rapid growth of power through science, empire and capital."
+ },
+ "pillars": [
+  {
+   "id": "ep7",
+   "label": [
+    "The Discovery",
+    "of Ignorance"
+   ],
+   "title": "The Discovery of Ignorance",
+   "chip": "Part Four · Chapters 14–15",
+   "anchor": "#part7",
+   "explain": "Modern science began with admitting ignorance, which made the ideal of progress possible.",
+   "example": "New Mexico, July 1945: the first atomic bomb shows what the Scientific Revolution can do.",
+   "link": "Part Four, Chapters 14–15.",
+   "children": [
+    {
+     "id": "c25",
+     "label": "Discovery of Ignorance",
+     "title": "The Discovery of Ignorance",
+     "anchor": "#part7",
+     "explain": "Modern science differs from earlier knowledge traditions because it openly admits ignorance.",
+     "example": "A doctor saying “We don’t know yet, so let’s run a trial” rather than “The ancient texts say”.",
+     "link": "Admitting ignorance made progress thinkable (Progress and the Gilgamesh Project)."
+    },
+    {
+     "id": "c26",
+     "label": "Progress & Gilgamesh",
+     "title": "Progress and the Gilgamesh Project",
+     "anchor": "#part7",
+     "explain": "Once people believed research could uncover new knowledge and powers, they began to believe the future could be better than the past: the modern ideal of progress.",
+     "example": "Funding research into ageing as if it were a disease to treat, rather than accepting it as fate.",
+     "link": "Belief in a better future is also what unlocks Credit (Chapters 16–17)."
+    },
+    {
+     "id": "c27",
+     "label": "The Empty Map",
+     "title": "The Empty Map (The Conqueror’s Mindset)",
+     "anchor": "#part7",
+     "explain": "Earlier world maps filled unknown regions with familiar places or imaginary monsters.",
+     "example": "A business that treats unexplored markets as opportunities to investigate rather than places to ignore.",
+     "link": "Exploration and conquest were paid for by the Science–Empire–Capital Loop."
+    },
+    {
+     "id": "c28",
+     "label": "Science–Empire–Capital",
+     "title": "The Science–Empire–Capital Loop",
+     "anchor": "#part7",
+     "explain": "Science rarely gets funded for truth alone.",
+     "example": "Governments fund artificial intelligence research for national security while tech companies fund it for market dominance.",
+     "link": "Capitalism (Chapters 16–17) is the money engine of this loop."
+    }
+   ]
+  },
+  {
+   "id": "ep8",
+   "label": [
+    "Capitalist Creed",
+    "& Industry"
+   ],
+   "title": "The Capitalist Creed and the Wheels of Industry",
+   "chip": "Part Four · Chapters 16–17",
+   "anchor": "#part8",
+   "explain": "Capitalism rests on credit, which is trust that the future will be better.",
+   "example": "A baker, a builder and a banker show how money can be created out of trust in tomorrow.",
+   "link": "Part Four, Chapters 16–17.",
+   "children": [
+    {
+     "id": "c29",
+     "label": "Credit & Trust",
+     "title": "Credit and Trust in the Future",
+     "anchor": "#part8",
+     "explain": "For most of history credit was scarce, because people did not believe the future would be better than the present and the economic pie seemed fixed.",
+     "example": "A mortgage.",
+     "link": "The Capitalist Creed turns that trust into a moral rule: reinvest and grow."
+    },
+    {
+     "id": "c30",
+     "label": "The Capitalist Creed",
+     "title": "The Capitalist Creed",
+     "anchor": "#part8",
+     "explain": "Adam Smith’s The Wealth of Nations (1776) argued that self-interested profit, when reinvested, increases everyone’s wealth.",
+     "example": "Shareholders who demand growth every quarter, even from a company that is already very profitable.",
+     "link": "Growth needs energy and raw materials, which Energy Conversion and Industrial Farming supplied."
+    },
+    {
+     "id": "c31",
+     "label": "Energy & Factory Farms",
+     "title": "Energy Conversion and Industrial Farming",
+     "anchor": "#part8",
+     "explain": "Harari describes the Industrial Revolution as a revolution in energy conversion.",
+     "example": "Supermarket shelves stocked all year round with cheap chicken and eggs from industrial farms.",
+     "link": "Mass production needs mass buying, which the Consumerist Ethic supplies."
+    },
+    {
+     "id": "c32",
+     "label": "The Consumerist Ethic",
+     "title": "The Consumerist Ethic",
+     "anchor": "#part8",
+     "explain": "For most of history, ethical systems praised frugality.",
+     "example": "Black Friday sales and “buy now, pay later” apps.",
+     "link": "Consumer tribes are one of the Imagined Communities in Chapters 18–20, and the Afterword."
+    }
+   ]
+  }
+ ]
+}

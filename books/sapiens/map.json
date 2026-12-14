@@ -1,0 +1,476 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Sapiens knowledge map for assets/viz.js. Nine pillars = the nine chapter groups of the book, four core concepts each; click any node to jump to its part of the learning guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Sapiens"
+  ],
+  "title": "Sapiens: A Brief History of Humankind",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "Homo sapiens came to rule the planet because it is the only animal that can create and believe shared fictions (gods, nations, money, laws, companies), which let huge numbers of strangers cooperate flexibly. Yet the power this brought has not clearly made individual humans happier.",
+  "example": "Three revolutions: Cognitive (about 70,000 years ago), Agricultural (about 12,000 years ago) and Scientific (about 500 years ago)."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "An Animal of",
+    "No Significance"
+   ],
+   "title": "An Animal of No Significance",
+   "chip": "Part One · Chapters 1–2",
+   "anchor": "#part1",
+   "explain": "Sapiens beat the other humans and came to dominate the planet not through strength but through the Cognitive Revolution.",
+   "example": "A hundred thousand years ago there were several kinds of human. Today there is only one. Why us?",
+   "link": "Part One, Chapters 1–2.",
+   "children": [
+    {
+     "id": "c1",
+     "label": "The Human Family",
+     "title": "The Human Family",
+     "anchor": "#part1",
+     "explain": "“Human” properly means any member of the genus Homo.",
+     "example": "Imagine your cousins disappeared from every family photo, and after a while you started telling yourself you were an only child.",
+     "link": "What let Sapiens outlast its cousins was the Cognitive Revolution."
+    },
+    {
+     "id": "c2",
+     "label": "Cognitive Revolution",
+     "title": "The Cognitive Revolution",
+     "anchor": "#part1",
+     "explain": "Between about 70,000 and 30,000 years ago, Sapiens began producing boats, oil lamps, bows and arrows, needles and art, and left clear evidence of trade and religion.",
+     "example": "A forager telling her band exactly where she saw a lion is like a group chat telling everyone exactly where the traffic jam is and how to avoid it.",
+     "link": "Above all, the new language was used to talk about other people (Gossip and the 150 Limit)."
+    },
+    {
+     "id": "c3",
+     "label": "Gossip & the 150 Limit",
+     "title": "Gossip and the 150 Limit",
+     "anchor": "#part1",
+     "explain": "Harari’s second theory is that Sapiens language evolved mainly for gossip.",
+     "example": "A family business of 40 people runs on everyone knowing everyone.",
+     "link": "The “something more” is Shared Fictions."
+    },
+    {
+     "id": "c4",
+     "label": "Shared Fictions",
+     "title": "Shared Fictions (Imagined Realities)",
+     "anchor": "#part1",
+     "explain": "Sapiens can create stories about things that exist only in our collective imagination, such as gods, nations, money, human rights and companies, and can believe them together.",
+     "example": "A football league.",
+     "link": "Agricultural societies scaled these fictions up into Imagined Orders (Chapters 6–8)."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "Life Before",
+    "Farming"
+   ],
+   "title": "Life Before Farming",
+   "chip": "Part One · Chapters 3–4",
+   "anchor": "#part2",
+   "explain": "Our instincts were shaped by tens of thousands of years of foraging.",
+   "example": "The reason you finish the whole bag of crisps may be a tree full of figs on the savannah.",
+   "link": "Part One, Chapters 3–4.",
+   "children": [
+    {
+     "id": "c5",
+     "label": "The Forager Mind",
+     "title": "The Forager Mind",
+     "anchor": "#part2",
+     "explain": "For almost all of our species’ history Sapiens lived by foraging, so evolutionary psychologists argue that our instincts were shaped for that world.",
+     "example": "Finishing a whole bag of crisps after a full dinner.",
+     "link": "The Agricultural Revolution suddenly forced this forager body into a farmer’s life (the Agricultural Trap)."
+    },
+    {
+     "id": "c6",
+     "label": "Original Affluence",
+     "title": "The Original Affluent Society",
+     "anchor": "#part2",
+     "explain": "Harari argues that many ancient foragers lived better than most of the peasants who came after them.",
+     "example": "A week of berries, nuts, fish, snails and game, compared with a peasant eating wheat porridge almost every day.",
+     "link": "This baseline is what makes the Agricultural Trap look like a bad trade."
+    },
+    {
+     "id": "c7",
+     "label": "Not Noble, Not Savage",
+     "title": "Neither Noble nor Savage",
+     "anchor": "#part2",
+     "explain": "Harari rejects both the romantic and the brutal stereotypes of foragers.",
+     "example": "Asking “what were medieval people like?” has no single answer.",
+     "link": "These same humans, armed with the Cognitive Revolution, caused the Flood."
+    },
+    {
+     "id": "c8",
+     "label": "The Flood",
+     "title": "The Flood (Sapiens as Ecological Serial Killer)",
+     "anchor": "#part2",
+     "explain": "Wherever Sapiens arrived, large animals tended to disappear.",
+     "example": "Mammoths survived on remote Wrangel Island in the Arctic thousands of years after they had vanished elsewhere, until humans arrived.",
+     "link": "The Agricultural Revolution began the second extinction wave (Chapter 5 and the opening of Chapter 6)."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "label": [
+    "History’s",
+    "Biggest Fraud"
+   ],
+   "title": "History’s Biggest Fraud",
+   "chip": "Part Two · Chapter 5 and the opening of Chapter 6",
+   "anchor": "#part3",
+   "explain": "The Agricultural Revolution increased total food and population but made the average person’s life harder.",
+   "example": "Wheat was once a wild grass in a small corner of the Middle East. How did it get humans to spread it across the world?",
+   "link": "Part Two, Chapter 5 and the opening of Chapter 6.",
+   "children": [
+    {
+     "id": "c9",
+     "label": "The Agricultural Trap",
+     "title": "The Agricultural Trap (Wheat Domesticated Us)",
+     "anchor": "#part3",
+     "explain": "Farming increased the total amount of food, but Harari argues that the average farmer worked harder, ate a poorer diet and suffered more disease and injury.",
+     "example": "A small team that grows into a big company.",
+     "link": "Göbekli Tepe suggests myths may have helped spring the trap (The Temple Before the Village)."
+    },
+    {
+     "id": "c10",
+     "label": "Temple Before Village",
+     "title": "The Temple Before the Village",
+     "anchor": "#part3",
+     "explain": "Göbekli Tepe, in south-eastern Turkey, is a group of monumental structures with carved stone pillars built around 9500 BC by foragers, before farming had taken hold there.",
+     "example": "A town that grows up around an annual pilgrimage.",
+     "link": "It is Shared Fictions (Chapters 1–2) at work, and it foreshadows Imagined Orders (Chapters 6–8)."
+    },
+    {
+     "id": "c11",
+     "label": "The Luxury Trap",
+     "title": "The Luxury Trap",
+     "anchor": "#part3",
+     "explain": "Harari’s general rule is that luxuries tend to become necessities and create new obligations.",
+     "example": "The smartphone you bought to save time, which now delivers work messages at midnight.",
+     "link": "It explains why the Agricultural Trap was so hard to escape."
+    },
+    {
+     "id": "c12",
+     "label": "Success vs Suffering",
+     "title": "Evolutionary Success vs Individual Suffering",
+     "anchor": "#part3",
+     "explain": "Evolution measures success by the number of copies of DNA, not by happiness.",
+     "example": "There are vast numbers of farmed chickens, yet many individual birds spend their lives in cramped conditions.",
+     "link": "The same gap returns with industrial farming (Chapters 16–17) and in the Happiness Question (Chapters 18–20, and the Afterword)."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "label": [
+    "Building",
+    "Pyramids"
+   ],
+   "title": "Building Pyramids",
+   "chip": "Part Two · Chapters 6–8",
+   "anchor": "#part4",
+   "explain": "Large societies run on imagined orders that are intersubjective: real because millions believe in them.",
+   "example": "Two famous documents, about 3,500 years apart, both claim universal justice and contradict each other completely.",
+   "link": "Part Two, Chapters 6–8.",
+   "children": [
+    {
+     "id": "c13",
+     "label": "Imagined Orders",
+     "title": "Imagined Orders",
+     "anchor": "#part4",
+     "explain": "Large societies depend on shared beliefs about how people should live together.",
+     "example": "The belief that every teenager needs a private bedroom feels natural, but it reflects a modern belief in individualism built into how houses are designed.",
+     "link": "Three Levels of Reality explains what kind of “real” these orders are."
+    },
+    {
+     "id": "c14",
+     "label": "Three Levels of Reality",
+     "title": "Three Levels of Reality",
+     "anchor": "#part4",
+     "explain": "Harari distinguishes three kinds of reality.",
+     "example": "The euro.",
+     "link": "Writing and Bureaucracy let intersubjective orders record and enforce their rules."
+    },
+    {
+     "id": "c15",
+     "label": "Writing & Bureaucracy",
+     "title": "Writing and Bureaucracy",
+     "anchor": "#part4",
+     "explain": "The human brain is poor at storing the masses of numbers that kingdoms need, such as taxes, payments and property.",
+     "example": "A company’s HR database.",
+     "link": "Records and categories also fix social ranks in place, as with Imagined Hierarchies."
+    },
+    {
+     "id": "c16",
+     "label": "Imagined Hierarchies",
+     "title": "Imagined Hierarchies (“There is No Justice in History”)",
+     "anchor": "#part4",
+     "explain": "Complex societies have always had hierarchies of caste, race, gender and class, usually presented as natural but actually rooted in shared myths.",
+     "example": "A hiring rule that favours graduates of a few elite schools.",
+     "link": "Hierarchies are imagined orders full of contradictions, and Chapters 9–11 show how such contradictions drive change."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "label": [
+    "Arrow, Money",
+    "& Empires"
+   ],
+   "title": "The Arrow of History, Money and Empires",
+   "chip": "Part Three · Chapters 9–11",
+   "anchor": "#part5",
+   "explain": "Despite their contradictions, cultures move towards unity, driven by three universal orders.",
+   "example": "When the Spanish arrived in Mexico, the Aztecs could not understand their obsession with gold.",
+   "link": "Part Three, Chapters 9–11.",
+   "children": [
+    {
+     "id": "c17",
+     "label": "The Arrow of History",
+     "title": "Cultural Contradictions and the Arrow of History",
+     "anchor": "#part5",
+     "explain": "Cultures are full of contradictions, and those conflicts drive change.",
+     "example": "A farmer in Kenya and a programmer in Singapore use the same global money system.",
+     "link": "Money is the most universal of the three orders."
+    },
+    {
+     "id": "c18",
+     "label": "Money as Mutual Trust",
+     "title": "Money as Mutual Trust",
+     "anchor": "#part5",
+     "explain": "Money is anything people are willing to use to represent the value of other things so they can exchange goods and services.",
+     "example": "You accept a banknote from a total stranger because you trust the next stranger will accept it from you.",
+     "link": "Empires, the second universal order, spread and guaranteed money across vast territories."
+    },
+    {
+     "id": "c19",
+     "label": "Empire & Imperial Cycle",
+     "title": "Empire and the Imperial Cycle",
+     "anchor": "#part5",
+     "explain": "Harari defines an empire by two features.",
+     "example": "A former colony that runs its parliament, courts and universities in the former coloniser’s language.",
+     "link": "The imperial cycle points towards the Global Empire."
+    },
+    {
+     "id": "c20",
+     "label": "The Global Empire",
+     "title": "The Global Empire",
+     "anchor": "#part5",
+     "explain": "Since ancient rulers like Cyrus the Great of Persia, who presented his conquests as being for the benefit of all his subjects, empires have spread a vision of one order for all humankind.",
+     "example": "Executives, scientists and aid workers from dozens of countries who have more in common with each other than with many fellow citizens back home.",
+     "link": "Universal religions (Chapters 12–13) offered a parallel vision of one order for everyone."
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "label": [
+    "Gods, Ideologies",
+    "& Hindsight"
+   ],
+   "title": "Gods, Ideologies and Hindsight",
+   "chip": "Part Three · Chapters 12–13",
+   "anchor": "#part6",
+   "explain": "Religion, meaning belief in a superhuman order that legitimises norms, was a key unifier.",
+   "example": "In AD 306 Christianity was a minority sect. Could anyone have predicted what came next?",
+   "link": "Part Three, Chapters 12–13.",
+   "children": [
+    {
+     "id": "c21",
+     "label": "Superhuman Order",
+     "title": "Religion as a Superhuman Order",
+     "anchor": "#part6",
+     "explain": "Harari defines religion as a system of human norms and values founded on belief in a superhuman order.",
+     "example": "A fan who believes in one true team but also keeps lucky rituals and talks about “curses”.",
+     "link": "Natural-Law Religions keep the superhuman order but drop the gods."
+    },
+    {
+     "id": "c22",
+     "label": "Natural-Law Religions",
+     "title": "Natural-Law Religions (Buddhism and Humanism)",
+     "anchor": "#part6",
+     "explain": "Some religions put natural laws rather than gods at the centre.",
+     "example": "Saying “human rights are sacred” is, in Harari’s framing, a statement of faith in a superhuman order, not a biological fact.",
+     "link": "Developments in the life sciences challenge liberal humanism’s belief in a free inner self, a thread that returns in Chapters 18–20, and the Afterword."
+    },
+    {
+     "id": "c23",
+     "label": "Hindsight Fallacy",
+     "title": "The Hindsight Fallacy",
+     "anchor": "#part6",
+     "explain": "Once we know how events turned out, they seem inevitable.",
+     "example": "Looking back, a career or friendship can feel “meant to be”, even though at the time a dozen things could have turned out differently.",
+     "link": "Level-Two Chaos explains why history can’t be predicted either."
+    },
+    {
+     "id": "c24",
+     "label": "Level-Two Chaos",
+     "title": "Level-Two Chaos",
+     "anchor": "#part6",
+     "explain": "Level-one chaos (weather) ignores predictions; level-two chaos (markets, politics) reacts to them.",
+     "example": "If everyone expected a crash tomorrow, they would sell today.",
+     "link": "The Discovery of Ignorance (Chapters 14–15) also begins by admitting what we don’t know."
+    }
+   ]
+  },
+  {
+   "id": "ep7",
+   "label": [
+    "The Discovery",
+    "of Ignorance"
+   ],
+   "title": "The Discovery of Ignorance",
+   "chip": "Part Four · Chapters 14–15",
+   "anchor": "#part7",
+   "explain": "Modern science began with admitting ignorance, which made the ideal of progress possible.",
+   "example": "New Mexico, July 1945: the first atomic bomb shows what the Scientific Revolution can do.",
+   "link": "Part Four, Chapters 14–15.",
+   "children": [
+    {
+     "id": "c25",
+     "label": "Discovery of Ignorance",
+     "title": "The Discovery of Ignorance",
+     "anchor": "#part7",
+     "explain": "Modern science differs from earlier knowledge traditions because it openly admits ignorance.",
+     "example": "A doctor saying “We don’t know yet, so let’s run a trial” rather than “The ancient texts say”.",
+     "link": "Admitting ignorance made progress thinkable (Progress and the Gilgamesh Project)."
+    },
+    {
+     "id": "c26",
+     "label": "Progress & Gilgamesh",
+     "title": "Progress and the Gilgamesh Project",
+     "anchor": "#part7",
+     "explain": "Once people believed research could uncover new knowledge and powers, they began to believe the future could be better than the past: the modern ideal of progress.",
+     "example": "Funding research into ageing as if it were a disease to treat, rather than accepting it as fate.",
+     "link": "Belief in a better future is also what unlocks Credit (Chapters 16–17)."
+    },
+    {
+     "id": "c27",
+     "label": "The Empty Map",
+     "title": "The Empty Map (The Conqueror’s Mindset)",
+     "anchor": "#part7",
+     "explain": "Earlier world maps filled unknown regions with familiar places or imaginary monsters.",
+     "example": "A business that treats unexplored markets as opportunities to investigate rather than places to ignore.",
+     "link": "Exploration and conquest were paid for by the Science–Empire–Capital Loop."
+    },
+    {
+     "id": "c28",
+     "label": "Science–Empire–Capital",
+     "title": "The Science–Empire–Capital Loop",
+     "anchor": "#part7",
+     "explain": "Science rarely gets funded for truth alone.",
+     "example": "Governments fund artificial intelligence research for national security while tech companies fund it for market dominance.",
+     "link": "Capitalism (Chapters 16–17) is the money engine of this loop."
+    }
+   ]
+  },
+  {
+   "id": "ep8",
+   "label": [
+    "Capitalist Creed",
+    "& Industry"
+   ],
+   "title": "The Capitalist Creed and the Wheels of Industry",
+   "chip": "Part Four · Chapters 16–17",
+   "anchor": "#part8",
+   "explain": "Capitalism rests on credit, which is trust that the future will be better.",
+   "example": "A baker, a builder and a banker show how money can be created out of trust in tomorrow.",
+   "link": "Part Four, Chapters 16–17.",
+   "children": [
+    {
+     "id": "c29",
+     "label": "Credit & Trust",
+     "title": "Credit and Trust in the Future",
+     "anchor": "#part8",
+     "explain": "For most of history credit was scarce, because people did not believe the future would be better than the present and the economic pie seemed fixed.",
+     "example": "A mortgage.",
+     "link": "The Capitalist Creed turns that trust into a moral rule: reinvest and grow."
+    },
+    {
+     "id": "c30",
+     "label": "The Capitalist Creed",
+     "title": "The Capitalist Creed",
+     "anchor": "#part8",
+     "explain": "Adam Smith’s The Wealth of Nations (1776) argued that self-interested profit, when reinvested, increases everyone’s wealth.",
+     "example": "Shareholders who demand growth every quarter, even from a company that is already very profitable.",
+     "link": "Growth needs energy and raw materials, which Energy Conversion and Industrial Farming supplied."
+    },
+    {
+     "id": "c31",
+     "label": "Energy & Factory Farms",
+     "title": "Energy Conversion and Industrial Farming",
+     "anchor": "#part8",
+     "explain": "Harari describes the Industrial Revolution as a revolution in energy conversion.",
+     "example": "Supermarket shelves stocked all year round with cheap chicken and eggs from industrial farms.",
+     "link": "Mass production needs mass buying, which the Consumerist Ethic supplies."
+    },
+    {
+     "id": "c32",
+     "label": "The Consumerist Ethic",
+     "title": "The Consumerist Ethic",
+     "anchor": "#part8",
+     "explain": "For most of history, ethical systems praised frugality.",
+     "example": "Black Friday sales and “buy now, pay later” apps.",
+     "link": "Consumer tribes are one of the Imagined Communities in Chapters 18–20, and the Afterword."
+    }
+   ]
+  },
+  {
+   "id": "ep9",
+   "label": [
+    "Happily Ever",
+    "After?"
+   ],
+   "title": "Happily Ever After? The End of Homo Sapiens",
+   "chip": "Part Four · Chapters 18–20, and the Afterword",
+   "anchor": "#part9",
+   "explain": "Modern life is in constant upheaval.",
+   "example": "Before railways, every town kept its own time. Two centuries later, a rabbit was engineered to glow green.",
+   "link": "Part Four, Chapters 18–20, and the Afterword.",
+   "children": [
+    {
+     "id": "c33",
+     "label": "A Permanent Revolution",
+     "title": "A Permanent Revolution (State, Market and Imagined Communities)",
+     "anchor": "#part9",
+     "explain": "In the modern era, change itself became constant, and industrial time, from train timetables to factory shifts, reorganised daily life.",
+     "example": "Using an app for a ride, a delivery service for dinner and an insurer for emergencies, where your great-grandparents would have relied on relatives and neighbours.",
+     "link": "Did all of this make us happier? That is the Happiness Question."
+    },
+    {
+     "id": "c34",
+     "label": "The Happiness Question",
+     "title": "The Happiness Question",
+     "anchor": "#part9",
+     "explain": "Harari asks whether our new power has made us happier, a question he says historians have largely ignored.",
+     "example": "You are thrilled by a pay rise for a few weeks, and then the new salary simply feels normal.",
+     "link": "Bioengineering may soon let us manipulate that biochemistry directly (Intelligent Design and the Singularity)."
+    },
+    {
+     "id": "c35",
+     "label": "Intelligent Design",
+     "title": "Intelligent Design and the Singularity",
+     "anchor": "#part9",
+     "explain": "After about four billion years of natural selection, Harari argues, Sapiens is starting to replace it with intelligent design, meaning deliberate human engineering, along three paths.",
+     "example": "Gene therapies and advanced prosthetics already blur the line between healing people and upgrading them.",
+     "link": "It sets up the final question in The Animal that Became a God."
+    },
+    {
+     "id": "c36",
+     "label": "Animal Became a God",
+     "title": "The Animal that Became a God",
+     "anchor": "#part9",
+     "explain": "In 70,000 years Sapiens went from an insignificant animal to something with almost god-like power over the planet.",
+     "example": "If parents could choose their children’s traits, they would have to decide what they value in the first place.",
+     "link": "It loops back to the Happiness Question: power without clear goals does not guarantee well-being."
+    }
+   ]
+  }
+ ]
+}

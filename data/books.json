@@ -903,6 +903,540 @@
         }
       ],
       "map": "books/misbehaving/#knowledge-map"
+    },
+    {
+      "number": 7,
+      "slug": "sapiens",
+      "title": "Sapiens",
+      "subtitle": "A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "description": "Homo sapiens came to rule the planet because it is the only animal that can create and believe shared fictions (gods, nations, money, laws, companies), which let huge numbers of strangers cooperate flexibly. Yet the power this brought has not clearly made individual humans happier.",
+      "categories": [
+        "history",
+        "systems"
+      ],
+      "href": "books/sapiens/",
+      "cover": "books/sapiens/cover.jpg",
+      "status": "available",
+      "chapters": 20,
+      "chaptersLabel": "4 parts · 20 chapters",
+      "guideStatus": "ready",
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part One, Chapters 1–2 · The Human Family",
+          "hook": "We’re not the only humans. We’re the last ones standing.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Part One, Chapters 1–2 · The Human Family",
+          "hook": "Neanderthals had the muscles; Sapiens had the network.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Part One, Chapters 1–2 · The Human Family",
+          "hook": "Some Neanderthal DNA is in many of us, so the cousins never fully left.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Part One, Chapters 1–2 · The Cognitive Revolution",
+          "hook": "Monkeys say “lion!” Sapiens says where it is, where it’s heading and who saw it.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Part One, Chapters 1–2 · The Cognitive Revolution",
+          "hook": "Same body, new software, about 70,000 years ago.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Part One, Chapters 1–2 · Gossip and the 150 Limit",
+          "hook": "Gossip is glue for about 150 people.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 7,
+          "label": "Part One, Chapters 1–2 · Gossip and the 150 Limit",
+          "hook": "Past 150, you need a story, not just a reputation.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 8,
+          "label": "Part One, Chapters 1–2 · Shared Fictions",
+          "hook": "A lion is real without you. Peugeot isn’t.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 9,
+          "label": "Part One, Chapters 1–2 · Shared Fictions",
+          "hook": "Fiction isn’t fake. It’s shared.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 10,
+          "label": "Part One, Chapters 1–2 · Shared Fictions",
+          "hook": "Change the story and the society changes, no new genes needed.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 11,
+          "label": "Part One, Chapters 3–4 · The Forager Mind",
+          "hook": "Your snack cravings are on forager time.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Part One, Chapters 3–4 · The Forager Mind",
+          "hook": "Eat the figs before the baboons do.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 13,
+          "label": "Part One, Chapters 3–4 · The Original Affluent Society",
+          "hook": "More menu, less work, fewer germs.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 14,
+          "label": "Part One, Chapters 3–4 · The Original Affluent Society",
+          "hook": "Low life expectancy came from child deaths, not short adult lives.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 15,
+          "label": "Part One, Chapters 3–4 · Neither Noble nor Savage",
+          "hook": "Not noble, not savage, just human.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 16,
+          "label": "Part One, Chapters 3–4 · Neither Noble nor Savage",
+          "hook": "Ask “which foragers?” before “what were foragers like?”",
+          "anchor": "#part2"
+        },
+        {
+          "n": 17,
+          "label": "Part One, Chapters 3–4 · The Flood",
+          "hook": "Wherever Sapiens walked, the giants stopped walking.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 18,
+          "label": "Part One, Chapters 3–4 · The Flood",
+          "hook": "The first extinction wave came on foot, not by factory.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 19,
+          "label": "Part One, Chapters 3–4 · The Flood",
+          "hook": "Slow breeders, fearless prey, fire on the land.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 20,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Agricultural Trap",
+          "hook": "We didn’t domesticate wheat. Wheat domesticated us.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 21,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Agricultural Trap",
+          "hook": "More food, more people, harder lives.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 22,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Agricultural Trap",
+          "hook": "Every step made sense, and none could be undone.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 23,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Temple Before the Village",
+          "hook": "First the temple, then the village?",
+          "anchor": "#part3"
+        },
+        {
+          "n": 24,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Temple Before the Village",
+          "hook": "Myths may have planted the first fields.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 25,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Luxury Trap",
+          "hook": "Today’s luxury is tomorrow’s necessity.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 26,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Luxury Trap",
+          "hook": "Email was meant to save time.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 27,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · Evolutionary Success vs Individual Suffering",
+          "hook": "Evolution counts copies, not smiles.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 28,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · Evolutionary Success vs Individual Suffering",
+          "hook": "The most successful species can have the saddest lives.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 29,
+          "label": "Part Two, Chapters 6–8 · Imagined Orders",
+          "hook": "Hammurabi and Jefferson: both sure, both imagined.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 30,
+          "label": "Part Two, Chapters 6–8 · Imagined Orders",
+          "hook": "It’s built into your walls and your wishes.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 31,
+          "label": "Part Two, Chapters 6–8 · Three Levels of Reality",
+          "hook": "Objective: the rock. Subjective: the imaginary friend. Intersubjective: the euro.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 32,
+          "label": "Part Two, Chapters 6–8 · Three Levels of Reality",
+          "hook": "One doubter can’t kill money; millions can.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 33,
+          "label": "Part Two, Chapters 6–8 · Three Levels of Reality",
+          "hook": "You can only swap a myth for another myth.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 34,
+          "label": "Part Two, Chapters 6–8 · Writing and Bureaucracy",
+          "hook": "The first known name may belong to an accountant.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 35,
+          "label": "Part Two, Chapters 6–8 · Writing and Bureaucracy",
+          "hook": "Writing began with counting, not poetry.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 36,
+          "label": "Part Two, Chapters 6–8 · Writing and Bureaucracy",
+          "hook": "Bureaucracy is memory outsourced to clay.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 37,
+          "label": "Part Two, Chapters 6–8 · Imagined Hierarchies",
+          "hook": "Biology enables, culture forbids.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 38,
+          "label": "Part Two, Chapters 6–8 · Imagined Hierarchies",
+          "hook": "An accident becomes a rank, and the rank becomes “proof”.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 39,
+          "label": "Part Two, Chapters 6–8 · Imagined Hierarchies",
+          "hook": "Sex is biology; gender is culture.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 40,
+          "label": "Part Three, Chapters 9–11 · Cultural Contradictions and the Arrow of History",
+          "hook": "Contradiction is culture’s engine.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 41,
+          "label": "Part Three, Chapters 9–11 · Cultural Contradictions and the Arrow of History",
+          "hook": "Thousands of worlds became one.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 42,
+          "label": "Part Three, Chapters 9–11 · Cultural Contradictions and the Arrow of History",
+          "hook": "Merchants, conquerors, prophets: the three unifiers.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 43,
+          "label": "Part Three, Chapters 9–11 · Money as Mutual Trust",
+          "hook": "Money is trust you can carry.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 44,
+          "label": "Part Three, Chapters 9–11 · Money as Mutual Trust",
+          "hook": "Even non-smokers accepted cigarettes.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 45,
+          "label": "Part Three, Chapters 9–11 · Money as Mutual Trust",
+          "hook": "Enemies who share no god still share a coin.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 46,
+          "label": "Part Three, Chapters 9–11 · Empire and the Imperial Cycle",
+          "hook": "Many peoples, no fixed border, endless appetite.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 47,
+          "label": "Part Three, Chapters 9–11 · Empire and the Imperial Cycle",
+          "hook": "Conquered today, carrying the culture tomorrow.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 48,
+          "label": "Part Three, Chapters 9–11 · Empire and the Imperial Cycle",
+          "hook": "Numantia is mourned in the conquerors’ language.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 49,
+          "label": "Part Three, Chapters 9–11 · The Global Empire",
+          "hook": "The next empire may have no capital city.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 50,
+          "label": "Part Three, Chapters 9–11 · The Global Empire",
+          "hook": "“Us” keeps getting bigger.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 51,
+          "label": "Part Three, Chapters 12–13 · Religion as a Superhuman Order",
+          "hook": "A religion needs a superhuman order, not necessarily a god.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 52,
+          "label": "Part Three, Chapters 12–13 · Religion as a Superhuman Order",
+          "hook": "Spirits, then gods, then one God, plus a Devil and some saints.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 53,
+          "label": "Part Three, Chapters 12–13 · Natural-Law Religions",
+          "hook": "Buddhism swaps gods for natural law: craving causes suffering.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 54,
+          "label": "Part Three, Chapters 12–13 · Natural-Law Religions",
+          "hook": "Liberals, socialists, nationalists: believers too.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 55,
+          "label": "Part Three, Chapters 12–13 · The Hindsight Fallacy",
+          "hook": "The closer you look, the less inevitable it seems.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 56,
+          "label": "Part Three, Chapters 12–13 · The Hindsight Fallacy",
+          "hook": "In AD 306, nobody would have bet on the Christians.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 57,
+          "label": "Part Three, Chapters 12–13 · Level-Two Chaos",
+          "hook": "Weather ignores forecasts. Markets don’t.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 58,
+          "label": "Part Three, Chapters 12–13 · Level-Two Chaos",
+          "hook": "We study history to widen our options, not to predict.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 59,
+          "label": "Part Four, Chapters 14–15 · The Discovery of Ignorance",
+          "hook": "Science begins with “we don’t know”.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 60,
+          "label": "Part Four, Chapters 14–15 · The Discovery of Ignorance",
+          "hook": "Observation, mathematics, power.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 61,
+          "label": "Part Four, Chapters 14–15 · Progress and the Gilgamesh Project",
+          "hook": "Lightning was once God’s anger; then it became electricity.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 62,
+          "label": "Part Four, Chapters 14–15 · Progress and the Gilgamesh Project",
+          "hook": "The Gilgamesh Project treats death as a technical problem.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 63,
+          "label": "Part Four, Chapters 14–15 · The Empty Map",
+          "hook": "A blank space on a map is an invitation.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 64,
+          "label": "Part Four, Chapters 14–15 · The Empty Map",
+          "hook": "Zheng He came, saw and went home. Europe stayed.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 65,
+          "label": "Part Four, Chapters 14–15 · The Science–Empire–Capital Loop",
+          "hook": "Knowledge, guns and money in a loop.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 66,
+          "label": "Part Four, Chapters 14–15 · The Science–Empire–Capital Loop",
+          "hook": "Cook’s ship carried telescopes and the future of a continent.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 67,
+          "label": "Part Four, Chapters 16–17 · Credit and Trust in the Future",
+          "hook": "Credit is trust in tomorrow.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 68,
+          "label": "Part Four, Chapters 16–17 · Credit and Trust in the Future",
+          "hook": "The pie can grow, so borrow against the bigger pie.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 69,
+          "label": "Part Four, Chapters 16–17 · The Capitalist Creed",
+          "hook": "Profit reinvested is the gospel of growth.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 70,
+          "label": "Part Four, Chapters 16–17 · The Capitalist Creed",
+          "hook": "Free markets don’t police themselves.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 71,
+          "label": "Part Four, Chapters 16–17 · Energy Conversion and Industrial Farming",
+          "hook": "We aren’t short of energy, only of ways to convert it.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 72,
+          "label": "Part Four, Chapters 16–17 · Energy Conversion and Industrial Farming",
+          "hook": "The chick on the conveyor belt still has feelings.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 73,
+          "label": "Part Four, Chapters 16–17 · The Consumerist Ethic",
+          "hook": "The rich invest, the rest buy.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 74,
+          "label": "Part Four, Chapters 16–17 · The Consumerist Ethic",
+          "hook": "Overeat, then buy the diet: a double win for consumerism.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 75,
+          "label": "Part Four, Chapters 18–20, and the Afterword · A Permanent Revolution",
+          "hook": "Your grandparents called a cousin. You call an app.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 76,
+          "label": "Part Four, Chapters 18–20, and the Afterword · A Permanent Revolution",
+          "hook": "Freedom from family, dependence on institutions.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 77,
+          "label": "Part Four, Chapters 18–20, and the Afterword · A Permanent Revolution",
+          "hook": "Millions of strangers, one anthem.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 78,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Happiness Question",
+          "hook": "Happiness = reality measured against expectations.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 79,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Happiness Question",
+          "hook": "The raise wears off.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 80,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Happiness Question",
+          "hook": "Stop chasing the feeling (the Buddhist answer).",
+          "anchor": "#part9"
+        },
+        {
+          "n": 81,
+          "label": "Part Four, Chapters 18–20, and the Afterword · Intelligent Design and the Singularity",
+          "hook": "From natural selection to human selection.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 82,
+          "label": "Part Four, Chapters 18–20, and the Afterword · Intelligent Design and the Singularity",
+          "hook": "Bio, cyborg, code: three roads out of Homo sapiens.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 83,
+          "label": "Part Four, Chapters 18–20, and the Afterword · Intelligent Design and the Singularity",
+          "hook": "Past the singularity, today’s words stop working.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 84,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Animal that Became a God",
+          "hook": "From no significance to near-omnipotence in 70,000 years.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 85,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Animal that Became a God",
+          "hook": "Not “what do we want to become?” but “what do we want to want?”",
+          "anchor": "#part9"
+        }
+      ],
+      "coverStyle": "gold",
+      "dateRead": "2016-08-09",
+      "datePublished": "2011",
+      "map": "books/sapiens/#knowledge-map"
     }
   ]
 }

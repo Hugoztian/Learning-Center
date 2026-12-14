@@ -42,7 +42,7 @@
 
     // Live video status: a book's video/status.json overrides the JSON flag once the MP4 is dropped in.
     var statusChecks = books.map(function(b){
-      if(!b.href) return Promise.resolve();
+      if(!b.href || !b.video) return Promise.resolve(); /* guide-only books have no video/status.json */
       return fetch(b.href+'video/status.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(s){
         if(s && typeof s.ready==='boolean'){ b.video=b.video||{}; b.video.status = s.ready ? 'ready' : (b.video.status||'production'); }
       }).catch(function(){});
@@ -90,7 +90,7 @@
         var eps = Array.isArray(b.episodes) ? b.episodes.filter(function(e){ return e && e.num!=null; }) : [];
         var multi = eps.length>1;
         var ready = multi ? (videoReady(b) && eps.every(function(e){ return e.ready===true; })) : videoReady(b);
-        var vid = ready
+        var vid = !b.video ? '' : ready
           ? '<a class="btn secondary" href="'+href+'#video">▶ Watch Video'+(multi?' · '+eps.length+' eps':'')+'</a>'
           : '<a class="btn secondary pending" href="'+href+'#video" title="The video is still being produced">▶ Watch Video <small>(soon)</small></a>';
         return '<article class="rcard" data-slug="'+esc(b.slug)+'">'

@@ -1,0 +1,120 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Sapiens knowledge map, Part One. Pillars = this part’s chapter groups; children = their core concepts. The whole-book data is in map.json.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Part One",
+   "Cognitive"
+  ],
+  "title": "Part One: The Cognitive Revolution",
+  "chip": "Part One · Chapters 1–4",
+  "anchor": "#part1",
+  "explain": "The Cognitive Revolution: Chapters 1–4.",
+  "example": "Cognitive Revolution (about 70,000 years ago): New language and imagination; large-scale cooperation through shared myths."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "An Animal of",
+    "No Significance"
+   ],
+   "title": "An Animal of No Significance",
+   "chip": "Part One · Chapters 1–2",
+   "anchor": "#part1",
+   "explain": "Sapiens beat the other humans and came to dominate the planet not through strength but through the Cognitive Revolution.",
+   "example": "A hundred thousand years ago there were several kinds of human. Today there is only one. Why us?",
+   "link": "Part One, Chapters 1–2.",
+   "children": [
+    {
+     "id": "c1",
+     "label": "The Human Family",
+     "title": "The Human Family",
+     "anchor": "#part1",
+     "explain": "“Human” properly means any member of the genus Homo.",
+     "example": "Imagine your cousins disappeared from every family photo, and after a while you started telling yourself you were an only child.",
+     "link": "What let Sapiens outlast its cousins was the Cognitive Revolution."
+    },
+    {
+     "id": "c2",
+     "label": "Cognitive Revolution",
+     "title": "The Cognitive Revolution",
+     "anchor": "#part1",
+     "explain": "Between about 70,000 and 30,000 years ago, Sapiens began producing boats, oil lamps, bows and arrows, needles and art, and left clear evidence of trade and religion.",
+     "example": "A forager telling her band exactly where she saw a lion is like a group chat telling everyone exactly where the traffic jam is and how to avoid it.",
+     "link": "Above all, the new language was used to talk about other people (Gossip and the 150 Limit)."
+    },
+    {
+     "id": "c3",
+     "label": "Gossip & the 150 Limit",
+     "title": "Gossip and the 150 Limit",
+     "anchor": "#part1",
+     "explain": "Harari’s second theory is that Sapiens language evolved mainly for gossip.",
+     "example": "A family business of 40 people runs on everyone knowing everyone.",
+     "link": "The “something more” is Shared Fictions."
+    },
+    {
+     "id": "c4",
+     "label": "Shared Fictions",
+     "title": "Shared Fictions (Imagined Realities)",
+     "anchor": "#part1",
+     "explain": "Sapiens can create stories about things that exist only in our collective imagination, such as gods, nations, money, human rights and companies, and can believe them together.",
+     "example": "A football league.",
+     "link": "Agricultural societies scaled these fictions up into Imagined Orders (Chapters 6–8)."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "Life Before",
+    "Farming"
+   ],
+   "title": "Life Before Farming",
+   "chip": "Part One · Chapters 3–4",
+   "anchor": "#part2",
+   "explain": "Our instincts were shaped by tens of thousands of years of foraging.",
+   "example": "The reason you finish the whole bag of crisps may be a tree full of figs on the savannah.",
+   "link": "Part One, Chapters 3–4.",
+   "children": [
+    {
+     "id": "c5",
+     "label": "The Forager Mind",
+     "title": "The Forager Mind",
+     "anchor": "#part2",
+     "explain": "For almost all of our species’ history Sapiens lived by foraging, so evolutionary psychologists argue that our instincts were shaped for that world.",
+     "example": "Finishing a whole bag of crisps after a full dinner.",
+     "link": "The Agricultural Revolution suddenly forced this forager body into a farmer’s life (the Agricultural Trap)."
+    },
+    {
+     "id": "c6",
+     "label": "Original Affluence",
+     "title": "The Original Affluent Society",
+     "anchor": "#part2",
+     "explain": "Harari argues that many ancient foragers lived better than most of the peasants who came after them.",
+     "example": "A week of berries, nuts, fish, snails and game, compared with a peasant eating wheat porridge almost every day.",
+     "link": "This baseline is what makes the Agricultural Trap look like a bad trade."
+    },
+    {
+     "id": "c7",
+     "label": "Not Noble, Not Savage",
+     "title": "Neither Noble nor Savage",
+     "anchor": "#part2",
+     "explain": "Harari rejects both the romantic and the brutal stereotypes of foragers.",
+     "example": "Asking “what were medieval people like?” has no single answer.",
+     "link": "These same humans, armed with the Cognitive Revolution, caused the Flood."
+    },
+    {
+     "id": "c8",
+     "label": "The Flood",
+     "title": "The Flood (Sapiens as Ecological Serial Killer)",
+     "anchor": "#part2",
+     "explain": "Wherever Sapiens arrived, large animals tended to disappear.",
+     "example": "Mammoths survived on remote Wrangel Island in the Arctic thousands of years after they had vanished elsewhere, until humans arrived.",
+     "link": "The Agricultural Revolution began the second extinction wave (Chapter 5 and the opening of Chapter 6)."
+    }
+   ]
+  }
+ ]
+}
