@@ -38,7 +38,14 @@
       var m=s.match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
       return m ? (m[1]+'-'+(m[2]||'00')+'-'+(m[3]||'00')) : '0000-00-00';
     }
-    books.sort(function(a,b){ var k=dateSortKey(b).localeCompare(dateSortKey(a)); return k!==0 ? k : (b.number||0)-(a.number||0); });
+    // Sort: 'number' (Book #1 -> #N, default) or 'recent' (dateRead newest first, book number as tie-break). Choice is remembered in localStorage.
+    var SORT_KEY='lc-hub-sort';
+    function byNumber(a,b){ return ((a.number||0)-(b.number||0)); }
+    function byRecent(a,b){ var k=dateSortKey(b).localeCompare(dateSortKey(a)); return k!==0 ? k : (b.number||0)-(a.number||0); }
+    var sortMode='number';
+    try { var savedSort=localStorage.getItem(SORT_KEY); if(savedSort==='recent'||savedSort==='number') sortMode=savedSort; } catch(e){}
+    function applySort(){ books.sort(sortMode==='recent' ? byRecent : byNumber); }
+    applySort();
 
     // Live video status: a book's video/status.json overrides the JSON flag once the MP4 is dropped in.
     var statusChecks = books.map(function(b){
@@ -66,6 +73,7 @@
       }
 
       var state={ cat:'all', q:'', video:'all', hcat:'all', hq:'' };
+      var renderBooksPopList=function(){};
 
       function bookText(b){
         return norm([fullTitle(b), b.author, b.dateRead||'', formatDateRead(b.dateRead), b.description, (b.categories||[]).map(function(c){return catById[c]?catById[c].label:c;}).join(' '), (b.hooks||[]).map(function(h){return h.hook+' '+h.label;}).join(' ')].join(' '));
@@ -134,6 +142,38 @@
         $('hookReview').innerHTML = html || '<div class="empty">No memory hooks match.</div>';
       }
 
+      // ---- sort toggle in the results line (in normal flow, so it never covers cards or pop-outs)
+      (function(){
+        var line=document.querySelector('#view-library .results-line');
+        if(!line) return;
+        if(!document.getElementById('hubSortStyle')){
+          var st=document.createElement('style'); st.id='hubSortStyle';
+          st.textContent='.results-tools{display:inline-flex;align-items:center;gap:12px;margin-left:auto;flex-wrap:wrap}'
+            +'.sort-ctl{display:inline-flex;align-items:center;gap:7px}'
+            +'.sort-ctl .sort-lbl{font-size:.82rem;color:var(--mut)}'
+            +'.sort-seg{border-radius:9px}.sort-seg button{font-size:.8rem;padding:4px 10px;white-space:nowrap}'
+            +'.sort-seg button:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}'
+            +'@media (max-width:620px){.results-tools{margin-left:0;width:100%;justify-content:space-between}}';
+          document.head.appendChild(st);
+        }
+        var tools=document.createElement('div'); tools.className='results-tools';
+        var ctl=document.createElement('div'); ctl.className='sort-ctl';
+        ctl.innerHTML='<span class="sort-lbl" id="sortLbl">Sort</span><div class="seg sort-seg" id="sortSeg" role="group" aria-labelledby="sortLbl">'
+          +'<button type="button" data-sort="number">Book #</button>'
+          +'<button type="button" data-sort="recent">Recently read</button></div>';
+        var clear=$('clearFilters');
+        line.insertBefore(tools, clear);
+        tools.appendChild(ctl); tools.appendChild(clear);
+        function syncSortButtons(){ ctl.querySelectorAll('[data-sort]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.sort===sortMode)); }); }
+        syncSortButtons();
+        ctl.addEventListener('click', function(e){
+          var b=e.target.closest('[data-sort]'); if(!b || b.dataset.sort===sortMode) return;
+          sortMode=b.dataset.sort;
+          try { localStorage.setItem(SORT_KEY, sortMode); } catch(err){}
+          applySort(); syncSortButtons(); renderLibrary(); renderBooksPopList();
+        });
+      })();
+
       // ---- events
       $('catpills').addEventListener('click', function(e){ var b=e.target.closest('[data-cat]'); if(b){ state.cat=b.dataset.cat; renderLibrary(); } });
       $('hookCatpills').addEventListener('click', function(e){ var b=e.target.closest('[data-cat]'); if(b){ state.hcat=b.dataset.cat; renderHooks(); } });
@@ -169,12 +209,15 @@
         var stat=$('booksStat'), btn=$('booksStatBtn'), pop=$('booksPop'), list=$('booksPopList');
         if(!stat || !btn || !pop || !list) return;
         pop.hidden=false;
-        list.innerHTML = books.map(function(b){
-          var d=formatDateRead(b.dateRead);
-          return '<li role="none"><button type="button" class="books-pop-item" data-jump="'+esc(b.slug)+'">'
-            + '<span class="bp-n">#'+esc(b.number)+'</span><span><span class="bp-t">'+esc(fullTitle(b))+'</span>'
-            + '<span class="bp-m">'+esc(b.author||'')+(d?' · <span class="bp-d">'+esc(d)+'</span>':'')+'</span></span></button></li>';
-        }).join('');
+        renderBooksPopList = function(){
+          list.innerHTML = books.map(function(b){
+            var d=formatDateRead(b.dateRead);
+            return '<li role="none"><button type="button" class="books-pop-item" data-jump="'+esc(b.slug)+'">'
+              + '<span class="bp-n">#'+esc(b.number)+'</span><span><span class="bp-t">'+esc(fullTitle(b))+'</span>'
+              + '<span class="bp-m">'+esc(b.author||'')+(d?' · <span class="bp-d">'+esc(d)+'</span>':'')+'</span></span></button></li>';
+          }).join('');
+        };
+        renderBooksPopList();
         var closeTimer=null, pinned=false, hoverOpened=false, suppressFocusOpen=false;
         function isOpen(){ return stat.classList.contains('open'); }
         function open(){ clearTimeout(closeTimer); closeOtherPickers('books'); stat.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
