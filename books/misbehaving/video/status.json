@@ -1,11 +1,11 @@
 {
-  "ready": false,
+  "ready": true,
   "series": true,
-  "status": "coming-soon",
-  "total": "5 episodes",
+  "status": "ready",
+  "total": "5 episodes · 43:38",
   "poster": "cover.jpg",
-  "statusLabel": "Coming soon",
-  "note": "Coming soon: a 5-episode video series. No videos have been published yet; scripts are in review.",
+  "statusLabel": "Ready to watch",
+  "note": "All 5 episodes are live; each MP4 is under 100 MiB.",
   "episodes": [
     {
       "id": "ep1",
@@ -13,17 +13,19 @@
       "title": "Econs, Humans & Prospect Theory",
       "part": "Part I",
       "chapters": "Beginnings",
+      "length": "9:30",
       "hook": "Where you start, and what you own, quietly sets what things are worth.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
+      "ready": true,
+      "status": "ready",
+      "file": "ep1-econs-humans-and-prospect-theory.mp4",
       "anchor": "#part1",
       "covers": [
         "Wine you won’t sell or buy at $100",
         "Econs, Humans and SIFs",
         "Prospect theory and loss aversion",
         "The coffee-mug study; sunk costs"
-      ]
+      ],
+      "duration": "9:30"
     },
     {
       "id": "ep2",
@@ -31,17 +33,19 @@
       "title": "Mental Accounting & the Value of a Deal",
       "part": "Part II",
       "chapters": "Mental Accounting",
+      "length": "8:31",
       "hook": "A dollar isn’t always a dollar: the label on the bucket changes how you spend it.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
+      "ready": true,
+      "status": "ready",
+      "file": "ep2-mental-accounting-and-the-value-of-a-deal.mp4",
       "anchor": "#part2",
       "covers": [
         "Beer on the beach: resort vs shabby shop",
         "Acquisition vs transaction utility",
         "Mental budgets and the taxi drivers",
         "House money and paying by card"
-      ]
+      ],
+      "duration": "8:31"
     },
     {
       "id": "ep3",
@@ -49,17 +53,19 @@
       "title": "Self-Control & the Invisible Rules of Fairness",
       "part": "Parts III & IV",
       "chapters": "Self-Control · Working with Danny",
+      "length": "7:13",
       "hook": "Don’t fight temptation with willpower; remove the cashews. And respect unwritten fairness rules.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
+      "ready": true,
+      "status": "ready",
+      "file": "ep3-self-control-and-the-invisible-rules-of-fairness.mp4",
       "anchor": "#part3",
       "covers": [
         "The cashew bowl and the Planner–Doer model",
         "Present bias and commitment devices",
         "The snow-shovel survey and dual entitlement",
         "Ultimatum and Dictator games"
-      ]
+      ],
+      "duration": "7:13"
     },
     {
       "id": "ep4",
@@ -67,17 +73,19 @@
       "title": "Wall Street Madness & the Anomalies War",
       "part": "Parts V–VII",
       "chapters": "Profession · Finance · Chicago",
+      "length": "9:30",
       "hook": "The price can be wrong, and the smart money can’t always fix it. Educational only; not investment advice.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
+      "ready": true,
+      "status": "ready",
+      "file": "ep4-wall-street-madness-and-the-anomalies-war.mp4",
       "anchor": "#part6",
       "covers": [
         "3Com vs Palm: less than zero",
         "Limits to arbitrage; closed-end funds",
         "Bubbles and the beauty contest",
         "Myopic loss aversion; winner’s curse; the NFL draft"
-      ]
+      ],
+      "duration": "9:30"
     },
     {
       "id": "ep5",
@@ -85,17 +93,19 @@
       "title": "Choice Architecture, Nudges & Sludge",
       "part": "Part VIII",
       "chapters": "Helping Out",
+      "length": "8:54",
       "hook": "Design is never neutral: flip the default and cut the sludge.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
+      "ready": true,
+      "status": "ready",
+      "file": "ep5-choice-architecture-nudges-and-sludge.mp4",
       "anchor": "#part8",
       "covers": [
         "Auto-enrolment: 37% to 86%",
         "Libertarian paternalism and choice architecture",
         "Save More Tomorrow",
         "Sludge, nudge units and an honest look at the evidence"
-      ]
+      ],
+      "duration": "8:54"
     }
   ]
 }

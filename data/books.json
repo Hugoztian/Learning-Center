@@ -634,7 +634,8 @@
       "chaptersLabel": "8 parts · 5 episodes",
       "guideStatus": "ready",
       "video": {
-        "status": "production"
+        "status": "ready",
+        "length": "5 eps · 43:38"
       },
       "hooks": [
         {
@@ -873,27 +874,32 @@
         {
           "num": 1,
           "title": "Econs, Humans & Prospect Theory",
-          "ready": false
+          "ready": true,
+          "duration": "9:30"
         },
         {
           "num": 2,
           "title": "Mental Accounting & the Value of a Deal",
-          "ready": false
+          "ready": true,
+          "duration": "8:31"
         },
         {
           "num": 3,
           "title": "Self-Control & the Invisible Rules of Fairness",
-          "ready": false
+          "ready": true,
+          "duration": "7:13"
         },
         {
           "num": 4,
           "title": "Wall Street Madness & the Anomalies War",
-          "ready": false
+          "ready": true,
+          "duration": "9:30"
         },
         {
           "num": 5,
           "title": "Choice Architecture, Nudges & Sludge",
-          "ready": false
+          "ready": true,
+          "duration": "8:54"
         }
       ],
       "map": "books/misbehaving/#knowledge-map"
