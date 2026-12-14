@@ -1,0 +1,101 @@
+{
+  "ready": false,
+  "series": true,
+  "status": "coming-soon",
+  "total": "5 episodes",
+  "poster": "cover.jpg",
+  "statusLabel": "Coming soon",
+  "note": "Coming soon: a 5-episode video series. No videos have been published yet; scripts are in review.",
+  "episodes": [
+    {
+      "id": "ep1",
+      "n": 1,
+      "title": "Econs, Humans & Prospect Theory",
+      "part": "Part I",
+      "chapters": "Beginnings",
+      "hook": "Where you start, and what you own, quietly sets what things are worth.",
+      "ready": false,
+      "status": "coming-soon",
+      "file": null,
+      "anchor": "#part1",
+      "covers": [
+        "Wine you won’t sell or buy at $100",
+        "Econs, Humans and SIFs",
+        "Prospect theory and loss aversion",
+        "The coffee-mug study; sunk costs"
+      ]
+    },
+    {
+      "id": "ep2",
+      "n": 2,
+      "title": "Mental Accounting & the Value of a Deal",
+      "part": "Part II",
+      "chapters": "Mental Accounting",
+      "hook": "A dollar isn’t always a dollar: the label on the bucket changes how you spend it.",
+      "ready": false,
+      "status": "coming-soon",
+      "file": null,
+      "anchor": "#part2",
+      "covers": [
+        "Beer on the beach: resort vs shabby shop",
+        "Acquisition vs transaction utility",
+        "Mental budgets and the taxi drivers",
+        "House money and paying by card"
+      ]
+    },
+    {
+      "id": "ep3",
+      "n": 3,
+      "title": "Self-Control & the Invisible Rules of Fairness",
+      "part": "Parts III & IV",
+      "chapters": "Self-Control · Working with Danny",
+      "hook": "Don’t fight temptation with willpower; remove the cashews. And respect unwritten fairness rules.",
+      "ready": false,
+      "status": "coming-soon",
+      "file": null,
+      "anchor": "#part3",
+      "covers": [
+        "The cashew bowl and the Planner–Doer model",
+        "Present bias and commitment devices",
+        "The snow-shovel survey and dual entitlement",
+        "Ultimatum and Dictator games"
+      ]
+    },
+    {
+      "id": "ep4",
+      "n": 4,
+      "title": "Wall Street Madness & the Anomalies War",
+      "part": "Parts V–VII",
+      "chapters": "Profession · Finance · Chicago",
+      "hook": "The price can be wrong, and the smart money can’t always fix it. Educational only; not investment advice.",
+      "ready": false,
+      "status": "coming-soon",
+      "file": null,
+      "anchor": "#part6",
+      "covers": [
+        "3Com vs Palm: less than zero",
+        "Limits to arbitrage; closed-end funds",
+        "Bubbles and the beauty contest",
+        "Myopic loss aversion; winner’s curse; the NFL draft"
+      ]
+    },
+    {
+      "id": "ep5",
+      "n": 5,
+      "title": "Choice Architecture, Nudges & Sludge",
+      "part": "Part VIII",
+      "chapters": "Helping Out",
+      "hook": "Design is never neutral: flip the default and cut the sludge.",
+      "ready": false,
+      "status": "coming-soon",
+      "file": null,
+      "anchor": "#part8",
+      "covers": [
+        "Auto-enrolment: 37% to 86%",
+        "Libertarian paternalism and choice architecture",
+        "Save More Tomorrow",
+        "Sludge, nudge units and an honest look at the evidence"
+      ]
+    }
+  ]
+}

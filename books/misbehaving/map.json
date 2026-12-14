@@ -1,0 +1,227 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Misbehaving knowledge map for assets/viz.js. Five pillars = the five episodes, three core concepts each; click any node to jump to its part in the guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Misbehaving"
+  ],
+  "title": "Misbehaving",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "Classical economics assumes people are perfectly rational “Econs”. Richard Thaler shows we are Humans: our choices are pushed around by supposedly irrelevant factors in predictable ways, so we can design better environments instead of just trying harder.",
+  "example": "Same bottle of wine, same $100: its owner won’t sell, and he’d never buy."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "Econs, Humans",
+    "& Prospect Theory"
+   ],
+   "title": "Econs, Humans & Prospect Theory",
+   "chip": "Episode 1 · Part I · Beginnings",
+   "anchor": "#part1",
+   "explain": "Where you start, and what you already own, quietly change what things are worth to you.",
+   "example": "You find $20 and feel good; you lose $20 and feel worse.",
+   "link": "Part I builds the foundation.",
+   "children": [
+    {
+     "id": "sifs",
+     "label": "Econs vs Humans & SIFs",
+     "title": "Econs vs. Humans & SIFs",
+     "anchor": "#part1",
+     "explain": "An Econ is a perfect calculator. Humans are nudged by Supposedly Irrelevant Factors (SIFs): details that should not matter but do, and in the same direction for lots of people.",
+     "example": "A jacket tagged “Was $40, now $30” feels like a bargain, even though the old price is imaginary.",
+     "link": "The cast of the whole book."
+    },
+    {
+     "id": "prospect",
+     "label": "Prospect Theory",
+     "title": "Prospect Theory: reference points & loss aversion",
+     "anchor": "#part1",
+     "explain": "We judge outcomes as gains or losses from a starting point, and losses hurt roughly twice as much as equal gains please. “Twice” is a rule of thumb, not a law.",
+     "example": "Most people want about $200 on heads to risk losing $100 on tails.",
+     "link": "Kahneman & Tversky’s backbone for Thaler’s list."
+    },
+    {
+     "id": "endow",
+     "label": "Endowment & Sunk Costs",
+     "title": "Endowment effect & sunk costs",
+     "anchor": "#part1",
+     "explain": "Owning something makes it feel worth more to us (selling feels like a loss), and money already spent leaks into decisions about the future.",
+     "example": "Mug owners wanted about $7; buyers offered about $3. Same mug.",
+     "link": "Direct results of loss aversion."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "Mental",
+    "Accounting"
+   ],
+   "title": "Mental Accounting & the Value of a Deal",
+   "chip": "Episode 2 · Part II · Mental Accounting",
+   "anchor": "#part2",
+   "explain": "We keep money in mental buckets, and the label on the bucket changes how we spend it.",
+   "example": "Birthday money is easy to blow; the same amount from allowance is not.",
+   "link": "Part II attacks the idea that a dollar is a dollar.",
+   "children": [
+    {
+     "id": "utility",
+     "label": "Deal vs Value",
+     "title": "Acquisition vs. transaction utility",
+     "anchor": "#part2",
+     "explain": "Acquisition utility is what the thing is worth to you minus its price. Transaction utility is how good the deal feels compared with the price you expected to pay.",
+     "example": "The same beer at a fancy resort vs. a shabby shop: people said about $2.65 vs. $1.50 (1980s dollars).",
+     "link": "Why we chase deals."
+    },
+    {
+     "id": "budget",
+     "label": "Mental Budgets",
+     "title": "Mental budgeting & categorization",
+     "anchor": "#part2",
+     "explain": "We treat groceries, fun and savings as separate pots, so money is no longer interchangeable.",
+     "example": "Some people hold 1% savings while carrying 20% card debt.",
+     "link": "Labels change behavior."
+    },
+    {
+     "id": "house",
+     "label": "House Money & Decoupling",
+     "title": "House money effect & payment decoupling",
+     "anchor": "#part2",
+     "explain": "Windfalls feel like bonus money and get spent riskily. Paying by card or token hides the pain of paying.",
+     "example": "At an arcade you spend tokens, not dollars, and it feels free.",
+     "link": "Spending is as much feeling as arithmetic."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "label": [
+    "Self-Control",
+    "& Fairness"
+   ],
+   "title": "Self-Control & the Invisible Rules of Fairness",
+   "chip": "Episode 3 · Parts III & IV · Self-Control, Working with Danny",
+   "anchor": "#part3",
+   "explain": "We fight with ourselves, and we judge others by unwritten fairness rules.",
+   "example": "Guests thank the host for taking away the cashews.",
+   "link": "Parts III and IV: inner conflict and outer rules.",
+   "children": [
+    {
+     "id": "planner",
+     "label": "Planner & Doer",
+     "title": "The Planner–Doer model & present bias",
+     "anchor": "#part3",
+     "explain": "The long-term Planner makes good plans; the in-the-moment Doer grabs what is tempting now. Willpower runs out, so the Planner needs tricks.",
+     "example": "$100 today vs. $110 tomorrow: many grab today. $100 in 30 days vs. $110 in 31: nearly all wait.",
+     "link": "Why willpower is not a plan."
+    },
+    {
+     "id": "commit",
+     "label": "Commitment Devices",
+     "title": "Commitment devices",
+     "anchor": "#part3",
+     "explain": "Tie the Doer’s hands in advance: automatic transfers, holiday clubs, the alarm clock across the room.",
+     "example": "Move the cashew bowl into the kitchen.",
+     "link": "Evidence that Planner and Doer are real."
+    },
+    {
+     "id": "fair",
+     "label": "Fairness & Ultimatum",
+     "title": "Fairness, dual entitlement & the Ultimatum Game",
+     "anchor": "#part4",
+     "explain": "Customers feel entitled to the usual price; firms to the usual profit. Price rises that merely exploit a rush feel unfair, and people will pay to punish unfairness.",
+     "example": "82% called a $15→$20 snow-shovel price after a blizzard unfair.",
+     "link": "Social norms constrain markets."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "label": [
+    "Wall Street",
+    "& Anomalies"
+   ],
+   "title": "Wall Street Madness & the Anomalies War",
+   "chip": "Episode 4 · Parts V, VI & VII · Profession, Finance, Chicago",
+   "anchor": "#part6",
+   "explain": "Even the biggest, most expert markets show human behavior. Educational only; not investment advice.",
+   "example": "In 2000, 3Com’s shares sold for less than the Palm shares inside them.",
+   "link": "Parts V–VII take the fight to finance.",
+   "children": [
+    {
+     "id": "emh",
+     "label": "Markets & Arbitrage",
+     "title": "Efficient markets & limits to arbitrage",
+     "anchor": "#part6",
+     "explain": "“No free lunch” (you can’t easily beat the market) mostly holds. “The price is right” can fail, and smart money can’t always fix it: betting against a mispricing is costly and risky.",
+     "example": "Palm: shorting it was so costly that 3Com’s mispricing lasted months.",
+     "link": "3Com/Palm and closed-end funds."
+    },
+    {
+     "id": "bubble",
+     "label": "Bubbles & Crowds",
+     "title": "Bubbles & collective psychology",
+     "anchor": "#part6",
+     "explain": "Keynes: investing is a beauty contest where you guess what others will pick. Prices can move far more than profits justify, and bubbles are hard to time.",
+     "example": "Everyone buys the craze toy hoping to resell it higher.",
+     "link": "Prices can be wrong for a long time."
+    },
+    {
+     "id": "myopic",
+     "label": "Myopic Loss Aversion",
+     "title": "Myopic loss aversion & the Anomalies War",
+     "anchor": "#part5",
+     "explain": "Checking investments often shows more losses, so people take too little risk. The Anomalies column also collected puzzles like the winner’s curse.",
+     "example": "Hourly weigh-ins feel like noise; a yearly one shows growth.",
+     "link": "Look less often."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "label": [
+    "Nudges, Defaults",
+    "& Sludge"
+   ],
+   "title": "Choice Architecture, Nudges & Sludge",
+   "chip": "Episode 5 · Part VIII · Helping Out",
+   "anchor": "#part8",
+   "explain": "Design is never neutral, so steer on purpose toward people’s own goals.",
+   "example": "Auto-enrolment lifted retirement-plan joining from 37% to 86%.",
+   "link": "Part VIII turns the list into tools.",
+   "children": [
+    {
+     "id": "arch",
+     "label": "Choice Architecture",
+     "title": "Libertarian paternalism & choice architecture",
+     "anchor": "#part8",
+     "explain": "People stay free to choose, but whoever designs the menu, form or layout inevitably steers them; a nudge is a design change that predictably changes behavior without banning anything.",
+     "example": "Fruit at eye level in the cafeteria; a fly in a urinal.",
+     "link": "Nudge in one idea."
+    },
+    {
+     "id": "smart",
+     "label": "Defaults & SMarT",
+     "title": "Smart defaults & Save More Tomorrow",
+     "anchor": "#part8",
+     "explain": "Most people stay with the default. SMarT commits you now to save part of future raises, so take-home pay never falls.",
+     "example": "Saving rates rose from 3.5% to 13.6% in 40 months.",
+     "link": "The best-known application."
+    },
+    {
+     "id": "sludge",
+     "label": "Sludge",
+     "title": "Sludge: the dark side of nudges",
+     "anchor": "#part8",
+     "explain": "Needless friction that blocks good choices or traps people. Audit it, and keep expectations realistic: nudge effects at scale are smaller than early headlines.",
+     "example": "Join in one click; cancel only by phone in office hours.",
+     "link": "Same psychology, pointed the wrong way."
+    }
+   ]
+  }
+ ]
+}

@@ -614,6 +614,289 @@
       "map": "books/the-symbolic-quest/#knowledge-map",
       "mapLabel": "Mind Map",
       "psycheMap": "books/the-symbolic-quest/#psyche-map"
+    },
+    {
+      "number": 6,
+      "slug": "misbehaving",
+      "title": "Misbehaving",
+      "subtitle": "The Making of Behavioral Economics",
+      "author": "Richard H. Thaler",
+      "description": "Classical economics models people as “Econs”, perfectly rational optimizers. Richard Thaler shows we are Humans, steered by supposedly irrelevant factors, loss aversion, mental buckets and weak self-control, in predictable ways. Across eight parts he tells how behavioral economics grew from a list of oddities into a field, and why the answer is better design, from defaults to cutting sludge, not trying harder.",
+      "categories": [
+        "systems",
+        "investing",
+        "strategy"
+      ],
+      "href": "books/misbehaving/",
+      "cover": "books/misbehaving/cover.jpg",
+      "status": "available",
+      "chapters": 8,
+      "chaptersLabel": "8 parts · 5 episodes",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part I: Beginnings · Econs vs. Humans",
+          "hook": "Econs calculate; Humans live.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Part I: Beginnings · Supposedly irrelevant factors",
+          "hook": "Small details, big pushes.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Part I: Beginnings · Reference points",
+          "hook": "Count the change, not the total.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Part I: Beginnings · Loss aversion",
+          "hook": "A loss stings about double.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Part I: Beginnings · Endowment effect",
+          "hook": "Mine feels worth more.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Part I: Beginnings · Sunk costs",
+          "hook": "The ticket’s gone either way.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 7,
+          "label": "Part II: Mental Accounting · Fungibility",
+          "hook": "A dollar isn’t always a dollar.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 8,
+          "label": "Part II: Mental Accounting · Transaction utility",
+          "hook": "The deal feels bigger than the item.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 9,
+          "label": "Part II: Mental Accounting · Reference prices",
+          "hook": "Same $5, different feeling.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 10,
+          "label": "Part II: Mental Accounting · Mental budgets",
+          "hook": "Label the jar, change the spend.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 11,
+          "label": "Part II: Mental Accounting · House money",
+          "hook": "Free money flies.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Part II: Mental Accounting · Decoupling",
+          "hook": "Cards hide the cost.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 13,
+          "label": "Part III: Self-Control · Planner & Doer",
+          "hook": "Planner plans; Doer snoozes.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 14,
+          "label": "Part III: Self-Control · Present bias",
+          "hook": "Now beats later.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 15,
+          "label": "Part III: Self-Control · Commitment devices",
+          "hook": "Remove the cashews.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 16,
+          "label": "Part III: Self-Control · Pre-commitment",
+          "hook": "Tie your hands early.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 17,
+          "label": "Part IV: Working with Danny · Fairness",
+          "hook": "Fair beats cheap.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 18,
+          "label": "Part IV: Working with Danny · Dual entitlement",
+          "hook": "Price hikes need a reason.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 19,
+          "label": "Part IV: Working with Danny · Ultimatum game",
+          "hook": "People pay to punish.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 20,
+          "label": "Part IV: Working with Danny · Dictator game",
+          "hook": "Even unwatched, many share.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 21,
+          "label": "Part V: Engaging with the Profession · The Anomalies column",
+          "hook": "Collect the oddities.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 22,
+          "label": "Part V: Engaging with the Profession · Winner’s curse",
+          "hook": "Winners overpay.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 23,
+          "label": "Part V: Engaging with the Profession · Systematic errors",
+          "hook": "Not random: predictable.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 24,
+          "label": "Part V: Engaging with the Profession · Experts are Humans",
+          "hook": "Practice doesn’t erase bias.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 25,
+          "label": "Part VI: Finance · Efficient markets",
+          "hook": "No free lunch, but the price can still be wrong.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 26,
+          "label": "Part VI: Finance · 3Com / Palm",
+          "hook": "3Com < Palm: less than zero.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 27,
+          "label": "Part VI: Finance · Limits to arbitrage",
+          "hook": "Right isn’t enough if you can’t wait.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 28,
+          "label": "Part VI: Finance · Beauty contest",
+          "hook": "Guess what others will guess.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 29,
+          "label": "Part VI: Finance · Myopic loss aversion",
+          "hook": "Look less, feel less loss.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 30,
+          "label": "Part VII: Welcome to Chicago · NFL draft",
+          "hook": "The first pick isn’t the best deal.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 31,
+          "label": "Part VII: Welcome to Chicago · The Loser’s Curse",
+          "hook": "Win the pick, lose the surplus.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 32,
+          "label": "Part VII: Welcome to Chicago · Data over habit",
+          "hook": "Test the rule of thumb.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 33,
+          "label": "Part VIII: Helping Out · No neutral design",
+          "hook": "Every design steers.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 34,
+          "label": "Part VIII: Helping Out · Choice architects",
+          "hook": "Someone sets the menu.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 35,
+          "label": "Part VIII: Helping Out · Defaults",
+          "hook": "Default is destiny.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 36,
+          "label": "Part VIII: Helping Out · Save More Tomorrow",
+          "hook": "Commit now; save from raises.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 37,
+          "label": "Part VIII: Helping Out · Sludge",
+          "hook": "Cut the friction that traps.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 38,
+          "label": "Part VIII: Helping Out · Honest evidence",
+          "hook": "Test it; don’t oversell it.",
+          "anchor": "#part8"
+        }
+      ],
+      "coverStyle": "teal",
+      "dateRead": "2017-02-15",
+      "datePublished": "2015",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Econs, Humans & Prospect Theory",
+          "ready": false
+        },
+        {
+          "num": 2,
+          "title": "Mental Accounting & the Value of a Deal",
+          "ready": false
+        },
+        {
+          "num": 3,
+          "title": "Self-Control & the Invisible Rules of Fairness",
+          "ready": false
+        },
+        {
+          "num": 4,
+          "title": "Wall Street Madness & the Anomalies War",
+          "ready": false
+        },
+        {
+          "num": 5,
+          "title": "Choice Architecture, Nudges & Sludge",
+          "ready": false
+        }
+      ],
+      "map": "books/misbehaving/#knowledge-map"
     }
   ]
 }
