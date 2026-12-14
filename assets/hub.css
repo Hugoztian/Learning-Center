@@ -137,9 +137,6 @@
 .book-hero .cover-img{width:150px;flex:0 0 150px}
 @media (max-width:620px){ .book-hero .cover-img{width:92px} }
 
-/* hero epigraph quote */
-.hero .hero-quote{font-size:clamp(1.55rem,2.45vw,2.15rem);line-height:1.26;max-width:34ch;text-wrap:balance;margin:10px 0 8px;font-weight:700;letter-spacing:-.01em}
-.hero .hero-attrib{margin:0 0 16px;font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--teal-d);font-weight:600}
 
 .rcard .meta .date-read{color:var(--ink);font-weight:600}
 .rcard .meta .date-pub{color:var(--teal-d);font-weight:600;white-space:nowrap}
@@ -197,8 +194,6 @@ body[data-page=hub] .block{padding-top:30px}
   .topbar .brand{min-width:0}
 }
 
-/* Apple-style tracking for the hub epigraph (overrides earlier hub rule) */
-.hero .hero-quote{letter-spacing:-0.028em;line-height:1.14}
 
 /* ===== Stat row: "N Books ⌄" picker pill + "N Categories" pill (Videos Ready / Memory Hooks cards were removed) ===== */
 .statstrip{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:12px;margin-top:26px}
@@ -212,10 +207,9 @@ body[data-page=hub] .block{padding-top:30px}
   .statstrip .stat-books .books-pop{min-width:max(100%,300px)}
 }
 
-/* ===== Hub hero without the large temple emblem: single column, epigraph only (header seal untouched) ===== */
+/* ===== Hub hero without the large temple emblem: single column (header seal untouched) ===== */
 body[data-page=hub] .hero{padding:48px 0 34px}
 body[data-page=hub] .hero-grid{display:block}
-body[data-page=hub] .hero .hero-quote{max-width:36ch}
 @media (max-width:620px){
   body[data-page=hub] .hero{padding:32px 0 28px}
 }
@@ -290,23 +284,7 @@ body[data-page=hub] .hero .hero-quote{max-width:36ch}
 /* categories pop-out shares .books-pop base styles; reveal it when the Categories pill is open */
 .stat-cats.open .cats-pop{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .16s ease,transform .16s ease,visibility 0s}
 
-/* ===== Hub hero quote rotator: Pliny the Elder / Francis Bacon / Umberto Eco (crossfade every ~4.75s) ===== */
-.quote-rotator{position:relative}
-.quote-stack{display:grid}
-.quote-slide{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .8s ease,transform .8s ease,visibility 0s linear .8s;pointer-events:none}
-.quote-slide.is-active{opacity:1;visibility:visible;transform:none;transition:opacity .8s ease,transform .8s ease,visibility 0s;pointer-events:auto}
-.quote-slide .hero-attrib{margin-bottom:0}
-.quote-dots{display:flex;align-items:center;gap:7px;margin-top:14px}
-.quote-dot{width:7px;height:7px;padding:0;border:0;border-radius:999px;background:color-mix(in srgb,var(--mut) 45%,transparent);cursor:pointer;transition:width .3s ease,background .3s ease}
-.quote-dot:hover{background:color-mix(in srgb,var(--teal) 60%,transparent)}
-.quote-dot[aria-selected=true]{width:20px;background:var(--teal)}
-.quote-dot:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-@media (prefers-reduced-motion: reduce){
-  .quote-slide,.quote-slide.is-active{transition:none;transform:none}
-  .quote-dot{transition:none}
-}
-
-/* ===== Hub hero purpose line (below the rotating quotes and their dots) ===== */
+/* ===== Hub hero purpose line ===== */
 .hero-purpose{margin:16px 0 0;max-width:62ch;font-family:var(--font-sans,var(--sans));font-size:1.02rem;line-height:1.55;font-weight:400;letter-spacing:-0.006em;color:var(--mut);text-wrap:pretty}
 :root[data-theme=dark] .hero-purpose{color:color-mix(in srgb,var(--mut) 92%,var(--ink))}
 body[data-page=hub] .statstrip{margin-top:24px}
@@ -315,49 +293,7 @@ body[data-page=hub] .statstrip{margin-top:24px}
   body[data-page=hub] .statstrip{margin-top:20px}
 }
 
-/* ===== Header quote rotator: the 3 rotating quotes (Pliny the Elder / Francis Bacon / Umberto Eco) now live in the
-   center of the sticky top bar, between the brand block and the Library | Memory Hooks nav ===== */
-.header-quotes{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;text-align:center}
-.header-quotes .quote-stack{width:100%}
-.header-quotes .quote-slide{display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:left}
-.header-quotes .hero-quote{margin:0;text-align:left;font-family:var(--font-display);font-weight:600;letter-spacing:-0.014em;line-height:1.26;text-wrap:pretty}
-.header-quotes .hero-attrib{margin:1px 0 0;align-self:stretch;text-align:right;font-family:var(--font-sans);font-style:normal;font-weight:500;font-size:.72rem;letter-spacing:.01em;line-height:1.3;color:var(--teal-d);white-space:nowrap}
-.header-quotes .quote-dots{justify-content:center;gap:5px;margin-top:4px}
-.header-quotes .quote-dot{position:relative;width:5px;height:5px}
-.header-quotes .quote-dot[aria-selected=true]{width:14px}
-.header-quotes .quote-dot:before{content:"";position:absolute;inset:-6px -4px} /* larger invisible tap/click target */
-.header-quotes .quote-dot:focus-visible{outline-offset:2px}
-
-/* desktop (>=1024px): quote sits in the middle column between brand and nav; header stays compact (~72px) */
-@media (min-width:1024px){
-  body[data-page=hub] .topbar .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:22px;height:72px}
-  body[data-page=hub] .topbar .brand{justify-self:start;white-space:nowrap}
-  body[data-page=hub] .topbar .brand span, body[data-page=hub] .topbar .topnav a, body[data-page=hub] .topbar .iconbtn{white-space:nowrap}
-  body[data-page=hub] .topbar .topnav{justify-self:end;margin-left:0}
-  .header-quotes{justify-self:center;width:min(90%,576px);padding:4px 0 3px}
-  .header-quotes .hero-quote{display:block;max-width:100%;font-size:clamp(.92rem,1.08vw,1.02rem)}
-}
-@media (min-width:1024px) and (max-width:1279px){
-  /* slightly tighter side gaps so the Bacon quote still fits on 2 lines down to 1024px */
-  body[data-page=hub] .topbar .wrap{column-gap:12px}
-  .header-quotes{width:90%}
-  .header-quotes .hero-quote{font-size:.92rem}
-}
-
-/* tablet / mobile (<1024px): quote gets its own compact, centered row below the brand/nav row */
-@media (max-width:1023px){
-  body[data-page=hub] .topbar .wrap{flex-wrap:wrap;height:auto;padding-top:9px;padding-bottom:8px;row-gap:6px}
-  .header-quotes{order:5;flex:1 0 100%;width:100%;padding:7px 4px 0;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
-  .header-quotes .hero-quote{font-size:.98rem;max-width:60ch}
-}
-@media (max-width:620px){
-  body[data-page=hub] .topbar .wrap{row-gap:2px;padding-bottom:7px}
-  .header-quotes{margin-top:5px;padding-top:7px}
-  .header-quotes .hero-quote{font-size:.93rem;line-height:1.3;max-width:44ch}
-  .header-quotes .hero-attrib{font-size:.7rem}
-}
-
-/* ===== Hub hero after the quotes moved to the header: purpose line + stat pills with balanced rhythm ===== */
+/* ===== Hub hero purpose line + stat pills rhythm ===== */
 body[data-page=hub] .hero{padding:34px 0 32px}
 body[data-page=hub] .hero .hero-purpose{margin:0;max-width:66ch;font-size:1.08rem;line-height:1.55}
 body[data-page=hub] .statstrip{margin-top:20px}
@@ -367,32 +303,7 @@ body[data-page=hub] .statstrip{margin-top:20px}
   body[data-page=hub] .statstrip{margin-top:16px}
 }
 
-/* ===== Header quotes: antique bronze (light) / champagne-gold (dark) ink with a warm-gold shimmer sweep ===== */
-.header-quotes .hero-quote{--shim-base:#7b4f18; --shim-mid:#c98c2b; --shim-hi:#d9a441}
-:root[data-theme=dark] .header-quotes .hero-quote{--shim-base:#d4b26f; --shim-mid:#f0d58a; --shim-hi:#fff2c6}
-@media (prefers-reduced-motion: reduce){
-  .header-quotes .hero-quote{color:#7b4f18; -webkit-text-fill-color:#7b4f18}
-  :root[data-theme=dark] .header-quotes .hero-quote{color:#d4b26f; -webkit-text-fill-color:#d4b26f}
-}
-
 /* Published date pills on book pages */
 .pill.date-read,.pill.date-pub{white-space:nowrap}
 .pill.date-pub{border-color:color-mix(in srgb,var(--teal) 45%,var(--line));background:var(--teal-soft)}
 .pill.date-pub b{color:var(--teal-d)}
-
-/* ===== Header quotes in at most two rows (Hugo: "Put all quotes in two rows") =====
-   The author now sits inside the quote element as a right float, so it lands on the quote's last line whenever that
-   line has room, and otherwise drops to its own line right-aligned (quote on one line + author line = two rows). */
-.header-quotes .hero-quote .hero-attrib{float:right;display:inline-block;margin:.35em 0 0 .45em;line-height:1.3;-webkit-text-fill-color:currentColor}
-/* desktop: use the whole middle column (was min(90%,576px) / 90%) so every quote + author fits in two rows */
-@media (min-width:1024px){ .header-quotes{width:100%} }
-@media (min-width:1024px) and (max-width:1279px){ .header-quotes{width:100%} }
-/* phones: widen the quote row into the side padding (22px -> 4px inset) so the Bacon quote fits on 2 lines,
-   and move the author onto the dots row at the right, so the block never exceeds two text rows */
-@media (max-width:620px){
-  .header-quotes{position:relative;width:calc(100% + 36px);margin-left:-18px;margin-right:-18px;padding-left:0;padding-right:0}
-  .header-quotes .hero-quote{max-width:none}
-  .header-quotes .quote-slide{position:static}
-  .header-quotes .hero-quote .hero-attrib{position:absolute;right:0;bottom:0;margin:0;float:none;line-height:1}
-  .header-quotes .quote-dots{margin-top:7px}
-}
