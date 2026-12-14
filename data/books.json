@@ -919,8 +919,11 @@
       "cover": "books/sapiens/cover.jpg",
       "status": "available",
       "chapters": 20,
-      "chaptersLabel": "4 parts · 20 chapters",
+      "chaptersLabel": "4 parts · 20 chapters · 9 episodes",
       "guideStatus": "ready",
+      "video": {
+        "status": "production"
+      },
       "hooks": [
         {
           "n": 1,
@@ -1436,6 +1439,53 @@
       "coverStyle": "gold",
       "dateRead": "2016-08-09",
       "datePublished": "2011",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "An Animal of No Significance",
+          "ready": false
+        },
+        {
+          "num": 2,
+          "title": "Life Before Farming",
+          "ready": false
+        },
+        {
+          "num": 3,
+          "title": "History's Biggest Fraud",
+          "ready": false
+        },
+        {
+          "num": 4,
+          "title": "Building Pyramids",
+          "ready": false
+        },
+        {
+          "num": 5,
+          "title": "The Arrow of History, Money and Empires",
+          "ready": false
+        },
+        {
+          "num": 6,
+          "title": "Gods, Ideologies and Hindsight",
+          "ready": false
+        },
+        {
+          "num": 7,
+          "title": "The Discovery of Ignorance",
+          "ready": false
+        },
+        {
+          "num": 8,
+          "title": "The Capitalist Creed and the Wheels of Industry",
+          "ready": false
+        },
+        {
+          "num": 9,
+          "title": "Happily Ever After? The End of Homo Sapiens",
+          "ready": false
+        }
+      ],
       "map": "books/sapiens/#knowledge-map"
     }
   ]
