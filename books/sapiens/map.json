@@ -1,6 +1,6 @@
 {
  "schema": "learning-center-map/1",
- "note": "Sapiens knowledge map for assets/viz.js. Nine pillars = the nine chapter groups of the book, four core concepts each; click any node to jump to its part of the learning guide.",
+ "note": "Sapiens knowledge map for assets/viz.js, spider-web layout (layout: web): central Sapiens hub, five coloured part spokes (Cognitive, Agricultural, Unification, Scientific Revolution, Ending & Afterword), nine chapter-group pillars with four core concepts each placed by pos; cross lists the cross-part links. Click any node to jump to its part of the learning guide.",
  "root": {
   "id": "root",
   "label": [
@@ -471,6 +471,332 @@
      "link": "It loops back to the Happiness Question: power without clear goals does not guarantee well-being."
     }
    ]
+  }
+ ],
+ "layout": "web",
+ "web": {
+  "hubR": 56,
+  "maxLabel": 112,
+  "rings": [
+   150,
+   215,
+   280,
+   345,
+   410
+  ],
+  "sag": 0.92,
+  "labelGap": 30,
+  "padLeft": 110
+ },
+ "spokes": [
+  {
+   "id": "cognitive",
+   "label": [
+    "Part One",
+    "Cognitive Revolution"
+   ],
+   "angle": -90,
+   "pillars": [
+    "ep1",
+    "ep2"
+   ],
+   "color": 0
+  },
+  {
+   "id": "agricultural",
+   "label": [
+    "Part Two",
+    "Agricultural Revolution"
+   ],
+   "angle": -18,
+   "pillars": [
+    "ep3",
+    "ep4"
+   ],
+   "color": 1,
+   "labelAt": [
+    365,
+    -300
+   ]
+  },
+  {
+   "id": "unification",
+   "label": [
+    "Part Three",
+    "Unification of Humankind"
+   ],
+   "angle": 54,
+   "pillars": [
+    "ep5",
+    "ep6"
+   ],
+   "color": 2,
+   "labelAt": [
+    190,
+    440
+   ]
+  },
+  {
+   "id": "scientific",
+   "label": [
+    "Part Four",
+    "Scientific Revolution"
+   ],
+   "angle": 126,
+   "pillars": [
+    "ep7",
+    "ep8"
+   ],
+   "color": 3,
+   "labelAt": [
+    -235,
+    440
+   ]
+  },
+  {
+   "id": "ending",
+   "label": [
+    "Part Four · Ending",
+    "& the Afterword"
+   ],
+   "angle": 198,
+   "pillars": [
+    "ep9"
+   ],
+   "color": 4,
+   "labelAt": [
+    -342,
+    -300
+   ]
+  }
+ ],
+ "pos": {
+  "ep1": [
+   -61.0,
+   -234.0
+  ],
+  "c1": [
+   -61.0,
+   -284.0
+  ],
+  "c2": [
+   -61.0,
+   -332.0
+  ],
+  "c3": [
+   -61.0,
+   -380.0
+  ],
+  "c4": [
+   -61.0,
+   -428.0
+  ],
+  "ep2": [
+   69.0,
+   -240.0
+  ],
+  "c5": [
+   69.0,
+   -290.0
+  ],
+  "c6": [
+   69.0,
+   -338.0
+  ],
+  "c7": [
+   69.0,
+   -386.0
+  ],
+  "c8": [
+   69.0,
+   -428.0
+  ],
+  "ep3": [
+   300.4,
+   -213.4
+  ],
+  "c9": [
+   300.4,
+   -163.4
+  ],
+  "c10": [
+   300.4,
+   -115.4
+  ],
+  "c11": [
+   300.4,
+   -67.4
+  ],
+  "c12": [
+   300.4,
+   -19.4
+  ],
+  "ep4": [
+   426.5,
+   -213.4
+  ],
+  "c13": [
+   426.5,
+   -163.4
+  ],
+  "c14": [
+   426.5,
+   -115.4
+  ],
+  "c15": [
+   426.5,
+   -67.4
+  ],
+  "c16": [
+   426.5,
+   -19.4
+  ],
+  "ep5": [
+   150.0,
+   211.4
+  ],
+  "c17": [
+   150.0,
+   261.4
+  ],
+  "c18": [
+   150.0,
+   309.4
+  ],
+  "c19": [
+   150.0,
+   357.4
+  ],
+  "c20": [
+   150.0,
+   405.4
+  ],
+  "ep6": [
+   286.7,
+   211.4
+  ],
+  "c21": [
+   286.7,
+   261.4
+  ],
+  "c22": [
+   286.7,
+   309.4
+  ],
+  "c23": [
+   286.7,
+   357.4
+  ],
+  "c24": [
+   286.7,
+   405.4
+  ],
+  "ep7": [
+   -293.0,
+   217.4
+  ],
+  "c25": [
+   -293.0,
+   267.4
+  ],
+  "c26": [
+   -293.0,
+   315.4
+  ],
+  "c27": [
+   -293.0,
+   363.4
+  ],
+  "c28": [
+   -293.0,
+   405.4
+  ],
+  "ep8": [
+   -133.2,
+   217.4
+  ],
+  "c29": [
+   -133.2,
+   261.4
+  ],
+  "c30": [
+   -133.2,
+   303.4
+  ],
+  "c31": [
+   -133.2,
+   351.4
+  ],
+  "c32": [
+   -133.2,
+   399.4
+  ],
+  "ep9": [
+   -342.4,
+   -207.2
+  ],
+  "c33": [
+   -342.4,
+   -157.2
+  ],
+  "c34": [
+   -342.4,
+   -109.2
+  ],
+  "c35": [
+   -342.4,
+   -61.2
+  ],
+  "c36": [
+   -342.4,
+   -13.2
+  ]
+ },
+ "cross": [
+  {
+   "from": "c4",
+   "to": "c13",
+   "bend": 0.5,
+   "explain": "Shared fictions scale up in farming societies into imagined orders: laws, hierarchies and religions that exist because many people believe in them."
+  },
+  {
+   "from": "c8",
+   "to": "c9",
+   "bend": 0.55,
+   "explain": "The Flood was the first great extinction wave caused by Sapiens; the Agricultural Revolution began the second."
+  },
+  {
+   "from": "c16",
+   "to": "c17",
+   "bend": 0.5,
+   "explain": "Imagined hierarchies are full of contradictions, and Chapters 9–11 show how such cultural contradictions drive history in a clear direction."
+  },
+  {
+   "from": "c24",
+   "to": "c25",
+   "bend": 0.5,
+   "explain": "Level-two chaos shows the limits of prediction; modern science begins from the same honesty, by admitting what we do not know."
+  },
+  {
+   "from": "c28",
+   "to": "c30",
+   "bend": 0.5,
+   "explain": "Capitalism is the money engine of the loop between science, empire and capital."
+  },
+  {
+   "from": "c32",
+   "to": "c33",
+   "bend": 0.5,
+   "explain": "Consumer tribes are one kind of imagined community in the permanently changing modern world."
+  },
+  {
+   "from": "c12",
+   "to": "c34",
+   "via": [
+    -40,
+    120
+   ],
+   "explain": "The gap between collective success and individual suffering returns in the book's closing question: has all this power made us happier?"
   }
  ]
 }

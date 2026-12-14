@@ -87,11 +87,16 @@
 .pic .pc-c{font-size:.76rem;color:var(--mut);overflow-wrap:anywhere}
 .cheat-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .cheat-card ul{margin:0;padding-left:20px}.cheat-card li{margin:4px 0;font-size:.94rem}
-.map-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
-.map-tabs button{font:inherit;font-family:var(--sans);font-weight:600;font-size:.9rem;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:7px 14px;display:inline-flex;align-items:baseline;gap:6px}
-.map-tabs button small{font-weight:500;color:var(--mut);font-size:.76rem}
-.map-tabs button[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
-.map-tabs button[aria-selected=true] small{color:rgba(255,255,255,.85)}
-.map-tabs button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.mm-host[hidden]{display:none}
+.web-hint{display:none}
+/* Spider-web knowledge map */
+.mm-host.mm-web .web-sector{opacity:.07;stroke:none}
+:root[data-theme=dark] .mm-host.mm-web .web-sector{opacity:.10}
+.mm-host.mm-web .web-ring{fill:none;stroke:var(--mut);stroke-opacity:.28;stroke-width:1}
+.mm-host.mm-web .web-thread{fill:none;stroke:var(--mut);stroke-opacity:.32;stroke-width:1}
+.mm-host.mm-web .web-cross-line{stroke-dasharray:7 5;stroke-width:2.2;opacity:.85}
+.mm-host.mm-web .web-label text{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.01em}
 #pictures,#objective-vs-imagined,#prompts,#glossary,#workbook,#cheat-sheets{scroll-margin-top:80px}
+@media (max-width:639px){
+  .web-hint{display:inline}
+  .mm-host.mm-web{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+}

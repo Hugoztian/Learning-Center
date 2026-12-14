@@ -177,12 +177,137 @@ function MindMap(host,data){
     return g;
   }
   var nodeLayer;
+
+  /* ---------- spider-web layout (opt-in with "layout":"web"; other maps are unchanged) ----------
+     Central hub, one coloured radial spoke per part (data.spokes), chapter-group pillars and their concepts
+     placed by data.pos (centres, hub at 0,0), faint concentric rings and web threads between neighbouring
+     strands, cross-part links (data.cross) as dashed curved threads, part labels outside the web.
+     On narrow screens the web keeps its natural size and the host scrolls sideways, so labels stay readable. */
+  function web(edgeLayer){
+    var C=data.web||{}, pos=data.pos||{}, spokes=data.spokes||[], narrow=host.clientWidth<640;
+    host.classList.add('mm-web');
+    function txtW(str,cls){ var g=S('g',{class:'node '+cls},svg), t=S('text',{},g,str), w=0; try{ w=t.getComputedTextLength(); }catch(e){} svg.removeChild(g); return w||str.length*7; }
+    function wrap(label,maxw){
+      if(Array.isArray(label)) return label;
+      if(txtW(label,'node-concept')+20<=maxw) return [label];
+      var words=String(label).split(' '), best=null;
+      for(var k=1;k<words.length;k++){ var a=words.slice(0,k).join(' '), b=words.slice(k).join(' '); var w=Math.max(txtW(a,'node-concept'),txtW(b,'node-concept')); if(!best||w<best.w) best={w:w,l:[a,b]}; }
+      return best?best.l:[label];
+    }
+    var hubR=C.hubR||56, maxw=C.maxLabel||112, box={};
+    function setBox(id,cx,cy,w,h,ln){ box[id]={cx:cx,cy:cy,w:w,h:h,lines:ln}; }
+    setBox('root',0,0,2*hubR,2*hubR);
+    var partOf={};
+    spokes.forEach(function(sp,si){ (sp.pillars||[]).forEach(function(pid){ partOf[pid]=si; var p=reg[pid]; if(p){ p.ci=sp.color==null?si:sp.color; p.children.forEach(function(c){ reg[c].ci=p.ci; }); } }); });
+    data.pillars.forEach(function(p){
+      var q=pos[p.id]; if(!q) return;
+      var lab=Array.isArray(p.label)?p.label:[p.label];
+      var lw=Math.max.apply(null,lab.map(function(t){ return txtW(t,'node-pillar'); }));
+      setBox(p.id,q[0],q[1],Math.max(lw+24,112),44,lab);
+      (p.children||[]).forEach(function(c){
+        var r=pos[c.id]; if(!r) return;
+        var ln=wrap(c.label,maxw), w=Math.max.apply(null,ln.map(function(t){ return txtW(t,'node-concept'); }))+20;
+        setBox(c.id,r[0],r[1],w,ln.length>1?40:28,ln);
+      });
+    });
+    var strands=[]; spokes.forEach(function(sp){ (sp.pillars||[]).forEach(function(pid){ strands.push(pid); }); });
+    function rad(d){ return d*Math.PI/180; }
+    function col(si){ return 'var(--pc'+(spokes[si].color==null?si:spokes[si].color)+')'; }
+    // outer extent of nodes along each direction, for rings, labels and viewBox
+    var maxR=0;
+    Object.keys(box).forEach(function(k){ var b=box[k]; [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(s){ maxR=Math.max(maxR,Math.hypot(b.cx+s[0]*b.w/2,b.cy+s[1]*b.h/2)); }); });
+    // ---- background: part sectors + concentric rings
+    var bg=S('g',{class:'web-bg','aria-hidden':'true'},edgeLayer);
+    var sectorR=maxR+6;
+    spokes.forEach(function(sp,si){
+      var half=sp.half==null?36:sp.half, a0=rad(sp.angle-half), a1=rad(sp.angle+half), r0=hubR+6;
+      var d='M'+(r0*Math.cos(a0)).toFixed(1)+' '+(r0*Math.sin(a0)).toFixed(1)+' L'+(sectorR*Math.cos(a0)).toFixed(1)+' '+(sectorR*Math.sin(a0)).toFixed(1)
+        +' A'+sectorR.toFixed(1)+' '+sectorR.toFixed(1)+' 0 0 1 '+(sectorR*Math.cos(a1)).toFixed(1)+' '+(sectorR*Math.sin(a1)).toFixed(1)
+        +' L'+(r0*Math.cos(a1)).toFixed(1)+' '+(r0*Math.sin(a1)).toFixed(1)+' A'+r0+' '+r0+' 0 0 0 '+(r0*Math.cos(a0)).toFixed(1)+' '+(r0*Math.sin(a0)).toFixed(1)+' Z';
+      S('path',{class:'web-sector',d:d,style:'fill:'+col(si)},bg);
+    });
+    (C.rings||[]).forEach(function(r){ S('circle',{class:'web-ring',cx:0,cy:0,r:r},bg); });
+    // ---- faint web threads: join the same level of neighbouring strands all the way round
+    var th=S('g',{class:'web-threads','aria-hidden':'true'},edgeLayer);
+    function levelBox(pid,lv){ if(lv===0) return box[pid]; var c=reg[pid]&&reg[pid].children[lv-1]; return c?box[c]:null; }
+    var sag=C.sag==null?0.92:C.sag;
+    for(var lv=0; lv<=4; lv++){
+      for(var k=0;k<strands.length;k++){
+        var A=levelBox(strands[k],lv), B=levelBox(strands[(k+1)%strands.length],lv);
+        if(!A||!B) continue;
+        var mx=(A.cx+B.cx)/2*sag, my=(A.cy+B.cy)/2*sag;
+        S('path',{class:'web-thread',d:'M'+A.cx.toFixed(1)+' '+A.cy.toFixed(1)+' Q'+mx.toFixed(1)+' '+my.toFixed(1)+' '+B.cx.toFixed(1)+' '+B.cy.toFixed(1)},th);
+      }
+    }
+    // ---- spokes from the hub to each part, and links from pillars to their concepts
+    function edgePoint(b,tx,ty){ // point where the segment from the box centre to (tx,ty) leaves the box
+      var dx=tx-b.cx, dy=ty-b.cy, sx=dx?Math.abs(b.w/2/dx):Infinity, sy=dy?Math.abs(b.h/2/dy):Infinity, s=Math.min(sx,sy);
+      if(!isFinite(s)) s=0; return [b.cx+dx*s, b.cy+dy*s];
+    }
+    data.pillars.forEach(function(p){
+      var b=box[p.id]; if(!b) return;
+      var e=edgePoint(b,0,0), d=Math.hypot(b.cx,b.cy)||1;
+      addEdge(p.id,'M'+(hubR*b.cx/d).toFixed(1)+' '+(hubR*b.cy/d).toFixed(1)+' L'+e[0].toFixed(1)+' '+e[1].toFixed(1),edgeLayer);
+      var prev=p.id;
+      (p.children||[]).forEach(function(c){
+        var a=box[prev], q=box[c.id]; if(!a||!q) return;
+        var p1=edgePoint(a,q.cx,q.cy), p2=edgePoint(q,a.cx,a.cy);
+        addEdge(c.id,'M'+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+' L'+p2[0].toFixed(1)+' '+p2[1].toFixed(1),edgeLayer);
+        prev=c.id;
+      });
+    });
+    // ---- cross-part links as curved threads
+    (data.cross||[]).forEach(function(L,i){
+      var A=box[L.from], B=box[L.to]; if(!A||!B) return;
+      var mx=(A.cx+B.cx)/2, my=(A.cy+B.cy)/2, bend=L.bend==null?0.45:L.bend;
+      var cxp=mx+(mx*bend-mx), cyp=my+(my*bend-my);
+      if(L.via){ cxp=L.via[0]; cyp=L.via[1]; }
+      var p1=edgePoint(A,cxp,cyp), p2=edgePoint(B,cxp,cyp);
+      var d='M'+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+' Q'+cxp.toFixed(1)+' '+cyp.toFixed(1)+' '+p2[0].toFixed(1)+' '+p2[1].toFixed(1);
+      var g=S('g',{class:'edgeg web-cross c'+Math.max(0,reg[L.from].ci)},edgeLayer);
+      S('path',{class:'edge web-cross-line',d:d},g); var hit=S('path',{class:'edge-hit',d:d},g);
+      edgeEls['cross'+i]=g;
+      bindTip(hit,{content:function(){ return {title:title(L.from)+' → '+title(L.to),chip:'Cross-part link',color:colorOf(L.from),explain:L.explain,example:L.example}; },enter:function(){ focus(L.from); focus(L.to); },leave:blur});
+    });
+    // ---- nodes
+    var rg=S('g',{class:'node node-root c0 vz-root',tabindex:0,role:'button','aria-label':title('root')},nodeLayer);
+    S('circle',{class:'rootc',cx:0,cy:0,r:hubR},rg); lines(rg,data.root.label,0,0,20);
+    nodeEls.root=rg;
+    bindTip(rg,{anchor:'rect',content:function(){return nodeContent('root');},enter:function(){focus('root');},leave:blur,go:function(){jump(reg.root.anchor);},goLabel:'Jump to the introduction →'});
+    data.pillars.forEach(function(p){
+      var a=box[p.id]; if(!a) return;
+      addNode(p.id,a.cx-a.w/2,a.cy-a.h/2,a.w,a.h,p.label,'node-pillar',0);
+      (p.children||[]).forEach(function(c){ var b=box[c.id]; if(!b) return; addNode(c.id,b.cx-b.w/2,b.cy-b.h/2,b.w,b.h,b.lines,'node-concept',0); });
+    });
+    // ---- part labels outside the web
+    var labR=maxR+(C.labelGap||30), labPad=C.labelPad||44;
+    var lg=S('g',{class:'web-labels','aria-hidden':'true'},nodeLayer);
+    var x0=1e9, y0=1e9, x1=-1e9, y1=-1e9;
+    Object.keys(box).forEach(function(k){ var b=box[k]; x0=Math.min(x0,b.cx-b.w/2-20-(C.padLeft||0)); y0=Math.min(y0,b.cy-b.h/2-20); x1=Math.max(x1,b.cx+b.w/2+20); y1=Math.max(y1,b.cy+b.h/2+20); });
+    spokes.forEach(function(sp,si){
+      var a=rad(sp.angle), ux=Math.cos(a), uy=Math.sin(a), tl=Array.isArray(sp.label)?sp.label:[sp.label];
+      var horiz=Math.abs(ux)>0.6, g=S('g',{class:'web-label'},lg), at=sp.labelAt;
+      tl.forEach(function(t,j){
+        var tx2, ty2, anchor='middle';
+        if(at){ tx2=at[0]; ty2=at[1]+j*17; anchor=sp.labelAnchor||'middle'; }
+        else if(horiz){ tx2=labR*ux; ty2=labR*uy+(j-(tl.length-1)/2)*17; anchor=ux>0?'start':'end'; }
+        else if(uy<0){ tx2=labR*ux; ty2=labR*uy-(tl.length-1-j)*17; }
+        else { tx2=labR*ux; ty2=labR*uy+j*17; }
+        var el=S('text',{x:tx2.toFixed(1),y:ty2.toFixed(1),'text-anchor':anchor,style:'fill:'+col(si)},g,t);
+        try{ var bb=el.getBBox(); x0=Math.min(x0,bb.x-8); y0=Math.min(y0,bb.y-8); x1=Math.max(x1,bb.x+bb.width+8); y1=Math.max(y1,bb.y+bb.height+8); }catch(e){}
+      });
+    });
+    var VW=x1-x0, VH=y1-y0;
+    svg.setAttribute('viewBox',[x0,y0,VW,VH].map(function(v){ return v.toFixed(1); }).join(' '));
+    svg.setAttribute('data-layout','web');
+    if(narrow){ svg.style.width=Math.ceil(VW*(C.narrowScale||1))+'px'; svg.style.maxWidth='none'; svg.style.height='auto'; }
+  }
   function build(){
     var cw=Math.floor(host.clientWidth)||800, mode=cw>=640?'radial':'tree';
     Pop.hide(true); host.innerHTML=''; host.classList.remove('has-focus'); nodeEls={}; edgeEls={};
     svg=S('svg',{role:'group','aria-label':'Interactive knowledge map of '+(data.root.title||'the book')},host);
     var edgeLayer=S('g',{},svg); nodeLayer=S('g',{},svg);
-    if(mode==='radial') radial(edgeLayer); else tree(edgeLayer,cw);
+    if(data.layout==='web'){ web(edgeLayer); mode='web'; } else if(mode==='radial') radial(edgeLayer); else tree(edgeLayer,cw);
     builtW=cw; builtMode=mode;
   }
   function radial(edgeLayer){
@@ -250,7 +375,7 @@ function MindMap(host,data){
   }
   build();
   if(window.ResizeObserver){
-    var t; new ResizeObserver(function(){ clearTimeout(t); t=setTimeout(function(){ var w=Math.floor(host.clientWidth); var mode=w>=640?'radial':'tree'; if(w && (mode!==builtMode || Math.abs(w-builtW)>24)) build(); },120); }).observe(host);
+    var t; new ResizeObserver(function(){ clearTimeout(t); t=setTimeout(function(){ var w=Math.floor(host.clientWidth); var mode=data.layout==='web'?'web':(w>=640?'radial':'tree'); if(w && (mode!==builtMode || Math.abs(w-builtW)>24)) build(); },120); }).observe(host);
   }
 }
 

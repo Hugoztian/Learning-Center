@@ -108,20 +108,9 @@
 
 <section id="knowledge-map">
   <h2 class="sec">Knowledge Map</h2>
-  <p class="sec-sub">The whole book in five maps, following its four parts: 9 chapter groups and 36 concepts in total. Pick a part, then <b>hover</b> (or <b>tap</b>) any node or line for a plain-English explanation and an example. <b>Click</b> a node to jump to — and open — its part of the guide.</p>
-  <div class="map-tabs" role="tablist" aria-label="Book parts">
-    <button type="button" role="tab" aria-selected="true" aria-controls="mindmap" data-map="1">Part One<small>Chapters 1–4</small></button>
-    <button type="button" role="tab" aria-selected="false" aria-controls="mindmap2" data-map="2">Part Two<small>Chapters 5–8</small></button>
-    <button type="button" role="tab" aria-selected="false" aria-controls="mindmap3" data-map="3">Part Three<small>Chapters 9–13</small></button>
-    <button type="button" role="tab" aria-selected="false" aria-controls="mindmap4" data-map="4">Part Four<small>Chapters 14–17</small></button>
-    <button type="button" role="tab" aria-selected="false" aria-controls="mindmap5" data-map="5">Part Four<small>Chapters 18–20</small></button>
-  </div>
-  <div class="card viz-card">
-    <div class="mm-host" id="mindmap" data-viz="map" data-src="map-part1.json"><noscript>The interactive map needs JavaScript. Use the learning guide below instead.</noscript></div>
-    <div class="mm-host" id="mindmap2" data-viz="map" data-src="map-part2.json" hidden></div>
-    <div class="mm-host" id="mindmap3" data-viz="map" data-src="map-part3.json" hidden></div>
-    <div class="mm-host" id="mindmap4" data-viz="map" data-src="map-part4.json" hidden></div>
-    <div class="mm-host" id="mindmap5" data-viz="map" data-src="map-part5.json" hidden></div>
+  <p class="sec-sub">The whole book as one spider web: the <b>Sapiens</b> hub in the middle, five coloured spokes for the book's arc (Cognitive Revolution → Agricultural Revolution → Unification → Scientific Revolution → the ending and Afterword), and 9 chapter groups with 36 concepts around them. Dashed threads are links between parts. <b>Hover</b> (or <b>tap</b>) any node or line for a plain-English explanation and an example. <b>Click</b> a node to jump to — and open — its part of the guide.<span class="web-hint"> On a small screen, swipe the map sideways to see all of it.</span></p>
+  <div class="card viz-card web-card">
+    <div class="mm-host" id="mindmap" data-viz="map" data-src="map.json"><noscript>The interactive map needs JavaScript. Use the learning guide below instead.</noscript></div>
   </div>
 </section>
 
@@ -655,14 +644,6 @@
 </div></footer>
 <script src="../../assets/site.js"></script>
 <script src="../../assets/viz.js"></script>
-<script>
-/* Knowledge-map part tabs: one map visible at a time, so tooltips always have free space beside the nodes. */
-(function(){
-  var tabs=[].slice.call(document.querySelectorAll('.map-tabs [data-map]'));
-  function show(k){ tabs.forEach(function(t){ var on=t.dataset.map===String(k); t.setAttribute('aria-selected',String(on)); var h=document.getElementById(t.getAttribute('aria-controls')); if(h) h.hidden=!on; }); var P=document.getElementById('vizPop'); if(P) P.classList.remove('on'); window.dispatchEvent(new Event('resize')); }
-  tabs.forEach(function(t,i){ t.addEventListener('click',function(){ show(t.dataset.map); }); t.addEventListener('keydown',function(e){ var n=-1; if(e.key==='ArrowRight') n=(i+1)%tabs.length; else if(e.key==='ArrowLeft') n=(i-1+tabs.length)%tabs.length; if(n<0) return; e.preventDefault(); tabs[n].focus(); show(tabs[n].dataset.map); }); });
-})();
-</script>
 <script>
 /* Read / Published pills follow data/books.json (single source of truth): edit dateRead there and this page follows. */
 (function(){
