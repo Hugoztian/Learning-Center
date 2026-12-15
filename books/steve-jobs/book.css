@@ -128,3 +128,29 @@
 @media (max-width:639px){.concept .ex{grid-template-columns:1fr}}
 .myth{color:var(--mut)}
 @media (max-width:639px){.tl li{grid-template-columns:1fr;gap:2px}}
+
+/* Turning Points (vertical stepper) */
+#turning-points{scroll-margin-top:80px}
+.tp-list{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.tp-list::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:3px;border-radius:2px;background:linear-gradient(var(--teal),color-mix(in srgb,var(--gold) 70%,var(--teal)))}
+.tp{position:relative;padding:0 0 16px}
+.tp:last-child{padding-bottom:0}
+.tp::before{content:"";position:absolute;left:-26px;top:18px;width:15px;height:15px;border-radius:50%;background:var(--teal);border:3px solid var(--panel);box-shadow:0 0 0 2px var(--teal)}
+.tp-year{font-family:var(--sans);font-weight:700;font-size:.82rem;letter-spacing:.08em;color:var(--teal-d);margin:0 0 4px}
+.tp-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px 12px;box-shadow:var(--shadow)}
+.tp-card h3{margin:0 0 8px;font-size:1.12rem;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.tp-n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:var(--teal-soft);color:var(--teal-d);font-family:var(--sans);font-size:.8rem;font-weight:700}
+.tp-dec{margin:0 0 10px}
+.tp-rows{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.tp-rows>div{border-radius:10px;padding:8px 12px;background:var(--panel2);border:1px solid var(--line);min-width:0}
+.tp-rows dt{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:0 0 2px}
+.tp-rows dd{margin:0;font-size:.93rem;overflow-wrap:anywhere}
+.tp-rows .tp-lesson{grid-column:1/-1;background:var(--gold-soft);border-color:color-mix(in srgb,var(--gold) 45%,var(--line));border-left:4px solid var(--gold)}
+.tp-rows .tp-lesson dt{color:var(--gold)}
+.tp-card .eptag{display:inline-block;margin:10px 0 0}
+@media (max-width:639px){
+  .tp-rows{grid-template-columns:1fr}
+  .tp-list{padding-left:20px}
+  .tp::before{left:-20px}
+  .tp-card{padding:12px 14px 10px}
+}
