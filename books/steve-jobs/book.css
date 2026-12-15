@@ -1,0 +1,130 @@
+/* Steve Jobs page extras (Book #8) — based on the Sapiens page extras (Book #7) — copied from Misbehaving — base copied from Thinking, Fast and Slow. Uses the shared design tokens from assets/site.css. */
+.try-box{margin-top:12px;padding:12px 16px;border:1px dashed color-mix(in srgb,var(--gold) 60%,var(--line));background:var(--gold-soft);border-radius:10px}
+.try-box b{display:block;color:var(--gold);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:2px}
+.ex-gallery{display:grid;gap:16px}
+.ex-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);scroll-margin-top:84px}
+.ex-card h3{font-size:1.15rem;margin:0 0 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ex-tag{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-d);background:var(--teal-soft);border-radius:999px;padding:3px 9px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba-3{grid-template-columns:repeat(3,1fr)}
+.ba-card{position:relative;border-radius:12px;padding:30px 14px 10px;font-size:.93rem;border:1px solid var(--line);background:var(--panel2);min-width:0;overflow-wrap:anywhere}
+.ba-card p{margin:0 0 8px}.ba-card ul,.ba-card ol{margin:0 0 8px;padding-left:20px}
+.ba-card.bad{border-left:4px solid var(--pc3,#b4472f);color:var(--mut)}
+.ba-card.cold{border-left:4px solid var(--pc6,#2b7a9b);color:var(--mut)}
+.ba-card.good{border-left:4px solid var(--teal);background:color-mix(in srgb,var(--teal) 7%,var(--panel2))}
+.ba-card b{color:var(--ink)}
+.ba-card.good b{color:var(--teal-d)}
+.ba-lbl{position:absolute;top:8px;left:14px;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.ba-card.bad .ba-lbl{color:var(--pc3,#b4472f)}.ba-card.good .ba-lbl{color:var(--teal-d)}
+.ex-note{margin:10px 0 0;color:var(--mut);font-size:.92rem}
+.chart-t{font-family:var(--serif);font-size:1.02rem}
+.status-card{padding-top:14px}
+.words-table s{color:var(--pc3,#b4472f);text-decoration-thickness:2px}
+.words-table td:first-child{width:42%}
+.recap-list{margin:0;padding-left:22px}
+.recap-list li{margin:2px 0}
+.drill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.drill{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.drill h4{font-size:1.08rem;margin:0 0 6px}.drill h4 .tn{color:var(--teal-d);margin-right:6px}
+.drill p{font-size:.95rem;margin:0 0 8px}
+.drill details summary{cursor:pointer;color:var(--teal-d);font-weight:600;font-size:.9rem}
+.drill details p{margin-top:6px;padding:8px 10px;background:var(--teal-soft);border-radius:8px}
+.story .ba{margin-top:8px}
+@media (max-width:760px){.ba-3{grid-template-columns:1fr}}
+@media (max-width:620px){.ba{grid-template-columns:1fr}.ex-card{padding:14px}}
+
+.lens{margin-top:14px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--pc2,#4f5bd5) 8%,var(--panel));border:1px solid color-mix(in srgb,var(--pc2,#4f5bd5) 35%,var(--line))}
+.lens h5{margin:0 0 6px;font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pc2,#4f5bd5)}
+.lens ul{margin:0;padding-left:20px}.lens li{margin:3px 0;font-size:.95rem}
+.story .ex-note{margin-top:8px}
+.held-up{margin-top:18px;padding:16px 18px;border-radius:14px;background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line))}
+.held-up h3{font-size:1.15rem;margin:0 0 8px;color:var(--gold)}
+.held-up ul{margin:0;padding-left:20px}.held-up li{margin:6px 0;font-size:.95rem}
+.slow-box{margin-top:18px;padding:16px 18px;border-radius:14px;border:2px solid var(--teal);background:var(--teal-soft)}
+.slow-box h3{margin:0 0 6px;color:var(--teal-d);font-size:1.15rem}
+.slow-box ol{margin:0 0 8px;padding-left:22px}.slow-box p{margin:0}
+.cheat-table td:first-child{width:32px;color:var(--mut)}
+.ref-map{margin-top:14px}
+.ref-map .cmp td:first-child{width:36px}
+.anchor-alias{display:block;position:relative;top:-84px;visibility:hidden;height:0}
+#video-series,#learning-guide,#examples,#cheat-sheet,#drills,#memory-hooks{scroll-margin-top:80px}
+@media (max-width:620px){.cmp-wrap{overflow-x:auto}.cheat-table{font-size:.88rem}}
+
+/* 29 memory hooks grouped by the book's 5 parts */
+.hook-groups{display:grid;gap:22px}
+.hook-part{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-size:1.12rem;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--teal-d)}
+.hook-part small{font-family:var(--sans);font-size:.76rem;font-weight:600;color:var(--mut);letter-spacing:.04em}
+.hook-group{scroll-margin-top:80px}
+/* Misbehaving additions */
+.dilemma{margin:0 0 10px;font-size:1rem}
+.answer>summary{cursor:pointer;color:var(--teal-d);font-weight:600;font-size:.95rem;margin-bottom:8px}
+.cheat-card .cmp{margin:6px 0 10px}
+.cheat-card .cs-h{margin:12px 0 4px;font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.cheat-card ol{margin:0 0 6px;padding-left:20px}
+.gloss-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.gloss .ex{display:block}
+.gloss .ex>div{width:100%}
+
+/* Sapiens additions */
+:root{--pc7:#b5446e;--pc8:#8a6a1f}
+:root[data-theme=dark]{--pc7:#f08cb4;--pc8:#d9b766}
+.c7{--c:var(--pc7)}.c8{--c:var(--pc8)}
+.sub-h{font-size:1.15rem;margin:22px 0 10px}
+.parts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.part-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.part-card h4{margin:8px 0 6px;font-size:1.02rem}
+.part-card ol{margin:0;padding-left:26px;font-size:.9rem;color:var(--mut)}
+.part-card .ex-note{margin:0}
+.glance td:first-child{width:auto;color:var(--ink)}
+.keyarg{margin:0 0 14px}.keyarg p{margin:0;font-size:.97rem}
+.misread{margin-top:12px}
+.pic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.pic{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pic img{display:block;width:100%;height:180px;object-fit:cover;background:var(--panel2)}
+.pic figcaption{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;font-size:.9rem}
+.pic .ex-tag{align-self:flex-start}
+.pic .pc-t{font-weight:600;line-height:1.35}
+.pic .pc-c{font-size:.76rem;color:var(--mut);overflow-wrap:anywhere}
+.cheat-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.cheat-card ul{margin:0;padding-left:20px}.cheat-card li{margin:4px 0;font-size:.94rem}
+.web-hint{display:none}
+/* Spider-web knowledge map */
+.mm-host.mm-web .web-sector{opacity:.07;stroke:none}
+:root[data-theme=dark] .mm-host.mm-web .web-sector{opacity:.10}
+.mm-host.mm-web .web-ring{fill:none;stroke:var(--mut);stroke-opacity:.28;stroke-width:1}
+.mm-host.mm-web .web-thread{fill:none;stroke:var(--mut);stroke-opacity:.32;stroke-width:1}
+.mm-host.mm-web .web-cross-line{stroke-dasharray:7 5;stroke-width:2.2;opacity:.85}
+.mm-host.mm-web .web-label text{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.01em}
+#pictures,#objective-vs-imagined,#prompts,#glossary,#workbook,#cheat-sheets{scroll-margin-top:80px}
+@media (max-width:639px){
+  .web-hint{display:inline}
+  .mm-host.mm-web{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+}
+/* Docked explanation card for the spider-web map: sits below the map, never over a node */
+.web-dock-slot{margin-top:12px}
+.web-dock-slot:empty{display:none}
+.vizpop.web-dock{position:static;width:auto;max-width:none;transform:none;pointer-events:auto;box-shadow:var(--shadow)}
+.mm-host.mm-web g.node.tapped rect,.mm-host.mm-web g.node.tapped circle{stroke-width:3.5;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--teal) 70%,transparent))}
+
+/* Steve Jobs additions */
+.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:3px solid var(--line)}
+.tl li{display:grid;grid-template-columns:128px 1fr;gap:14px;padding:9px 0;position:relative;border-bottom:1px dashed var(--line)}
+.tl li:last-child{border-bottom:0}
+.tl li::before{content:"";position:absolute;left:-22px;top:15px;width:11px;height:11px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px var(--panel)}
+.tl-y{font-family:var(--sans);font-weight:700;color:var(--teal-d)}
+.tl-y small{display:block;font-weight:500;color:var(--mut);font-size:.78rem}
+.tl-t{min-width:0;overflow-wrap:anywhere}
+.eptag{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;text-decoration:none;color:var(--teal-d);background:var(--teal-soft);border-radius:999px;padding:1px 7px;margin:0 2px}
+.people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.people-card ul{margin:0;padding-left:18px}.people-card li{margin:5px 0;font-size:.94rem}
+.concept .caut{background:color-mix(in srgb,var(--pc3,#b4472f) 9%,var(--panel));border-left:4px solid var(--pc3,#b4472f);border-radius:8px;padding:8px 12px;font-size:.93rem}
+.concept .caut .lbl{display:block;font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pc3,#b4472f);margin-bottom:2px}
+.draws{margin:0 0 8px;font-size:.82rem;color:var(--mut)}
+.try-box.accuracy{font-size:.92rem}
+.myth,.fact{display:block;margin-top:4px}
+.try-box .myth b,.try-box .fact b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;margin:0}
+.concept .ex{grid-template-columns:1fr 1fr}
+.concept .ex .biz{grid-column:1/-1}
+@media (max-width:639px){.concept .ex{grid-template-columns:1fr}}
+.myth{color:var(--mut)}
+@media (max-width:639px){.tl li{grid-template-columns:1fr;gap:2px}}

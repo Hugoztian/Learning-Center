@@ -1,0 +1,895 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Steve Jobs knowledge map for assets/viz.js, spider-web layout (layout: web): central Steve Jobs hub, five coloured act spokes (Origins & the Garage, The Mac & the Fall, Pixar & the Return, Digital Hub & Mortality, iPhone to Legacy), ten episode pillars with four lessons each placed by pos; cross lists the links between lessons. Click any node to jump to its part of the learning guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Steve",
+   "Jobs"
+  ],
+  "title": "Steve Jobs by Walter Isaacson",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "Steve Jobs changed several industries by standing at the intersection of the humanities and technology. His intensity was integral to how he worked, but Isaacson judges that his cruelty often hurt more than it helped, which makes his story both instructive and cautionary.",
+  "example": "Ten eras of a life, from adopted boy in 1955 to the final battles of 2011, each with four lessons."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "Abandoned",
+    "& Chosen"
+   ],
+   "title": "Episode 1: Abandoned and Chosen",
+   "chip": "1955–1975 · Introduction and Chapters 1–4",
+   "anchor": "#part1",
+   "explain": "Jobs’s adult traits (craftsmanship, intensity, need for control, love of simplicity) all have roots in this period.",
+   "example": "A neighbour tells a young boy that his real parents didn’t want him.",
+   "link": "Episode 1, Introduction and Chapters 1–4.",
+   "children": [
+    {
+     "id": "c1",
+     "label": "The Chosen Child",
+     "title": "Abandoned and Chosen",
+     "anchor": "#part1",
+     "explain": "Isaacson and Jobs’s friends suggest he carried both feelings for life: a wound of abandonment and a deep sense of being special.",
+     "example": "Someone who felt overlooked as a child works twice as hard to prove they matter.",
+     "link": "Chrisann and Lisa (Episode 2); finding his birth family (Episode 5)."
+    },
+    {
+     "id": "c2",
+     "label": "Paint the Back of the Fence",
+     "title": "Paint the Back of the Fence",
+     "anchor": "#part1",
+     "explain": "Craftsmanship means caring about the whole object, not just the visible surface.",
+     "example": "A chef who cleans the kitchen as carefully as she plates the food.",
+     "link": "The Mac’s circuit board and the team’s signatures inside the case (Episode 3); the NeXT factory (Episode 4)."
+    },
+    {
+     "id": "c3",
+     "label": "The Two Steves",
+     "title": "The Two Steves",
+     "anchor": "#part1",
+     "explain": "Great ventures often pair a builder with a visionary seller.",
+     "example": "A gifted coder and a natural salesperson who start a company together.",
+     "link": "The Apple I and Apple II (Episode 2)."
+    },
+    {
+     "id": "c4",
+     "label": "Intuition, Zen & Simplicity",
+     "title": "Intuition, Zen and Simplicity",
+     "anchor": "#part1",
+     "explain": "Jobs came to value intuition and experience over pure analysis.",
+     "example": "A designer who removes features until only the essential remains.",
+     "link": "The Mac’s fonts (Episode 3); Apple’s design culture (Episode 6)."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "The Garage",
+    "Years"
+   ],
+   "title": "Episode 2: The Garage Years",
+   "chip": "1975–1980 · Chapters 5–9",
+   "anchor": "#part2",
+   "explain": "Jobs’s genius was seeing what a technology could mean for ordinary people and insisting on a complete, polished product.",
+   "example": "A shop owner orders 50 computers, and two young men have 30 days to build them in a garage.",
+   "link": "Episode 2, Chapters 5–9.",
+   "children": [
+    {
+     "id": "c5",
+     "label": "Marketing Philosophy",
+     "title": "The Apple Marketing Philosophy (Empathy, Focus, Impute)",
+     "anchor": "#part2",
+     "explain": "How a product is presented, from the box to the brochure, shapes how people value it.",
+     "example": "An expensive watch in a beautiful box feels more valuable than the same watch in a plastic bag.",
+     "link": "The Mac launch (Episode 3); iPod packaging and Apple Stores (Episode 7)."
+    },
+    {
+     "id": "c6",
+     "label": "End-to-End Control",
+     "title": "End-to-End Control (the Closed System)",
+     "anchor": "#part2",
+     "explain": "Controlling hardware and software together can produce a simpler, more seamless experience.",
+     "example": "A restaurant that grows its own vegetables so every dish tastes the way the chef intends.",
+     "link": "The sealed Mac (Episode 3); open vs closed with Gates (Episode 4) and Google (Episode 10)."
+    },
+    {
+     "id": "c7",
+     "label": "The Blind Spot (Lisa)",
+     "title": "The Blind Spot (Lisa)",
+     "anchor": "#part2",
+     "explain": "Isaacson shows that the same man who demanded perfection in products could be cold and evasive about responsibility in his personal life.",
+     "example": "A leader admired at work who avoids hard conversations at home.",
+     "link": "Family life with Laurene and Lisa (Episode 5); his final reasons for the book (Episode 10)."
+    },
+    {
+     "id": "c8",
+     "label": "Good Artists Steal",
+     "title": "Good Artists Steal (Xerox PARC)",
+     "anchor": "#part2",
+     "explain": "Inventing something is not the same as realising its value.",
+     "example": "A company that takes a clunky lab prototype and turns it into a product anyone can use.",
+     "link": "The Mac (Episode 3); the Gates confrontation (Episode 4)."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "label": [
+    "A Dent in",
+    "the Universe"
+   ],
+   "title": "Episode 3: A Dent in the Universe",
+   "chip": "1979–1984 · Chapters 10–15",
+   "anchor": "#part3",
+   "explain": "Small elite teams with a mission and an obsessive leader can create breakthrough products, at a real human cost.",
+   "example": "January 1984. Jobs pulls a small computer out of a bag, and it says hello.",
+   "link": "Episode 3, Chapters 10–15.",
+   "children": [
+    {
+     "id": "c9",
+     "label": "Reality Distortion Field",
+     "title": "The Reality Distortion Field",
+     "anchor": "#part3",
+     "explain": "Refusing to accept limits can push teams to do things they thought couldn’t be done, and the Mac team often did.",
+     "example": "A coach who convinces an underdog team they can win, and they do.",
+     "link": "Gorilla Glass (Episode 9); his cancer (Episodes 8–9)."
+    },
+    {
+     "id": "c10",
+     "label": "Real Artists Simplify",
+     "title": "Real Artists Simplify",
+     "anchor": "#part3",
+     "explain": "True simplicity comes from understanding a problem deeply, not just removing decoration.",
+     "example": "A one-button gadget that took years of engineering to make that simple.",
+     "link": "Ive and the iMac (Episode 6); the iPod (Episode 7); the iPhone (Episode 9)."
+    },
+    {
+     "id": "c11",
+     "label": "Pirates & A Players",
+     "title": "Pirates and A Players",
+     "anchor": "#part3",
+     "explain": "A small team of exceptional people with a shared mission can outperform a much larger organisation.",
+     "example": "A five-person start-up out-shipping a 500-person division.",
+     "link": "Apple after 1997 (Episode 6); his belief in tight teams throughout."
+    },
+    {
+     "id": "c12",
+     "label": "Launch as Theatre",
+     "title": "The Launch as Theatre",
+     "anchor": "#part3",
+     "explain": "Marketing that tells a story about values and identity can make a product an event.",
+     "example": "A product reveal that people talk about for years.",
+     "link": "“Think Different” (Episode 6); iPhone keynote (Episode 9)."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "label": [
+    "Icarus"
+   ],
+   "title": "Episode 4: Icarus",
+   "chip": "1984–1996 · Chapters 16–18",
+   "anchor": "#part4",
+   "explain": "Brilliance without allies, discipline and self-control can bring down even a founder, and failure can plant seeds for later success.",
+   "example": "In 1985 the founder of Apple sits in an empty office his staff nicknamed “Siberia”.",
+   "link": "Episode 4, Chapters 16–18.",
+   "children": [
+    {
+     "id": "c13",
+     "label": "Open vs Closed",
+     "title": "Open vs Closed (Gates and Jobs)",
+     "anchor": "#part4",
+     "explain": "Open systems win market share; integrated systems can deliver better experiences.",
+     "example": "An Android phone you can customise versus an iPhone that just works the way Apple designed it.",
+     "link": "The 1997 Microsoft deal (Episode 6); Google and Android (Episode 10)."
+    },
+    {
+     "id": "c14",
+     "label": "Brilliance, No Allies",
+     "title": "Icarus: Brilliance Without Allies",
+     "anchor": "#part4",
+     "explain": "Vision isn’t enough.",
+     "example": "A brilliant founder who alienates the board and is replaced by “adult supervision”.",
+     "link": "His more collaborative return (Episode 6)."
+    },
+    {
+     "id": "c15",
+     "label": "Perfection, No Market",
+     "title": "Perfectionism Without a Market (NeXT)",
+     "anchor": "#part4",
+     "explain": "Perfection must serve customers and markets, or it becomes self-indulgence.",
+     "example": "A café with gorgeous custom furniture and no customers.",
+     "link": "His later partnership with Tim Cook on operations (Episode 7)."
+    },
+    {
+     "id": "c16",
+     "label": "Failure as Fertiliser",
+     "title": "Failure as Fertiliser",
+     "anchor": "#part4",
+     "explain": "Painful failures can produce skills, assets and humility that pay off later.",
+     "example": "A failed start-up whose code or team becomes the core of a successful next venture.",
+     "link": "The return (Episode 6); the Stanford speech (Episode 8)."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "label": [
+    "Technology",
+    "Meets Art"
+   ],
+   "title": "Episode 5: Technology Meets Art",
+   "chip": "1986–1995 · Chapters 19–22",
+   "anchor": "#part5",
+   "explain": "Combining art and technology, plus patience, turned a money-losing lab into the leading animation studio.",
+   "example": "November 1993. Disney halts production of Toy Story.",
+   "link": "Episode 5, Chapters 19–22.",
+   "children": [
+    {
+     "id": "c17",
+     "label": "Pixar: Art + Tech",
+     "title": "Technology Meets Art (Pixar)",
+     "anchor": "#part5",
+     "explain": "Breakthroughs happen where art and technology meet.",
+     "example": "A video game studio where artists and engineers sit side by side.",
+     "link": "The legacy theme of humanities and technology (Episode 10)."
+    },
+    {
+     "id": "c18",
+     "label": "Patience Through Losses",
+     "title": "Patience Through the Losses",
+     "anchor": "#part5",
+     "explain": "Some bets take a decade to pay off.",
+     "example": "A long-term research project that finally becomes a product.",
+     "link": "The Pixar IPO (this episode) and the Disney sale (Episode 8)."
+    },
+    {
+     "id": "c19",
+     "label": "Story First",
+     "title": "Story First (Rescuing Toy Story)",
+     "anchor": "#part5",
+     "explain": "Protect the creative core.",
+     "example": "A team that pauses a launch to redesign a confusing product rather than ship it.",
+     "link": "Ron Johnson’s Apple Store reset (Episode 7)."
+    },
+    {
+     "id": "c20",
+     "label": "A Regular Guy?",
+     "title": "A Regular Guy? (Love and Family)",
+     "anchor": "#part5",
+     "explain": "Isaacson shows family life softening Jobs, though never fully.",
+     "example": "A driven person whose priorities slowly shift after they start a family.",
+     "link": "Why he asked for the biography (Episode 10)."
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "label": [
+    "The Second",
+    "Coming"
+   ],
+   "title": "Episode 6: The Second Coming",
+   "chip": "1996–1998 · Chapters 23–27",
+   "anchor": "#part6",
+   "explain": "Focus, design leadership and a clear brand rescued Apple faster than anyone expected.",
+   "example": "Boston, 1997. Bill Gates’s giant face appears on screen at Apple’s own conference.",
+   "link": "Episode 6, Chapters 23–27.",
+   "children": [
+    {
+     "id": "c21",
+     "label": "Focus: What Not to Do",
+     "title": "Focus: Deciding What Not to Do",
+     "anchor": "#part6",
+     "explain": "Focus means saying no to many good ideas so you can do a few things superbly.",
+     "example": "A restaurant that shrinks a 100-item menu to 12 great dishes.",
+     "link": "Throughout the rest of his career; Isaacson treats focus as a core Jobs principle."
+    },
+    {
+     "id": "c22",
+     "label": "Think Different",
+     "title": "Think Different (Brand as Values)",
+     "anchor": "#part6",
+     "explain": "A brand can stand for values and identity, reminding customers and employees who the company is.",
+     "example": "A sportswear brand whose ads are about determination, not shoes.",
+     "link": "The Apple Stores (Episode 7); the legacy theme (Episode 10)."
+    },
+    {
+     "id": "c23",
+     "label": "The Design Studio",
+     "title": "The Design Studio (Jobs and Ive)",
+     "anchor": "#part6",
+     "explain": "When design leads, products become coherent and delightful, not just functional.",
+     "example": "A furniture company that lets designers set the brief instead of the factory.",
+     "link": "The iPod, iPhone and iPad (Episodes 7 and 9)."
+    },
+    {
+     "id": "c24",
+     "label": "Make Peace to Survive",
+     "title": "Make Peace to Survive (the Microsoft Deal)",
+     "anchor": "#part6",
+     "explain": "Pragmatism can matter more than pride.",
+     "example": "Two competing shops that share delivery services to cut costs.",
+     "link": "Jobs’s final reconciliation with Gates (Episode 10)."
+    }
+   ]
+  },
+  {
+   "id": "ep7",
+   "label": [
+    "The Digital",
+    "Hub"
+   ],
+   "title": "Episode 7: The Digital Hub",
+   "chip": "1998–2003 · Chapters 28–31",
+   "anchor": "#part7",
+   "explain": "Owning the whole experience, from device to software to store, created products competitors couldn’t easily copy.",
+   "example": "Months into building the first Apple Store, its designer realises it’s all wrong.",
+   "link": "Episode 7, Chapters 28–31.",
+   "children": [
+    {
+     "id": "c25",
+     "label": "Vision Needs Execution",
+     "title": "Vision Needs Execution (Tim Cook)",
+     "anchor": "#part7",
+     "explain": "Visionaries need operators who can turn ideas into reliable supply chains and profits.",
+     "example": "A founder who hires a strong chief operating officer so they can focus on product.",
+     "link": "Cook as Jobs’s successor (Episode 10)."
+    },
+    {
+     "id": "c26",
+     "label": "Own the Experience",
+     "title": "Own the Customer Experience (Apple Stores)",
+     "anchor": "#part7",
+     "explain": "If you care about the experience, control it all the way to the customer, and be willing to tear up a design that’s wrong.",
+     "example": "A brand that opens its own shops so salespeople actually understand the product.",
+     "link": "Packaging and launches throughout."
+    },
+    {
+     "id": "c27",
+     "label": "The iPod & the Hub",
+     "title": "The Digital Hub (the iPod)",
+     "anchor": "#part7",
+     "explain": "The winning product often combines hardware, software and service into one simple experience.",
+     "example": "A fitness tracker that works because the band, the app and the cloud all fit together.",
+     "link": "The iPhone (Episode 9) and iCloud (Episode 10)."
+    },
+    {
+     "id": "c28",
+     "label": "Persuade Gatekeepers",
+     "title": "Persuade the Gatekeepers (the iTunes Store)",
+     "anchor": "#part7",
+     "explain": "Changing an industry can mean persuading the powerful players who fear change, showing them how they can win too.",
+     "example": "A start-up that convinces traditional taxi companies to join its booking app.",
+     "link": "The App Store (Episode 9)."
+    }
+   ]
+  },
+  {
+   "id": "ep8",
+   "label": [
+    "Memento",
+    "Mori"
+   ],
+   "title": "Episode 8: Memento Mori",
+   "chip": "2003–2006 · Chapters 32–35",
+   "anchor": "#part8",
+   "explain": "Facing mortality sharpened Jobs’s focus, but his trust in intuition over medicine had serious costs.",
+   "example": "Stanford, June 2005. A man who recently faced death tells graduates to stay hungry.",
+   "link": "Episode 8, Chapters 32–35.",
+   "children": [
+    {
+     "id": "c29",
+     "label": "Taste Over Focus Groups",
+     "title": "Taste Over Focus Groups",
+     "anchor": "#part8",
+     "explain": "Deep personal taste and understanding can guide product decisions better than surveys, if the taste is truly good.",
+     "example": "A chef who designs a menu around what she loves rather than what diners say in a poll.",
+     "link": "The iPhone and iPad (Episode 9)."
+    },
+    {
+     "id": "c30",
+     "label": "Friends & Foes",
+     "title": "Friends and Foes (Pixar and Disney)",
+     "anchor": "#part8",
+     "explain": "In negotiations, the right partner can matter as much as the right terms.",
+     "example": "Waiting for a new manager before renewing a contract with a difficult client.",
+     "link": "The Gates reconciliation (Episode 10)."
+    },
+    {
+     "id": "c31",
+     "label": "Know When to Switch",
+     "title": "Know When to Switch",
+     "anchor": "#part8",
+     "explain": "Admit failures quickly and be willing to make big switches when the old path is a dead end.",
+     "example": "A company abandoning an in-house system for a better standard one.",
+     "link": "Killing the iPod’s dominance with the iPhone (Episode 9)."
+    },
+    {
+     "id": "c32",
+     "label": "Facing Mortality",
+     "title": "Memento Mori",
+     "anchor": "#part8",
+     "explain": "Awareness of mortality can clarify priorities and courage.",
+     "example": "Someone who changes careers after a health scare.",
+     "link": "Round Two (Episode 9) and Round Three (Episode 10)."
+    }
+   ]
+  },
+  {
+   "id": "ep9",
+   "label": [
+    "Three Products",
+    "in One"
+   ],
+   "title": "Episode 9: Three Revolutionary Products in One",
+   "chip": "2007–2010 · Chapters 36–38",
+   "anchor": "#part9",
+   "explain": "Willingness to disrupt your own success, plus relentless standards with partners, created Apple’s biggest products.",
+   "example": "January 2007: an iPod, a phone and an internet communicator, which turn out to be one device.",
+   "link": "Episode 9, Chapters 36–38.",
+   "children": [
+    {
+     "id": "c33",
+     "label": "Cannibalise Yourself",
+     "title": "Cannibalise Yourself",
+     "anchor": "#part9",
+     "explain": "If you don’t disrupt your own best product, a competitor will.",
+     "example": "A newspaper that builds its own digital app before readers leave for someone else’s.",
+     "link": "The iPad reshaping the PC (this episode)."
+    },
+    {
+     "id": "c34",
+     "label": "Push Partners",
+     "title": "Push Partners Past Their Limits",
+     "anchor": "#part9",
+     "explain": "Leaders can help partners achieve more than they believed possible, the reality distortion field turned outward.",
+     "example": "A client whose demanding deadline forces a supplier to invent a better process.",
+     "link": "The supply chains Cook built (Episode 7)."
+    },
+    {
+     "id": "c35",
+     "label": "Curated Openness",
+     "title": "Curated Openness (the App Store)",
+     "anchor": "#part9",
+     "explain": "Openness and control can be combined: let others create, but keep standards high.",
+     "example": "A marketplace that welcomes independent sellers but vets them first.",
+     "link": "Battles with Google and Adobe (Episode 10)."
+    },
+    {
+     "id": "c36",
+     "label": "The Post-PC Device",
+     "title": "The Post-PC Device (iPad, and Round Two)",
+     "anchor": "#part9",
+     "explain": "Sometimes the breakthrough is not new technology but a new category that removes complexity.",
+     "example": "A grandparent using a tablet with no instructions.",
+     "link": "Round Three (Episode 10)."
+    }
+   ]
+  },
+  {
+   "id": "ep10",
+   "label": [
+    "The Brightest",
+    "Heaven"
+   ],
+   "title": "Episode 10: The Brightest Heaven of Invention",
+   "chip": "2010–2011 · Chapters 39–42",
+   "anchor": "#part10",
+   "explain": "Jobs’s legacy lies at the intersection of humanities and technology, and in an enduring company, achieved by a personality that was both inspiring and hurtful.",
+   "example": "In his final months, Jobs explains why he wanted this book written.",
+   "link": "Episode 10, Chapters 39–42.",
+   "children": [
+    {
+     "id": "c37",
+     "label": "Echoes of Old Battles",
+     "title": "Echoes of Old Battles (Android, Flash, Antennagate)",
+     "anchor": "#part10",
+     "explain": "Conviction can drive standards, but it must be balanced with listening and admitting problems.",
+     "example": "A company that defends its design choices but still fixes a customer problem quickly.",
+     "link": "The Gates conversation and legacy (this episode)."
+    },
+    {
+     "id": "c38",
+     "label": "Outlast You",
+     "title": "Build Something That Outlasts You",
+     "anchor": "#part10",
+     "explain": "Great leaders build institutions and successors, not just products.",
+     "example": "A founder who trains her deputy for years so the shop thrives after she retires.",
+     "link": "Legacy (this episode)."
+    },
+    {
+     "id": "c39",
+     "label": "The Twilight Struggle",
+     "title": "The Twilight Struggle",
+     "anchor": "#part10",
+     "explain": "Facing death, Jobs focused on family, reconciliation and meaning.",
+     "example": "Someone who repairs old friendships after a serious diagnosis.",
+     "link": "The book’s very existence."
+    },
+    {
+     "id": "c40",
+     "label": "Humanities + Technology",
+     "title": "The Intersection of Humanities and Technology",
+     "anchor": "#part10",
+     "explain": "The biggest innovations come from combining art and science, and from someone obsessive enough to make the result simple and beautiful.",
+     "example": "A doctor who also studies design and creates a medical device patients actually enjoy using.",
+     "link": "Everywhere. It’s the thread of the whole life."
+    }
+   ]
+  }
+ ],
+ "layout": "web",
+ "web": {
+  "hubR": 56,
+  "maxLabel": 112,
+  "rings": [
+   150,
+   215,
+   280,
+   345,
+   410
+  ],
+  "sag": 0.92,
+  "labelGap": 30,
+  "padLeft": 110
+ },
+ "spokes": [
+  {
+   "id": "act1",
+   "label": [
+    "Act I · 1955–1980",
+    "Origins & the Garage"
+   ],
+   "angle": -90,
+   "pillars": [
+    "ep1",
+    "ep2"
+   ],
+   "color": 0
+  },
+  {
+   "id": "act2",
+   "label": [
+    "Act II · 1979–1996",
+    "The Mac & the Fall"
+   ],
+   "angle": -18,
+   "pillars": [
+    "ep3",
+    "ep4"
+   ],
+   "color": 1,
+   "labelAt": [
+    365,
+    -300
+   ]
+  },
+  {
+   "id": "act3",
+   "label": [
+    "Act III · 1986–1998",
+    "Pixar & the Return"
+   ],
+   "angle": 54,
+   "pillars": [
+    "ep5",
+    "ep6"
+   ],
+   "color": 2,
+   "labelAt": [
+    190,
+    455
+   ]
+  },
+  {
+   "id": "act4",
+   "label": [
+    "Act IV · 1998–2006",
+    "Digital Hub & Mortality"
+   ],
+   "angle": 126,
+   "pillars": [
+    "ep7",
+    "ep8"
+   ],
+   "color": 3,
+   "labelAt": [
+    -235,
+    470
+   ]
+  },
+  {
+   "id": "act5",
+   "label": [
+    "Act V · 2007–2011",
+    "iPhone to Legacy"
+   ],
+   "angle": 198,
+   "pillars": [
+    "ep9",
+    "ep10"
+   ],
+   "color": 4,
+   "labelAt": [
+    -372,
+    -292
+   ]
+  }
+ ],
+ "pos": {
+  "ep1": [
+   -61.0,
+   -234.0
+  ],
+  "c1": [
+   -61.0,
+   -282.0
+  ],
+  "c2": [
+   -61.0,
+   -330.0
+  ],
+  "c3": [
+   -61.0,
+   -378.0
+  ],
+  "c4": [
+   -61.0,
+   -426.0
+  ],
+  "ep2": [
+   69.0,
+   -240.0
+  ],
+  "c5": [
+   69.0,
+   -288.0
+  ],
+  "c6": [
+   69.0,
+   -336.0
+  ],
+  "c7": [
+   69.0,
+   -384.0
+  ],
+  "c8": [
+   69.0,
+   -432.0
+  ],
+  "ep3": [
+   300.4,
+   -213.4
+  ],
+  "c9": [
+   300.4,
+   -165.4
+  ],
+  "c10": [
+   300.4,
+   -117.4
+  ],
+  "c11": [
+   300.4,
+   -69.4
+  ],
+  "c12": [
+   300.4,
+   -21.4
+  ],
+  "ep4": [
+   426.5,
+   -213.4
+  ],
+  "c13": [
+   426.5,
+   -165.4
+  ],
+  "c14": [
+   426.5,
+   -117.4
+  ],
+  "c15": [
+   426.5,
+   -69.4
+  ],
+  "c16": [
+   426.5,
+   -21.4
+  ],
+  "ep5": [
+   150.0,
+   211.4
+  ],
+  "c17": [
+   150.0,
+   259.4
+  ],
+  "c18": [
+   150.0,
+   307.4
+  ],
+  "c19": [
+   150.0,
+   355.4
+  ],
+  "c20": [
+   150.0,
+   403.4
+  ],
+  "ep6": [
+   286.7,
+   211.4
+  ],
+  "c21": [
+   286.7,
+   259.4
+  ],
+  "c22": [
+   286.7,
+   307.4
+  ],
+  "c23": [
+   286.7,
+   355.4
+  ],
+  "c24": [
+   286.7,
+   403.4
+  ],
+  "ep7": [
+   -293.0,
+   217.4
+  ],
+  "c25": [
+   -293.0,
+   265.4
+  ],
+  "c26": [
+   -293.0,
+   313.4
+  ],
+  "c27": [
+   -293.0,
+   361.4
+  ],
+  "c28": [
+   -293.0,
+   409.4
+  ],
+  "ep8": [
+   -133.2,
+   217.4
+  ],
+  "c29": [
+   -133.2,
+   265.4
+  ],
+  "c30": [
+   -133.2,
+   313.4
+  ],
+  "c31": [
+   -133.2,
+   361.4
+  ],
+  "c32": [
+   -133.2,
+   409.4
+  ],
+  "ep9": [
+   -342.4,
+   -207.2
+  ],
+  "c33": [
+   -342.4,
+   -159.2
+  ],
+  "c34": [
+   -342.4,
+   -111.2
+  ],
+  "c35": [
+   -342.4,
+   -63.2
+  ],
+  "c36": [
+   -342.4,
+   -15.2
+  ],
+  "ep10": [
+   -191.0,
+   -234.0
+  ],
+  "c37": [
+   -191.0,
+   -282.0
+  ],
+  "c38": [
+   -191.0,
+   -330.0
+  ],
+  "c39": [
+   -191.0,
+   -378.0
+  ],
+  "c40": [
+   -191.0,
+   -426.0
+  ]
+ },
+ "cross": [
+  {
+   "from": "c1",
+   "to": "c7",
+   "bend": 0.5,
+   "explain": "The wound of abandonment came back in his own life: he denied his daughter Lisa for years."
+  },
+  {
+   "from": "c2",
+   "to": "c15",
+   "bend": 0.5,
+   "explain": "Perfectionism with no limit helped delay products and inflate costs, as the NeXT factory later showed."
+  },
+  {
+   "from": "c6",
+   "to": "c13",
+   "bend": 0.5,
+   "explain": "End-to-end control is the closed side of the open-versus-closed argument with Gates."
+  },
+  {
+   "from": "c8",
+   "to": "c13",
+   "bend": 0.5,
+   "explain": "In the Gates confrontation, Gates replied that they had both raided their rich neighbour, Xerox."
+  },
+  {
+   "from": "c9",
+   "to": "c32",
+   "bend": 0.5,
+   "explain": "The same refusal to accept limits that drove his teams led him to try diet before cancer surgery for about nine months."
+  },
+  {
+   "from": "c16",
+   "to": "c32",
+   "bend": 0.5,
+   "explain": "Being forced out shaped the Stanford speech, where he talked about death and about staying hungry."
+  },
+  {
+   "from": "c17",
+   "to": "c40",
+   "bend": 0.5,
+   "explain": "Pixar’s mix of technology and art is an early form of the humanities-and-technology theme of his legacy."
+  },
+  {
+   "from": "c24",
+   "to": "c37",
+   "bend": 0.5,
+   "explain": "Making peace with Microsoft in 1997 foreshadows his final reconciliation with Gates."
+  },
+  {
+   "from": "c25",
+   "to": "c38",
+   "bend": 0.5,
+   "explain": "Developing Tim Cook as operations chief led to Cook succeeding him as CEO."
+  },
+  {
+   "from": "c28",
+   "to": "c35",
+   "bend": 0.5,
+   "explain": "Persuading the record labels to join the iTunes Store prepared the way for the curated App Store."
+  },
+  {
+   "from": "c27",
+   "to": "c33",
+   "bend": 0.5,
+   "explain": "The digital hub led to the iPhone, which absorbed the iPod it grew from."
+  }
+ ]
+}

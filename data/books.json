@@ -1487,6 +1487,565 @@
         }
       ],
       "map": "books/sapiens/#knowledge-map"
+    },
+    {
+      "number": 8,
+      "slug": "steve-jobs",
+      "title": "Steve Jobs",
+      "subtitle": "",
+      "author": "Walter Isaacson",
+      "description": "Steve Jobs changed several industries by standing at the intersection of the humanities and technology. His intensity was integral to how he worked, but Isaacson judges that his cruelty often hurt more than it helped, which makes his story both instructive and cautionary.",
+      "categories": [
+        "strategy",
+        "life"
+      ],
+      "href": "books/steve-jobs/",
+      "cover": "books/steve-jobs/cover.jpg",
+      "status": "available",
+      "chapters": 42,
+      "chaptersLabel": "42 chapters · 10 episodes",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production"
+      },
+      "coverStyle": "teal",
+      "dateRead": "2015-11-28",
+      "datePublished": "2011",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Abandoned and Chosen",
+          "ready": false
+        },
+        {
+          "num": 2,
+          "title": "The Garage Years",
+          "ready": false
+        },
+        {
+          "num": 3,
+          "title": "A Dent in the Universe",
+          "ready": false
+        },
+        {
+          "num": 4,
+          "title": "Icarus",
+          "ready": false
+        },
+        {
+          "num": 5,
+          "title": "Technology Meets Art",
+          "ready": false
+        },
+        {
+          "num": 6,
+          "title": "The Second Coming",
+          "ready": false
+        },
+        {
+          "num": 7,
+          "title": "The Digital Hub",
+          "ready": false
+        },
+        {
+          "num": 8,
+          "title": "Memento Mori",
+          "ready": false
+        },
+        {
+          "num": 9,
+          "title": "Three Revolutionary Products in One",
+          "ready": false
+        },
+        {
+          "num": 10,
+          "title": "The Brightest Heaven of Invention",
+          "ready": false
+        }
+      ],
+      "map": "books/steve-jobs/#knowledge-map",
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Episode 1 · Abandoned and Chosen",
+          "hook": "Not unwanted. Chosen.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Episode 1 · Abandoned and Chosen",
+          "hook": "The wound and the crown came from the same story.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Episode 1 · Paint the Back of the Fence",
+          "hook": "Make the hidden side beautiful too.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Episode 1 · Paint the Back of the Fence",
+          "hook": "Craft is what you do when nobody’s looking.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Episode 1 · The Two Steves",
+          "hook": "Woz built it; Jobs sold it.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Episode 1 · The Two Steves",
+          "hook": "No blue box, no Apple.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 7,
+          "label": "Episode 1 · Intuition, Zen and Simplicity",
+          "hook": "Calligraphy class, beautiful fonts ten years later.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 8,
+          "label": "Episode 1 · Intuition, Zen and Simplicity",
+          "hook": "Zen taught him to subtract.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 9,
+          "label": "Episode 2 · The Apple Marketing Philosophy",
+          "hook": "Empathy, focus, impute.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 10,
+          "label": "Episode 2 · The Apple Marketing Philosophy",
+          "hook": "People judge a book by its cover, so design the cover.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 11,
+          "label": "Episode 2 · End-to-End Control",
+          "hook": "Jobs wanted a sealed box; Woz wanted eight slots.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Episode 2 · End-to-End Control",
+          "hook": "Control the whole widget.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 13,
+          "label": "Episode 2 · The Blind Spot (Lisa)",
+          "hook": "He named a computer Lisa while denying his daughter.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 14,
+          "label": "Episode 2 · The Blind Spot (Lisa)",
+          "hook": "Perfect products, imperfect father.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 15,
+          "label": "Episode 2 · Good Artists Steal",
+          "hook": "Xerox had the future and didn’t see it.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 16,
+          "label": "Episode 2 · Good Artists Steal",
+          "hook": "Inventing isn’t the same as realising.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 17,
+          "label": "Episode 3 · The Reality Distortion Field",
+          "hook": "Impossible deadlines, met anyway.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 18,
+          "label": "Episode 3 · The Reality Distortion Field",
+          "hook": "Even knowing about it, you got caught up in it.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 19,
+          "label": "Episode 3 · Real Artists Simplify",
+          "hook": "Simplicity is the ultimate sophistication.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 20,
+          "label": "Episode 3 · Real Artists Simplify",
+          "hook": "Rounded rectangles are everywhere.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 21,
+          "label": "Episode 3 · Pirates and A Players",
+          "hook": "Better a pirate than the navy.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 22,
+          "label": "Episode 3 · Pirates and A Players",
+          "hook": "Real artists ship.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 23,
+          "label": "Episode 3 · The Launch as Theatre",
+          "hook": "Sugared water or change the world?",
+          "anchor": "#part3"
+        },
+        {
+          "n": 24,
+          "label": "Episode 3 · The Launch as Theatre",
+          "hook": "1984 won’t be like “1984”.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 25,
+          "label": "Episode 4 · Open vs Closed",
+          "hook": "Gates licensed everything; Jobs controlled everything.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 26,
+          "label": "Episode 4 · Open vs Closed",
+          "hook": "Both of them raided the rich neighbour, Xerox.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 27,
+          "label": "Episode 4 · Icarus",
+          "hook": "Fly too high without allies and the wax melts.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 28,
+          "label": "Episode 4 · Icarus",
+          "hook": "The board, not one man, sent him to Siberia.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 29,
+          "label": "Episode 4 · Perfectionism Without a Market",
+          "hook": "A perfect cube nobody bought.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 30,
+          "label": "Episode 4 · Perfectionism Without a Market",
+          "hook": "Beauty needs buyers.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 31,
+          "label": "Episode 4 · Failure as Fertiliser",
+          "hook": "NeXT’s software became the Mac’s future.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 32,
+          "label": "Episode 4 · Failure as Fertiliser",
+          "hook": "Fired, then freed.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 33,
+          "label": "Episode 5 · Technology Meets Art",
+          "hook": "Catmull’s code plus Lasseter’s heart.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 34,
+          "label": "Episode 5 · Technology Meets Art",
+          "hook": "Tools serve the story.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 35,
+          "label": "Episode 5 · Patience Through the Losses",
+          "hook": "Ten years of losses, one Toy Story.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 36,
+          "label": "Episode 5 · Patience Through the Losses",
+          "hook": "Keep funding, keep adapting.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 37,
+          "label": "Episode 5 · Story First",
+          "hook": "When Woody was a jerk, they stopped the film.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 38,
+          "label": "Episode 5 · Story First",
+          "hook": "Fix the story before polishing the pixels.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 39,
+          "label": "Episode 5 · A Regular Guy?",
+          "hook": "Found his mother and sister, married Laurene.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 40,
+          "label": "Episode 5 · A Regular Guy?",
+          "hook": "Family softened him, but never completely.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 41,
+          "label": "Episode 6 · Focus",
+          "hook": "Four boxes, four great products.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 42,
+          "label": "Episode 6 · Focus",
+          "hook": "Deciding what not to do matters as much as deciding what to do.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 43,
+          "label": "Episode 6 · Think Different",
+          "hook": "Sell values, not specs.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 44,
+          "label": "Episode 6 · Think Different",
+          "hook": "Here’s to the crazy ones.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 45,
+          "label": "Episode 6 · The Design Studio",
+          "hook": "Most people in his life were replaceable, but not Jony (per Laurene).",
+          "anchor": "#part6"
+        },
+        {
+          "n": 46,
+          "label": "Episode 6 · The Design Studio",
+          "hook": "Design leads; engineering follows.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 47,
+          "label": "Episode 6 · Make Peace to Survive",
+          "hook": "Apple doesn’t need Microsoft to lose.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 48,
+          "label": "Episode 6 · Make Peace to Survive",
+          "hook": "Pride is expensive when you’re nearly bankrupt.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 49,
+          "label": "Episode 7 · Vision Needs Execution",
+          "hook": "Jobs dreamed; Cook delivered.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 50,
+          "label": "Episode 7 · Vision Needs Execution",
+          "hook": "Inventory is evil when it sits still.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 51,
+          "label": "Episode 7 · Own the Customer Experience",
+          "hook": "Organise the store around what people do, not what you sell.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 52,
+          "label": "Episode 7 · Own the Customer Experience",
+          "hook": "A Genius Bar, not a help desk.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 53,
+          "label": "Episode 7 · The Digital Hub",
+          "hook": "1,000 songs in your pocket.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 54,
+          "label": "Episode 7 · The Digital Hub",
+          "hook": "Hardware, software, store: one experience.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 55,
+          "label": "Episode 7 · Persuade the Gatekeepers",
+          "hook": "99 cents beat piracy.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 56,
+          "label": "Episode 7 · Persuade the Gatekeepers",
+          "hook": "Make the scared incumbents winners too.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 57,
+          "label": "Episode 8 · Taste Over Focus Groups",
+          "hook": "People don’t know what they want until you show them.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 58,
+          "label": "Episode 8 · Taste Over Focus Groups",
+          "hook": "Dylan on the iPod, taste in the product.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 59,
+          "label": "Episode 8 · Friends and Foes",
+          "hook": "Wait out Eisner, deal with Iger.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 60,
+          "label": "Episode 8 · Friends and Foes",
+          "hook": "Pixar sold Disney back its own future.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 61,
+          "label": "Episode 8 · Know When to Switch",
+          "hook": "Kill the Cube, switch to Intel.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 62,
+          "label": "Episode 8 · Know When to Switch",
+          "hook": "Admit the flop, take the leap.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 63,
+          "label": "Episode 8 · Memento Mori",
+          "hook": "Remember you’ll die, then act boldly.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 64,
+          "label": "Episode 8 · Memento Mori",
+          "hook": "Stay hungry, stay foolish.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 65,
+          "label": "Episode 9 · Cannibalise Yourself",
+          "hook": "Kill your iPod before someone else does.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 66,
+          "label": "Episode 9 · Cannibalise Yourself",
+          "hook": "Three products, one device.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 67,
+          "label": "Episode 9 · Push Partners Past Their Limits",
+          "hook": "Corning said it couldn’t; Corning did.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 68,
+          "label": "Episode 9 · Push Partners Past Their Limits",
+          "hook": "Distort reality for others, carefully.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 69,
+          "label": "Episode 9 · Curated Openness",
+          "hook": "Open the door, but keep the bouncer.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 70,
+          "label": "Episode 9 · Curated Openness",
+          "hook": "The App Store he almost didn’t build.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 71,
+          "label": "Episode 9 · The Post-PC Device",
+          "hook": "A computer that disappears into its job.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 72,
+          "label": "Episode 9 · The Post-PC Device",
+          "hook": "Back from a transplant, onto the stage.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 73,
+          "label": "Episode 10 · Echoes of Old Battles",
+          "hook": "Android was Windows all over again.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 74,
+          "label": "Episode 10 · Echoes of Old Battles",
+          "hook": "Phones aren’t perfect, so fix them anyway.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 75,
+          "label": "Episode 10 · Build Something That Outlasts You",
+          "hook": "The company is the product.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 76,
+          "label": "Episode 10 · Build Something That Outlasts You",
+          "hook": "Grooming Cook was part of the plan.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 77,
+          "label": "Episode 10 · The Twilight Struggle",
+          "hook": "He wanted his kids to know him.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 78,
+          "label": "Episode 10 · The Twilight Struggle",
+          "hook": "Old rivals, final conversation.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 79,
+          "label": "Episode 10 · The Intersection of Humanities and Technology",
+          "hook": "Where liberal arts meet technology.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 80,
+          "label": "Episode 10 · The Intersection of Humanities and Technology",
+          "hook": "Learn from the genius, not the cruelty.",
+          "anchor": "#part10"
+        }
+      ]
     }
   ]
 }
