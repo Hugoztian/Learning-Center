@@ -2046,6 +2046,61 @@
           "anchor": "#part10"
         }
       ]
+    },
+    {
+      "number": 9,
+      "slug": "the-jakarta-method",
+      "title": "The Jakarta Method",
+      "subtitle": "Washington’s Anticommunist Crusade and the Mass Murder Program That Shaped Our World",
+      "author": "Vincent Bevins",
+      "description": "A reader’s companion to Vincent Bevins’s Cold War history, with a timeline, primary-source notes, and questions that distinguish documented connections from parallels.",
+      "categories": [
+        "history"
+      ],
+      "href": "books/the-jakarta-method/",
+      "coverStyle": "gold",
+      "status": "available",
+      "chaptersLabel": "6 reading themes",
+      "guideStatus": "ready",
+      "datePublished": "2020",
+      "hooks": [
+        {
+          "n": 1,
+          "label": "The world after empire",
+          "hook": "Decolonization made the Cold War more than a contest between Washington and Moscow.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 2,
+          "label": "Indonesia before the New Order",
+          "hook": "Understand domestic politics before assigning outside influence.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 3,
+          "label": "Indonesia’s political rupture",
+          "hook": "Separate what diplomats knew from what governments did.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 4,
+          "label": "Brazil, Chile, and the name Jakarta",
+          "hook": "Compare chronology before inferring influence.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 5,
+          "label": "Lives after political defeat",
+          "hook": "Political change is also a story of families, work, and memory.",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 6,
+          "label": "The book’s larger argument",
+          "hook": "Ask what the Cold War foreclosed, as well as who won.",
+          "anchor": "#ch6"
+        }
+      ]
     }
   ]
 }
