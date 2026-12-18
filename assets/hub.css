@@ -307,3 +307,10 @@ body[data-page=hub] .statstrip{margin-top:20px}
 .pill.date-read,.pill.date-pub{white-space:nowrap}
 .pill.date-pub{border-color:color-mix(in srgb,var(--teal) 45%,var(--line));background:var(--teal-soft)}
 .pill.date-pub b{color:var(--teal-d)}
+
+/* Reading catalog categories */
+.cat-psychology{--c:#a43872} :root[data-theme=dark] .cat-psychology{--c:#f6a1cf}
+.cat-biography{--c:#8c4e18} :root[data-theme=dark] .cat-biography{--c:#f4b579}
+.cat-science{--c:#17688d} :root[data-theme=dark] .cat-science{--c:#82caee}
+.cat-law{--c:#505f79} :root[data-theme=dark] .cat-law{--c:#b0c1e2}
+.cat-fiction{--c:#a34157} :root[data-theme=dark] .cat-fiction{--c:#f6a1b4}

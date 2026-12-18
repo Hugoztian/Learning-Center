@@ -67,7 +67,7 @@
       function countIn(id){ return books.filter(function(b){ return (b.categories||[]).indexOf(id)>=0; }).length; }
       function pillHtml(active, withCounts){
         var all='<button type="button" class="catpill" data-cat="all" aria-pressed="'+(active==='all')+'">All'+(withCounts?' <span class="k">'+books.length+'</span>':'')+'</button>';
-        return all + cats.map(function(c){
+        return all + cats.filter(function(c){ return countIn(c.id)>0; }).map(function(c){
           return '<button type="button" class="catpill cat-'+esc(c.id)+'" data-cat="'+esc(c.id)+'" aria-pressed="'+(active===c.id)+'"><span class="dot"></span>'+esc(c.label)+(withCounts?' <span class="k">'+countIn(c.id)+'</span>':'')+'</button>';
         }).join('');
       }

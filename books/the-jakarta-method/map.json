@@ -1,0 +1,185 @@
+{
+  "schema": "learning-center-map/1",
+  "root": {
+    "id": "root",
+    "label": [
+      "The Jakarta",
+      "Method"
+    ],
+    "title": "The Jakarta Method",
+    "chip": "Reading guide",
+    "anchor": "#overview",
+    "explain": "Bevins asks what the Cold War looked like from newly independent states and from people whose political world was narrowed.",
+    "example": "Follow how Indonesia, Brazil, and Chile illuminate each other without collapsing them into one history."
+  },
+  "pillars": [
+    {
+      "id": "theme-1",
+      "label": "Decolonization",
+      "title": "Decolonization",
+      "chip": "Theme 1",
+      "anchor": "#chapter-1",
+      "side": "left",
+      "explain": "Sovereignty and development have their own histories.",
+      "example": "Independence changed the questions",
+      "children": [
+        {
+          "id": "topic-1",
+          "label": "Independence",
+          "title": "A New American Age",
+          "anchor": "#chapter-1",
+          "explain": "Independence changed the questions",
+          "example": "Name a problem one newly independent government wanted to solve even apart from superpower rivalry."
+        },
+        {
+          "id": "topic-2",
+          "label": "Bandung",
+          "title": "Independent Indonesia",
+          "anchor": "#chapter-2",
+          "explain": "Bandung was an agenda, not a refusal to choose",
+          "example": "What could countries agree to at Bandung without agreeing on an economic system?"
+        }
+      ]
+    },
+    {
+      "id": "theme-2",
+      "label": "Cold War relationships",
+      "title": "Cold War relationships",
+      "chip": "Theme 2",
+      "anchor": "#chapter-3",
+      "side": "left",
+      "explain": "Foreign relationships matter alongside domestic choices.",
+      "example": "Put the village beside the embassy",
+      "children": [
+        {
+          "id": "topic-3",
+          "label": "Local and global",
+          "title": "Feet to the Fire, Pope in the Sky",
+          "anchor": "#chapter-3",
+          "explain": "Put the village beside the embassy",
+          "example": "What evidence would connect two periods without simply assuming that policy stayed the same?"
+        },
+        {
+          "id": "topic-4",
+          "label": "Relationships",
+          "title": "An Alliance for Progress",
+          "anchor": "#chapter-4",
+          "explain": "Relationships built in ordinary years matter later",
+          "example": "How might an educational exchange and a military relationship affect politics differently?"
+        }
+      ]
+    },
+    {
+      "id": "theme-3",
+      "label": "Indonesia’s political rupture",
+      "title": "Indonesia’s political rupture",
+      "chip": "Theme 3",
+      "anchor": "#chapter-6",
+      "side": "left",
+      "explain": "Separate disputed origins, institutional responsibility, and lived consequences.",
+      "example": "Separate the disputed trigger from the documented aftermath",
+      "children": [
+        {
+          "id": "topic-6",
+          "label": "Claims and evidence",
+          "title": "The September 30th Movement",
+          "anchor": "#chapter-6",
+          "explain": "Separate the disputed trigger from the documented aftermath",
+          "example": "Why wouldn’t resolving who planned the initial crisis resolve who was responsible for the later repression?"
+        },
+        {
+          "id": "topic-7",
+          "label": "Everyday lives",
+          "title": "Extermination",
+          "anchor": "#chapter-7",
+          "explain": "Political labels reorganized ordinary life",
+          "example": "What does a political history lose when it describes the destruction of institutions but leaves out households and workplaces?"
+        }
+      ]
+    },
+    {
+      "id": "theme-4",
+      "label": "Evidence that travels",
+      "title": "Evidence that travels",
+      "chip": "Theme 4",
+      "anchor": "#chapter-8",
+      "side": "right",
+      "explain": "Distinguish what a contemporary report or later account can show.",
+      "example": "A reaction doesn’t automatically prove a change in policy",
+      "children": [
+        {
+          "id": "topic-8",
+          "label": "Global reactions",
+          "title": "Around the World",
+          "anchor": "#chapter-8",
+          "explain": "A reaction doesn’t automatically prove a change in policy",
+          "example": "Choose one observer. What evidence would distinguish a private reaction from a concrete change in policy?"
+        },
+        {
+          "id": "topic-9",
+          "label": "Jakarta in Chile",
+          "title": "Jakarta Is Coming",
+          "anchor": "#chapter-9",
+          "explain": "A threat, a plan, and an agreement are different kinds of evidence",
+          "example": "What can a contemporary publication establish? What would require a firsthand record from another institution?"
+        }
+      ]
+    },
+    {
+      "id": "theme-5",
+      "label": "Compare countries",
+      "title": "Compare countries",
+      "chip": "Theme 5",
+      "anchor": "#chapter-5",
+      "side": "right",
+      "explain": "Use chronology to test claims of influence and shared purpose.",
+      "example": "A family’s itinerary is a better starting point than two arrows on a map",
+      "children": [
+        {
+          "id": "topic-5",
+          "label": "Brazil and a family",
+          "title": "To Brazil and Back",
+          "anchor": "#chapter-5",
+          "explain": "A family’s itinerary is a better starting point than two arrows on a map",
+          "example": "What does the family’s story make visible that a comparison of governments misses?"
+        },
+        {
+          "id": "topic-10",
+          "label": "Central America",
+          "title": "Back Up North",
+          "anchor": "#chapter-10",
+          "explain": "Compare local histories before claiming a model was copied",
+          "example": "How would you test whether two cases reflect influence, a shared political outlook, or independent local histories?"
+        }
+      ]
+    },
+    {
+      "id": "theme-6",
+      "label": "Memory and aftermath",
+      "title": "Memory and aftermath",
+      "chip": "Theme 6",
+      "anchor": "#chapter-11",
+      "side": "right",
+      "explain": "Follow what public recognition and political agency mean to survivors.",
+      "example": "A victory for whom?",
+      "children": [
+        {
+          "id": "topic-11",
+          "label": "What victory meant",
+          "title": "We Are the Champions",
+          "anchor": "#chapter-11",
+          "explain": "A victory for whom?",
+          "example": "What could data on growth tell you, and what would it leave out about political choice and bargaining power?"
+        },
+        {
+          "id": "topic-12",
+          "label": "Memory and exile",
+          "title": "Where Are They Now? And Where Are We?",
+          "anchor": "#chapter-12",
+          "explain": "Follow the people beyond the official ending",
+          "example": "Why is exile central to understanding who can speak publicly about this history?"
+        }
+      ]
+    }
+  ]
+}

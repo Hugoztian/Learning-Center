@@ -1,0 +1,63 @@
+{
+  "ready": false,
+  "statusLabel": "Planned",
+  "poster": "cover.jpg",
+  "posterAlt": "The Jakarta Method book cover",
+  "total": "6 planned episodes",
+  "episodes": [
+    {
+      "n": 1,
+      "title": "Bandung’s Promise",
+      "chapters": "Introduction and Chapters 1–2",
+      "ready": false,
+      "file": "episode-1.mp4",
+      "summary": "What newly independent countries wanted for themselves, beyond choosing a superpower.",
+      "anchor": "#intro"
+    },
+    {
+      "n": 2,
+      "title": "Across the Pacific: Indonesia and Brazil",
+      "chapters": "Chapters 3–5",
+      "ready": false,
+      "file": "episode-2.mp4",
+      "summary": "Follow education, diplomatic ties, and Ing Giok Tan’s family across two countries.",
+      "anchor": "#chapter-3"
+    },
+    {
+      "n": 3,
+      "title": "The September 30th Movement",
+      "chapters": "Chapter 6",
+      "ready": false,
+      "file": "episode-3.mp4",
+      "summary": "Separate what remains disputed about the crisis from later public claims about it.",
+      "anchor": "#chapter-6"
+    },
+    {
+      "n": 4,
+      "title": "Repression and Its Aftermath",
+      "chapters": "Chapter 7",
+      "ready": false,
+      "file": "episode-4.mp4",
+      "summary": "Follow the consequences for survivors, households, and workplaces instead of treating a change in government as the end of the story.",
+      "anchor": "#chapter-7"
+    },
+    {
+      "n": 5,
+      "title": "How the Name Jakarta Traveled",
+      "chapters": "Chapters 8–10",
+      "ready": false,
+      "file": "episode-5.mp4",
+      "summary": "Compare Chile, Brazil, and Central America without assuming a single chain of command.",
+      "anchor": "#chapter-8"
+    },
+    {
+      "n": 6,
+      "title": "Who Won the Cold War?",
+      "chapters": "Chapters 11–12",
+      "ready": false,
+      "file": "episode-6.mp4",
+      "summary": "Return to the people Bevins follows and consider what national accounts of victory leave out.",
+      "anchor": "#chapter-11"
+    }
+  ]
+}

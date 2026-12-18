@@ -8,7 +8,7 @@
     },
     {
       "id": "investing",
-      "label": "Investing & Finance"
+      "label": "Investing, Finance & Economics"
     },
     {
       "id": "ai",
@@ -20,11 +20,31 @@
     },
     {
       "id": "history",
-      "label": "History & Philosophy"
+      "label": "History, Politics & Philosophy"
     },
     {
       "id": "life",
       "label": "Life & Craft"
+    },
+    {
+      "id": "psychology",
+      "label": "Psychology & Behavior"
+    },
+    {
+      "id": "biography",
+      "label": "Biography & Memoir"
+    },
+    {
+      "id": "science",
+      "label": "Science & Health"
+    },
+    {
+      "id": "law",
+      "label": "Law & Institutions"
+    },
+    {
+      "id": "fiction",
+      "label": "Fiction, Literature & Graphic Books"
     }
   ],
   "books": [
@@ -36,8 +56,7 @@
       "author": "Donella H. Meadows",
       "description": "Learn to see the hidden structure behind recurring problems: stocks and flows, feedback loops, delays, and the traps that lock people into outcomes nobody wants. Meadows then ranks the 12 places to intervene in a system, from tweaking numbers up to changing goals and mindsets. It matters because the same patterns show up in markets, companies, supply chains and everyday habits.",
       "categories": [
-        "systems",
-        "strategy"
+        "systems"
       ],
       "href": "books/thinking-in-systems/",
       "cover": "books/thinking-in-systems/cover.jpg",
@@ -107,8 +126,7 @@
       "author": "Jim VandeHei, Mike Allen & Roy Schwartz",
       "description": "Readers give most messages under 30 seconds. The Axios and Politico co-founders show how to say more with less: picture one reader, decide the one thing that matters, and use a four-part shape — tease, first sentence, why it matters, go deeper — for emails, updates, meetings, talks and posts. The revised edition argues this is the scarce skill in an age of fractured attention and endless AI-generated text.",
       "categories": [
-        "strategy",
-        "life"
+        "strategy"
       ],
       "href": "books/smart-brevity/",
       "cover": "books/smart-brevity/cover.jpg",
@@ -171,9 +189,7 @@
       "author": "Daniel Kahneman",
       "description": "Nobel laureate Daniel Kahneman shows that a fast, automatic System 1 runs most of your life, building confident stories from whatever it sees, while a slow, lazy System 2 rarely checks it. Across 38 chapters he maps the predictable errors that follow — anchoring, availability, overconfidence, loss aversion, framing and the peak-end rule — and how to slow down when it matters, from everyday choices to investing.",
       "categories": [
-        "systems",
-        "investing",
-        "strategy"
+        "psychology"
       ],
       "href": "books/thinking-fast-and-slow/",
       "cover": "books/thinking-fast-and-slow/cover.jpg",
@@ -406,8 +422,7 @@
       "author": "Will & Ariel Durant",
       "description": "After spending forty years writing their eleven-volume Story of Civilization, Will and Ariel Durant distilled 5,000 years of human history into thirteen crisp essays. Across geography, biology, morals, religion, economics, government, war, and decay, they reveal what stays constant in human nature—and why the same cycles of wealth concentration, institutional lag, and renewal keep repeating in markets, politics, and leadership.",
       "categories": [
-        "history",
-        "strategy"
+        "history"
       ],
       "href": "books/the-lessons-of-history/",
       "cover": "books/the-lessons-of-history/cover.jpg",
@@ -471,8 +486,7 @@
       "author": "Edward C. Whitmont",
       "description": "Jungian analyst Edward Whitmont maps analytical psychology as a systematic framework: modern rationalism has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes and the Shadow, then the ego’s long alignment with the Self. This classic has 18 continuous chapters with no formal Parts, plus an Afterword that moves therapy beyond words and revises the anima/animus model.",
       "categories": [
-        "life",
-        "systems"
+        "psychology"
       ],
       "href": "books/the-symbolic-quest/",
       "cover": "books/the-symbolic-quest/cover.jpg",
@@ -623,9 +637,7 @@
       "author": "Richard H. Thaler",
       "description": "Classical economics models people as “Econs”, perfectly rational optimizers. Richard Thaler shows we are Humans, steered by supposedly irrelevant factors, loss aversion, mental buckets and weak self-control, in predictable ways. Across eight parts he tells how behavioral economics grew from a list of oddities into a field, and why the answer is better design, from defaults to cutting sludge, not trying harder.",
       "categories": [
-        "systems",
-        "investing",
-        "strategy"
+        "investing"
       ],
       "href": "books/misbehaving/",
       "cover": "books/misbehaving/cover.jpg",
@@ -912,8 +924,7 @@
       "author": "Yuval Noah Harari",
       "description": "Homo sapiens came to rule the planet because it is the only animal that can create and believe shared fictions (gods, nations, money, laws, companies), which let huge numbers of strangers cooperate flexibly. Yet the power this brought has not clearly made individual humans happier.",
       "categories": [
-        "history",
-        "systems"
+        "history"
       ],
       "href": "books/sapiens/",
       "cover": "books/sapiens/cover.jpg",
@@ -1496,8 +1507,7 @@
       "author": "Walter Isaacson",
       "description": "Steve Jobs changed several industries by standing at the intersection of the humanities and technology. His intensity was integral to how he worked, but Isaacson judges that his cruelty often hurt more than it helped, which makes his story both instructive and cautionary.",
       "categories": [
-        "strategy",
-        "life"
+        "biography"
       ],
       "href": "books/steve-jobs/",
       "cover": "books/steve-jobs/cover.jpg",
@@ -2053,54 +2063,129 @@
       "title": "The Jakarta Method",
       "subtitle": "Washington’s Anticommunist Crusade and the Mass Murder Program That Shaped Our World",
       "author": "Vincent Bevins",
-      "description": "A reader’s companion to Vincent Bevins’s Cold War history, with a timeline, primary-source notes, and questions that distinguish documented connections from parallels.",
+      "description": "A study companion to Vincent Bevins’s Cold War history: interactive timeline and knowledge map, eight worked examples, a cheat sheet, and eight scored drills.",
       "categories": [
         "history"
       ],
       "href": "books/the-jakarta-method/",
       "coverStyle": "gold",
       "status": "available",
-      "chaptersLabel": "6 reading themes",
+      "chaptersLabel": "Intro + 12 chapters",
       "guideStatus": "ready",
       "datePublished": "2020",
       "hooks": [
         {
           "n": 1,
-          "label": "The world after empire",
-          "hook": "Decolonization made the Cold War more than a contest between Washington and Moscow.",
-          "anchor": "#ch1"
+          "label": "Introduction",
+          "hook": "Two reporting beats become one question",
+          "anchor": "#intro"
         },
         {
           "n": 2,
-          "label": "Indonesia before the New Order",
-          "hook": "Understand domestic politics before assigning outside influence.",
-          "anchor": "#ch2"
+          "label": "Chapter 1 · A New American Age",
+          "hook": "Independence changed the questions",
+          "anchor": "#chapter-1"
         },
         {
           "n": 3,
-          "label": "Indonesia’s political rupture",
-          "hook": "Separate what diplomats knew from what governments did.",
-          "anchor": "#ch3"
+          "label": "Chapter 2 · Independent Indonesia",
+          "hook": "Bandung was an agenda, not a refusal to choose",
+          "anchor": "#chapter-2"
         },
         {
           "n": 4,
-          "label": "Brazil, Chile, and the name Jakarta",
-          "hook": "Compare chronology before inferring influence.",
-          "anchor": "#ch4"
+          "label": "Chapter 3 · Feet to the Fire, Pope in the Sky",
+          "hook": "Put the village beside the embassy",
+          "anchor": "#chapter-3"
         },
         {
           "n": 5,
-          "label": "Lives after political defeat",
-          "hook": "Political change is also a story of families, work, and memory.",
-          "anchor": "#ch5"
+          "label": "Chapter 4 · An Alliance for Progress",
+          "hook": "Relationships built in ordinary years matter later",
+          "anchor": "#chapter-4"
         },
         {
           "n": 6,
-          "label": "The book’s larger argument",
-          "hook": "Ask what the Cold War foreclosed, as well as who won.",
-          "anchor": "#ch6"
+          "label": "Chapter 5 · To Brazil and Back",
+          "hook": "A family’s itinerary is a better starting point than two arrows on a map",
+          "anchor": "#chapter-5"
+        },
+        {
+          "n": 7,
+          "label": "Chapter 6 · The September 30th Movement",
+          "hook": "Separate the disputed trigger from the documented aftermath",
+          "anchor": "#chapter-6"
+        },
+        {
+          "n": 8,
+          "label": "Chapter 7 · Extermination",
+          "hook": "Political labels reorganized ordinary life",
+          "anchor": "#chapter-7"
+        },
+        {
+          "n": 9,
+          "label": "Chapter 8 · Around the World",
+          "hook": "A reaction doesn’t automatically prove a change in policy",
+          "anchor": "#chapter-8"
+        },
+        {
+          "n": 10,
+          "label": "Chapter 9 · Jakarta Is Coming",
+          "hook": "A threat, a plan, and an agreement are different kinds of evidence",
+          "anchor": "#chapter-9"
+        },
+        {
+          "n": 11,
+          "label": "Chapter 10 · Back Up North",
+          "hook": "Compare local histories before claiming a model was copied",
+          "anchor": "#chapter-10"
+        },
+        {
+          "n": 12,
+          "label": "Chapter 11 · We Are the Champions",
+          "hook": "A victory for whom?",
+          "anchor": "#chapter-11"
+        },
+        {
+          "n": 13,
+          "label": "Chapter 12 · Where Are They Now? And Where Are We?",
+          "hook": "Follow the people beyond the official ending",
+          "anchor": "#chapter-12"
         }
-      ]
+      ],
+      "cover": "books/the-jakarta-method/cover.jpg",
+      "map": "books/the-jakarta-method/#knowledge-map",
+      "chapters": 13,
+      "video": {
+        "status": "planned"
+      },
+      "episodes": [
+        {
+          "num": 1,
+          "ready": false
+        },
+        {
+          "num": 2,
+          "ready": false
+        },
+        {
+          "num": 3,
+          "ready": false
+        },
+        {
+          "num": 4,
+          "ready": false
+        },
+        {
+          "num": 5,
+          "ready": false
+        },
+        {
+          "num": 6,
+          "ready": false
+        }
+      ],
+      "flows": "books/the-jakarta-method/#interactive-flows"
     }
   ]
 }
