@@ -1,63 +1,102 @@
 {
-  "ready": false,
-  "statusLabel": "Planned",
+  "ready": true,
+  "statusLabel": "Ready to watch",
   "poster": "cover.jpg",
   "posterAlt": "The Jakarta Method book cover",
-  "total": "6 planned episodes",
+  "total": "6 episodes · 1:09:02",
   "episodes": [
     {
       "n": 1,
       "title": "Bandung’s Promise",
       "chapters": "Introduction and Chapters 1–2",
-      "ready": false,
-      "file": "episode-1.mp4",
+      "ready": true,
+      "file": "../../../episode-1.mp4",
       "summary": "What newly independent countries wanted for themselves, beyond choosing a superpower.",
-      "anchor": "#intro"
+      "anchor": "#intro",
+      "id": "ep1",
+      "status": "ready",
+      "captions": "../../../episode-1.vtt",
+      "length": "11:39",
+      "duration": "11:39",
+      "hook": "What newly independent countries wanted for themselves, beyond choosing a superpower."
     },
     {
       "n": 2,
       "title": "Across the Pacific: Indonesia and Brazil",
       "chapters": "Chapters 3–5",
-      "ready": false,
-      "file": "episode-2.mp4",
+      "ready": true,
+      "file": "../../../episode-2.mp4",
       "summary": "Follow education, diplomatic ties, and Ing Giok Tan’s family across two countries.",
-      "anchor": "#chapter-3"
+      "anchor": "#chapter-3",
+      "id": "ep2",
+      "status": "ready",
+      "captions": "../../../episode-2.vtt",
+      "length": "11:12",
+      "duration": "11:12",
+      "hook": "Follow education, diplomatic ties, and Ing Giok Tan’s family across two countries."
     },
     {
       "n": 3,
-      "title": "The September 30th Movement",
+      "title": "Indonesia’s Political Rupture",
       "chapters": "Chapter 6",
-      "ready": false,
-      "file": "episode-3.mp4",
+      "ready": true,
+      "file": "../../../episode-3.mp4",
       "summary": "Separate what remains disputed about the crisis from later public claims about it.",
-      "anchor": "#chapter-6"
+      "anchor": "#chapter-6",
+      "id": "ep3",
+      "status": "ready",
+      "captions": "../../../episode-3.vtt",
+      "length": "11:14",
+      "duration": "11:14",
+      "hook": "Separate what remains disputed about the crisis from later public claims about it."
     },
     {
       "n": 4,
       "title": "Repression and Its Aftermath",
       "chapters": "Chapter 7",
-      "ready": false,
-      "file": "episode-4.mp4",
+      "ready": true,
+      "file": "../../../episode-4.mp4",
       "summary": "Follow the consequences for survivors, households, and workplaces instead of treating a change in government as the end of the story.",
-      "anchor": "#chapter-7"
+      "anchor": "#chapter-7",
+      "id": "ep4",
+      "status": "ready",
+      "captions": "../../../episode-4.vtt",
+      "length": "11:14",
+      "duration": "11:14",
+      "hook": "Follow the consequences for survivors, households, and workplaces instead of treating a change in government as the end of the story."
     },
     {
       "n": 5,
-      "title": "How the Name Jakarta Traveled",
+      "title": "Jakarta Is Coming",
       "chapters": "Chapters 8–10",
-      "ready": false,
-      "file": "episode-5.mp4",
+      "ready": true,
+      "file": "../../../episode-5.mp4",
       "summary": "Compare Chile, Brazil, and Central America without assuming a single chain of command.",
-      "anchor": "#chapter-8"
+      "anchor": "#chapter-8",
+      "id": "ep5",
+      "status": "ready",
+      "captions": "../../../episode-5.vtt",
+      "length": "11:52",
+      "duration": "11:52",
+      "hook": "Compare Chile, Brazil, and Central America without assuming a single chain of command."
     },
     {
       "n": 6,
-      "title": "Who Won the Cold War?",
+      "title": "Who Won?",
       "chapters": "Chapters 11–12",
-      "ready": false,
-      "file": "episode-6.mp4",
+      "ready": true,
+      "file": "../../../episode-6.mp4",
       "summary": "Return to the people Bevins follows and consider what national accounts of victory leave out.",
-      "anchor": "#chapter-11"
+      "anchor": "#chapter-11",
+      "id": "ep6",
+      "status": "ready",
+      "captions": "../../../episode-6.vtt",
+      "length": "11:51",
+      "duration": "11:51",
+      "hook": "Return to the people Bevins follows and consider what national accounts of victory leave out."
     }
-  ]
+  ],
+  "series": true,
+  "status": "ready",
+  "note": "Six extended Learning Center study videos. English captions are available on each episode."
 }

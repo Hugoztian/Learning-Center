@@ -2157,32 +2157,45 @@
       "map": "books/the-jakarta-method/#knowledge-map",
       "chapters": 13,
       "video": {
-        "status": "planned"
+        "status": "ready",
+        "length": "6 eps · 1:09:02"
       },
       "episodes": [
         {
           "num": 1,
-          "ready": false
+          "title": "Bandung’s Promise",
+          "ready": true,
+          "duration": "11:39"
         },
         {
           "num": 2,
-          "ready": false
+          "title": "Across the Pacific: Indonesia and Brazil",
+          "ready": true,
+          "duration": "11:12"
         },
         {
           "num": 3,
-          "ready": false
+          "title": "Indonesia’s Political Rupture",
+          "ready": true,
+          "duration": "11:14"
         },
         {
           "num": 4,
-          "ready": false
+          "title": "Repression and Its Aftermath",
+          "ready": true,
+          "duration": "11:14"
         },
         {
           "num": 5,
-          "ready": false
+          "title": "Jakarta Is Coming",
+          "ready": true,
+          "duration": "11:52"
         },
         {
           "num": 6,
-          "ready": false
+          "title": "Who Won?",
+          "ready": true,
+          "duration": "11:51"
         }
       ],
       "flows": "books/the-jakarta-method/#interactive-flows",
