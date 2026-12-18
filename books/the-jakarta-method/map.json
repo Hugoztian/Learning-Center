@@ -43,7 +43,10 @@
     },
     {
       "id": "theme-2",
-      "label": "Cold War relationships",
+      "label": [
+        "Cold War",
+        "relationships"
+      ],
       "title": "Cold War relationships",
       "chip": "Theme 2",
       "anchor": "#chapter-3",
@@ -71,7 +74,10 @@
     },
     {
       "id": "theme-3",
-      "label": "Indonesia’s political rupture",
+      "label": [
+        "Indonesia’s",
+        "political rupture"
+      ],
       "title": "Indonesia’s political rupture",
       "chip": "Theme 3",
       "anchor": "#chapter-6",
@@ -99,7 +105,10 @@
     },
     {
       "id": "theme-4",
-      "label": "Evidence that travels",
+      "label": [
+        "Evidence",
+        "that travels"
+      ],
       "title": "Evidence that travels",
       "chip": "Theme 4",
       "anchor": "#chapter-8",
@@ -127,7 +136,10 @@
     },
     {
       "id": "theme-5",
-      "label": "Compare countries",
+      "label": [
+        "Compare",
+        "countries"
+      ],
       "title": "Compare countries",
       "chip": "Theme 5",
       "anchor": "#chapter-5",
@@ -155,7 +167,10 @@
     },
     {
       "id": "theme-6",
-      "label": "Memory and aftermath",
+      "label": [
+        "Memory",
+        "and aftermath"
+      ],
       "title": "Memory and aftermath",
       "chip": "Theme 6",
       "anchor": "#chapter-11",
