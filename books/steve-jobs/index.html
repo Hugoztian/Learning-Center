@@ -814,5 +814,6 @@
   }).catch(function(){});
 })();
 </script>
+<script>(function(){const h=document.getElementById('episodesHost');if(!h)return;function cc(){const v=h.querySelector('video'),s=v&&v.querySelector('source');if(!s||v.querySelector('track'))return;const m=s.getAttribute('src').match(/episode-(10|[1-9])\.mp4$/);if(!m)return;const t=document.createElement('track');t.kind='captions';t.label='English';t.srclang='en';t.src='video/episode-'+m[1]+'.vtt';v.appendChild(t);}new MutationObserver(cc).observe(h,{childList:true,subtree:true});cc();})();</script>
 </body>
 </html>
