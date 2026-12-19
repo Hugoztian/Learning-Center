@@ -3,7 +3,7 @@
   "statusLabel": "Ready to watch",
   "poster": "cover.jpg",
   "posterAlt": "The Jakarta Method book cover",
-  "total": "3 episodes · 48:19",
+  "total": "3 episodes · 43:03",
   "episodes": [
     {
       "n": 1,
@@ -16,13 +16,13 @@
       "id": "ep1",
       "status": "ready",
       "captions": "episode-1.vtt",
-      "length": "14:28",
-      "duration": "14:28",
+      "length": "14:39",
+      "duration": "14:39",
       "hook": "Connect Bandung’s promise, Cold War policy, and one family’s journey from Indonesia to Brazil."
     },
     {
       "n": 2,
-      "title": "Jakarta, 1965: The Record and the Silence",
+      "title": "Jakarta, 1965",
       "chapters": "Indonesia: evidence and memory",
       "ready": true,
       "file": "episode-2.mp4",
@@ -31,8 +31,8 @@
       "id": "ep2",
       "status": "ready",
       "captions": "episode-2.vtt",
-      "length": "15:33",
-      "duration": "15:33",
+      "length": "14:03",
+      "duration": "14:03",
       "hook": "Compare official records with survivor accounts and ask what each source leaves out."
     },
     {
@@ -46,8 +46,8 @@
       "id": "ep3",
       "status": "ready",
       "captions": "episode-3.vtt",
-      "length": "18:18",
-      "duration": "18:18",
+      "length": "14:21",
+      "duration": "14:21",
       "hook": "Follow the book’s comparison across countries and test the difference between a parallel and a documented connection."
     }
   ]
