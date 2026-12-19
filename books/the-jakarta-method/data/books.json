@@ -930,10 +930,11 @@
       "cover": "books/sapiens/cover.jpg",
       "status": "available",
       "chapters": 20,
-      "chaptersLabel": "4 parts · 20 chapters · 9 episodes",
+      "chaptersLabel": "4 parts · 20 chapters",
       "guideStatus": "ready",
       "video": {
-        "status": "production"
+        "status": "ready",
+        "length": "5 eps · 1:09:07"
       },
       "hooks": [
         {
@@ -1453,48 +1454,33 @@
       "episodes": [
         {
           "num": 1,
-          "title": "An Animal of No Significance",
-          "ready": false
+          "title": "The Cognitive Revolution",
+          "ready": true,
+          "duration": "18:45"
         },
         {
           "num": 2,
-          "title": "Life Before Farming",
-          "ready": false
+          "title": "History's Biggest Fraud",
+          "ready": true,
+          "duration": "12:14"
         },
         {
           "num": 3,
-          "title": "History's Biggest Fraud",
-          "ready": false
+          "title": "Building Pyramids",
+          "ready": true,
+          "duration": "12:39"
         },
         {
           "num": 4,
-          "title": "Building Pyramids",
-          "ready": false
+          "title": "Money and Empires",
+          "ready": true,
+          "duration": "12:48"
         },
         {
           "num": 5,
-          "title": "The Arrow of History, Money and Empires",
-          "ready": false
-        },
-        {
-          "num": 6,
           "title": "Gods, Ideologies and Hindsight",
-          "ready": false
-        },
-        {
-          "num": 7,
-          "title": "The Discovery of Ignorance",
-          "ready": false
-        },
-        {
-          "num": 8,
-          "title": "The Capitalist Creed and the Wheels of Industry",
-          "ready": false
-        },
-        {
-          "num": 9,
-          "title": "Happily Ever After? The End of Homo Sapiens",
-          "ready": false
+          "ready": true,
+          "duration": "12:41"
         }
       ],
       "map": "books/sapiens/#knowledge-map"
@@ -1517,7 +1503,7 @@
       "guideStatus": "ready",
       "video": {
         "status": "ready",
-        "length": "10 eps · 2:11:55"
+        "length": "5 eps · 1:35:40"
       },
       "coverStyle": "teal",
       "dateRead": "2015-11-28",
@@ -1525,63 +1511,33 @@
       "episodes": [
         {
           "num": 1,
-          "title": "Abandoned and Chosen",
+          "title": "Childhood and the Apple II",
           "ready": true,
-          "duration": "12:34"
+          "duration": "18:35"
         },
         {
           "num": 2,
-          "title": "The Garage Years",
+          "title": "The Mac and the Fall",
           "ready": true,
-          "duration": "13:04"
+          "duration": "19:59"
         },
         {
           "num": 3,
-          "title": "A Dent in the Universe",
+          "title": "Pixar and the Return",
           "ready": true,
-          "duration": "12:41"
+          "duration": "19:06"
         },
         {
           "num": 4,
-          "title": "Icarus",
+          "title": "The Hub and Mortality",
           "ready": true,
-          "duration": "13:38"
+          "duration": "19:10"
         },
         {
           "num": 5,
-          "title": "Technology Meets Art",
+          "title": "iPhone to Legacy",
           "ready": true,
-          "duration": "13:25"
-        },
-        {
-          "num": 6,
-          "title": "The Second Coming",
-          "ready": true,
-          "duration": "13:24"
-        },
-        {
-          "num": 7,
-          "title": "The Digital Hub",
-          "ready": true,
-          "duration": "13:36"
-        },
-        {
-          "num": 8,
-          "title": "Memento Mori",
-          "ready": true,
-          "duration": "13:14"
-        },
-        {
-          "num": 9,
-          "title": "Three Revolutionary Products in One",
-          "ready": true,
-          "duration": "13:19"
-        },
-        {
-          "num": 10,
-          "title": "The Brightest Heaven of Invention",
-          "ready": true,
-          "duration": "12:58"
+          "duration": "18:50"
         }
       ],
       "map": "books/steve-jobs/#knowledge-map",
@@ -2169,30 +2125,30 @@
       "chapters": 13,
       "video": {
         "status": "ready",
-        "length": "3 eps · 48:19"
+        "length": "3 eps · 43:03"
       },
       "episodes": [
         {
           "num": 1,
           "title": "From Bandung to Brazil",
           "ready": true,
-          "duration": "14:28"
+          "duration": "14:39"
         },
         {
           "num": 2,
-          "title": "Jakarta, 1965: The Record and the Silence",
+          "title": "Jakarta, 1965",
           "ready": true,
-          "duration": "15:33"
+          "duration": "14:03"
         },
         {
           "num": 3,
           "title": "The Method Travels",
           "ready": true,
-          "duration": "18:18"
+          "duration": "14:21"
         }
       ],
       "flows": "books/the-jakarta-method/#interactive-flows",
-      "dateRead": "2026-12-20"
+      "dateRead": "2026-12-19"
     }
   ]
 }
