@@ -108,7 +108,7 @@
           + '<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')+(b.datePublished?'<span class="m date-pub">'+esc(formatDatePublished(b.datePublished))+'</span>':'')+'<span class="m">'+esc(b.chaptersLabel||((b.chapters||'')+' chapters'))+'</span>'
           + (b.video&&b.video.length?'<span class="m">Video '+esc(b.video.length)+'</span>':'')
           + '<span class="m">'+(b.hooks||[]).length+' memory hooks</span>'+badge(b)+'</div>'
-          + '<div class="rcard-actions"><a class="btn primary" href="'+href+'">Open Learning Guide</a>'+vid+(b.map?'<a class="btn tertiary" href="'+esc(b.map)+'">🗺 '+esc(b.mapLabel||'Knowledge Map')+'</a>':'')+(b.psycheMap?'<a class="btn tertiary" href="'+esc(b.psycheMap)+'">🧭 Map of the Psyche</a>':'')+'</div>'
+          + '<div class="rcard-actions"><a class="btn primary" href="'+href+'">Open Learning Guide</a>'+vid+(b.map?'<a class="btn tertiary" href="'+esc(b.map)+'"><svg data-icon="mind-map" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="vertical-align:-.16em;flex:none"><path d="M8.8 10.6 15.8 5.7M9.2 12h8M8.8 13.4l7 4.9"/><circle cx="6" cy="12" r="3.2"/><circle cx="18" cy="4.5" r="2.3"/><circle cx="19.5" cy="12" r="2.3"/><circle cx="18" cy="19.5" r="2.3"/></svg> '+esc(b.mapLabel||'Knowledge Map')+'</a>':'')+(b.psycheMap?'<a class="btn tertiary" href="'+esc(b.psycheMap)+'">🧭 Map of the Psyche</a>':'')+'</div>'
           + '</article>';
       }
       function renderLibrary(){
