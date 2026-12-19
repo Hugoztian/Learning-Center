@@ -1,0 +1,54 @@
+{
+  "ready": true,
+  "statusLabel": "Ready to watch",
+  "poster": "cover.jpg",
+  "posterAlt": "The Jakarta Method book cover",
+  "total": "3 episodes · 48:19",
+  "episodes": [
+    {
+      "n": 1,
+      "title": "From Bandung to Brazil",
+      "chapters": "Bandung and the early Cold War",
+      "ready": true,
+      "file": "episode-1.mp4",
+      "summary": "Connect Bandung’s promise, Cold War policy, and one family’s journey from Indonesia to Brazil.",
+      "anchor": "#intro",
+      "id": "ep1",
+      "status": "ready",
+      "captions": "episode-1.vtt",
+      "length": "14:28",
+      "duration": "14:28",
+      "hook": "Connect Bandung’s promise, Cold War policy, and one family’s journey from Indonesia to Brazil."
+    },
+    {
+      "n": 2,
+      "title": "Jakarta, 1965: The Record and the Silence",
+      "chapters": "Indonesia: evidence and memory",
+      "ready": true,
+      "file": "episode-2.mp4",
+      "summary": "Compare official records with survivor accounts and ask what each source leaves out.",
+      "anchor": "#chapter-6",
+      "id": "ep2",
+      "status": "ready",
+      "captions": "episode-2.vtt",
+      "length": "15:33",
+      "duration": "15:33",
+      "hook": "Compare official records with survivor accounts and ask what each source leaves out."
+    },
+    {
+      "n": 3,
+      "title": "The Method Travels",
+      "chapters": "A global pattern and its legacy",
+      "ready": true,
+      "file": "episode-3.mp4",
+      "summary": "Follow the book’s comparison across countries and test the difference between a parallel and a documented connection.",
+      "anchor": "#chapter-8",
+      "id": "ep3",
+      "status": "ready",
+      "captions": "episode-3.vtt",
+      "length": "18:18",
+      "duration": "18:18",
+      "hook": "Follow the book’s comparison across countries and test the difference between a parallel and a documented connection."
+    }
+  ]
+}
