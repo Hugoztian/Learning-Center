@@ -2125,26 +2125,26 @@
       "chapters": 13,
       "video": {
         "status": "ready",
-        "length": "3 eps · 48:19"
+        "length": "3 eps · 43:03"
       },
       "episodes": [
         {
           "num": 1,
           "title": "From Bandung to Brazil",
           "ready": true,
-          "duration": "14:28"
+          "duration": "14:39"
         },
         {
           "num": 2,
-          "title": "Jakarta, 1965: The Record and the Silence",
+          "title": "Jakarta, 1965",
           "ready": true,
-          "duration": "15:33"
+          "duration": "14:03"
         },
         {
           "num": 3,
           "title": "The Method Travels",
           "ready": true,
-          "duration": "18:18"
+          "duration": "14:21"
         }
       ],
       "flows": "books/the-jakarta-method/#interactive-flows",
