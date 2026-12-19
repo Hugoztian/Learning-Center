@@ -930,10 +930,11 @@
       "cover": "books/sapiens/cover.jpg",
       "status": "available",
       "chapters": 20,
-      "chaptersLabel": "4 parts · 20 chapters · 9 episodes",
+      "chaptersLabel": "4 parts · 20 chapters",
       "guideStatus": "ready",
       "video": {
-        "status": "production"
+        "status": "ready",
+        "length": "5 eps · 1:09:07"
       },
       "hooks": [
         {
@@ -1453,48 +1454,33 @@
       "episodes": [
         {
           "num": 1,
-          "title": "An Animal of No Significance",
-          "ready": false
+          "title": "The Cognitive Revolution",
+          "ready": true,
+          "duration": "18:45"
         },
         {
           "num": 2,
-          "title": "Life Before Farming",
-          "ready": false
+          "title": "History's Biggest Fraud",
+          "ready": true,
+          "duration": "12:14"
         },
         {
           "num": 3,
-          "title": "History's Biggest Fraud",
-          "ready": false
+          "title": "Building Pyramids",
+          "ready": true,
+          "duration": "12:39"
         },
         {
           "num": 4,
-          "title": "Building Pyramids",
-          "ready": false
+          "title": "Money and Empires",
+          "ready": true,
+          "duration": "12:48"
         },
         {
           "num": 5,
-          "title": "The Arrow of History, Money and Empires",
-          "ready": false
-        },
-        {
-          "num": 6,
           "title": "Gods, Ideologies and Hindsight",
-          "ready": false
-        },
-        {
-          "num": 7,
-          "title": "The Discovery of Ignorance",
-          "ready": false
-        },
-        {
-          "num": 8,
-          "title": "The Capitalist Creed and the Wheels of Industry",
-          "ready": false
-        },
-        {
-          "num": 9,
-          "title": "Happily Ever After? The End of Homo Sapiens",
-          "ready": false
+          "ready": true,
+          "duration": "12:41"
         }
       ],
       "map": "books/sapiens/#knowledge-map"
