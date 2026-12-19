@@ -1,0 +1,2198 @@
+{
+  "site": "Hugo's Learning Center",
+  "note": "Single source of truth for the hub. See README.md for how to add a book.",
+  "categories": [
+    {
+      "id": "systems",
+      "label": "Systems & Mental Models"
+    },
+    {
+      "id": "investing",
+      "label": "Investing, Finance & Economics"
+    },
+    {
+      "id": "ai",
+      "label": "AI & Technology"
+    },
+    {
+      "id": "strategy",
+      "label": "Strategy & Leadership"
+    },
+    {
+      "id": "history",
+      "label": "History, Politics & Philosophy"
+    },
+    {
+      "id": "life",
+      "label": "Life & Craft"
+    },
+    {
+      "id": "psychology",
+      "label": "Psychology & Behavior"
+    },
+    {
+      "id": "biography",
+      "label": "Biography & Memoir"
+    },
+    {
+      "id": "science",
+      "label": "Science & Health"
+    },
+    {
+      "id": "law",
+      "label": "Law & Institutions"
+    },
+    {
+      "id": "fiction",
+      "label": "Fiction, Literature & Graphic Books"
+    }
+  ],
+  "books": [
+    {
+      "number": 1,
+      "slug": "thinking-in-systems",
+      "title": "Thinking in Systems",
+      "subtitle": "A Primer",
+      "author": "Donella H. Meadows",
+      "description": "Learn to see the hidden structure behind recurring problems: stocks and flows, feedback loops, delays, and the traps that lock people into outcomes nobody wants. Meadows then ranks the 12 places to intervene in a system, from tweaking numbers up to changing goals and mindsets. It matters because the same patterns show up in markets, companies, supply chains and everyday habits.",
+      "categories": [
+        "systems"
+      ],
+      "href": "books/thinking-in-systems/",
+      "cover": "books/thinking-in-systems/cover.jpg",
+      "status": "available",
+      "chapters": 8,
+      "chaptersLabel": "Intro + 7 chapters",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "17:56"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Introduction · The Systems Lens",
+          "hook": "Structure drives behavior.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "Chapter 1 · The Basics",
+          "hook": "Stocks, flows, loops, and real purpose.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 3,
+          "label": "Chapter 2 · The Systems Zoo",
+          "hook": "Delays create wobble; limits force a turn.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 4,
+          "label": "Chapter 3 · Why Systems Work So Well",
+          "hook": "Resilience, self-organization, and hierarchy.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 5,
+          "label": "Chapter 4 · Why Systems Surprise Us",
+          "hook": "Nonlinear shifts, bottlenecks, and local logic.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 6,
+          "label": "Chapter 5 · The Eight System Traps",
+          "hook": "Spot the trap, then rewire the structure.",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 7,
+          "label": "Chapters 6–7 · Leverage Points & Dancing with Systems",
+          "hook": "Push where a small shift moves the whole system — and dance with it.",
+          "anchor": "#ch6"
+        }
+      ],
+      "coverStyle": "teal",
+      "map": "books/thinking-in-systems/#knowledge-map",
+      "flows": "books/thinking-in-systems/#interactive-flows",
+      "dateRead": "2026-12-13",
+      "datePublished": "2008"
+    },
+    {
+      "number": 2,
+      "slug": "smart-brevity",
+      "title": "Smart Brevity",
+      "subtitle": "The Power of Saying More with Less",
+      "author": "Jim VandeHei, Mike Allen & Roy Schwartz",
+      "description": "Readers give most messages under 30 seconds. The Axios and Politico co-founders show how to say more with less: picture one reader, decide the one thing that matters, and use a four-part shape — tease, first sentence, why it matters, go deeper — for emails, updates, meetings, talks and posts. The revised edition argues this is the scarce skill in an age of fractured attention and endless AI-generated text.",
+      "categories": [
+        "strategy"
+      ],
+      "href": "books/smart-brevity/",
+      "cover": "books/smart-brevity/cover.jpg",
+      "status": "available",
+      "chapters": 6,
+      "chaptersLabel": "6 segments",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "17:51"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Segment 1 · The Big Idea",
+          "hook": "Being brief shows confidence; padding shows fear.",
+          "anchor": "#seg1"
+        },
+        {
+          "n": 2,
+          "label": "Segment 2 · Put the Reader First",
+          "hook": "One reader, one thing to remember.",
+          "anchor": "#seg2"
+        },
+        {
+          "n": 3,
+          "label": "Segment 3 · The Four-Part Formula",
+          "hook": "Tease, first sentence, why it matters, go deeper.",
+          "anchor": "#seg3"
+        },
+        {
+          "n": 4,
+          "label": "Segment 4 · Strong Words, Clean Layout",
+          "hook": "Concrete words, short sentences, easy to scan.",
+          "anchor": "#seg4"
+        },
+        {
+          "n": 5,
+          "label": "Segment 5 · Using It Everywhere",
+          "hook": "Same shape for email, meetings, talks and posts.",
+          "anchor": "#seg5"
+        },
+        {
+          "n": 6,
+          "label": "Segment 6 · Pitfalls and Your First Step",
+          "hook": "Think before you write; don’t cut the warmth.",
+          "anchor": "#seg6"
+        }
+      ],
+      "coverStyle": "gold",
+      "map": "books/smart-brevity/#knowledge-map",
+      "flows": "books/smart-brevity/#interactive-flows",
+      "dateRead": "2026-10-23",
+      "datePublished": "2022"
+    },
+    {
+      "number": 3,
+      "slug": "thinking-fast-and-slow",
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "description": "Nobel laureate Daniel Kahneman shows that a fast, automatic System 1 runs most of your life, building confident stories from whatever it sees, while a slow, lazy System 2 rarely checks it. Across 38 chapters he maps the predictable errors that follow — anchoring, availability, overconfidence, loss aversion, framing and the peak-end rule — and how to slow down when it matters, from everyday choices to investing.",
+      "categories": [
+        "psychology"
+      ],
+      "href": "books/thinking-fast-and-slow/",
+      "cover": "books/thinking-fast-and-slow/cover.jpg",
+      "status": "available",
+      "chapters": 38,
+      "chaptersLabel": "5 parts · 38 chapters",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "5 eps · 1:14:11"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part I · Two Systems · System 1 runs most of your life, and System 2 is lazy",
+          "hook": "Autopilot drives; the pilot naps.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Part I · Two Systems · Cognitive ease and repetition",
+          "hook": "Familiar feels true. Check anyway.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Part I · Two Systems · Confidence comes from a tidy story, not the evidence",
+          "hook": "Ask what's missing from the story.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Part I · Two Systems · Halo effect",
+          "hook": "One good trait isn't every trait.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Part I · Two Systems · Substitution",
+          "hook": "Easy answer? Find the swap.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Part II · Heuristics and Biases · Law of small numbers",
+          "hook": "Small samples, big swings.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 7,
+          "label": "Part II · Heuristics and Biases · Anchoring",
+          "hook": "Name your number first.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 8,
+          "label": "Part II · Heuristics and Biases · Availability",
+          "hook": "Memorable isn't common.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 9,
+          "label": "Part II · Heuristics and Biases · Representativeness and base rates",
+          "hook": "Base rate before the story.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 10,
+          "label": "Part II · Heuristics and Biases · Conjunction fallacy (Linda)",
+          "hook": "More detail, less likely.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 11,
+          "label": "Part II · Heuristics and Biases · Regression to the mean",
+          "hook": "Hot streaks cool down.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Part III · Overconfidence · Narrative fallacy and hindsight bias",
+          "hook": "The past only looks obvious.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 13,
+          "label": "Part III · Overconfidence · Outcome bias",
+          "hook": "Judge the decision, not the dice.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 14,
+          "label": "Part III · Overconfidence · Formulas and structured judgment beat gut feel",
+          "hook": "Score it, don't feel it.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 15,
+          "label": "Part III · Overconfidence · Expert intuition needs a regular world and fast feedback",
+          "hook": "A gut needs a practice field.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 16,
+          "label": "Part III · Overconfidence · Outside view vs. planning fallacy",
+          "hook": "Plan from how it usually goes.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 17,
+          "label": "Part III · Overconfidence · Premortem",
+          "hook": "Imagine the failure first.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 18,
+          "label": "Part IV · Choices · Reference points",
+          "hook": "It's the change, not the total.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 19,
+          "label": "Part IV · Choices · Risk-seeking when facing a loss",
+          "hook": "Behind on a bet? You'll gamble.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 20,
+          "label": "Part IV · Choices · Endowment effect",
+          "hook": "Mine feels worth more.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 21,
+          "label": "Part IV · Choices · Possibility effect: lotteries and insurance",
+          "hook": "Tiny odds feel big.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 22,
+          "label": "Part IV · Choices · Framing",
+          "hook": "Flip the frame before you choose.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 23,
+          "label": "Part IV · Choices · Risk policies and broad framing",
+          "hook": "Decide once, apply often.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 24,
+          "label": "Part IV · Choices · Sunk cost",
+          "hook": "Spent is spent.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 25,
+          "label": "Part IV · Choices · Preference reversals",
+          "hook": "Compared with what?",
+          "anchor": "#part4"
+        },
+        {
+          "n": 26,
+          "label": "Part V · Two Selves · Peak-end rule",
+          "hook": "Endings write the memory.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 27,
+          "label": "Part V · Two Selves · Duration neglect",
+          "hook": "Memory has no clock.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 28,
+          "label": "Part V · Two Selves · Time use and experienced well-being",
+          "hook": "Happiness lives in your calendar.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 29,
+          "label": "Part V · Two Selves · Focusing illusion and adaptation",
+          "hook": "You'll stop noticing it.",
+          "anchor": "#part5"
+        }
+      ],
+      "coverStyle": "teal",
+      "map": "books/thinking-fast-and-slow/#knowledge-map",
+      "flows": "books/thinking-fast-and-slow/#interactive-flows",
+      "dateRead": "2016-05-24",
+      "datePublished": "2011",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Two Systems",
+          "ready": true,
+          "duration": "15:51"
+        },
+        {
+          "num": 2,
+          "title": "Heuristics & Biases",
+          "ready": true,
+          "duration": "14:36"
+        },
+        {
+          "num": 3,
+          "title": "Overconfidence",
+          "ready": true,
+          "duration": "13:35"
+        },
+        {
+          "num": 4,
+          "title": "Choices & Prospect Theory",
+          "ready": true,
+          "duration": "16:19"
+        },
+        {
+          "num": 5,
+          "title": "Two Selves",
+          "ready": true,
+          "duration": "13:49"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "the-lessons-of-history",
+      "title": "The Lessons of History",
+      "author": "Will & Ariel Durant",
+      "description": "After spending forty years writing their eleven-volume Story of Civilization, Will and Ariel Durant distilled 5,000 years of human history into thirteen crisp essays. Across geography, biology, morals, religion, economics, government, war, and decay, they reveal what stays constant in human nature—and why the same cycles of wealth concentration, institutional lag, and renewal keep repeating in markets, politics, and leadership.",
+      "categories": [
+        "history"
+      ],
+      "href": "books/the-lessons-of-history/",
+      "cover": "books/the-lessons-of-history/cover.jpg",
+      "status": "available",
+      "chapters": 13,
+      "chaptersLabel": "13 chapters (6 parts)",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "17:37"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part 1 · Ch. 1–2 · Humility & The Earth",
+          "hook": "Geography is the matrix; technology rewrites the map.",
+          "anchor": "#p1"
+        },
+        {
+          "n": 2,
+          "label": "Part 2 · Ch. 3–5 · Biology, Race & Character",
+          "hook": "Freedom and equality are eternal enemies; character shifts slowly.",
+          "anchor": "#p2"
+        },
+        {
+          "n": 3,
+          "label": "Part 3 · Ch. 6–7 · Morals & Religion",
+          "hook": "Morals follow the economy; religion comforts and stabilizes the crowd.",
+          "anchor": "#p3"
+        },
+        {
+          "n": 4,
+          "label": "Part 4 · Ch. 8–9 · Economics & Socialism",
+          "hook": "Wealth concentrates naturally; history swings between concentration and redistribution.",
+          "anchor": "#p4"
+        },
+        {
+          "n": 5,
+          "label": "Part 5 · Ch. 10–11 · Government & War",
+          "hook": "Democracy is the hardest form to keep; peace is an unstable equilibrium.",
+          "anchor": "#p5"
+        },
+        {
+          "n": 6,
+          "label": "Part 6 · Ch. 12–13 · Growth, Decay & Progress",
+          "hook": "Civilizations fade when leaders fail new challenges—yet the heritage survives.",
+          "anchor": "#p6"
+        }
+      ],
+      "coverStyle": "purple",
+      "map": "books/the-lessons-of-history/#knowledge-map",
+      "flows": "books/the-lessons-of-history/#interactive-flows",
+      "dateRead": "2026-08-17",
+      "datePublished": "1968"
+    },
+    {
+      "number": 5,
+      "slug": "the-symbolic-quest",
+      "title": "The Symbolic Quest",
+      "subtitle": "Basic Concepts of Analytical Psychology",
+      "author": "Edward C. Whitmont",
+      "description": "Jungian analyst Edward Whitmont maps analytical psychology as a systematic framework: modern rationalism has repressed our instinct for symbols and meaning, and the way back runs through dreams, complexes, archetypes and the Shadow, then the ego’s long alignment with the Self. This classic has 18 continuous chapters with no formal Parts, plus an Afterword that moves therapy beyond words and revises the anima/animus model.",
+      "categories": [
+        "psychology"
+      ],
+      "href": "books/the-symbolic-quest/",
+      "cover": "books/the-symbolic-quest/cover.jpg",
+      "status": "available",
+      "chapters": 20,
+      "chaptersLabel": "Intro + 18 chapters + Afterword",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "6 eps · 58:36"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Chapter 1 · The Symbolic Approach",
+          "hook": "A sign points; a symbol reaches.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 2,
+          "label": "Chapter 2 · The Approach to the Unconscious",
+          "hook": "Dreams compensate; context beats any dictionary.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 3,
+          "label": "Chapter 3 · The Objective Psyche",
+          "hook": "Beneath your biography lies a shared floor.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 4,
+          "label": "Chapter 4 · The Complex",
+          "hook": "The complex has you.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 5,
+          "label": "Chapter 5 · Archetypes and Myths",
+          "hook": "Archetypes are riverbeds, not pictures.",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 6,
+          "label": "Chapter 6 · Archetypes and the Individual Myth",
+          "hook": "Your symptom is a signpost to growth.",
+          "anchor": "#ch6"
+        },
+        {
+          "n": 7,
+          "label": "Chapter 7 · Archetypes and Personal Psychology",
+          "hook": "What you can’t own, you project.",
+          "anchor": "#ch7"
+        },
+        {
+          "n": 8,
+          "label": "Chapter 8 · Psychological Types",
+          "hook": "Your inferior function is the bridge.",
+          "anchor": "#ch8"
+        },
+        {
+          "n": 9,
+          "label": "Chapter 9 · The Persona",
+          "hook": "Wear the mask; don’t become it.",
+          "anchor": "#ch9"
+        },
+        {
+          "n": 10,
+          "label": "Chapter 10 · The Shadow",
+          "hook": "The shadow holds both your dirt and your gold.",
+          "anchor": "#ch10"
+        },
+        {
+          "n": 11,
+          "label": "Chapter 11 · Male and Female",
+          "hook": "Logos divides, Eros joins — everyone needs both.",
+          "anchor": "#ch11"
+        },
+        {
+          "n": 12,
+          "label": "Chapters 12–13 · The Anima & The Animus",
+          "hook": "The inner other leads you in — 1969 labels, 1991 loosened.",
+          "anchor": "#ch12"
+        },
+        {
+          "n": 13,
+          "label": "Chapters 14–16 · The Self, the Ego & Their Estrangement",
+          "hook": "Ego is the center of awareness; the Self is center and circle of the whole.",
+          "anchor": "#ch14"
+        },
+        {
+          "n": 14,
+          "label": "Chapters 17–18 + Afterword · Life Phases & Therapy",
+          "hook": "First half builds the ego; the second half serves the Self.",
+          "anchor": "#ch17"
+        }
+      ],
+      "coverStyle": "gold",
+      "dateRead": "2026-03-31",
+      "datePublished": "1969",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "The Symbolic Mind and the Unconscious",
+          "ready": true,
+          "duration": "11:15"
+        },
+        {
+          "num": 2,
+          "title": "Complexes, Archetypes and Your Personal Myth",
+          "ready": true,
+          "duration": "10:38"
+        },
+        {
+          "num": 3,
+          "title": "Psychological Types, Persona and Shadow",
+          "ready": true,
+          "duration": "10:45"
+        },
+        {
+          "num": 4,
+          "title": "Relatedness, Anima and Animus",
+          "ready": true,
+          "duration": "9:55"
+        },
+        {
+          "num": 5,
+          "title": "The Self and the Complex of Identity",
+          "ready": true,
+          "duration": "8:34"
+        },
+        {
+          "num": 6,
+          "title": "Phases of Life and Living Symbolically",
+          "ready": true,
+          "duration": "7:29"
+        }
+      ],
+      "map": "books/the-symbolic-quest/#knowledge-map",
+      "mapLabel": "Mind Map",
+      "psycheMap": "books/the-symbolic-quest/#psyche-map"
+    },
+    {
+      "number": 6,
+      "slug": "misbehaving",
+      "title": "Misbehaving",
+      "subtitle": "The Making of Behavioral Economics",
+      "author": "Richard H. Thaler",
+      "description": "Classical economics models people as “Econs”, perfectly rational optimizers. Richard Thaler shows we are Humans, steered by supposedly irrelevant factors, loss aversion, mental buckets and weak self-control, in predictable ways. Across eight parts he tells how behavioral economics grew from a list of oddities into a field, and why the answer is better design, from defaults to cutting sludge, not trying harder.",
+      "categories": [
+        "investing"
+      ],
+      "href": "books/misbehaving/",
+      "cover": "books/misbehaving/cover.jpg",
+      "status": "available",
+      "chapters": 8,
+      "chaptersLabel": "8 parts · 5 episodes",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "5 eps · 43:38"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part I: Beginnings · Econs vs. Humans",
+          "hook": "Econs calculate; Humans live.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Part I: Beginnings · Supposedly irrelevant factors",
+          "hook": "Small details, big pushes.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Part I: Beginnings · Reference points",
+          "hook": "Count the change, not the total.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Part I: Beginnings · Loss aversion",
+          "hook": "A loss stings about double.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Part I: Beginnings · Endowment effect",
+          "hook": "Mine feels worth more.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Part I: Beginnings · Sunk costs",
+          "hook": "The ticket’s gone either way.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 7,
+          "label": "Part II: Mental Accounting · Fungibility",
+          "hook": "A dollar isn’t always a dollar.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 8,
+          "label": "Part II: Mental Accounting · Transaction utility",
+          "hook": "The deal feels bigger than the item.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 9,
+          "label": "Part II: Mental Accounting · Reference prices",
+          "hook": "Same $5, different feeling.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 10,
+          "label": "Part II: Mental Accounting · Mental budgets",
+          "hook": "Label the jar, change the spend.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 11,
+          "label": "Part II: Mental Accounting · House money",
+          "hook": "Free money flies.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Part II: Mental Accounting · Decoupling",
+          "hook": "Cards hide the cost.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 13,
+          "label": "Part III: Self-Control · Planner & Doer",
+          "hook": "Planner plans; Doer snoozes.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 14,
+          "label": "Part III: Self-Control · Present bias",
+          "hook": "Now beats later.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 15,
+          "label": "Part III: Self-Control · Commitment devices",
+          "hook": "Remove the cashews.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 16,
+          "label": "Part III: Self-Control · Pre-commitment",
+          "hook": "Tie your hands early.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 17,
+          "label": "Part IV: Working with Danny · Fairness",
+          "hook": "Fair beats cheap.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 18,
+          "label": "Part IV: Working with Danny · Dual entitlement",
+          "hook": "Price hikes need a reason.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 19,
+          "label": "Part IV: Working with Danny · Ultimatum game",
+          "hook": "People pay to punish.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 20,
+          "label": "Part IV: Working with Danny · Dictator game",
+          "hook": "Even unwatched, many share.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 21,
+          "label": "Part V: Engaging with the Profession · The Anomalies column",
+          "hook": "Collect the oddities.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 22,
+          "label": "Part V: Engaging with the Profession · Winner’s curse",
+          "hook": "Winners overpay.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 23,
+          "label": "Part V: Engaging with the Profession · Systematic errors",
+          "hook": "Not random: predictable.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 24,
+          "label": "Part V: Engaging with the Profession · Experts are Humans",
+          "hook": "Practice doesn’t erase bias.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 25,
+          "label": "Part VI: Finance · Efficient markets",
+          "hook": "No free lunch, but the price can still be wrong.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 26,
+          "label": "Part VI: Finance · 3Com / Palm",
+          "hook": "3Com < Palm: less than zero.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 27,
+          "label": "Part VI: Finance · Limits to arbitrage",
+          "hook": "Right isn’t enough if you can’t wait.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 28,
+          "label": "Part VI: Finance · Beauty contest",
+          "hook": "Guess what others will guess.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 29,
+          "label": "Part VI: Finance · Myopic loss aversion",
+          "hook": "Look less, feel less loss.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 30,
+          "label": "Part VII: Welcome to Chicago · NFL draft",
+          "hook": "The first pick isn’t the best deal.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 31,
+          "label": "Part VII: Welcome to Chicago · The Loser’s Curse",
+          "hook": "Win the pick, lose the surplus.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 32,
+          "label": "Part VII: Welcome to Chicago · Data over habit",
+          "hook": "Test the rule of thumb.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 33,
+          "label": "Part VIII: Helping Out · No neutral design",
+          "hook": "Every design steers.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 34,
+          "label": "Part VIII: Helping Out · Choice architects",
+          "hook": "Someone sets the menu.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 35,
+          "label": "Part VIII: Helping Out · Defaults",
+          "hook": "Default is destiny.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 36,
+          "label": "Part VIII: Helping Out · Save More Tomorrow",
+          "hook": "Commit now; save from raises.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 37,
+          "label": "Part VIII: Helping Out · Sludge",
+          "hook": "Cut the friction that traps.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 38,
+          "label": "Part VIII: Helping Out · Honest evidence",
+          "hook": "Test it; don’t oversell it.",
+          "anchor": "#part8"
+        }
+      ],
+      "coverStyle": "teal",
+      "dateRead": "2017-02-15",
+      "datePublished": "2015",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Econs, Humans & Prospect Theory",
+          "ready": true,
+          "duration": "9:30"
+        },
+        {
+          "num": 2,
+          "title": "Mental Accounting & the Value of a Deal",
+          "ready": true,
+          "duration": "8:31"
+        },
+        {
+          "num": 3,
+          "title": "Self-Control & the Invisible Rules of Fairness",
+          "ready": true,
+          "duration": "7:13"
+        },
+        {
+          "num": 4,
+          "title": "Wall Street Madness & the Anomalies War",
+          "ready": true,
+          "duration": "9:30"
+        },
+        {
+          "num": 5,
+          "title": "Choice Architecture, Nudges & Sludge",
+          "ready": true,
+          "duration": "8:54"
+        }
+      ],
+      "map": "books/misbehaving/#knowledge-map"
+    },
+    {
+      "number": 7,
+      "slug": "sapiens",
+      "title": "Sapiens",
+      "subtitle": "A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "description": "Homo sapiens came to rule the planet because it is the only animal that can create and believe shared fictions (gods, nations, money, laws, companies), which let huge numbers of strangers cooperate flexibly. Yet the power this brought has not clearly made individual humans happier.",
+      "categories": [
+        "history"
+      ],
+      "href": "books/sapiens/",
+      "cover": "books/sapiens/cover.jpg",
+      "status": "available",
+      "chapters": 20,
+      "chaptersLabel": "4 parts · 20 chapters · 9 episodes",
+      "guideStatus": "ready",
+      "video": {
+        "status": "production"
+      },
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Part One, Chapters 1–2 · The Human Family",
+          "hook": "We’re not the only humans. We’re the last ones standing.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Part One, Chapters 1–2 · The Human Family",
+          "hook": "Neanderthals had the muscles; Sapiens had the network.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Part One, Chapters 1–2 · The Human Family",
+          "hook": "Some Neanderthal DNA is in many of us, so the cousins never fully left.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Part One, Chapters 1–2 · The Cognitive Revolution",
+          "hook": "Monkeys say “lion!” Sapiens says where it is, where it’s heading and who saw it.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Part One, Chapters 1–2 · The Cognitive Revolution",
+          "hook": "Same body, new software, about 70,000 years ago.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Part One, Chapters 1–2 · Gossip and the 150 Limit",
+          "hook": "Gossip is glue for about 150 people.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 7,
+          "label": "Part One, Chapters 1–2 · Gossip and the 150 Limit",
+          "hook": "Past 150, you need a story, not just a reputation.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 8,
+          "label": "Part One, Chapters 1–2 · Shared Fictions",
+          "hook": "A lion is real without you. Peugeot isn’t.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 9,
+          "label": "Part One, Chapters 1–2 · Shared Fictions",
+          "hook": "Fiction isn’t fake. It’s shared.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 10,
+          "label": "Part One, Chapters 1–2 · Shared Fictions",
+          "hook": "Change the story and the society changes, no new genes needed.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 11,
+          "label": "Part One, Chapters 3–4 · The Forager Mind",
+          "hook": "Your snack cravings are on forager time.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Part One, Chapters 3–4 · The Forager Mind",
+          "hook": "Eat the figs before the baboons do.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 13,
+          "label": "Part One, Chapters 3–4 · The Original Affluent Society",
+          "hook": "More menu, less work, fewer germs.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 14,
+          "label": "Part One, Chapters 3–4 · The Original Affluent Society",
+          "hook": "Low life expectancy came from child deaths, not short adult lives.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 15,
+          "label": "Part One, Chapters 3–4 · Neither Noble nor Savage",
+          "hook": "Not noble, not savage, just human.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 16,
+          "label": "Part One, Chapters 3–4 · Neither Noble nor Savage",
+          "hook": "Ask “which foragers?” before “what were foragers like?”",
+          "anchor": "#part2"
+        },
+        {
+          "n": 17,
+          "label": "Part One, Chapters 3–4 · The Flood",
+          "hook": "Wherever Sapiens walked, the giants stopped walking.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 18,
+          "label": "Part One, Chapters 3–4 · The Flood",
+          "hook": "The first extinction wave came on foot, not by factory.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 19,
+          "label": "Part One, Chapters 3–4 · The Flood",
+          "hook": "Slow breeders, fearless prey, fire on the land.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 20,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Agricultural Trap",
+          "hook": "We didn’t domesticate wheat. Wheat domesticated us.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 21,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Agricultural Trap",
+          "hook": "More food, more people, harder lives.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 22,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Agricultural Trap",
+          "hook": "Every step made sense, and none could be undone.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 23,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Temple Before the Village",
+          "hook": "First the temple, then the village?",
+          "anchor": "#part3"
+        },
+        {
+          "n": 24,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Temple Before the Village",
+          "hook": "Myths may have planted the first fields.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 25,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Luxury Trap",
+          "hook": "Today’s luxury is tomorrow’s necessity.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 26,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · The Luxury Trap",
+          "hook": "Email was meant to save time.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 27,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · Evolutionary Success vs Individual Suffering",
+          "hook": "Evolution counts copies, not smiles.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 28,
+          "label": "Part Two, Chapter 5 and the opening of Chapter 6 · Evolutionary Success vs Individual Suffering",
+          "hook": "The most successful species can have the saddest lives.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 29,
+          "label": "Part Two, Chapters 6–8 · Imagined Orders",
+          "hook": "Hammurabi and Jefferson: both sure, both imagined.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 30,
+          "label": "Part Two, Chapters 6–8 · Imagined Orders",
+          "hook": "It’s built into your walls and your wishes.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 31,
+          "label": "Part Two, Chapters 6–8 · Three Levels of Reality",
+          "hook": "Objective: the rock. Subjective: the imaginary friend. Intersubjective: the euro.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 32,
+          "label": "Part Two, Chapters 6–8 · Three Levels of Reality",
+          "hook": "One doubter can’t kill money; millions can.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 33,
+          "label": "Part Two, Chapters 6–8 · Three Levels of Reality",
+          "hook": "You can only swap a myth for another myth.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 34,
+          "label": "Part Two, Chapters 6–8 · Writing and Bureaucracy",
+          "hook": "The first known name may belong to an accountant.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 35,
+          "label": "Part Two, Chapters 6–8 · Writing and Bureaucracy",
+          "hook": "Writing began with counting, not poetry.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 36,
+          "label": "Part Two, Chapters 6–8 · Writing and Bureaucracy",
+          "hook": "Bureaucracy is memory outsourced to clay.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 37,
+          "label": "Part Two, Chapters 6–8 · Imagined Hierarchies",
+          "hook": "Biology enables, culture forbids.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 38,
+          "label": "Part Two, Chapters 6–8 · Imagined Hierarchies",
+          "hook": "An accident becomes a rank, and the rank becomes “proof”.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 39,
+          "label": "Part Two, Chapters 6–8 · Imagined Hierarchies",
+          "hook": "Sex is biology; gender is culture.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 40,
+          "label": "Part Three, Chapters 9–11 · Cultural Contradictions and the Arrow of History",
+          "hook": "Contradiction is culture’s engine.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 41,
+          "label": "Part Three, Chapters 9–11 · Cultural Contradictions and the Arrow of History",
+          "hook": "Thousands of worlds became one.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 42,
+          "label": "Part Three, Chapters 9–11 · Cultural Contradictions and the Arrow of History",
+          "hook": "Merchants, conquerors, prophets: the three unifiers.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 43,
+          "label": "Part Three, Chapters 9–11 · Money as Mutual Trust",
+          "hook": "Money is trust you can carry.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 44,
+          "label": "Part Three, Chapters 9–11 · Money as Mutual Trust",
+          "hook": "Even non-smokers accepted cigarettes.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 45,
+          "label": "Part Three, Chapters 9–11 · Money as Mutual Trust",
+          "hook": "Enemies who share no god still share a coin.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 46,
+          "label": "Part Three, Chapters 9–11 · Empire and the Imperial Cycle",
+          "hook": "Many peoples, no fixed border, endless appetite.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 47,
+          "label": "Part Three, Chapters 9–11 · Empire and the Imperial Cycle",
+          "hook": "Conquered today, carrying the culture tomorrow.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 48,
+          "label": "Part Three, Chapters 9–11 · Empire and the Imperial Cycle",
+          "hook": "Numantia is mourned in the conquerors’ language.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 49,
+          "label": "Part Three, Chapters 9–11 · The Global Empire",
+          "hook": "The next empire may have no capital city.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 50,
+          "label": "Part Three, Chapters 9–11 · The Global Empire",
+          "hook": "“Us” keeps getting bigger.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 51,
+          "label": "Part Three, Chapters 12–13 · Religion as a Superhuman Order",
+          "hook": "A religion needs a superhuman order, not necessarily a god.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 52,
+          "label": "Part Three, Chapters 12–13 · Religion as a Superhuman Order",
+          "hook": "Spirits, then gods, then one God, plus a Devil and some saints.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 53,
+          "label": "Part Three, Chapters 12–13 · Natural-Law Religions",
+          "hook": "Buddhism swaps gods for natural law: craving causes suffering.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 54,
+          "label": "Part Three, Chapters 12–13 · Natural-Law Religions",
+          "hook": "Liberals, socialists, nationalists: believers too.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 55,
+          "label": "Part Three, Chapters 12–13 · The Hindsight Fallacy",
+          "hook": "The closer you look, the less inevitable it seems.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 56,
+          "label": "Part Three, Chapters 12–13 · The Hindsight Fallacy",
+          "hook": "In AD 306, nobody would have bet on the Christians.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 57,
+          "label": "Part Three, Chapters 12–13 · Level-Two Chaos",
+          "hook": "Weather ignores forecasts. Markets don’t.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 58,
+          "label": "Part Three, Chapters 12–13 · Level-Two Chaos",
+          "hook": "We study history to widen our options, not to predict.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 59,
+          "label": "Part Four, Chapters 14–15 · The Discovery of Ignorance",
+          "hook": "Science begins with “we don’t know”.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 60,
+          "label": "Part Four, Chapters 14–15 · The Discovery of Ignorance",
+          "hook": "Observation, mathematics, power.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 61,
+          "label": "Part Four, Chapters 14–15 · Progress and the Gilgamesh Project",
+          "hook": "Lightning was once God’s anger; then it became electricity.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 62,
+          "label": "Part Four, Chapters 14–15 · Progress and the Gilgamesh Project",
+          "hook": "The Gilgamesh Project treats death as a technical problem.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 63,
+          "label": "Part Four, Chapters 14–15 · The Empty Map",
+          "hook": "A blank space on a map is an invitation.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 64,
+          "label": "Part Four, Chapters 14–15 · The Empty Map",
+          "hook": "Zheng He came, saw and went home. Europe stayed.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 65,
+          "label": "Part Four, Chapters 14–15 · The Science–Empire–Capital Loop",
+          "hook": "Knowledge, guns and money in a loop.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 66,
+          "label": "Part Four, Chapters 14–15 · The Science–Empire–Capital Loop",
+          "hook": "Cook’s ship carried telescopes and the future of a continent.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 67,
+          "label": "Part Four, Chapters 16–17 · Credit and Trust in the Future",
+          "hook": "Credit is trust in tomorrow.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 68,
+          "label": "Part Four, Chapters 16–17 · Credit and Trust in the Future",
+          "hook": "The pie can grow, so borrow against the bigger pie.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 69,
+          "label": "Part Four, Chapters 16–17 · The Capitalist Creed",
+          "hook": "Profit reinvested is the gospel of growth.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 70,
+          "label": "Part Four, Chapters 16–17 · The Capitalist Creed",
+          "hook": "Free markets don’t police themselves.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 71,
+          "label": "Part Four, Chapters 16–17 · Energy Conversion and Industrial Farming",
+          "hook": "We aren’t short of energy, only of ways to convert it.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 72,
+          "label": "Part Four, Chapters 16–17 · Energy Conversion and Industrial Farming",
+          "hook": "The chick on the conveyor belt still has feelings.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 73,
+          "label": "Part Four, Chapters 16–17 · The Consumerist Ethic",
+          "hook": "The rich invest, the rest buy.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 74,
+          "label": "Part Four, Chapters 16–17 · The Consumerist Ethic",
+          "hook": "Overeat, then buy the diet: a double win for consumerism.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 75,
+          "label": "Part Four, Chapters 18–20, and the Afterword · A Permanent Revolution",
+          "hook": "Your grandparents called a cousin. You call an app.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 76,
+          "label": "Part Four, Chapters 18–20, and the Afterword · A Permanent Revolution",
+          "hook": "Freedom from family, dependence on institutions.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 77,
+          "label": "Part Four, Chapters 18–20, and the Afterword · A Permanent Revolution",
+          "hook": "Millions of strangers, one anthem.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 78,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Happiness Question",
+          "hook": "Happiness = reality measured against expectations.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 79,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Happiness Question",
+          "hook": "The raise wears off.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 80,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Happiness Question",
+          "hook": "Stop chasing the feeling (the Buddhist answer).",
+          "anchor": "#part9"
+        },
+        {
+          "n": 81,
+          "label": "Part Four, Chapters 18–20, and the Afterword · Intelligent Design and the Singularity",
+          "hook": "From natural selection to human selection.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 82,
+          "label": "Part Four, Chapters 18–20, and the Afterword · Intelligent Design and the Singularity",
+          "hook": "Bio, cyborg, code: three roads out of Homo sapiens.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 83,
+          "label": "Part Four, Chapters 18–20, and the Afterword · Intelligent Design and the Singularity",
+          "hook": "Past the singularity, today’s words stop working.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 84,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Animal that Became a God",
+          "hook": "From no significance to near-omnipotence in 70,000 years.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 85,
+          "label": "Part Four, Chapters 18–20, and the Afterword · The Animal that Became a God",
+          "hook": "Not “what do we want to become?” but “what do we want to want?”",
+          "anchor": "#part9"
+        }
+      ],
+      "coverStyle": "gold",
+      "dateRead": "2016-08-09",
+      "datePublished": "2011",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "An Animal of No Significance",
+          "ready": false
+        },
+        {
+          "num": 2,
+          "title": "Life Before Farming",
+          "ready": false
+        },
+        {
+          "num": 3,
+          "title": "History's Biggest Fraud",
+          "ready": false
+        },
+        {
+          "num": 4,
+          "title": "Building Pyramids",
+          "ready": false
+        },
+        {
+          "num": 5,
+          "title": "The Arrow of History, Money and Empires",
+          "ready": false
+        },
+        {
+          "num": 6,
+          "title": "Gods, Ideologies and Hindsight",
+          "ready": false
+        },
+        {
+          "num": 7,
+          "title": "The Discovery of Ignorance",
+          "ready": false
+        },
+        {
+          "num": 8,
+          "title": "The Capitalist Creed and the Wheels of Industry",
+          "ready": false
+        },
+        {
+          "num": 9,
+          "title": "Happily Ever After? The End of Homo Sapiens",
+          "ready": false
+        }
+      ],
+      "map": "books/sapiens/#knowledge-map"
+    },
+    {
+      "number": 8,
+      "slug": "steve-jobs",
+      "title": "Steve Jobs",
+      "subtitle": "",
+      "author": "Walter Isaacson",
+      "description": "Steve Jobs changed several industries by standing at the intersection of the humanities and technology. His intensity was integral to how he worked, but Isaacson judges that his cruelty often hurt more than it helped, which makes his story both instructive and cautionary.",
+      "categories": [
+        "biography"
+      ],
+      "href": "books/steve-jobs/",
+      "cover": "books/steve-jobs/cover.jpg",
+      "status": "available",
+      "chapters": 42,
+      "chaptersLabel": "42 chapters · 10 episodes",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "10 eps · 2:11:55"
+      },
+      "coverStyle": "teal",
+      "dateRead": "2015-11-28",
+      "datePublished": "2011",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Abandoned and Chosen",
+          "ready": true,
+          "duration": "12:34"
+        },
+        {
+          "num": 2,
+          "title": "The Garage Years",
+          "ready": true,
+          "duration": "13:04"
+        },
+        {
+          "num": 3,
+          "title": "A Dent in the Universe",
+          "ready": true,
+          "duration": "12:41"
+        },
+        {
+          "num": 4,
+          "title": "Icarus",
+          "ready": true,
+          "duration": "13:38"
+        },
+        {
+          "num": 5,
+          "title": "Technology Meets Art",
+          "ready": true,
+          "duration": "13:25"
+        },
+        {
+          "num": 6,
+          "title": "The Second Coming",
+          "ready": true,
+          "duration": "13:24"
+        },
+        {
+          "num": 7,
+          "title": "The Digital Hub",
+          "ready": true,
+          "duration": "13:36"
+        },
+        {
+          "num": 8,
+          "title": "Memento Mori",
+          "ready": true,
+          "duration": "13:14"
+        },
+        {
+          "num": 9,
+          "title": "Three Revolutionary Products in One",
+          "ready": true,
+          "duration": "13:19"
+        },
+        {
+          "num": 10,
+          "title": "The Brightest Heaven of Invention",
+          "ready": true,
+          "duration": "12:58"
+        }
+      ],
+      "map": "books/steve-jobs/#knowledge-map",
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Episode 1 · Abandoned and Chosen",
+          "hook": "Not unwanted. Chosen.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Episode 1 · Abandoned and Chosen",
+          "hook": "The wound and the crown came from the same story.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 3,
+          "label": "Episode 1 · Paint the Back of the Fence",
+          "hook": "Make the hidden side beautiful too.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 4,
+          "label": "Episode 1 · Paint the Back of the Fence",
+          "hook": "Craft is what you do when nobody’s looking.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 5,
+          "label": "Episode 1 · The Two Steves",
+          "hook": "Woz built it; Jobs sold it.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 6,
+          "label": "Episode 1 · The Two Steves",
+          "hook": "No blue box, no Apple.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 7,
+          "label": "Episode 1 · Intuition, Zen and Simplicity",
+          "hook": "Calligraphy class, beautiful fonts ten years later.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 8,
+          "label": "Episode 1 · Intuition, Zen and Simplicity",
+          "hook": "Zen taught him to subtract.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 9,
+          "label": "Episode 2 · The Apple Marketing Philosophy",
+          "hook": "Empathy, focus, impute.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 10,
+          "label": "Episode 2 · The Apple Marketing Philosophy",
+          "hook": "People judge a book by its cover, so design the cover.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 11,
+          "label": "Episode 2 · End-to-End Control",
+          "hook": "Jobs wanted a sealed box; Woz wanted eight slots.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 12,
+          "label": "Episode 2 · End-to-End Control",
+          "hook": "Control the whole widget.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 13,
+          "label": "Episode 2 · The Blind Spot (Lisa)",
+          "hook": "He named a computer Lisa while denying his daughter.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 14,
+          "label": "Episode 2 · The Blind Spot (Lisa)",
+          "hook": "Perfect products, imperfect father.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 15,
+          "label": "Episode 2 · Good Artists Steal",
+          "hook": "Xerox had the future and didn’t see it.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 16,
+          "label": "Episode 2 · Good Artists Steal",
+          "hook": "Inventing isn’t the same as realising.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 17,
+          "label": "Episode 3 · The Reality Distortion Field",
+          "hook": "Impossible deadlines, met anyway.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 18,
+          "label": "Episode 3 · The Reality Distortion Field",
+          "hook": "Even knowing about it, you got caught up in it.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 19,
+          "label": "Episode 3 · Real Artists Simplify",
+          "hook": "Simplicity is the ultimate sophistication.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 20,
+          "label": "Episode 3 · Real Artists Simplify",
+          "hook": "Rounded rectangles are everywhere.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 21,
+          "label": "Episode 3 · Pirates and A Players",
+          "hook": "Better a pirate than the navy.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 22,
+          "label": "Episode 3 · Pirates and A Players",
+          "hook": "Real artists ship.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 23,
+          "label": "Episode 3 · The Launch as Theatre",
+          "hook": "Sugared water or change the world?",
+          "anchor": "#part3"
+        },
+        {
+          "n": 24,
+          "label": "Episode 3 · The Launch as Theatre",
+          "hook": "1984 won’t be like “1984”.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 25,
+          "label": "Episode 4 · Open vs Closed",
+          "hook": "Gates licensed everything; Jobs controlled everything.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 26,
+          "label": "Episode 4 · Open vs Closed",
+          "hook": "Both of them raided the rich neighbour, Xerox.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 27,
+          "label": "Episode 4 · Icarus",
+          "hook": "Fly too high without allies and the wax melts.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 28,
+          "label": "Episode 4 · Icarus",
+          "hook": "The board, not one man, sent him to Siberia.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 29,
+          "label": "Episode 4 · Perfectionism Without a Market",
+          "hook": "A perfect cube nobody bought.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 30,
+          "label": "Episode 4 · Perfectionism Without a Market",
+          "hook": "Beauty needs buyers.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 31,
+          "label": "Episode 4 · Failure as Fertiliser",
+          "hook": "NeXT’s software became the Mac’s future.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 32,
+          "label": "Episode 4 · Failure as Fertiliser",
+          "hook": "Fired, then freed.",
+          "anchor": "#part4"
+        },
+        {
+          "n": 33,
+          "label": "Episode 5 · Technology Meets Art",
+          "hook": "Catmull’s code plus Lasseter’s heart.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 34,
+          "label": "Episode 5 · Technology Meets Art",
+          "hook": "Tools serve the story.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 35,
+          "label": "Episode 5 · Patience Through the Losses",
+          "hook": "Ten years of losses, one Toy Story.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 36,
+          "label": "Episode 5 · Patience Through the Losses",
+          "hook": "Keep funding, keep adapting.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 37,
+          "label": "Episode 5 · Story First",
+          "hook": "When Woody was a jerk, they stopped the film.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 38,
+          "label": "Episode 5 · Story First",
+          "hook": "Fix the story before polishing the pixels.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 39,
+          "label": "Episode 5 · A Regular Guy?",
+          "hook": "Found his mother and sister, married Laurene.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 40,
+          "label": "Episode 5 · A Regular Guy?",
+          "hook": "Family softened him, but never completely.",
+          "anchor": "#part5"
+        },
+        {
+          "n": 41,
+          "label": "Episode 6 · Focus",
+          "hook": "Four boxes, four great products.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 42,
+          "label": "Episode 6 · Focus",
+          "hook": "Deciding what not to do matters as much as deciding what to do.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 43,
+          "label": "Episode 6 · Think Different",
+          "hook": "Sell values, not specs.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 44,
+          "label": "Episode 6 · Think Different",
+          "hook": "Here’s to the crazy ones.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 45,
+          "label": "Episode 6 · The Design Studio",
+          "hook": "Most people in his life were replaceable, but not Jony (per Laurene).",
+          "anchor": "#part6"
+        },
+        {
+          "n": 46,
+          "label": "Episode 6 · The Design Studio",
+          "hook": "Design leads; engineering follows.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 47,
+          "label": "Episode 6 · Make Peace to Survive",
+          "hook": "Apple doesn’t need Microsoft to lose.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 48,
+          "label": "Episode 6 · Make Peace to Survive",
+          "hook": "Pride is expensive when you’re nearly bankrupt.",
+          "anchor": "#part6"
+        },
+        {
+          "n": 49,
+          "label": "Episode 7 · Vision Needs Execution",
+          "hook": "Jobs dreamed; Cook delivered.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 50,
+          "label": "Episode 7 · Vision Needs Execution",
+          "hook": "Inventory is evil when it sits still.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 51,
+          "label": "Episode 7 · Own the Customer Experience",
+          "hook": "Organise the store around what people do, not what you sell.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 52,
+          "label": "Episode 7 · Own the Customer Experience",
+          "hook": "A Genius Bar, not a help desk.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 53,
+          "label": "Episode 7 · The Digital Hub",
+          "hook": "1,000 songs in your pocket.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 54,
+          "label": "Episode 7 · The Digital Hub",
+          "hook": "Hardware, software, store: one experience.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 55,
+          "label": "Episode 7 · Persuade the Gatekeepers",
+          "hook": "99 cents beat piracy.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 56,
+          "label": "Episode 7 · Persuade the Gatekeepers",
+          "hook": "Make the scared incumbents winners too.",
+          "anchor": "#part7"
+        },
+        {
+          "n": 57,
+          "label": "Episode 8 · Taste Over Focus Groups",
+          "hook": "People don’t know what they want until you show them.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 58,
+          "label": "Episode 8 · Taste Over Focus Groups",
+          "hook": "Dylan on the iPod, taste in the product.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 59,
+          "label": "Episode 8 · Friends and Foes",
+          "hook": "Wait out Eisner, deal with Iger.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 60,
+          "label": "Episode 8 · Friends and Foes",
+          "hook": "Pixar sold Disney back its own future.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 61,
+          "label": "Episode 8 · Know When to Switch",
+          "hook": "Kill the Cube, switch to Intel.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 62,
+          "label": "Episode 8 · Know When to Switch",
+          "hook": "Admit the flop, take the leap.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 63,
+          "label": "Episode 8 · Memento Mori",
+          "hook": "Remember you’ll die, then act boldly.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 64,
+          "label": "Episode 8 · Memento Mori",
+          "hook": "Stay hungry, stay foolish.",
+          "anchor": "#part8"
+        },
+        {
+          "n": 65,
+          "label": "Episode 9 · Cannibalise Yourself",
+          "hook": "Kill your iPod before someone else does.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 66,
+          "label": "Episode 9 · Cannibalise Yourself",
+          "hook": "Three products, one device.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 67,
+          "label": "Episode 9 · Push Partners Past Their Limits",
+          "hook": "Corning said it couldn’t; Corning did.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 68,
+          "label": "Episode 9 · Push Partners Past Their Limits",
+          "hook": "Distort reality for others, carefully.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 69,
+          "label": "Episode 9 · Curated Openness",
+          "hook": "Open the door, but keep the bouncer.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 70,
+          "label": "Episode 9 · Curated Openness",
+          "hook": "The App Store he almost didn’t build.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 71,
+          "label": "Episode 9 · The Post-PC Device",
+          "hook": "A computer that disappears into its job.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 72,
+          "label": "Episode 9 · The Post-PC Device",
+          "hook": "Back from a transplant, onto the stage.",
+          "anchor": "#part9"
+        },
+        {
+          "n": 73,
+          "label": "Episode 10 · Echoes of Old Battles",
+          "hook": "Android was Windows all over again.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 74,
+          "label": "Episode 10 · Echoes of Old Battles",
+          "hook": "Phones aren’t perfect, so fix them anyway.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 75,
+          "label": "Episode 10 · Build Something That Outlasts You",
+          "hook": "The company is the product.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 76,
+          "label": "Episode 10 · Build Something That Outlasts You",
+          "hook": "Grooming Cook was part of the plan.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 77,
+          "label": "Episode 10 · The Twilight Struggle",
+          "hook": "He wanted his kids to know him.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 78,
+          "label": "Episode 10 · The Twilight Struggle",
+          "hook": "Old rivals, final conversation.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 79,
+          "label": "Episode 10 · The Intersection of Humanities and Technology",
+          "hook": "Where liberal arts meet technology.",
+          "anchor": "#part10"
+        },
+        {
+          "n": 80,
+          "label": "Episode 10 · The Intersection of Humanities and Technology",
+          "hook": "Learn from the genius, not the cruelty.",
+          "anchor": "#part10"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "slug": "the-jakarta-method",
+      "title": "The Jakarta Method",
+      "subtitle": "Washington’s Anticommunist Crusade and the Mass Murder Program That Shaped Our World",
+      "author": "Vincent Bevins",
+      "description": "A study companion to Vincent Bevins’s Cold War history: interactive timeline and knowledge map, eight worked examples, a cheat sheet, and eight scored drills.",
+      "categories": [
+        "history"
+      ],
+      "href": "books/the-jakarta-method/",
+      "coverStyle": "gold",
+      "status": "available",
+      "chaptersLabel": "Intro + 12 chapters",
+      "guideStatus": "ready",
+      "datePublished": "2020",
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Introduction",
+          "hook": "Two reporting beats become one question",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "Chapter 1 · A New American Age",
+          "hook": "Independence changed the questions",
+          "anchor": "#chapter-1"
+        },
+        {
+          "n": 3,
+          "label": "Chapter 2 · Independent Indonesia",
+          "hook": "Bandung was an agenda, not a refusal to choose",
+          "anchor": "#chapter-2"
+        },
+        {
+          "n": 4,
+          "label": "Chapter 3 · Feet to the Fire, Pope in the Sky",
+          "hook": "Put the village beside the embassy",
+          "anchor": "#chapter-3"
+        },
+        {
+          "n": 5,
+          "label": "Chapter 4 · An Alliance for Progress",
+          "hook": "Relationships built in ordinary years matter later",
+          "anchor": "#chapter-4"
+        },
+        {
+          "n": 6,
+          "label": "Chapter 5 · To Brazil and Back",
+          "hook": "A family’s itinerary is a better starting point than two arrows on a map",
+          "anchor": "#chapter-5"
+        },
+        {
+          "n": 7,
+          "label": "Chapter 6 · The September 30th Movement",
+          "hook": "Separate the disputed trigger from the documented aftermath",
+          "anchor": "#chapter-6"
+        },
+        {
+          "n": 8,
+          "label": "Chapter 7 · Extermination",
+          "hook": "Political labels reorganized ordinary life",
+          "anchor": "#chapter-7"
+        },
+        {
+          "n": 9,
+          "label": "Chapter 8 · Around the World",
+          "hook": "A reaction doesn’t automatically prove a change in policy",
+          "anchor": "#chapter-8"
+        },
+        {
+          "n": 10,
+          "label": "Chapter 9 · Jakarta Is Coming",
+          "hook": "A threat, a plan, and an agreement are different kinds of evidence",
+          "anchor": "#chapter-9"
+        },
+        {
+          "n": 11,
+          "label": "Chapter 10 · Back Up North",
+          "hook": "Compare local histories before claiming a model was copied",
+          "anchor": "#chapter-10"
+        },
+        {
+          "n": 12,
+          "label": "Chapter 11 · We Are the Champions",
+          "hook": "A victory for whom?",
+          "anchor": "#chapter-11"
+        },
+        {
+          "n": 13,
+          "label": "Chapter 12 · Where Are They Now? And Where Are We?",
+          "hook": "Follow the people beyond the official ending",
+          "anchor": "#chapter-12"
+        }
+      ],
+      "cover": "books/the-jakarta-method/cover.jpg",
+      "map": "books/the-jakarta-method/#knowledge-map",
+      "chapters": 13,
+      "video": {
+        "status": "ready",
+        "length": "3 eps · 48:19"
+      },
+      "episodes": [
+        {
+          "num": 1,
+          "title": "From Bandung to Brazil",
+          "ready": true,
+          "duration": "14:28"
+        },
+        {
+          "num": 2,
+          "title": "Jakarta, 1965: The Record and the Silence",
+          "ready": true,
+          "duration": "15:33"
+        },
+        {
+          "num": 3,
+          "title": "The Method Travels",
+          "ready": true,
+          "duration": "18:18"
+        }
+      ],
+      "flows": "books/the-jakarta-method/#interactive-flows",
+      "dateRead": "2026-12-20"
+    }
+  ]
+}
