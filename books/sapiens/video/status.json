@@ -1,182 +1,72 @@
 {
-  "ready": false,
+  "ready": true,
   "series": true,
-  "status": "coming-soon",
-  "total": "9 episodes",
+  "status": "ready",
+  "total": "5 episodes · 1:09:07",
   "poster": "cover.jpg",
   "posterAlt": "Book cover: Sapiens, A Brief History of Humankind, by Yuval Noah Harari (Harper Perennial edition)",
-  "statusLabel": "Coming soon",
-  "note": "Coming soon: a 9-episode video series. No videos have been published yet; the episodes are in review.",
+  "statusLabel": "Watch now",
+  "note": "Five learning videos, from the Cognitive Revolution through gods, ideologies and hindsight.",
   "episodes": [
     {
-      "id": "ep1",
-      "n": 1,
-      "title": "An Animal of No Significance",
       "part": "Part One",
       "chapters": "Chapters 1–2",
-      "hook": "A hundred thousand years ago there were several kinds of human. Today there is only one. Why us?",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
       "anchor": "#part1",
-      "covers": [
-        "The many human species, and why we forget them",
-        "What made humans unusual: big brains, walking upright, fire",
-        "The Cognitive Revolution and the new Sapiens language",
-        "Gossip and the ~150-person limit",
-        "Shared fictions: from the lion-man to Peugeot"
-      ]
+      "id": "ep1",
+      "n": 1,
+      "title": "The Cognitive Revolution",
+      "file": "episode-1.mp4",
+      "length": "18:45",
+      "ready": true,
+      "status": "ready"
     },
     {
-      "id": "ep2",
-      "n": 2,
-      "title": "Life Before Farming",
-      "part": "Part One",
-      "chapters": "Chapters 3–4",
-      "hook": "The reason you finish the whole bag of crisps may be a tree full of figs on the savannah.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
-      "anchor": "#part2",
-      "covers": [
-        "The forager mind, animism and how little we really know",
-        "Why many foragers lived better than later peasants",
-        "Neither noble nor savage: the Ache and the archaeology of violence",
-        "The Flood: Sapiens as an ecological serial killer in Australia, the Americas and beyond"
-      ]
-    },
-    {
-      "id": "ep3",
-      "n": 3,
-      "title": "History's Biggest Fraud",
       "part": "Part Two",
       "chapters": "Chapter 5 and the opening of Chapter 6",
-      "hook": "Wheat was once a wild grass in a small corner of the Middle East. How did it get humans to spread it across the world?",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
       "anchor": "#part3",
-      "covers": [
-        "Wheat domesticated us: the farmer's harder life",
-        "Göbekli Tepe: did the temple come before the village?",
-        "The luxury trap, ancient and modern",
-        "Evolutionary success vs individual suffering, and the fate of domesticated animals",
-        "The advent of the future: worry, surplus and elites"
-      ]
+      "id": "ep2",
+      "n": 2,
+      "title": "History's Biggest Fraud",
+      "file": "episode-2.mp4",
+      "length": "12:14",
+      "ready": true,
+      "status": "ready"
     },
     {
-      "id": "ep4",
-      "n": 4,
-      "title": "Building Pyramids",
       "part": "Part Two",
       "chapters": "Chapters 6–8",
-      "hook": "Two famous documents, about 3,500 years apart, both claim universal justice and contradict each other completely.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
       "anchor": "#part4",
-      "covers": [
-        "Hammurabi's Code vs the Declaration of Independence",
-        "Imagined orders, why they feel natural and how they're kept in place",
-        "Three levels of reality: objective, subjective, intersubjective",
-        "Writing as a tool for numbers; Kushim; bureaucracy",
-        "Hierarchies, vicious circles and the line \"biology enables, culture forbids\""
-      ]
+      "id": "ep3",
+      "n": 3,
+      "title": "Building Pyramids",
+      "file": "episode-3.mp4",
+      "length": "12:39",
+      "ready": true,
+      "status": "ready"
     },
     {
-      "id": "ep5",
-      "n": 5,
-      "title": "The Arrow of History, Money and Empires",
       "part": "Part Three",
       "chapters": "Chapters 9–11",
-      "hook": "When the Spanish arrived in Mexico, the Aztecs could not understand their obsession with gold.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
       "anchor": "#part5",
-      "covers": [
-        "Cultural contradictions and the arrow of history",
-        "Three universal orders: money, empire, religion",
-        "Money as the most universal system of trust, and its price",
-        "Harari's definition of empire and the imperial cycle (Numantia)",
-        "Towards a global empire"
-      ]
+      "id": "ep4",
+      "n": 4,
+      "title": "Money and Empires",
+      "file": "episode-4.mp4",
+      "length": "12:48",
+      "ready": true,
+      "status": "ready"
     },
     {
-      "id": "ep6",
-      "n": 6,
-      "title": "Gods, Ideologies and Hindsight",
       "part": "Part Three",
       "chapters": "Chapters 12–13",
-      "hook": "In AD 306 Christianity was a minority sect. Could anyone have predicted what came next?",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
       "anchor": "#part6",
-      "covers": [
-        "Religion as belief in a superhuman order",
-        "From animism to polytheism, monotheism and dualism",
-        "Natural-law religions: Buddhism and the three humanist creeds",
-        "The hindsight fallacy",
-        "Level-two chaos, and why we study history if it can't predict"
-      ]
-    },
-    {
-      "id": "ep7",
-      "n": 7,
-      "title": "The Discovery of Ignorance",
-      "part": "Part Four",
-      "chapters": "Chapters 14–15",
-      "hook": "New Mexico, July 1945: the first atomic bomb shows what the Scientific Revolution can do.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
-      "anchor": "#part7",
-      "covers": [
-        "Modern science starts by admitting ignorance",
-        "Observation, mathematics and new powers: the clergymen's widows' fund",
-        "The ideal of progress and the Gilgamesh Project",
-        "Empty maps and the conqueror mindset",
-        "The feedback loop of science, empire and capital: Captain Cook"
-      ]
-    },
-    {
-      "id": "ep8",
-      "n": 8,
-      "title": "The Capitalist Creed and the Wheels of Industry",
-      "part": "Part Four",
-      "chapters": "Chapters 16–17",
-      "hook": "A baker, a builder and a banker show how money can be created out of trust in tomorrow.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
-      "anchor": "#part8",
-      "covers": [
-        "Credit and the belief that the pie can grow",
-        "Adam Smith, growth as a creed, and capitalism's dark side",
-        "The Industrial Revolution as a revolution in energy conversion",
-        "Industrial agriculture and the emotional lives of animals",
-        "The consumerist ethic"
-      ]
-    },
-    {
-      "id": "ep9",
-      "n": 9,
-      "title": "Happily Ever After? The End of Homo Sapiens",
-      "part": "Part Four",
-      "chapters": "Chapters 18–20, and the Afterword",
-      "hook": "Before railways, every town kept its own time. Two centuries later, a rabbit was engineered to glow green.",
-      "ready": false,
-      "status": "coming-soon",
-      "file": null,
-      "anchor": "#part9",
-      "covers": [
-        "A permanent revolution: the state and the market replace the family and the community",
-        "Imagined communities and the unusual peace after 1945",
-        "Are we happier? Expectations, biochemistry, meaning and the Buddhist answer",
-        "Intelligent design and the singularity",
-        "The animal that became a god, plus the series wrap-up"
-      ]
+      "id": "ep5",
+      "n": 5,
+      "title": "Gods, Ideologies and Hindsight",
+      "file": "episode-5.mp4",
+      "length": "12:41",
+      "ready": true,
+      "status": "ready"
     }
   ]
 }
