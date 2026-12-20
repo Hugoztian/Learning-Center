@@ -61,7 +61,8 @@
       var hookTotal = books.reduce(function(n,b){ return n+(b.hooks||[]).length; },0);
       var stats={ books:books.length, categories:Object.keys(usedCats).length, videos:books.filter(videoReady).length, hooks:hookTotal };
       Object.keys(stats).forEach(function(k){ var el=document.getElementById('stat-'+k) || (k==='categories' ? document.getElementById('stat-cats') : null) || document.querySelector('[data-stat="'+k+'"]'); if(el) el.textContent=stats[k]; });
-      $('hookNavCount').textContent = hookTotal ? ' ('+hookTotal+')' : '';
+
+      var oldHookCount=$('hookNavCount'); if(oldHookCount) oldHookCount.remove();
 
       // ---- category pills
       function countIn(id){ return books.filter(function(b){ return (b.categories||[]).indexOf(id)>=0; }).length; }
@@ -89,7 +90,18 @@
         if(b.video && b.video.status==='production') return '<span class="badge">Guide Ready · Video in Production</span>';
         return '<span class="badge ready">Guide Ready</span>';
       }
+      function shelfCard(b){
+        var soon = function(label){ return '<span class="shelf-status"><b>'+label+'</b> <small>Coming soon</small></span>'; };
+        return '<article class="rcard shelf-card" data-slug="'+esc(b.slug)+'">'
+          + '<div class="rcard-main"><div class="cats">'+(b.categories||[]).map(catLabel).join('')+'</div>'
+          + '<h3>'+esc(fullTitle(b))+'</h3><div class="by">'+esc(b.author||'')+'</div></div>'
+          + '<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')
+          + (b.datePublished?'<span class="m date-pub">'+esc(formatDatePublished(b.datePublished))+'</span>':'')+'</div>'
+          + '<div class="shelf-statuses" aria-label="Learning resources">'+soon('Learning Guide')+soon('Video')+soon('Knowledge Map')+'</div>'
+          + '</article>';
+      }
       function card(b){
+        if(b.shelfOnly || !b.href) return shelfCard(b);
         var href=esc(b.href||'#');
         var isImg=/\.(jpe?g|png|webp|avif)$/i.test(b.cover||'');
         var cssCover='<div class="cover c-'+esc(b.coverStyle||b.cover||'teal')+'"><span class="ca">'+esc(b.author||'')+'</span><span class="ct">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
@@ -190,14 +202,15 @@
 
       // ---- views (Library | Memory Hooks), reflected in the URL hash
       function setView(v, push){
-        v = v==='hooks' ? 'hooks' : 'library';
+        v = (v==='hooks' || (v==='stats' && $('view-stats'))) ? v : 'library';
         $('view-library').hidden = v!=='library';
         $('view-hooks').hidden = v!=='hooks';
+        if($('view-stats')) $('view-stats').hidden = v!=='stats';
         document.querySelectorAll('[data-view-link]').forEach(function(a){ a.classList.toggle('active', a.dataset.viewLink===v); });
-        if(push) history.replaceState(null,'', v==='hooks' ? '#hooks' : '#library');
+        if(push) history.replaceState(null,'', '#'+v);
       }
       document.querySelectorAll('[data-view-link]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); setView(a.dataset.viewLink, true); window.scrollTo({top:0,behavior:'smooth'}); }); });
-      window.addEventListener('hashchange', function(){ setView(location.hash==='#hooks'?'hooks':'library', false); });
+      window.addEventListener('hashchange', function(){ setView(location.hash.slice(1), false); });
 
 
       // Only one stat pop-out open at a time: opening one closes the other.
@@ -247,7 +260,7 @@
 
         function jumpTo(slug){
           close();
-          if(location.hash==='#hooks') setView('library', true);
+          if($('view-library').hidden) setView('library', true);
           var sel='.rcard[data-slug="'+(window.CSS&&CSS.escape?CSS.escape(slug):slug.replace(/"/g,''))+'"]';
           var card=document.querySelector(sel);
           if(!card){
@@ -330,7 +343,7 @@
 
         function pickCategory(id){
           close();
-          if(location.hash==='#hooks') setView('library', true);
+          if($('view-library').hidden) setView('library', true);
           // activate this category filter (clear search/video filters so the category shows fully), syncing the pills below
           state.cat=id; state.q=''; state.video='all'; $('search').value='';
           document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
@@ -342,8 +355,26 @@
         grid.addEventListener('click', function(e){ var b=e.target.closest('[data-pick-cat]'); if(b){ e.preventDefault(); pickCategory(b.dataset.pickCat); } });
       })();
 
-      renderLibrary(); renderHooks();
-      setView(location.hash==='#hooks' ? 'hooks' : 'library', false);
+      function renderStats(){
+        if(!$('statsYears') || !$('statsCategories')) return;
+        var years={}, byCat={};
+        books.forEach(function(b){
+          var y=String(b.dateRead||'').match(/^(\d{4})/);
+          if(y) years[y[1]]=(years[y[1]]||0)+1;
+          (b.categories||[]).forEach(function(c){byCat[c]=(byCat[c]||0)+1;});
+        });
+        var yearRows=Object.keys(years).sort().map(function(y){return [y,years[y]];});
+        var categoryRows=cats.map(function(c){return [c.label,byCat[c.id]||0];})
+          .filter(function(r){return r[1]>0;}).sort(function(a,b){return b[1]-a[1] || a[0].localeCompare(b[0]);});
+        function bars(rows){
+          var max=Math.max.apply(null,rows.map(function(r){return r[1];}).concat([1]));
+          return rows.map(function(r){return '<li class="stat-bar"><span>'+esc(r[0])+'</span><span class="stat-track" aria-hidden="true"><i style="width:'+Math.round(100*r[1]/max)+'%"></i></span><strong>'+r[1]+'</strong></li>';}).join('');
+        }
+        $('statsYears').innerHTML=bars(yearRows);
+        $('statsCategories').innerHTML=bars(categoryRows);
+      }
+      renderLibrary(); renderHooks(); renderStats();
+      setView(location.hash.slice(1), false);
     });
   }).catch(function(err){
     var g=$('grid'); if(g) g.innerHTML='<div class="empty">Could not load the library list.</div>';
