@@ -116,7 +116,9 @@
       "map": "books/thinking-in-systems/#knowledge-map",
       "flows": "books/thinking-in-systems/#interactive-flows",
       "dateRead": "2026-12-13",
-      "datePublished": "2008"
+      "datePublished": "2008",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1390169859i/3828902.jpg",
+      "pageCount": 218
     },
     {
       "number": 2,
@@ -180,7 +182,9 @@
       "map": "books/smart-brevity/#knowledge-map",
       "flows": "books/smart-brevity/#interactive-flows",
       "dateRead": "2026-10-23",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1653286312i/59891634.jpg",
+      "pageCount": 224
     },
     {
       "number": 3,
@@ -413,7 +417,9 @@
           "ready": true,
           "duration": "13:49"
         }
-      ]
+      ],
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1344314728i/13539043.jpg",
+      "pageCount": 499
     },
     {
       "number": 4,
@@ -476,7 +482,9 @@
       "map": "books/the-lessons-of-history/#knowledge-map",
       "flows": "books/the-lessons-of-history/#interactive-flows",
       "dateRead": "2026-08-17",
-      "datePublished": "1968"
+      "datePublished": "1968",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1385330016i/18936229.jpg",
+      "pageCount": 128
     },
     {
       "number": 5,
@@ -627,7 +635,9 @@
       ],
       "map": "books/the-symbolic-quest/#knowledge-map",
       "mapLabel": "Mind Map",
-      "psycheMap": "books/the-symbolic-quest/#psyche-map"
+      "psycheMap": "books/the-symbolic-quest/#psyche-map",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348211740i/901583.jpg",
+      "pageCount": 352
     },
     {
       "number": 6,
@@ -914,7 +924,9 @@
           "duration": "8:54"
         }
       ],
-      "map": "books/misbehaving/#knowledge-map"
+      "map": "books/misbehaving/#knowledge-map",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1459531022i/26530355.jpg",
+      "pageCount": 358
     },
     {
       "number": 7,
@@ -1483,7 +1495,9 @@
           "duration": "12:41"
         }
       ],
-      "map": "books/sapiens/#knowledge-map"
+      "map": "books/sapiens/#knowledge-map",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1712220398i/20839196.jpg",
+      "pageCount": 443
     },
     {
       "number": 8,
@@ -2022,7 +2036,9 @@
           "hook": "Learn from the genius, not the cruelty.",
           "anchor": "#part10"
         }
-      ]
+      ],
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1439174933i/25897512.jpg",
+      "pageCount": 656
     },
     {
       "number": 9,
@@ -2148,7 +2164,9 @@
         }
       ],
       "flows": "books/the-jakarta-method/#interactive-flows",
-      "dateRead": "2026-12-19"
+      "dateRead": "2026-12-19",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1575565282l/53054943.jpg",
+      "pageCount": 320
     },
     {
       "number": 10,
@@ -2237,7 +2255,9 @@
           "hook": "Hand over real responsibility while the successor is ready.",
           "anchor": "#ch10"
         }
-      ]
+      ],
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1513537153i/37556559.jpg",
+      "pageCount": 52
     },
     {
       "number": 11,
@@ -2255,7 +2275,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2026"
+      "datePublished": "2026",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1752821018i/233614087.jpg",
+      "pageCount": 211,
+      "description": "A former Tesla and Lyft executive distills a growth playbook built around questioning requirements, cutting unnecessary work and making processes simpler before trying to speed them up."
     },
     {
       "number": 12,
@@ -2273,7 +2296,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1941"
+      "datePublished": "1941",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1547731196i/43599457.jpg",
+      "pageCount": 306,
+      "description": "Writing during the Second World War, Burnham predicts that control will shift from private owners to managers who run large organizations, in both business and government."
     },
     {
       "number": 13,
@@ -2291,7 +2317,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1991"
+      "datePublished": "1991",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1349005814i/113133.jpg",
+      "pageCount": 240,
+      "description": "From overbidding in auctions to inconsistent saving habits, Thaler uses recurring puzzles to show what standard economic models miss when they assume people always act rationally."
     },
     {
       "number": 14,
@@ -2309,7 +2338,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2024"
+      "datePublished": "2024",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1701259370i/202922751.jpg",
+      "pageCount": 333,
+      "description": "Through interviews with specialists, Benz examines the money and life decisions that shape retirement, from building a sustainable income to finding purpose and maintaining relationships after work."
     },
     {
       "number": 15,
@@ -2327,7 +2359,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1614636301i/57280624.jpg",
+      "pageCount": 191,
+      "description": "Short exercises for interrupting repetitive thoughts, noticing what triggers them and shifting attention back to the present. The emphasis is on practical habits for everyday situations."
     },
     {
       "number": 16,
@@ -2345,7 +2380,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1796778897i/139183078.jpg",
+      "pageCount": 272,
+      "description": "Pasquinelli traces ideas behind artificial intelligence to the division of labor and efforts to measure, formalize and automate work. The book approaches AI as a social history as much as a technical one."
     },
     {
       "number": 17,
@@ -2363,7 +2401,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2026"
+      "datePublished": "2026",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1753757778i/237134711.jpg",
+      "pageCount": 272,
+      "description": "Drawing on career stories, venture capitalist Bill Gurley looks at how people find work worth getting better at, learn from others and deliberately create opportunities in their fields."
     },
     {
       "number": 18,
@@ -2381,7 +2422,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1728570474i/220291748.jpg",
+      "pageCount": 448,
+      "description": "An account of how Apple built its manufacturing operations in China and how that relationship helped develop Chinese industrial capabilities while leaving Apple deeply dependent on its production network."
     },
     {
       "number": 19,
@@ -2399,7 +2443,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630951355i/58725070.jpg",
+      "pageCount": 320,
+      "description": "Erikson offers popular advice on recognizing manipulative behavior, setting boundaries and responding to difficult interpersonal dynamics. The book approaches narcissism from a self-help rather than a clinical perspective."
     },
     {
       "number": 20,
@@ -2417,7 +2464,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1682738725i/144405196.jpg",
+      "pageCount": 336,
+      "description": "Fei-Fei Li connects her path from teenage immigrant to AI researcher with the story of ImageNet, the large labeled image collection her team built to advance computer vision."
     },
     {
       "number": 21,
@@ -2435,7 +2485,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1675644144i/61238292.jpg",
+      "pageCount": 464,
+      "description": "A tour of psychological science through big questions about perception, consciousness, development and morality. Bloom considers what experiments can explain and where competing accounts of the mind still disagree."
     },
     {
       "number": 22,
@@ -2453,7 +2506,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1921"
+      "datePublished": "1921",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1344702623i/1432454.jpg",
+      "pageCount": 192,
+      "description": "In these lectures, Cardozo explains what judges do when precedent alone does not settle a case. He weighs the claims of logic, legal history, custom and social welfare."
     },
     {
       "number": 23,
@@ -2471,7 +2527,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1430162809i/25439334.jpg",
+      "pageCount": 325,
+      "description": "Duke’s introductory physiology course examines how organ systems work together to maintain stable internal conditions, covering the nervous, cardiovascular, respiratory and other systems."
     },
     {
       "number": 24,
@@ -2489,7 +2548,9 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "pageCount": 64,
+      "description": "A short account centered on computer vision researcher Fei-Fei Li and ImageNet, the large collection of labeled images that became a benchmark for training and testing recognition systems."
     },
     {
       "number": 25,
@@ -2507,7 +2568,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1594559067i/18693771.jpg",
+      "pageCount": 464,
+      "description": "Drawing on clinical work, van der Kolk describes how trauma can affect memory, emotional regulation and bodily responses. He discusses several approaches to recovery beyond conventional talk therapy."
     },
     {
       "number": 26,
@@ -2525,7 +2589,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1765233885i/223736214.jpg",
+      "pageCount": 288,
+      "description": "Dan Wang contrasts China’s ability to build infrastructure quickly with American institutions that make construction difficult. He also considers the costs of treating people and society as engineering problems."
     },
     {
       "number": 27,
@@ -2543,7 +2610,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1637610246i/59680809.jpg",
+      "pageCount": 158,
+      "description": "A study aid for law school and bar examinations that organizes substantive contract rules for review and helps readers distinguish closely related legal principles when working through exam questions."
     },
     {
       "number": 28,
@@ -2561,7 +2631,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1729825992i/220341389.jpg",
+      "pageCount": 198,
+      "description": "John Green follows the story of a young tuberculosis patient in Sierra Leone to explore how a treatable disease persists where access to diagnosis and care is unequal."
     },
     {
       "number": 29,
@@ -2579,7 +2652,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2002"
+      "datePublished": "2002",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1433591476i/60509.jpg",
+      "pageCount": 224,
+      "description": "Pérez links waves of technological innovation with financial speculation and institutional change, distinguishing an early period of rapid investment from later phases when new technologies spread through the economy."
     },
     {
       "number": 30,
@@ -2597,7 +2673,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1616610743i/57517317.jpg",
+      "pageCount": 368,
+      "description": "Dettmer follows the immune response from everyday barriers to specialized cells and antibodies, using illustrations and concrete examples to explain how the body recognizes threats and remembers them."
     },
     {
       "number": 31,
@@ -2615,7 +2694,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1587653398i/49095705.jpg",
+      "pageCount": 336,
+      "description": "An illustrated survey of major developments in legal history, from early written codes to modern rights and landmark cases. It is an introduction to legal ideas, not a practice manual."
     },
     {
       "number": 32,
@@ -2633,7 +2715,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1755784997i/211179569.jpg",
+      "pageCount": 577,
+      "description": "Sorkin reconstructs the 1929 stock market crash through the bankers, investors and public officials who experienced it, tracing the speculative boom and the financial and political fallout."
     },
     {
       "number": 33,
@@ -2651,7 +2736,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631506945i/58446721.jpg",
+      "pageCount": 239,
+      "description": "Pink distinguishes regrets about stability, courage, moral choices and relationships, then considers how revisiting past decisions can inform what people do differently next time."
     },
     {
       "number": 34,
@@ -2669,7 +2757,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1755372207i/231560842.jpg",
+      "pageCount": 494,
+      "description": "A collection of investment questions and answers with Duan Yongping, compiled by Zhao Liya. The exchanges offer a view of how one investor thinks through business decisions and long-term ownership."
     },
     {
       "number": 35,
@@ -2687,7 +2778,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1556903764i/42585103.jpg",
+      "pageCount": 320,
+      "description": "Pistor argues that legal tools such as contracts, property rights and trusts turn assets into durable forms of capital, helping explain why some claims on wealth enjoy greater protection."
     },
     {
       "number": 36,
@@ -2705,7 +2799,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2024"
+      "datePublished": "2024",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1720259077i/216145084.jpg",
+      "pageCount": 480,
+      "description": "Ananthaswamy explains the mathematics behind machine learning by following ideas from simple classifiers to neural networks. The focus is on what learning algorithms do and why those methods can work."
     },
     {
       "number": 37,
@@ -2723,7 +2820,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2024"
+      "datePublished": "2024",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1732858957i/220986742.jpg",
+      "pageCount": 58,
+      "description": "A cross-referenced edition of the U.S. Federal Rules of Evidence for 2025, covering how federal courts handle testimony, documents and other forms of evidence."
     },
     {
       "number": 38,
@@ -2741,7 +2841,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1430942575i/22609391.jpg",
+      "pageCount": 320,
+      "description": "McCullough follows Wilbur and Orville Wright from their Dayton bicycle shop to their flight experiments at Kitty Hawk, showing how repeated tests transformed a theory into a working airplane."
     },
     {
       "number": 39,
@@ -2759,7 +2862,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741152013i/223400731.jpg",
+      "pageCount": 384,
+      "description": "Hagey follows Sam Altman from the startup world through OpenAI’s rise and leadership crisis, examining the tensions between its founding mission, commercial demands and ambitions for artificial intelligence."
     },
     {
       "number": 40,
@@ -2777,7 +2883,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1718952825i/211418955.jpg",
+      "pageCount": 224,
+      "description": "Scaramucci introduces Bitcoin and its investment case, covering why some financial institutions have embraced it and how advocates compare it with established stores of value."
     },
     {
       "number": 41,
@@ -2795,7 +2904,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741381542i/211399783.jpg",
+      "pageCount": 272,
+      "description": "Witt follows Jensen Huang and Nvidia from graphics chips to their central role in the AI boom, explaining how the company’s long bet on parallel computing paid off."
     },
     {
       "number": 42,
@@ -2813,7 +2925,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2025"
+      "datePublished": "2025",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1744142489i/231179152.jpg",
+      "pageCount": 320,
+      "description": "Karp and coauthor Nicholas Zamiska argue that Silicon Valley should engage more directly with public institutions and national security, rather than focus its talent chiefly on consumer products."
     },
     {
       "number": 43,
@@ -2831,7 +2946,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1583763517i/39101777.jpg",
+      "pageCount": 304,
+      "description": "Erikson sorts communication habits into four color-coded styles and offers advice for adapting to them. The framework is presented as a popular workplace heuristic, not a personality diagnosis."
     },
     {
       "number": 44,
@@ -2849,7 +2967,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1987"
+      "datePublished": "1987",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1442705949i/1032.jpg",
+      "pageCount": 384,
+      "description": "Part memoir and part business advice, this book follows several deals and projects in Trump’s real-estate career, presenting his own account of the negotiations and publicity around them."
     },
     {
       "number": 45,
@@ -2867,7 +2988,9 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1994"
+      "datePublished": "1994",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1421639077i/4007505.jpg",
+      "description": "In this lecture series, Frank Cross uses business scenarios and cases to explain how agreements are formed, when they become enforceable and what happens when a party breaches."
     },
     {
       "number": 46,
@@ -2885,7 +3008,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1488119169i/34398447.jpg",
+      "pageCount": 190,
+      "description": "A hyperlinked 2026 edition of the U.S. Federal Rules of Civil Procedure, a reference for the rules governing civil cases in federal district courts."
     },
     {
       "number": 47,
@@ -2903,7 +3029,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2004"
+      "datePublished": "2004",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1433274019i/7207755.jpg",
+      "pageCount": 361,
+      "description": "A South African legal reference that explains general contract principles before turning to specific types of agreements, commercial transactions and company law."
     },
     {
       "number": 48,
@@ -2921,7 +3050,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1527724477i/36739769.jpg",
+      "pageCount": 320,
+      "description": "After a game-show win funds his quest, Banayan pursues conversations with accomplished people to find out how they got started and what they did when the usual routes were closed."
     },
     {
       "number": 49,
@@ -2939,7 +3071,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1418769295i/22889809.jpg",
+      "pageCount": 608,
+      "description": "Geithner recounts decisions made during the global financial crisis from his positions at the New York Fed and U.S. Treasury, offering an insider’s defense of controversial emergency interventions."
     },
     {
       "number": 50,
@@ -2957,7 +3092,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2024"
+      "datePublished": "2024",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1715151232i/196848596.jpg",
+      "pageCount": 400,
+      "description": "Means puts metabolic health at the center of her account of chronic illness. The book presents her argument about how food, movement, sleep and other daily habits affect energy use."
     },
     {
       "number": 51,
@@ -2975,7 +3113,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1664754462i/60018618.jpg",
+      "pageCount": 288,
+      "description": "Guidara draws on his years at Eleven Madison Park to distinguish good service from genuine hospitality, showing how staff can notice details and turn them into memorable gestures."
     },
     {
       "number": 52,
@@ -2993,7 +3134,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2024"
+      "datePublished": "2024",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1725343720i/218319936.jpg",
+      "pageCount": 268,
+      "description": "Kim traces Nvidia’s evolution from a graphics company to an AI computing leader, with attention to Huang’s management style and the company’s willingness to invest before demand was obvious."
     },
     {
       "number": 53,
@@ -3011,7 +3155,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1684818276i/75494984.jpg",
+      "pageCount": 304,
+      "description": "Easter investigates why cues for food, gambling and other rewards can keep people chasing more, then asks how everyday environments can be changed to interrupt that cycle."
     },
     {
       "number": 54,
@@ -3029,7 +3176,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1977"
+      "datePublished": "1977",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1379150499i/498886.jpg",
+      "pageCount": 256,
+      "description": "Kroc recounts how he grew a restaurant concept developed by the McDonald brothers into a franchise network, emphasizing operational consistency and his relationships with owners and suppliers."
     },
     {
       "number": 55,
@@ -3047,7 +3197,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1540369133i/42428073.jpg",
+      "pageCount": 131,
+      "description": "Knight offers exercises for changing reading habits, including how the eyes move across a page and when to vary pace. The focus is on reading technique and practice."
     },
     {
       "number": 56,
@@ -3065,7 +3218,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1601374932i/55506802.jpg",
+      "pageCount": 337,
+      "description": "Robson examines why intelligence and expertise do not automatically produce good judgment, drawing on psychology to explain motivated reasoning and the practical value of intellectual humility."
     },
     {
       "number": 57,
@@ -3083,7 +3239,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1539096270i/40275161.jpg",
+      "pageCount": 233,
+      "description": "Edmondson explains how teams learn when people can ask questions, acknowledge mistakes and challenge an assumption without fear of humiliation. Psychological safety is not the same as lowering standards."
     },
     {
       "number": 58,
@@ -3101,7 +3260,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1997"
+      "datePublished": "1997",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388334031i/82256.jpg",
+      "pageCount": 448,
+      "description": "Davidson and Rees-Mogg predict that digital networks will change how individuals earn, move and hold wealth relative to nation-states. It is a 1990s forecast to assess, not a settled account."
     },
     {
       "number": 59,
@@ -3119,7 +3281,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1465930488i/29570481.jpg",
+      "pageCount": 304,
+      "description": "Smith shows how sellers can use short stories to explain why a product matters, illustrate customer problems or make a point memorable without turning the conversation into a pitch."
     },
     {
       "number": 60,
@@ -3137,7 +3302,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1678219676i/62050269.jpg",
+      "pageCount": 432,
+      "description": "Bennett organizes the evolution of intelligence around five changes in how brains learn and act, then relates those developments to the capabilities and limitations of modern AI."
     },
     {
       "number": 61,
@@ -3155,7 +3323,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1577980274i/43599513.jpg",
+      "pageCount": 521,
+      "description": "Bryson tours the human body through its organs, cells and surprising adaptations, weaving in stories about the people and discoveries that changed how we understand them."
     },
     {
       "number": 62,
@@ -3173,7 +3344,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1311705051i/10483171.jpg",
+      "pageCount": 487,
+      "description": "Deutsch argues that humans can create new knowledge through better explanations and criticism. He connects that idea to science, creativity and the possibility of open-ended progress."
     },
     {
       "number": 63,
@@ -3191,7 +3365,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1519976350i/37570605.jpg",
+      "pageCount": 272,
+      "description": "Jarvis questions whether growth should be the default goal for a business, exploring how small teams and solo owners can protect autonomy while serving customers well."
     },
     {
       "number": 64,
@@ -3209,7 +3386,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1654579303i/61242207.jpg",
+      "pageCount": 308,
+      "description": "Based on acceptance and commitment therapy, Harris teaches readers to make room for difficult thoughts and feelings while taking actions that reflect what matters to them."
     },
     {
       "number": 65,
@@ -3227,7 +3407,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1695769389i/125070236.jpg",
+      "pageCount": 353,
+      "description": "Through reporting on Bridgewater Associates, Copeland examines the gap between Ray Dalio’s public management principles and how former employees describe the firm’s culture and internal power dynamics."
     },
     {
       "number": 66,
@@ -3245,7 +3428,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2009"
+      "datePublished": "2009",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348531237i/6431063.jpg",
+      "pageCount": 240,
+      "description": "Collins uses corporate case studies to describe how successful organizations decline, from early overconfidence through denial and desperation, and considers how leaders might recognize trouble sooner."
     },
     {
       "number": 67,
@@ -3263,7 +3449,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1568325284i/44453032.jpg",
+      "pageCount": 384,
+      "description": "Sokatch provides historical background and explains competing narratives around Israel and Palestine. The aim is to help readers understand why familiar terms and events are interpreted so differently."
     },
     {
       "number": 68,
@@ -3281,7 +3470,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1592246867i/48889983.jpg",
+      "pageCount": 336,
+      "description": "Bergstrom and West show how to question claims made with statistics, charts and algorithms by asking about causation, framing and what was left out of the data."
     },
     {
       "number": 69,
@@ -3299,7 +3491,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1520050205i/36246457.jpg",
+      "pageCount": 267,
+      "description": "Short reflections on attention, relationships and rest from a Korean Buddhist teacher, inviting readers to notice how a hurried pace shapes everyday decisions and emotions."
     },
     {
       "number": 70,
@@ -3317,7 +3512,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1685350454i/75665850.jpg",
+      "pageCount": 284,
+      "description": "Parrish looks at the ordinary moments when people fall back on habit, ego or emotion, then describes routines and safeguards that make deliberate decisions easier."
     },
     {
       "number": 71,
@@ -3335,7 +3533,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1685351813i/90590134.jpg",
+      "pageCount": 332,
+      "description": "Suleyman and coauthor Michael Bhaskar examine how rapidly AI and synthetic biology could spread, asking how societies might benefit from those technologies while limiting potential harms."
     },
     {
       "number": 72,
@@ -3353,7 +3554,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1652891488i/59616977.jpg",
+      "pageCount": 272,
+      "description": "Forte describes how to capture notes, organize them around active projects and reuse them, so saved information becomes material for decisions and creative work rather than a static archive."
     },
     {
       "number": 73,
@@ -3371,7 +3575,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627895516i/55338968.jpg",
+      "pageCount": 386,
+      "description": "Chen explains how companies build products that become more useful as participation grows, from recruiting the first viable group of users to expanding and defending the network."
     },
     {
       "number": 74,
@@ -3389,7 +3596,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1680687321i/125116554.jpg",
+      "pageCount": 240,
+      "description": "Housel explores recurring patterns in risk, expectations and human behavior through short historical stories. His point is that what stays constant can be more useful than trying to predict change."
     },
     {
       "number": 75,
@@ -3407,7 +3617,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742138261i/9328314.jpg",
+      "pageCount": 608,
+      "description": "Kissinger interprets Chinese strategic thinking and the history of China’s relationship with the United States, incorporating his experience in the diplomatic opening of the 1970s."
     },
     {
       "number": 76,
@@ -3425,7 +3638,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1571500606i/48507288.jpg",
+      "pageCount": 416,
+      "description": "Banerjee and coauthor Esther Duflo examine evidence behind arguments about migration, trade, inequality and other policy debates, showing where common assumptions hold up and where they do not."
     },
     {
       "number": 77,
@@ -3443,7 +3659,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1484075037i/33775602.jpg",
+      "pageCount": 710,
+      "description": "Odd Arne Westad follows the Cold War beyond Washington and Moscow, showing how ideological rivalry intersected with decolonization and how leaders and movements across Asia, Africa, and Latin America shaped it."
     },
     {
       "number": 78,
@@ -3461,7 +3680,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1994"
+      "datePublished": "1994",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1526419025i/10025702.jpg",
+      "pageCount": 167,
+      "description": "Adapted from Feynman's lectures, six chapters introduce atoms, energy, gravity, quantum behavior, and the relationship of physics to other sciences through examples that require little mathematics."
     },
     {
       "number": 79,
@@ -3479,7 +3701,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598011736i/54898389.jpg",
+      "pageCount": 244,
+      "description": "Eric Jorgenson assembles Naval Ravikant's interviews, posts, and talks into a guide to building wealth through judgment and leverage, and to thinking about happiness separately from financial success."
     },
     {
       "number": 80,
@@ -3497,7 +3722,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1510319798i/36064445.jpg",
+      "pageCount": 272,
+      "description": "Nassim Nicholas Taleb argues that people make different decisions when they bear the consequences themselves. His examples span finance, professional advice, and the ethics of passing risk to others."
     },
     {
       "number": 81,
@@ -3515,7 +3743,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1513836885i/36556202.jpg",
+      "pageCount": 352,
+      "description": "Greg Lukianoff and Jonathan Haidt argue that habits meant to protect young people can make conflict and setbacks harder to handle. They trace these habits through campuses, parenting, and public life."
     },
     {
       "number": 82,
@@ -3533,7 +3764,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1577249358i/52219273.jpg",
+      "pageCount": 416,
+      "description": "Matt Ridley traces breakthroughs in fields such as transport, agriculture, and computing to argue that innovation usually comes from many small improvements rather than one inventor's flash of insight."
     },
     {
       "number": 83,
@@ -3551,7 +3785,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1776661635i/56696339.jpg",
+      "pageCount": 352,
+      "description": "Through ten geographical case studies, Tim Marshall shows how features such as mountains, coastlines, and trade routes constrain political choices, while leaving governments room to respond differently."
     },
     {
       "number": 84,
@@ -3569,7 +3806,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1692288251i/122765395.jpg",
+      "pageCount": 688,
+      "description": "Walter Isaacson draws on reporting and access to Elon Musk to trace his childhood, personal relationships, and leadership across several companies, including Tesla, SpaceX, and Twitter."
     },
     {
       "number": 85,
@@ -3587,7 +3827,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347664546i/7776209.jpg",
+      "pageCount": 448,
+      "description": "Matt Ridley argues that specialization and exchange allow knowledge to accumulate across societies, helping explain long-run gains in living standards. He uses that history to make a case for optimism."
     },
     {
       "number": 86,
@@ -3605,7 +3848,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1479758224i/32816087.jpg",
+      "pageCount": 210,
+      "description": "Hamilton Helmer defines seven ways a business can earn durable advantages over competitors. He uses company examples to show how advantages emerge and why good execution alone is not a strategy."
     },
     {
       "number": 87,
@@ -3623,7 +3869,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1969"
+      "datePublished": "1969",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1510558245i/13248334.jpg",
+      "pageCount": 289,
+      "description": "Drawing on interviews with terminally ill patients, Elisabeth Kübler-Ross explores how people confront their own deaths and what clinicians and families can learn by listening to them."
     },
     {
       "number": 88,
@@ -3641,7 +3890,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1569287643i/44286534.jpg",
+      "pageCount": 272,
+      "description": "Janelle Shane uses amusing failures in AI-generated names, recipes, and other tasks to explain how machine-learning systems find patterns and why technically successful outputs can miss the point."
     },
     {
       "number": 89,
@@ -3659,7 +3911,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1936"
+      "datePublished": "1936",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388179842i/61505.jpg",
+      "pageCount": 284,
+      "description": "E. H. Gombrich tells world history in short, conversational chapters, linking ancient civilizations, changes in religion and science, and modern conflicts in an account first written for young readers."
     },
     {
       "number": 90,
@@ -3677,7 +3932,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1554846636i/43671670.jpg",
+      "pageCount": 320,
+      "description": "Dana Thomas follows the clothing supply chain to show how fast fashion affects workers and the environment, then visits people experimenting with more durable garments, cleaner production, and textile reuse."
     },
     {
       "number": 91,
@@ -3695,7 +3953,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1620397076i/56470423.jpg",
+      "pageCount": 352,
+      "description": "Sheera Frenkel and Cecilia Kang investigate Facebook's growth and the choices its executives made as privacy controversies, misinformation, and political pressure exposed the costs of its business model."
     },
     {
       "number": 92,
@@ -3713,7 +3974,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1596817309i/53972214.jpg",
+      "pageCount": 192,
+      "description": "Benjamín Labatut blends fact and fiction in stories about mathematicians and physicists whose discoveries challenged familiar ways of understanding reality, tracing the personal and moral costs of some breakthroughs."
     },
     {
       "number": 93,
@@ -3731,7 +3995,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1662566820i/60321447.jpg",
+      "pageCount": 431,
+      "description": "Chris Miller traces how semiconductor production became a global industry, why its most difficult manufacturing steps are concentrated in a handful of firms, and how governments compete over access."
     },
     {
       "number": 94,
@@ -3749,7 +4016,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1581527774i/41881472.jpg",
+      "pageCount": 242,
+      "description": "Morgan Housel uses short stories about saving, investing, and luck to argue that financial outcomes depend as much on behavior, patience, and room for error as on technical knowledge."
     },
     {
       "number": 95,
@@ -3767,7 +4037,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2000"
+      "datePublished": "2000",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1344267716i/6828896.jpg",
+      "pageCount": 246,
+      "description": "Tony Hsieh recounts his path from LinkExchange to Zappos and explains why the retailer treated customer service and employee culture as business priorities rather than as peripheral concerns."
     },
     {
       "number": 96,
@@ -3785,7 +4058,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1606706754i/55872864.jpg",
+      "pageCount": 400,
+      "description": "Tim Higgins reports on Tesla's rise from an electric-car startup to a global automaker, following early collaborators, production crises, and the tensions between Elon Musk's promises and manufacturing realities."
     },
     {
       "number": 97,
@@ -3803,7 +4079,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1577251406i/52879286.jpg",
+      "pageCount": 462,
+      "description": "Rutger Bregman revisits familiar stories about human cruelty and social breakdown to argue that cooperation is more common than many accounts suggest, while considering what institutions might do with that trust."
     },
     {
       "number": 98,
@@ -3821,7 +4100,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441957430i/25525225.jpg",
+      "pageCount": 410,
+      "description": "Tim Spector challenges simple accounts of diet and weight, drawing on research into twins and the gut microbiome to explore why people can respond differently to the same foods."
     },
     {
       "number": 99,
@@ -3839,7 +4121,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1641444915i/56587388.jpg",
+      "pageCount": 326,
+      "description": "Vaclav Smil explains how modern societies depend on energy, food production, and materials such as cement and steel. He uses those physical dependencies to assess proposals for rapid change."
     },
     {
       "number": 100,
@@ -3857,7 +4142,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1583934671i/50489373.jpg",
+      "pageCount": 286,
+      "description": "The creator of Civilization looks back on designing computer games, building studios, and working with collaborators. He explains how design choices give players meaningful decisions rather than just more rules."
     },
     {
       "number": 101,
@@ -3875,7 +4163,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1648412578i/58784468.jpg",
+      "pageCount": 304,
+      "description": "Bonobos cofounder Andy Dunn recounts building the company while managing bipolar disorder. He reflects on secrecy, ambition, and what happens when startup culture rewards behaviors that can also signal distress."
     },
     {
       "number": 102,
@@ -3893,7 +4184,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1605757567i/55938772.jpg",
+      "pageCount": 419,
+      "description": "Daniel Kahneman, Olivier Sibony, and Cass Sunstein examine why people making comparable judgments often reach different answers. They distinguish that variability from bias and propose ways organizations can measure and reduce it."
     },
     {
       "number": 103,
@@ -3911,7 +4205,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1360564614i/13525945.jpg",
+      "pageCount": 288,
+      "description": "Cal Newport challenges the advice to follow a preexisting passion. Through career examples, he argues that valuable skills can create the autonomy and opportunities that make work satisfying."
     },
     {
       "number": 104,
@@ -3929,7 +4226,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2009"
+      "datePublished": "2009",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1489839142i/34617904.jpg",
+      "pageCount": 416,
+      "description": "Tamim Ansary recounts world history from the perspective of societies shaped by Islam, tracing the early community, later empires, colonial encounters, and their place in the modern world."
     },
     {
       "number": 105,
@@ -3947,7 +4247,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595814305i/54502643.jpg",
+      "pageCount": 352,
+      "description": "Reeves Wiedeman follows WeWork and cofounder Adam Neumann from the company's early coworking spaces to its failed stock-market debut, examining the investors, employees, and ambitions that enabled its growth."
     },
     {
       "number": 106,
@@ -3965,7 +4268,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1964"
+      "datePublished": "1964",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1628756599i/49176.jpg",
+      "pageCount": 192,
+      "description": "Psychiatrist Eric Berne describes recurring interactions as social games with implied motives and familiar payoffs. His examples apply the transactional-analysis framework to relationships, work, and everyday conversation."
     },
     {
       "number": 107,
@@ -3983,7 +4289,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1639949551i/58838847.jpg",
+      "pageCount": 308,
+      "description": "Douglas Murray argues that Western institutions have become too willing to dismiss their own traditions. The book is a polemic about disputes over race, history, education, and cultural inheritance."
     },
     {
       "number": 108,
@@ -4001,7 +4310,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1621841171i/58064104.jpg",
+      "pageCount": 240,
+      "description": "Pfizer chief executive Albert Bourla recounts the company's response to COVID-19, focusing on its partnership with BioNTech, the organizational decisions behind the vaccine program, and the pressures of working quickly."
     },
     {
       "number": 109,
@@ -4019,7 +4331,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444694679i/25273650.jpg",
+      "pageCount": 277,
+      "description": "Erin Meyer compares how workplace cultures approach feedback, trust, authority, and disagreement. Her framework helps teams distinguish personal friction from mismatched expectations about how colleagues should work together."
     },
     {
       "number": 110,
@@ -4037,7 +4352,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCoverLocal": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAUFBQkGCQkJCQwTDg4MDg4ZEg4SEBcOEBAXEBcXEBQXFBQaFxMTFxoUFxgjGBwZHxoYIRgjGCMiIiQnKCMXJzUBCQkFCQkJDAkJEyEXDhoiHAwYKSIoGiIkIiIZLCIoISIUIyIaHx8aGhwYHCIaJCQjDhkkIRcvGRoXIiEnHxckKv/AABEIAEMAMgMBIgACEQEDEQH/xACPAAACAgMBAAAAAAAAAAAAAAAABgQFAQMHAhAAAgEDAwMDAgQGAwAAAAAAAQIDBAURABIhBhMxFCJhQVEHI0KCFUNTgZGSVeHwAQABBQEBAAAAAAAAAAAAAAADAAECBAUGBxEAAQMBBgMHBQEAAAAAAAAAAQACAxEEEiExQVETFCIFYXFyobHRFTJCYoFS/9oADAMBAAIRAxEAPwDuJo1OdbViVONa6q4U9ArSVMyQrlRukdY1OfpliBk6jLcqXtLUmoi7J8TGVREfoPfnbrx6kzm1oaZBdBxTqe9It8v1TRV9dT+mR0p6F6jud9g7qocBdnaIBLpjO7hTu+NUb9aK6gwRRHNVTRB3qO3Fmem9WWaQI+Nh/Lxg6br5ZIK2uuMhrI0aW1PA0ZILwhi7iZhuB2gP8aU4OjoJ/ZQVtJI61NLMI9gni/IpvRsHjR1JDk7863rPNYjE0yihAH+88M0haJcAD7b/AAuiNQ5jx+rUc0GfI1MorxSVZaKCoikeMe5I5VcrjjwCSBogvVunKqlXAxYgBROhLE+AoDZOdZfGnaSC075FH5sjVVRtujTX21GjTfVXqXPOXJvxGoYK3qTo+nqUWSKV63fGwDK2ETGV1yi4UyQdKdXxRqFSK+sFQcKoDoNd96+6euNVcbDdrbEk7215807ydkuJVVeHII4xrmdF0Pdr9YOpKV4DTVlXc3m7MwKIDvRyqyeHGPD66azPZDZrMHOAa0sB7iHk5eU50WUSXB/9PoArO6hT1R1Fn/gPP7Bqq/Diko7j09NS0FI0FfJbqhDVNAYUl7mUXE369NEHTF6rq+8XWupUpjU2708cAmE+WC4DFwFABOs9LWW9R2Kbp+tpo4UNDUxJUrP3svKCoDIBxjdqrLa422fhteLw4VeofiDXzgbAorWnAj9kidD2ukjuVmhdBb7hbIZ1npnj2PWb1KB0kHDgasrDYLdD1jd0SliVKeCkeJRGMRvhWyn2OpNl6UvIrOnjXU8cCWaCZO4s4mM5ddgIUAbNMVBYKqm6jutycDs1EECowYE5jCg5XU7T2i2/PdlzjIwOt/Q61BJAqSAaI8MFQwka19PnD1XSDVPo1V79Guc4IVzlwn24QNPCyQttd9mDuKeGBYZHuGVyMj76Ua+G9Qo7eri34QIPYm5yWyMtGF5BAHH6fr7s757vFCjSsx/LBJHwvPHjS/dOobfXwwGrVzC0rkMMcbe5Hkjk4YZ4xn3DP11qt7TMmcazOSkYrivjuOEiFRGs2arbufHcUBhG3bC+7ZlS4IIU5P2xASC6bmVqiPtt3BjI3bjntgHtjHkDyT86p56izVTR0TibhGlDccCdkfDf3bwR4Q5zxmJCLMclBKO024rx/UjYMfo3KqSOeCQQdBdECMu/7d9sVNgORTGaO6pAfzUd90BEpAwybVMmQExy27BAHBB41ooqerWSY1UgcERhMfTaDuJAVACx/wDAYGoNpmtdBW1MUQlWRDJEQyqQ5YglgfPlcDxnPPxc0l1iuMTSwhgFIByPrtDH/Gcf2+2NV3iRt4BvSaGtKZo8UlTRevTaNY7x0aHRyt9a03O30VBNTQVVYVapJEa9ksDhkj5YZVQWkVcsVBLgajGoteYU9cMyyyog7Te54ZUpnX9ssir853DgE6ueounXvFRQTrMIxTH3KYy5cd6nqeDuXad1OBkhuGOk6L8MjD6J5q0ymimWVT2MMWBpWfhW8P6dvoT+bzkrzYgmsr4ozPMQ/Gop40p0eGpWfz9p1d7Jgt9zttUUFPU7gxgCn07qhMyCeIBioXJTDYzlcjOONSqq8W6ieWGaf3xlVZFp3dwWMQVQqKxbPfTbgHO74fCzaukXtiosVRuMTUDAtRzcmliSmIIDhSHA3DHKEnJYDVrfrAlwmrp1LI8q28c00jjNDM9R5VkLiTIX2sCu3SdFZDOG33GPDxrh+mVCdFHmJTmcf4pk/VVohExkqsdiQo+YJCVZe6GIwmWVe1JmQZVe2+TwdbFuttqZxRpVL3Xdh2xGwJZGlib44aB1/Z8plUfoB6tquamrHgeSeVw7QyKyNIazlCZEYbRV+0qQu6LcR731bUvQCwXOnuZny0E07BdmMrPJVzMmd33qBzj+T88O+Ds1jXXJXXqGnjTyb96Zs0oIPwmX+BH+sf8AX/vRq/0ayuel39kbnZt/ZZOozUUDks0SEk+SgJ0aNCDiMkFZ9HDjHbXBxxtH6Rgf4HA+2g0cJ/lr/qNGjT8R26Sx6GDgdpOPHsGt6qEAVRgAcAcAAaNGmLyc0lnRo0aZOv/Z",
+      "pageCount": 832,
+      "description": "Daniel Yergin follows the forces that shape modern energy systems, from oil security and global markets to electricity, climate policy, and the development of alternatives to fossil fuels."
     },
     {
       "number": 111,
@@ -4055,7 +4373,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1999"
+      "datePublished": "1999",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1264555104i/626601.jpg",
+      "pageCount": 351,
+      "description": "Howard Schultz recounts how he turned Starbucks into a national coffee chain, describing the influence of Italian cafés and the choices he made about the customer experience and employee benefits."
     },
     {
       "number": 112,
@@ -4073,7 +4394,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1937"
+      "datePublished": "1937",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388177008i/1005.jpg",
+      "pageCount": 320,
+      "description": "Napoleon Hill presents a classic self-help philosophy that connects purposeful goals, persistence, and cooperation with financial ambition. Its anecdotes illustrate Hill's principles rather than establishing them as guaranteed results."
     },
     {
       "number": 113,
@@ -4091,7 +4415,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1617739645i/55877594.jpg",
+      "pageCount": 362,
+      "description": "Vaclav Smil uses short quantitative essays to put familiar claims about population, food, energy, transport, and technology in perspective, showing how the choice of comparison changes what numbers mean."
     },
     {
       "number": 114,
@@ -4109,7 +4436,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1990"
+      "datePublished": "1990",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1748892272i/66354.jpg",
+      "pageCount": 303,
+      "description": "Mihaly Csikszentmihalyi examines the experience of becoming fully absorbed in a challenging activity. He describes how clear goals, feedback, and a match between challenge and skill can support that state."
     },
     {
       "number": 115,
@@ -4127,7 +4457,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348987396i/12158480.jpg",
+      "pageCount": 529,
+      "description": "Daron Acemoglu and James A. Robinson argue that differences in political and economic institutions help explain national prosperity. Historical comparisons illustrate how power can broaden opportunity or preserve privilege."
     },
     {
       "number": 116,
@@ -4145,7 +4478,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2022"
+      "datePublished": "2022",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1639949619i/58450272.jpg",
+      "pageCount": 352,
+      "description": "Nick Timiraos reconstructs how Federal Reserve chair Jerome Powell and his colleagues responded to the pandemic economy, weaving interviews into a portrait of decisions taken under extraordinary time pressure."
     },
     {
       "number": 117,
@@ -4163,7 +4499,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2003"
+      "datePublished": "2003",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630510455i/10883.jpg",
+      "pageCount": 586,
+      "description": "Walter Isaacson follows Benjamin Franklin from printing and scientific inquiry to diplomacy and the founding of the United States, exploring the pragmatism and public-mindedness behind his many roles."
     },
     {
       "number": 118,
@@ -4181,7 +4520,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1618873795i/57797381.jpg",
+      "pageCount": 523,
+      "description": "Patrick Radden Keefe follows three generations of the Sackler family, linking their wealth and philanthropy to pharmaceutical marketing, Purdue Pharma, and the controversy over OxyContin's role in the opioid crisis."
     },
     {
       "number": 119,
@@ -4199,7 +4541,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1571021192l/52848166.jpg",
+      "pageCount": 368,
+      "description": "Ozan Varol uses examples from space exploration to explain habits of thought such as questioning assumptions, testing competing explanations, and learning from setbacks before the stakes rise."
     },
     {
       "number": 120,
@@ -4217,7 +4562,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630251271i/52962238.jpg",
+      "pageCount": 576,
+      "description": "Ray Dalio compares past empires and reserve currencies to propose a pattern linking debt, domestic divisions, and competition among major powers. The pattern is his interpretation, not a fixed forecast."
     },
     {
       "number": 121,
@@ -4235,7 +4583,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1655988385i/40121378.jpg",
+      "pageCount": 319,
+      "description": "James Clear explains how small, repeated actions can compound and offers ways to change the cues and rewards that shape them. The emphasis is on routines rather than willpower."
     },
     {
       "number": 122,
@@ -4253,7 +4604,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1558075949i/6568175.jpg",
+      "pageCount": 403,
+      "description": "Conn Iggulden fictionalizes the early life of Temujin, the future Genghis Khan, following a family's struggle after exile and the alliances through which he begins to unite Mongol tribes."
     },
     {
       "number": 123,
@@ -4271,7 +4625,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1494987737i/32600757.jpg",
+      "pageCount": 288,
+      "description": "Jason Calacanis describes how he approaches early-stage technology investing, including how he finds founders, evaluates young companies, and thinks about spreading risk across a portfolio of uncertain bets."
     },
     {
       "number": 124,
@@ -4289,7 +4646,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2000"
+      "datePublished": "2000",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1473396980i/2612.jpg",
+      "pageCount": 301,
+      "description": "Malcolm Gladwell uses stories of changing trends, behaviors, and ideas to ask why some spread rapidly. His framework emphasizes influential people, memorable messages, and the conditions around them."
     },
     {
       "number": 125,
@@ -4307,7 +4667,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1715631200i/38728977.jpg",
+      "pageCount": 240,
+      "description": "Daniel Z. Lieberman and Michael E. Long explore dopamine's role in wanting, anticipation, and novelty. They use examples from relationships, addiction, and creativity to distinguish pursuing a reward from enjoying it."
     },
     {
       "number": 126,
@@ -4325,7 +4688,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1999"
+      "datePublished": "1999",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1404454191i/774088.jpg",
+      "pageCount": 250,
+      "description": "Researchers from the Harvard Negotiation Project examine what makes conversations about conflict so difficult. Their approach separates competing accounts, feelings, and threats to identity so people can listen and respond more productively."
     },
     {
       "number": 127,
@@ -4343,7 +4709,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1616939887i/54303127.jpg",
+      "pageCount": 304,
+      "description": "William Green profiles investors to explore the habits behind durable decision-making, including patience, independent thinking, and knowing where one's judgment is strongest. He draws lessons for life as well as markets."
     },
     {
       "number": 128,
@@ -4361,7 +4730,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1427161358i/23129659.jpg",
+      "pageCount": 201,
+      "description": "Lindsay C. Gibson describes patterns common among parents who struggle to respond to their children's emotional needs. She offers ways for adult children to recognize those patterns and set boundaries."
     },
     {
       "number": 129,
@@ -4379,7 +4751,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602574232i/55539565.jpg",
+      "pageCount": 307,
+      "description": "Adam Grant explores why people defend beliefs after the evidence changes. Through examples from workplaces, schools, and public debates, he makes a case for curiosity and practicing how to revise an opinion."
     },
     {
       "number": 130,
@@ -4397,7 +4772,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1480903131i/29965800.jpg",
+      "pageCount": 229,
+      "description": "Mark Manson challenges the idea that life improves through constant positivity. He argues instead for choosing values carefully and accepting that worthwhile commitments come with problems and trade-offs."
     },
     {
       "number": 131,
@@ -4415,7 +4793,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2005"
+      "datePublished": "2005",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1387754373i/20157104.jpg",
+      "pageCount": 548,
+      "description": "This collection brings together Charlie Munger's talks and reflections on investing, business, and judgment. It shows how he drew on ideas from different disciplines to challenge assumptions and recognize predictable errors."
     },
     {
       "number": 132,
@@ -4433,7 +4814,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327861115i/8664353.jpg",
+      "pageCount": 475,
+      "description": "Laura Hillenbrand follows Olympic runner Louis Zamperini through wartime service, survival at sea, and captivity, then examines the difficult process of returning home and rebuilding his life."
     },
     {
       "number": 133,
@@ -4451,7 +4835,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1507978204i/33413883.jpg",
+      "pageCount": 640,
+      "description": "Jonathan Eig traces Muhammad Ali's life in and out of boxing, examining how fame, faith, racial politics, and his refusal of military induction shaped his public identity."
     },
     {
       "number": 134,
@@ -4469,7 +4856,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1969"
+      "datePublished": "1969",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1410766732i/762159.jpg",
+      "pageCount": 194,
+      "description": "In notes written near the end of his life, Ludwig Wittgenstein asks what it means to know something. He examines the everyday certainties that make questioning and reasoning possible."
     },
     {
       "number": 135,
@@ -4487,7 +4877,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1599569204i/55051662.jpg",
+      "pageCount": 384,
+      "description": "Cade Metz follows the researchers and companies behind the rise of deep learning, tracing how ideas once considered fringe became valuable enough to spark intense corporate competition for talent."
     },
     {
       "number": 136,
@@ -4505,7 +4898,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1616664353i/52199304.jpg",
+      "pageCount": 410,
+      "description": "Javier Blas and Jack Farchy profile commodity traders who move oil, metals, and crops across borders. Their reporting shows how private firms gained influence by navigating crises and hard-to-reach markets."
     },
     {
       "number": 137,
@@ -4523,7 +4919,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1610894755i/54968118.jpg",
+      "pageCount": 536,
+      "description": "Walter Isaacson tells the story of Jennifer Doudna and the scientists behind CRISPR, following their collaborations and rivalries alongside ethical debates about what should and should not be changed."
     },
     {
       "number": 138,
@@ -4541,7 +4940,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1563164003i/43723901.jpg",
+      "pageCount": 432,
+      "description": "David Sinclair and Matthew LaPlante present research on aging and argue that aspects of it may be modifiable. The book mixes established findings with hypotheses about what future research might achieve."
     },
     {
       "number": 139,
@@ -4559,7 +4961,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1555159104i/43261189.jpg",
+      "pageCount": 400,
+      "description": "Paul Tough follows students navigating admissions and college life to ask when higher education expands opportunity and when it reinforces inequality. He examines testing, institutional incentives, and unequal resources."
     },
     {
       "number": 140,
@@ -4577,7 +4982,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602088633i/53402132.jpg",
+      "pageCount": 288,
+      "description": "Eric Berger reports on SpaceX's early years, when a small team struggled to launch Falcon 1. The account follows the engineers through failed attempts, logistical setbacks, and the company's first orbital success."
     },
     {
       "number": 141,
@@ -4595,7 +5003,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1975"
+      "datePublished": "1975",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348430512i/13629.jpg",
+      "pageCount": 322,
+      "description": "Frederick P. Brooks Jr. draws on experience managing large software projects to explain why communication, coordination, and coherent design matter, and why adding people to a late project can delay it further."
     },
     {
       "number": 142,
@@ -4613,7 +5024,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2021"
+      "datePublished": "2021",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1609355352i/52275335.jpg",
+      "pageCount": 272,
+      "description": "Bill Gates outlines what it would take to bring greenhouse gas emissions to net zero. He distinguishes technologies already available from harder problems in manufacturing, transport, agriculture, and power."
     },
     {
       "number": 143,
@@ -4631,7 +5045,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1575587271l/52290273.jpg",
+      "pageCount": 384,
+      "description": "Peter H. Diamandis and Steven Kotler explore how advances such as AI, robotics, and virtual reality might interact to reshape industries. The book offers scenarios rather than settled predictions."
     },
     {
       "number": 144,
@@ -4649,7 +5066,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595815356i/49099937.jpg",
+      "pageCount": 464,
+      "description": "Reed Hastings and Erin Meyer examine Netflix's approach to hiring, candid feedback, and employee freedom. They explain why the company removed certain formal controls and what it expected employees to do instead."
     },
     {
       "number": 145,
@@ -4667,7 +5087,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1599562985i/54220036.jpg",
+      "pageCount": 304,
+      "description": "Marko Papic presents a way to assess geopolitical developments by asking what materially constrains policymakers. He applies the framework to cases where political rhetoric and feasible action pointed in different directions."
     },
     {
       "number": 146,
@@ -4685,7 +5108,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1556036622i/44525305.jpg",
+      "pageCount": 272,
+      "description": "Robert Iger reflects on his years leading Disney, including acquisitions such as Pixar and Marvel. He describes how he approached creative partnerships, leadership transitions, and decisions made amid technological change."
     },
     {
       "number": 147,
@@ -4703,7 +5129,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1451400644i/26200563.jpg",
+      "pageCount": 285,
+      "description": "Lin-Manuel Miranda and Jeremy McCarter document how Hamilton took shape, pairing the musical's lyrics and Miranda's annotations with accounts of the workshop, creative team, and staging decisions."
     },
     {
       "number": 148,
@@ -4721,7 +5150,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2008"
+      "datePublished": "2008",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348546193i/2389174.jpg",
+      "pageCount": 224,
+      "description": "Pat Dorsey explains how to identify businesses with advantages that are hard for competitors to copy. He distinguishes durable sources of protection from traits that merely look like a competitive edge."
     },
     {
       "number": 149,
@@ -4739,7 +5171,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1568668920i/45730424.jpg",
+      "pageCount": 432,
+      "description": "David Enrich traces Deutsche Bank's push to become a global financial powerhouse, examining the risk-taking, scandals, and relationships with clients including Donald Trump that accompanied the expansion."
     },
     {
       "number": 150,
@@ -4757,7 +5192,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1557485184i/42504739.jpg",
+      "pageCount": 512,
+      "description": "Margaret O'Mara places Silicon Valley in wider American history, showing how public funding, universities, venture capital, and government policy shaped an industry often credited solely to entrepreneurs."
     },
     {
       "number": 151,
@@ -4775,7 +5213,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1679047187i/42348818.jpg",
+      "pageCount": 240,
+      "description": "Philippa Perry asks parents to notice how their own childhood shapes their reactions. Her advice centers on listening to children, taking feelings seriously, and repairing the relationship after conflict."
     },
     {
       "number": 152,
@@ -4793,7 +5234,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1944"
+      "datePublished": "1944",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1394120910i/18875603.jpg",
+      "pageCount": 198,
+      "description": "Can physics explain how living things stay ordered and pass traits down? Erwin Schrödinger approaches heredity as a physical problem; this edition also includes his writings on mind and matter."
     },
     {
       "number": 153,
@@ -4811,7 +5255,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1997"
+      "datePublished": "1997",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1453215833i/1842.jpg",
+      "pageCount": 498,
+      "description": "Why did some societies gain the means to conquer others? Jared Diamond argues that geography and the availability of domesticable plants and animals helped shape radically unequal historical outcomes."
     },
     {
       "number": 154,
@@ -4829,7 +5276,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1591636711i/50548165.jpg",
+      "pageCount": 328,
+      "description": "Benjamin Lorr traces American groceries from the checkout aisle to trucking routes and overseas seafood suppliers, asking who absorbs the costs of convenience, choice, and low prices."
     },
     {
       "number": 155,
@@ -4847,7 +5297,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1580207826l/51205878.jpg",
+      "pageCount": 480,
+      "description": "Victor Davis Hanson offers a sympathetic interpretation of Donald Trump’s 2016 victory, treating his outsider status and clashes with political and media institutions as central to his appeal."
     },
     {
       "number": 156,
@@ -4865,7 +5318,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1447957962i/25744928.jpg",
+      "pageCount": 296,
+      "description": "Cal Newport argues that difficult work requires protected time and undivided attention. He offers ways to schedule concentration, resist distraction, and reduce the shallow tasks that crowd it out."
     },
     {
       "number": 157,
@@ -4883,7 +5339,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1567346244i/43261495.jpg",
+      "pageCount": 320,
+      "description": "Drawing on his work with high-control groups, Steven Hassan applies a framework of coercive influence to Donald Trump’s political following. The result is an argument, not a clinical diagnosis."
     },
     {
       "number": 158,
@@ -4901,7 +5360,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2020"
+      "datePublished": "2020",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1582273979i/51510377.jpg",
+      "pageCount": 200,
+      "description": "The authors imagine how 5G might change connected homes, linking devices and services that respond to household needs. They also consider what that shift means for companies, security, and privacy."
     },
     {
       "number": 159,
@@ -4919,7 +5381,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348186028i/13131582.jpg",
+      "pageCount": 254,
+      "description": "Psychologists Mahzarin Banaji and Anthony Greenwald examine how learned associations can influence judgment without conscious intent, using the Implicit Association Test to illustrate the distance between stated beliefs and automatic responses."
     },
     {
       "number": 160,
@@ -4937,7 +5402,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2009"
+      "datePublished": "2009",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1668700884i/5986375.jpg",
+      "pageCount": 138,
+      "description": "In a commencement address about ordinary adult life, David Foster Wallace asks what happens when we notice our default assumptions and deliberately choose how to interpret other people."
     },
     {
       "number": 161,
@@ -4955,7 +5423,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2003"
+      "datePublished": "2003",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1320459282i/6868339.jpg",
+      "pageCount": 368,
+      "description": "A historical novel imagines Julius Caesar’s early years, set against rivalry and political upheaval in Rome. It opens Conn Iggulden’s Emperor series with a story of friendship and ambition."
     },
     {
       "number": 162,
@@ -4973,7 +5444,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1999"
+      "datePublished": "1999",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1383228446i/17986421.jpg",
+      "pageCount": 349,
+      "description": "Michael Lewis follows entrepreneur Jim Clark through the rise of Silicon Valley’s internet economy, showing how an appetite for the next company reshaped the relationship between inventors and financiers."
     },
     {
       "number": 163,
@@ -4991,7 +5465,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1393994141i/13394779.jpg",
+      "pageCount": 303,
+      "description": "Chip and Dan Heath explain why good intentions often fail to change behavior. Their framework pairs a clearly defined next step with emotional motivation and an environment that makes action easier."
     },
     {
       "number": 164,
@@ -5009,7 +5486,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1988"
+      "datePublished": "1988",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1333578746i/3869.jpg",
+      "pageCount": 226,
+      "description": "Stephen Hawking takes readers from expanding space to black holes and the arrow of time, explaining why modern physics still struggles to reconcile its theories of the very large and very small."
     },
     {
       "number": 165,
@@ -5027,7 +5507,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1475"
+      "datePublished": "1475",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1645379108i/851393.jpg",
+      "pageCount": 242,
+      "description": "This devotional classic invites readers to shift attention from status and worldly approval toward humility, inward discipline, and a life modeled on Christ. A later section focuses on Communion."
     },
     {
       "number": 166,
@@ -5045,7 +5528,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1534528902i/11324722.jpg",
+      "pageCount": 419,
+      "description": "Jonathan Haidt argues that moral judgments often begin with intuition. He uses this idea to explore why political and religious groups can reason sincerely from different moral priorities."
     },
     {
       "number": 167,
@@ -5063,7 +5549,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1821"
+      "datePublished": "1821",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1499305255i/35608501.jpg",
+      "pageCount": 132,
+      "description": "Thomas Jefferson looks back on his education and public life, including the drafting of the Declaration of Independence and his diplomatic service in France, from his own distinctly partial perspective."
     },
     {
       "number": 168,
@@ -5081,7 +5570,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1501539010i/30753738.jpg",
+      "pageCount": 289,
+      "description": "Auschwitz survivor and psychologist Edith Eger combines memoir with stories from her practice. She reflects on what it can mean to regain a sense of choice after profound trauma."
     },
     {
       "number": 169,
@@ -5099,7 +5591,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627757585i/40121985.jpg",
+      "pageCount": 513,
+      "description": "Daniel Immerwahr puts U.S. territories and overseas bases back into the national story, asking what changes when American history is told beyond the borders of the fifty states."
     },
     {
       "number": 170,
@@ -5117,7 +5612,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1949"
+      "datePublished": "1949",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1415652449i/2617434.jpg",
+      "pageCount": 418,
+      "description": "Joseph Campbell compares myths from different traditions to identify a recurring journey of departure, ordeal, and return. He reads these stories as symbolic accounts of personal transformation."
     },
     {
       "number": 171,
@@ -5135,7 +5633,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1989"
+      "datePublished": "1989",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1421842784i/36072.jpg",
+      "pageCount": 372,
+      "description": "Stephen Covey proposes a progression from taking responsibility and setting priorities to listening closely, collaborating, and renewing one’s capacity for work and relationships. The habits build on one another."
     },
     {
       "number": 172,
@@ -5153,7 +5654,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1774287363i/35133922.jpg",
+      "pageCount": 352,
+      "description": "Tara Westover recounts growing up outside formal schooling in rural Idaho and pursuing an education that changed how she understood her family, her memories, and herself."
     },
     {
       "number": 173,
@@ -5171,7 +5675,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1483261476i/33654254.jpg",
+      "pageCount": 294,
+      "description": "Myles Downey shows how workplace coaches can listen, ask questions, and help people find their own next steps rather than treating each conversation as a chance to give advice."
     },
     {
       "number": 174,
@@ -5189,7 +5696,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1945"
+      "datePublished": "1945",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1424037542i/7613.jpg",
+      "pageCount": 129,
+      "description": "The animals overthrow their farmer in pursuit of equality, only to watch a new hierarchy take shape. Orwell’s fable traces how propaganda and selective memory help power protect itself."
     },
     {
       "number": 175,
@@ -5207,7 +5717,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1632024090i/27213329.jpg",
+      "pageCount": 277,
+      "description": "Psychologist Angela Duckworth argues that sustained interest and effort matter alongside talent. She draws on research and interviews to consider how practice, purpose, and persistence develop."
     },
     {
       "number": 176,
@@ -5225,7 +5738,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1489777793i/31868165.jpg",
+      "pageCount": 320,
+      "description": "Vanessa Van Edwards offers practical ways to start conversations, read social cues, and build rapport. The book treats social confidence as a set of behaviors people can practice."
     },
     {
       "number": 177,
@@ -5243,7 +5759,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2006"
+      "datePublished": "2006",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1402600211i/69242.jpg",
+      "pageCount": 291,
+      "description": "Chip and Dan Heath examine why some messages are remembered while others disappear. They show how specificity, surprise, credibility, emotion, and storytelling can make an idea easier to pass on."
     },
     {
       "number": 178,
@@ -5261,7 +5780,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1517732866i/31170723.jpg",
+      "pageCount": 790,
+      "description": "Robert Sapolsky works backward from a single human action through immediate brain activity, hormones, development, culture, and evolution to show why behavior rarely has a single cause."
     },
     {
       "number": 179,
@@ -5279,7 +5801,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2019"
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1568319373i/43886107.jpg",
+      "pageCount": 448,
+      "description": "Newt Gingrich presents a hawkish account of U.S.–China relations, arguing that technology, trade, and military competition should be understood as parts of a wider geopolitical rivalry."
     },
     {
       "number": 180,
@@ -5297,7 +5822,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1376783352i/15801967.jpg",
+      "pageCount": 210,
+      "description": "Jonah Berger asks why people pass along certain stories, products, and ideas. He identifies features that encourage sharing, including everyday reminders, practical usefulness, and the social value of telling others."
     },
     {
       "number": 181,
@@ -5315,7 +5843,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1956"
+      "datePublished": "1956",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328775350i/154242.jpg",
+      "pageCount": 88,
+      "description": "Ludwig von Mises offers a defense of market capitalism and argues that resentment over status and success helps explain some of its critics. It is a polemic, not a neutral survey."
     },
     {
       "number": 182,
@@ -5333,7 +5864,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1947"
+      "datePublished": "1947",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327539075i/11792940.jpg",
+      "pageCount": 100,
+      "description": "Mises argues that economic interventions create problems that prompt further controls, nudging governments toward central planning. The essay presents the Austrian economist’s case against that progression."
     },
     {
       "number": 183,
@@ -5351,7 +5885,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1510859615i/36607149.jpg",
+      "pageCount": 314,
+      "description": "Startup founder Cliff Lerner recounts scaling a dating app through Facebook and facing major financial losses. He uses the experience to discuss product experiments, viral growth, and the limits of rapid expansion."
     },
     {
       "number": 184,
@@ -5369,7 +5906,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1532557451i/40109421.jpg",
+      "pageCount": 221,
+      "description": "Michael Lewis follows the often invisible work of U.S. federal agencies, using the 2016 presidential transition to examine what happens when expertise and long-term risk management are taken for granted."
     },
     {
       "number": 185,
@@ -5387,7 +5927,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1552766334i/44445902.jpg",
+      "pageCount": 320,
+      "description": "Reporter John Carreyrou reconstructs how Theranos sold a vision of simplified blood testing, why its claims escaped scrutiny for so long, and how employees helped expose what was happening."
     },
     {
       "number": 186,
@@ -5405,7 +5948,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1564577305i/38820046.jpg",
+      "pageCount": 372,
+      "description": "Yuval Noah Harari turns from the distant past and future to present-day dilemmas, including automation, nationalism, misinformation, and education. The essays ask what people should learn to navigate uncertainty."
     },
     {
       "number": 187,
@@ -5423,7 +5969,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1629999184i/10127019.jpg",
+      "pageCount": 299,
+      "description": "Eric Ries recommends testing business assumptions early with a minimal product, studying how real customers respond, and deciding whether to change direction before investing more time and money."
     },
     {
       "number": 188,
@@ -5441,7 +5990,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2006"
+      "datePublished": "2006",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1385130608i/75893.jpg",
+      "pageCount": 208,
+      "description": "Christopher Browne explains how value investors look for companies trading below their underlying worth. He emphasizes a margin of safety, careful comparisons, and the patience to wait for better prices."
     },
     {
       "number": 189,
@@ -5459,7 +6011,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1997"
+      "datePublished": "1997",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1497044786i/35396028.jpg",
+      "pageCount": 432,
+      "description": "Richard Koch applies the Pareto principle to work and everyday life. He asks readers to identify which small share of their efforts produces the most valuable results."
     },
     {
       "number": 190,
@@ -5477,7 +6032,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1503814395i/36131257.jpg",
+      "pageCount": 226,
+      "description": "Through historical examples, Ryan Holiday considers how self-importance can derail ambition, success, and recovery from setbacks. He makes the case for learning, restraint, and doing the work without demanding recognition."
     },
     {
       "number": 191,
@@ -5495,7 +6053,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328046792i/13425570.jpg",
+      "pageCount": 240,
+      "description": "Clayton Christensen and his coauthors apply business frameworks to personal choices, asking how people allocate time and attention among careers, relationships, and the values they hope to live by."
     },
     {
       "number": 192,
@@ -5513,7 +6074,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1997"
+      "datePublished": "1997",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1449996597i/25786402.jpg",
+      "pageCount": 288,
+      "description": "Clayton Christensen explains why well-run companies can lose to entrants that serve overlooked markets. Established customers and sensible investment priorities, he argues, can make new opportunities hard to justify at first."
     },
     {
       "number": 193,
@@ -5531,7 +6095,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1499890966i/35488755.jpg",
+      "pageCount": 224,
+      "description": "Josh McDowell offers a Christian framework for helping young people think through ethical choices. Aimed at parents and mentors, the book connects everyday decisions to beliefs about God’s character."
     },
     {
       "number": 194,
@@ -5549,7 +6116,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1413778149i/20696000.jpg",
+      "pageCount": 336,
+      "description": "Former U.S. defense official Michael Pillsbury argues that Chinese leaders have pursued a long-term strategy to surpass American power. The book presents his interpretation of Chinese policy and U.S. responses."
     },
     {
       "number": 195,
@@ -5567,7 +6137,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1457284880i/27220736.jpg",
+      "pageCount": 400,
+      "description": "Phil Knight recalls Nike’s early years, from importing Japanese running shoes to building a company of his own. The memoir follows the partnerships, cash shortages, and setbacks behind its growth."
     },
     {
       "number": 196,
@@ -5585,7 +6158,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2001"
+      "datePublished": "2001",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348011217i/855029.jpg",
+      "pageCount": 191,
+      "description": "Eckhart Tolle invites readers to observe their thoughts rather than identify with them. Through questions and answers, he presents attention to the present as a spiritual practice."
     },
     {
       "number": 197,
@@ -5603,7 +6179,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1471282417i/25733505.jpg",
+      "pageCount": 416,
+      "description": "Mathematician Edward Thorp recounts testing ideas about probability at blackjack tables and later applying quantitative thinking to investing. The memoir connects both worlds through disciplined attention to risk."
     },
     {
       "number": 198,
@@ -5621,7 +6200,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1776"
+      "datePublished": "1776",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441541625i/26236977.jpg",
+      "pageCount": 82,
+      "description": "This edition brings together two founding U.S. documents: the Declaration’s case for independence and the Constitution’s framework for federal government. Read together, they separate revolutionary claims from institutional design."
     },
     {
       "number": 199,
@@ -5639,7 +6221,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1556604137i/34466963.jpg",
+      "pageCount": 368,
+      "description": "Sleep researcher Matthew Walker explains what happens during sleep and why it matters for memory, mood, and health. He also examines why modern habits often work against it."
     },
     {
       "number": 200,
@@ -5657,7 +6242,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1337110319i/13588356.jpg",
+      "pageCount": 287,
+      "description": "Drawing on her research on shame and connection, Brené Brown argues that admitting uncertainty and risking rejection can make us more effective as parents, partners, and leaders."
     },
     {
       "number": 201,
@@ -5675,7 +6263,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1403165375i/18077875.jpg",
+      "pageCount": 260,
+      "description": "Greg McKeown makes a case for choosing fewer commitments more deliberately. He offers ways to identify what matters, protect time for it, and turn down work that doesn't fit."
     },
     {
       "number": 202,
@@ -5693,7 +6284,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1445050174i/26312997.jpg",
+      "pageCount": 336,
+      "description": "Anders Ericsson and Robert Pool explain why highly skilled performers practice differently. They emphasize working on specific weaknesses, getting useful feedback, and building mental models that guide improvement."
     },
     {
       "number": 203,
@@ -5711,7 +6305,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1922"
+      "datePublished": "1922",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1387700103i/19646471.jpg",
+      "pageCount": 188,
+      "description": "In this autobiography written with Samuel Crowther, Henry Ford describes building his car company and explains his views on mass production, wages, and making cars affordable."
     },
     {
       "number": 204,
@@ -5729,7 +6326,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2001"
+      "datePublished": "2001",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1320464325i/177766.jpg",
+      "pageCount": 526,
+      "description": "Victor Davis Hanson uses battles from several eras to argue that institutions and cultural practices helped shape Western military power. His interpretation links military history to political and social history."
     },
     {
       "number": 205,
@@ -5747,7 +6347,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347364002i/2833659.jpg",
+      "pageCount": 675,
+      "description": "Walter Isaacson traces Albert Einstein's life from his early work on relativity to his years as a public figure, connecting his scientific imagination with his personal and political commitments."
     },
     {
       "number": 206,
@@ -5765,7 +6368,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1946"
+      "datePublished": "1946",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1386573716i/19306508.jpg",
+      "pageCount": 229,
+      "description": "Psychiatrist Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, an approach centered on the human search for meaning even when circumstances cannot be changed."
     },
     {
       "number": 207,
@@ -5783,7 +6389,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1280771091i/7170627.jpg",
+      "pageCount": 472,
+      "description": "Oncologist Siddhartha Mukherjee traces how doctors and patients have understood and confronted cancer, from early surgery and chemotherapy to the molecular discoveries that reshaped treatment."
     },
     {
       "number": 208,
@@ -5801,7 +6410,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1502223499i/35696171.jpg",
+      "pageCount": 576,
+      "description": "Steven Pinker draws on long-run data on health, prosperity, and other measures to argue that reason, science, and humanism have helped improve many aspects of life."
     },
     {
       "number": 209,
@@ -5819,7 +6431,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1714172313i/242472.jpg",
+      "pageCount": 480,
+      "description": "Nassim Nicholas Taleb examines rare events with outsized consequences and our tendency to explain them after the fact. He argues that conventional forecasts often underestimate uncertainty."
     },
     {
       "number": 210,
@@ -5837,7 +6452,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2018"
+      "datePublished": "2018",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1544963815i/34890015.jpg",
+      "pageCount": 342,
+      "description": "Hans Rosling, with Ola Rosling and Anna Rosling Rönnlund, uses global data to explain why our impressions of poverty, health, and development often lag behind reality."
     },
     {
       "number": 211,
@@ -5855,7 +6473,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1506862845i/34536546.jpg",
+      "pageCount": 592,
+      "description": "Ray Dalio recounts his career and sets out the rules he used at Bridgewater, including recording decisions, inviting candid criticism, and weighing opinions according to relevant experience."
     },
     {
       "number": 212,
@@ -5873,7 +6494,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2005"
+      "datePublished": "2005",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1550917827i/1202.jpg",
+      "pageCount": 268,
+      "description": "Economist Steven Levitt and writer Stephen Dubner use unexpected case studies to show how incentives shape behavior and how data can challenge explanations that sound convincing at first."
     },
     {
       "number": 213,
@@ -5891,7 +6515,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1949"
+      "datePublished": "1949",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327144697i/3744438.jpg",
+      "pageCount": 334,
+      "description": "In George Orwell's dystopian novel, Winston Smith works rewriting records for a regime that controls information and language. His attempt to preserve a private life tests the reach of its power."
     },
     {
       "number": 214,
@@ -5909,7 +6536,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1493293604i/33784506.jpg",
+      "pageCount": 336,
+      "description": "Cathy Davidson argues that universities still reflect assumptions from the industrial era. She profiles educators who are rethinking teaching, assessment, and institutional structures to better serve today's students."
     },
     {
       "number": 215,
@@ -5927,7 +6557,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1498857371i/34274957.jpg",
+      "pageCount": 364,
+      "description": "Physicist Max Tegmark considers how increasingly capable AI could change work, society, and humanity's future. He asks who should decide what powerful systems are built to achieve."
     },
     {
       "number": 216,
@@ -5945,7 +6578,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1393475332i/18894304.jpg",
+      "pageCount": 338,
+      "description": "John Mihaljevic surveys how value investors find promising companies, including in overlooked corners of the market. He explains what different approaches look for and how they can go wrong."
     },
     {
       "number": 217,
@@ -5963,7 +6599,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2006"
+      "datePublished": "2006",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1393447280i/136959.jpg",
+      "pageCount": 267,
+      "description": "Pediatrician Meg Meeker offers advice for fathers raising daughters. From her clinical experience and personal perspective, she emphasizes staying involved and helping daughters build confidence and judgment."
     },
     {
       "number": 218,
@@ -5981,7 +6620,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1466034052i/27823746.jpg",
+      "pageCount": 320,
+      "description": "Former foreign-exchange trader Kevin Rodgers recalls how computers reshaped bank trading desks. His account connects changes in day-to-day work with the bigger shifts that made finance faster and more complex."
     },
     {
       "number": 219,
@@ -5999,7 +6641,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1488552414i/31125556.jpg",
+      "pageCount": 364,
+      "description": "Graham Allison uses historical cases of rising and established powers to examine tensions between China and the United States. He argues that rivalry creates danger without making war inevitable."
     },
     {
       "number": 220,
@@ -6017,7 +6662,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742138380i/20821140.jpg",
+      "pageCount": 420,
+      "description": "Henry Kissinger compares how different regions have understood political order, from European balances of power to Chinese and American traditions. He asks whether these visions can coexist."
     },
     {
       "number": 221,
@@ -6035,7 +6683,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1516333598i/36950220.jpg",
+      "pageCount": 352,
+      "description": "In this Spanish edition of his investigation, journalist Luke Harding follows contacts and financial networks he connects to Russian interference in the 2016 U.S. presidential election."
     },
     {
       "number": 222,
@@ -6053,7 +6704,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2000"
+      "datePublished": "2000",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1435292091i/10669.jpg",
+      "pageCount": 264,
+      "description": "Roger Lowenstein follows the rise and near-collapse of Long-Term Capital Management, showing how sophisticated models, heavy borrowing, and crowded trades made a celebrated hedge fund vulnerable."
     },
     {
       "number": 223,
@@ -6071,7 +6725,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2008"
+      "datePublished": "2008",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348322381i/3450744.jpg",
+      "pageCount": 260,
+      "description": "Richard Thaler and Cass Sunstein examine how defaults and the way options are presented influence decisions. They argue that better choice design can help without removing alternatives."
     },
     {
       "number": 224,
@@ -6089,7 +6746,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1496078879i/32571541.jpg",
+      "pageCount": 362,
+      "description": "Andrew Berkin and Larry Swedroe explain how investors evaluate factors such as value, momentum, and profitability. They distinguish evidence of persistent patterns from results that may not hold up."
     },
     {
       "number": 225,
@@ -6107,7 +6767,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348039570i/10454418.jpg",
+      "pageCount": 200,
+      "description": "Investor Howard Marks explains why understanding risk, price, and market cycles matters more than following a formula. He urges readers to look beyond what other investors already expect."
     },
     {
       "number": 226,
@@ -6125,7 +6788,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1481039798i/33279884.jpg",
+      "pageCount": 544,
+      "description": "Nassim Nicholas Taleb distinguishes things that merely withstand shocks from those that can benefit from them. He explores how small experiments and manageable setbacks can improve some systems."
     },
     {
       "number": 227,
@@ -6143,7 +6809,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631512272i/29214420.jpg",
+      "pageCount": 384,
+      "description": "Kate Raworth proposes judging economies by whether they meet people's needs within ecological limits. She uses the doughnut as a visual alternative to treating GDP growth as the main goal."
     },
     {
       "number": 228,
@@ -6161,7 +6830,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1337205071i/9420697.jpg",
+      "pageCount": 162,
+      "description": "Darren Hardy illustrates how small repeated choices accumulate into large effects. He focuses on tracking behavior and building routines that make useful actions easier to sustain."
     },
     {
       "number": 229,
@@ -6179,7 +6851,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1493422107i/32191687.jpg",
+      "pageCount": 402,
+      "description": "Andrew McAfee and Erik Brynjolfsson examine how businesses change when machines take on more decisions, platforms organize markets, and outside contributors solve problems that once stayed inside firms."
     },
     {
       "number": 230,
@@ -6197,7 +6872,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1461818306i/29936927.jpg",
+      "pageCount": 329,
+      "description": "In this graphic memoir, Thi Bui traces her family's life in Vietnam and resettlement in the United States while reconsidering her relationship with her parents after becoming a mother."
     },
     {
       "number": 231,
@@ -6215,7 +6893,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1460910517i/26156469.jpg",
+      "pageCount": 274,
+      "description": "Former FBI negotiator Chris Voss adapts lessons from hostage negotiations to everyday disputes and deals. He stresses listening closely, naming emotions, and asking questions that reveal constraints."
     },
     {
       "number": 232,
@@ -6233,7 +6914,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1427163007i/23848190.jpg",
+      "pageCount": 320,
+      "description": "Former Navy SEAL officers Jocko Willink and Leif Babin use wartime experiences to discuss leadership. Their lessons emphasize taking responsibility, setting priorities, and giving teams room to act."
     },
     {
       "number": 233,
@@ -6251,7 +6935,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1386609333i/18176747.jpg",
+      "pageCount": 304,
+      "description": "Ben Horowitz draws on his years as a technology executive to discuss difficult decisions that don't fit standard management advice, from laying off staff to replacing an executive."
     },
     {
       "number": 234,
@@ -6269,7 +6956,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2017"
+      "datePublished": "2017",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1485830599i/34082538.jpg",
+      "pageCount": 368,
+      "description": "Sheelah Kolhatkar follows the insider-trading investigation of SAC Capital. Her reporting shows how the pursuit of information shaped the hedge fund's culture and tested what prosecutors could prove."
     },
     {
       "number": 235,
@@ -6287,7 +6977,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1495723473i/32498119.jpg",
+      "pageCount": 277,
+      "description": "Neuroscientist Mariano Sigman takes readers from the minds of infants to the workings of dreams. He uses experiments to explore how people learn, make decisions, and become aware of their thoughts."
     },
     {
       "number": 236,
@@ -6305,7 +6998,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1490975841i/32191707.jpg",
+      "pageCount": 640,
+      "description": "Ben Bernanke looks back on his time leading the Federal Reserve through the global financial crisis, explaining how policymakers made urgent choices to stabilize financial markets and support recovery."
     },
     {
       "number": 237,
@@ -6323,7 +7019,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1979"
+      "datePublished": "1979",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1661353748i/97820.jpg",
+      "pageCount": 356,
+      "description": "Milton and Rose Friedman make a case for markets and individual choice. They apply that perspective to public policy, including education, welfare, inflation, and the role of government."
     },
     {
       "number": 238,
@@ -6341,7 +7040,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1988"
+      "datePublished": "1988",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1525166345i/12617.jpg",
+      "pageCount": 412,
+      "description": "Edward Herman and Noam Chomsky argue that ownership, advertising, and reliance on official sources can shape which stories major news outlets tell. They test their model through comparisons of coverage."
     },
     {
       "number": 239,
@@ -6359,7 +7061,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1998"
+      "datePublished": "1998",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1442859551i/479056.jpg",
+      "pageCount": 336,
+      "description": "John Maxwell uses examples and short exercises to explain his principles of leadership, emphasizing influence, trust, and the work of developing other people over holding a formal title."
     },
     {
       "number": 240,
@@ -6377,7 +7082,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1660273739i/11870085.jpg",
+      "pageCount": 313,
+      "description": "Hazel and Augustus meet in a cancer support group and bond over a book with an unfinished ending. John Green's novel follows their romance and their search for answers."
     },
     {
       "number": 241,
@@ -6395,7 +7103,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1344733971i/13586925.jpg",
+      "pageCount": 320,
+      "description": "Michael Mauboussin explains how to separate skill from luck when judging results in sports, investing, and business. He shows why a good decision can still produce a poor outcome."
     },
     {
       "number": 242,
@@ -6413,7 +7124,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1455858241i/28092870.jpg",
+      "pageCount": 440,
+      "description": "Yuval Noah Harari asks what goals might guide humanity as technology expands its power. He considers how biotechnology, algorithms, and changing beliefs about human agency could shape the future."
     },
     {
       "number": 243,
@@ -6431,7 +7145,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1923"
+      "datePublished": "1923",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1355080577i/100779.jpg",
+      "pageCount": 308,
+      "description": "Edwin Lefèvre's fictionalized account of speculator Jesse Livermore follows a trader through gains and setbacks, showing how judgment, discipline, and crowd psychology can matter as much as market knowledge."
     },
     {
       "number": 244,
@@ -6449,7 +7166,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444074952i/26244910.jpg",
+      "pageCount": 40,
+      "description": "Thunder Boy Jr. loves his dad but wants a name that feels like his own. Sherman Alexie and illustrator Yuyi Morales tell a warm story about family and identity."
     },
     {
       "number": 245,
@@ -6467,7 +7187,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1463936399i/25614898.jpg",
+      "pageCount": 229,
+      "description": "Neurosurgeon Paul Kalanithi reflects on his work, his family, and the meaning of a life after a diagnosis of terminal lung cancer. His wife Lucy completes the account in an epilogue."
     },
     {
       "number": 246,
@@ -6485,7 +7208,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1320502898i/7655974.jpg",
+      "pageCount": 288,
+      "description": "Youngme Moon argues that companies often become more alike by trying to outdo one another. She examines brands that stand out by removing expected features or redefining their category."
     },
     {
       "number": 247,
@@ -6503,7 +7229,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1988"
+      "datePublished": "1988",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388315129i/18872940.jpg",
+      "pageCount": 430,
+      "description": "Don Norman explains why everyday objects can be confusing even to careful users. Using familiar examples, he shows how design can make actions easier to discover and mistakes easier to recover from."
     },
     {
       "number": 248,
@@ -6521,7 +7250,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1936"
+      "datePublished": "1936",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1675416800i/875983.jpg",
+      "pageCount": 276,
+      "description": "Dale Carnegie offers advice on building rapport and handling disagreement, using stories to show the value of listening, taking genuine interest in others, and avoiding needless criticism."
     },
     {
       "number": 249,
@@ -6539,7 +7271,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1384019932i/14891888.jpg",
+      "pageCount": 400,
+      "description": "Ian Morris builds a numerical index for comparing societies across time and place. It tracks energy use, social organization, information technology, and military capacity to investigate long-run patterns."
     },
     {
       "number": 250,
@@ -6557,7 +7292,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2009"
+      "datePublished": "2009",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1531595478i/6393631.jpg",
+      "pageCount": 214,
+      "description": "In this graphic memoir, Raina Telgemeier recalls years of dental treatment after an accident. Her account follows the friendships and growing pains that accompanied her changing smile."
     },
     {
       "number": 251,
@@ -6575,7 +7313,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1456077882i/25785760.jpg",
+      "pageCount": 40,
+      "description": "Two polar bears at a city zoo share a daily routine until one becomes seriously ill. Caron Levis and illustrator Charles Santoso tell a gentle story about grief and remembering."
     },
     {
       "number": 252,
@@ -6593,7 +7334,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2009"
+      "datePublished": "2009",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327953356i/6388946.jpg",
+      "pageCount": 212,
+      "description": "Ron Paul argues against the Federal Reserve and traces how he came to oppose central banking. The book sets out his views on monetary policy, inflation, and government power."
     },
     {
       "number": 253,
@@ -6611,7 +7355,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1473867911i/29780253.jpg",
+      "pageCount": 289,
+      "description": "Trevor Noah recounts growing up in South Africa under apartheid and after its fall. His stories mix comedy with reflections on race, poverty, and his relationship with his mother."
     },
     {
       "number": 254,
@@ -6629,7 +7376,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347796457i/10321016.jpg",
+      "pageCount": 240,
+      "description": "Oren Klaff draws on his experience raising capital to present a pitch method. He emphasizes setting the terms of the conversation, telling a clear story, and holding an audience's attention."
     },
     {
       "number": 255,
@@ -6647,7 +7397,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2003"
+      "datePublished": "2003",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388176510i/1301.jpg",
+      "pageCount": 317,
+      "description": "Michael Lewis follows the Oakland Athletics as general manager Billy Beane uses statistical evidence to find undervalued baseball players and compete with much richer teams."
     },
     {
       "number": 256,
@@ -6665,7 +7418,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1448320142i/26195954.jpg",
+      "pageCount": 288,
+      "description": "Adam Kucharski traces the exchange of ideas between gambling and mathematics. He uses stories about wagers and games of chance to explain how researchers have studied probability and uncertainty."
     },
     {
       "number": 257,
@@ -6683,7 +7439,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1464874845i/30334134.jpg",
+      "pageCount": 362,
+      "description": "Michael Lewis tells the story of psychologists Daniel Kahneman and Amos Tversky's friendship and collaboration, showing how their experiments changed how researchers understand judgment under uncertainty."
     },
     {
       "number": 258,
@@ -6701,7 +7460,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1999"
+      "datePublished": "1999",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1385056921i/23801.jpg",
+      "pageCount": 304,
+      "description": "G. Richard Shell presents a framework for preparing and conducting negotiations. He explains how personal style, leverage, expectations, and the relationship between parties shape the choices available."
     },
     {
       "number": 259,
@@ -6719,7 +7481,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1317793681i/10587120.jpg",
+      "pageCount": 324,
+      "description": "Bill O'Reilly and Martin Dugard tell the story of Abraham Lincoln's assassination against the backdrop of a country emerging from the Civil War, including the manhunt and political aftermath."
     },
     {
       "number": 260,
@@ -6737,7 +7502,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1393447357i/13586932.jpg",
+      "pageCount": 251,
+      "description": "William Thorndike profiles eight chief executives who approached capital allocation differently from their peers. He examines how they weighed acquisitions, share repurchases, debt, and reinvestment against one another."
     },
     {
       "number": 261,
@@ -6755,7 +7523,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1468786733i/29430724.jpg",
+      "pageCount": 240,
+      "description": "Farida Khalaf recounts her experience as a Yazidi teenager captured by ISIS, her escape, and the challenges of rebuilding her life. Andrea C. Hoffmann helped tell her story."
     },
     {
       "number": 262,
@@ -6773,7 +7544,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1453082998i/28592458.jpg",
+      "pageCount": 526,
+      "description": "Russell Napier revisits four major U.S. stock-market bottoms, using contemporary accounts to examine what investors could see at the time and which signals hindsight makes look clearer."
     },
     {
       "number": 263,
@@ -6791,7 +7565,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1980"
+      "datePublished": "1980",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1344390036i/12131153.jpg",
+      "pageCount": 384,
+      "description": "Adele Faber and Elaine Mazlish offer alternatives to lectures and punishment, showing how to acknowledge a child's feelings, set limits, and invite cooperation without giving up adult responsibility."
     },
     {
       "number": 264,
@@ -6809,7 +7586,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1476029381i/29430757.jpg",
+      "pageCount": 464,
+      "description": "Tim Marshall uses maps to show how mountains, rivers, coastlines, and access to trade routes have shaped the choices and constraints of governments around the world."
     },
     {
       "number": 265,
@@ -6827,7 +7607,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1389103994i/18594642.jpg",
+      "pageCount": 379,
+      "description": "Charles Duhigg uses stories from business, sports, and everyday life to explain how cues and rewards sustain routines and how changing the routine can reshape a habit."
     },
     {
       "number": 266,
@@ -6845,7 +7628,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1973"
+      "datePublished": "1973",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1442952924i/900892.jpg",
+      "pageCount": 464,
+      "description": "Burton Malkiel reviews market bubbles and popular stock-picking approaches before making the case for low-cost diversification and matching an investment portfolio to one's time horizon and tolerance for risk."
     },
     {
       "number": 267,
@@ -6863,7 +7649,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2006"
+      "datePublished": "2006",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1436227012i/40745.jpg",
+      "pageCount": 276,
+      "description": "Carol Dweck contrasts seeing ability as fixed with seeing it as something that can develop. She traces how those beliefs can shape responses to setbacks in school, work, and sports."
     },
     {
       "number": 268,
@@ -6881,7 +7670,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1351663820i/464415.jpg",
+      "pageCount": 208,
+      "description": "David Moss introduces the core measures of an economy, including output, prices, and trade flows, and shows how they connect to decisions about fiscal and monetary policy."
     },
     {
       "number": 269,
@@ -6899,7 +7691,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1992"
+      "datePublished": "1992",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348423991i/944267.jpg",
+      "pageCount": 314,
+      "description": "Henry Cloud and John Townsend draw on Christian teaching and counseling examples to explain why healthy limits matter, and how to set them with family, friends, and coworkers."
     },
     {
       "number": 270,
@@ -6917,7 +7712,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1635827409i/20342617.jpg",
+      "pageCount": 336,
+      "description": "Bryan Stevenson recounts his work representing people facing harsh sentences, including Walter McMillian, and uses their cases to examine racial bias and unequal access to legal protection."
     },
     {
       "number": 271,
@@ -6935,7 +7733,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2001"
+      "datePublished": "2001",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1546097703i/76865.jpg",
+      "pageCount": 300,
+      "description": "Jim Collins compares companies that sustained improved performance with peers that did not, drawing out patterns in leadership, hiring, and decisions about what a business should focus on."
     },
     {
       "number": 272,
@@ -6953,7 +7754,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1997"
+      "datePublished": "1997",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631501298i/1898.jpg",
+      "pageCount": 368,
+      "description": "Reporting from the 1996 Everest expedition he joined, Jon Krakauer recounts the climb and its aftermath, reflecting on judgment under extreme conditions and the commercialization of high-altitude mountaineering."
     },
     {
       "number": 273,
@@ -6971,7 +7775,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1400878673i/20549458.jpg",
+      "pageCount": 286,
+      "description": "Eric Schmidt and Jonathan Rosenberg explain how Google approached hiring, decision-making, and product development. They argue that fast-moving technology businesses benefit from giving skilled employees room to experiment."
     },
     {
       "number": 274,
@@ -6989,7 +7796,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1776"
+      "datePublished": "1776",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1477884896i/670078.jpg",
+      "pageCount": 64,
+      "description": "Thomas Paine makes the case for American independence, attacking hereditary monarchy and arguing that the colonies could govern themselves rather than seeking reconciliation with the British Crown."
     },
     {
       "number": 275,
@@ -7007,7 +7817,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2016"
+      "datePublished": "2016",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444889282i/25986958.jpg",
+      "pageCount": 224,
+      "description": "Educator Maya Thiagarajan compares parenting and schooling across Asian and Western contexts, asking what families can borrow from each approach to discipline, academic practice, reading, and independence."
     },
     {
       "number": 276,
@@ -7025,7 +7838,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1791"
+      "datePublished": "1791",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1463951925i/26245270.jpg",
+      "pageCount": 192,
+      "description": "Benjamin Franklin recalls his rise from apprentice printer to public figure, describing the habits, relationships, and civic projects that shaped his life in colonial America."
     },
     {
       "number": 277,
@@ -7043,7 +7859,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1972"
+      "datePublished": "1972",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1340738863i/12816644.jpg",
+      "pageCount": 288,
+      "description": "Adele Faber and Elaine Mazlish show parents how to hear both sides of a sibling conflict without comparing children, assigning them roles, or rushing to impose a solution."
     },
     {
       "number": 278,
@@ -7061,7 +7880,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2002"
+      "datePublished": "2002",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347968540i/213743.jpg",
+      "pageCount": 226,
+      "description": "The Dalai Lama introduces Buddhist practices for cultivating ethical conduct, concentration, and wisdom, connecting meditation and compassion with the choices people face in ordinary life."
     },
     {
       "number": 279,
@@ -7079,7 +7901,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1993"
+      "datePublished": "1993",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328335450i/6646695.jpg",
+      "pageCount": 123,
+      "description": "Al Ries and Jack Trout use brand examples to argue that marketing depends on what customers associate with a product, not just what the product does."
     },
     {
       "number": 280,
@@ -7097,7 +7922,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631792766i/17660462.jpg",
+      "pageCount": 384,
+      "description": "Brad Stone traces Amazon's growth from an online bookstore into a retail and technology company, examining how Jeff Bezos's priorities shaped its strategy and demanding workplace culture."
     },
     {
       "number": 281,
@@ -7115,7 +7943,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1955"
+      "datePublished": "1955",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1384802830i/18619363.jpg",
+      "pageCount": 226,
+      "description": "John Kenneth Galbraith chronicles the speculative boom before the 1929 stock-market crash, showing how easy credit, investment trusts, and public confidence helped sustain rising prices."
     },
     {
       "number": 282,
@@ -7133,7 +7964,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1360651448i/17347576.jpg",
+      "pageCount": 296,
+      "description": "Former Yale president Richard Levin reflects on university leadership in a collection of speeches and essays that considers the responsibilities of higher education both on campus and beyond it."
     },
     {
       "number": 283,
@@ -7151,7 +7985,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1421380125i/20322188.jpg",
+      "pageCount": 81,
+      "description": "Peter Bevelin organizes ideas from Warren Buffett into lessons on valuing businesses, allocating capital, and working with managers. The focus is on principles rather than stock tips."
     },
     {
       "number": 284,
@@ -7169,7 +8006,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1518291452i/25541028.jpg",
+      "pageCount": 392,
+      "description": "Ashlee Vance traces Elon Musk's path from his early internet ventures to Tesla and SpaceX, exploring the ambitions, setbacks, and management demands behind those companies."
     },
     {
       "number": 285,
@@ -7187,7 +8027,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2000"
+      "datePublished": "2000",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1458496315i/19100478.jpg",
+      "pageCount": 224,
+      "description": "L. J. Rittenhouse takes a close look at Buffett's 2008 Berkshire Hathaway shareholder letter, drawing out lessons on corporate candor, investing through uncertainty, and judging management."
     },
     {
       "number": 286,
@@ -7205,7 +8048,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1435684424i/23995360.jpg",
+      "pageCount": 352,
+      "description": "Philip Tetlock and Dan Gardner draw on forecasting tournaments to show how people can improve their predictions by assigning probabilities, updating them with evidence, and tracking the results."
     },
     {
       "number": 287,
@@ -7223,7 +8069,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1994"
+      "datePublished": "1994",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388337203i/369704.jpg",
+      "pageCount": 336,
+      "description": "In extended interviews, George Soros discusses his investment career and philanthropy, explaining how his idea of reflexivity links investors' beliefs to changes in the markets they observe."
     },
     {
       "number": 288,
@@ -7241,7 +8090,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1320559286i/10353369.jpg",
+      "pageCount": 192,
+      "description": "Daniel Siegel and Tina Payne Bryson connect children's emotional development with everyday parenting, offering ways to respond to distress and help children make sense of what they feel."
     },
     {
       "number": 289,
@@ -7259,7 +8111,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1984"
+      "datePublished": "1984",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1391026083i/28815.jpg",
+      "pageCount": 320,
+      "description": "Robert Cialdini explains how cues such as reciprocity, authority, and social proof shape decisions, using research and field observations to show why people say yes."
     },
     {
       "number": 290,
@@ -7277,7 +8132,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347629766i/12887849.jpg",
+      "pageCount": 384,
+      "description": "Michael Shearn gives investors a checklist for researching how a company makes money, whether its advantages can last, and how management's decisions affect shareholders."
     },
     {
       "number": 291,
@@ -7295,7 +8153,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2004"
+      "datePublished": "2004",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388373561i/587906.jpg",
+      "pageCount": 279,
+      "description": "John Gribbin explores how simple laws can produce complex behavior, using examples from chaos theory, physical systems, and living things to show how order and unpredictability coexist."
     },
     {
       "number": 292,
@@ -7313,7 +8174,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630663027i/18050143.jpg",
+      "pageCount": 195,
+      "description": "Peter Thiel and Blake Masters argue that startups create value by doing something genuinely new, and examine how founders can choose a market, build durable advantages, and reach customers."
     },
     {
       "number": 293,
@@ -7331,7 +8195,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2003"
+      "datePublished": "2003",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1330087550i/1995421.jpg",
+      "pageCount": 318,
+      "description": "Peter Bevelin draws on Darwin, Charlie Munger, and ideas from several disciplines to examine common errors in judgment and how mental models can help people think through decisions."
     },
     {
       "number": 294,
@@ -7349,7 +8216,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2009"
+      "datePublished": "2009",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1363435222i/7823407.jpg",
+      "pageCount": 215,
+      "description": "Atul Gawande uses examples from surgery, aviation, and construction to show why experts still miss routine steps, and how well-designed checklists can improve coordination under pressure."
     },
     {
       "number": 295,
@@ -7367,7 +8237,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2014"
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1407108257i/20308712.jpg",
+      "pageCount": 240,
+      "description": "Tobias Carlisle examines why deeply discounted companies can attract value investors and shareholder activists, connecting valuation measures with attempts to change how companies use their capital."
     },
     {
       "number": 296,
@@ -7385,7 +8258,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1987"
+      "datePublished": "1987",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348656483i/384312.jpg",
+      "pageCount": 176,
+      "description": "William Hart introduces Vipassana as taught by S. N. Goenka, explaining the role of ethical conduct, concentration, and observation of bodily sensations in cultivating insight."
     },
     {
       "number": 297,
@@ -7403,7 +8279,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1992"
+      "datePublished": "1992",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441601125i/762464.jpg",
+      "pageCount": 336,
+      "description": "Peter Lynch revisits investments from his years managing the Magellan Fund to explain how he found ideas, assessed companies, and kept track of the reasons he owned them."
     },
     {
       "number": 298,
@@ -7421,7 +8300,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1940"
+      "datePublished": "1940",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347439061i/288897.jpg",
+      "pageCount": 208,
+      "description": "Fred Schwed satirizes Wall Street's brokers, traders, and forecasters, exposing a recurring tension between what is good for clients and what makes money for the people advising them."
     },
     {
       "number": 299,
@@ -7439,7 +8321,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2001"
+      "datePublished": "2001",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388180506i/38315.jpg",
+      "pageCount": 368,
+      "description": "Nassim Nicholas Taleb uses trading and everyday examples to show how readily people confuse luck with skill, especially when they see the winners but not those who failed."
     },
     {
       "number": 300,
@@ -7457,7 +8342,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348397622i/9373991.jpg",
+      "pageCount": 208,
+      "description": "Brian Bares explains how endowments and foundations can invest in smaller public companies, covering the research opportunities as well as liquidity and capacity constraints that institutions face."
     },
     {
       "number": 301,
@@ -7475,7 +8363,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2000"
+      "datePublished": "2000",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1416181189i/23528923.jpg",
+      "pageCount": 392,
+      "description": "Robert Shiller examines how stories, social feedback, and economic conditions can push asset prices away from fundamentals, using historical evidence to explain how speculative bubbles develop."
     },
     {
       "number": 302,
@@ -7493,7 +8384,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1316639619i/11226842.jpg",
+      "pageCount": 236,
+      "description": "Pamela Meyer explores deception in conversations and workplaces, illustrating how to ask better questions and pay attention to context rather than putting faith in any single gesture or phrase."
     },
     {
       "number": 303,
@@ -7511,7 +8405,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1957"
+      "datePublished": "1957",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1385306398i/25574.jpg",
+      "pageCount": 320,
+      "description": "Philip Fisher explains how investors can research growth companies by speaking with people who know the business, examining management quality, and looking beyond the latest financial statements."
     },
     {
       "number": 304,
@@ -7529,7 +8426,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1997"
+      "datePublished": "1997",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441536672i/116184.jpg",
+      "pageCount": 285,
+      "description": "Joel Greenblatt introduces special-situation investing through examples such as corporate spin-offs and restructurings, explaining why these transactions can leave investors overlooking or mispricing parts of a business."
     },
     {
       "number": 305,
@@ -7547,7 +8447,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2007"
+      "datePublished": "2007",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348120206i/8247775.jpg",
+      "pageCount": 208,
+      "description": "Joel Greenblatt presents a stock-ranking method that combines a measure of business profitability with a measure of cheapness, and explains why sticking with a simple strategy can be difficult."
     },
     {
       "number": 306,
@@ -7565,7 +8468,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1988"
+      "datePublished": "1988",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444850522i/762462.jpg",
+      "pageCount": 304,
+      "description": "Peter Lynch argues that ordinary investors can spot promising companies through everyday experience, then shows why those observations need to be tested against earnings, debt, and valuation."
     },
     {
       "number": 307,
@@ -7583,7 +8489,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2001"
+      "datePublished": "2001",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347980603i/293636.jpg",
+      "pageCount": 311,
+      "description": "Bruce Greenwald and his coauthors trace the development of value investing and explain how to assess a company's worth using its assets, earning power, and prospects for profitable growth."
     },
     {
       "number": 308,
@@ -7601,7 +8510,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2013"
+      "datePublished": "2013",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1384736720i/17079639.jpg",
+      "pageCount": 336,
+      "description": "Stephen Horan and his coauthors compare approaches used by value investors, showing how different techniques for estimating a business's worth can inform stock selection and portfolio decisions."
     },
     {
       "number": 309,
@@ -7619,7 +8531,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2010"
+      "datePublished": "2010",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348927776i/8032112.jpg",
+      "pageCount": 291,
+      "description": "Michael Lewis follows investors who questioned the U.S. mortgage boom, showing how subprime loans were turned into complex securities and why much of Wall Street underestimated the risk."
     },
     {
       "number": 310,
@@ -7637,7 +8552,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2008"
+      "datePublished": "2008",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347928586i/6554875.jpg",
+      "pageCount": 349,
+      "description": "Dan Ariely describes behavioral experiments on choices about prices, incentives, and honesty to argue that people depart from rational decision-making in ways that often follow recognizable patterns."
     },
     {
       "number": 311,
@@ -7655,7 +8573,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2015"
+      "datePublished": "2015",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1405924490i/20696027.jpg",
+      "pageCount": 224,
+      "description": "Guy Spier recounts how his investment practice changed as he reconsidered his professional incentives, working environment, and habits, drawing lessons from Warren Buffett and his own mistakes."
     },
     {
       "number": 312,
@@ -7673,7 +8594,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348246485i/10580945.jpg",
+      "pageCount": 256,
+      "description": "Aswath Damodaran introduces ways to estimate a company's value from its expected cash flows or comparable firms, and explains how the approach can differ across stages of a business's life."
     },
     {
       "number": 313,
@@ -7691,7 +8615,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "2012"
+      "datePublished": "2012",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1345140205i/13838197.jpg",
+      "pageCount": 384,
+      "description": "John Bogle argues that short-term speculation and high costs have crowded out long-term investing, using examples from the fund industry to make the case for simpler portfolios."
     },
     {
       "number": 314,
@@ -7709,7 +8636,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1999"
+      "datePublished": "1999",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1394360571i/8123161.jpg",
+      "pageCount": 256,
+      "description": "Robert Hagstrom examines Buffett's approach to concentrated investing, explaining why it depends on understanding a few businesses deeply, weighing uncertainty, and holding through stretches of market volatility."
     },
     {
       "number": 315,
@@ -7727,7 +8657,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1949"
+      "datePublished": "1949",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1409602421i/106835.jpg",
+      "pageCount": 623,
+      "description": "Benjamin Graham distinguishes investment from speculation and explains why price discipline, a margin of safety, and control of one's own reactions matter when markets rise or fall."
     },
     {
       "number": 316,
@@ -7745,7 +8678,10 @@
         "status": "coming-soon"
       },
       "mapStatus": "coming-soon",
-      "datePublished": "1934"
+      "datePublished": "1934",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1391275632i/3540782.jpg",
+      "pageCount": 700,
+      "description": "Benjamin Graham and David Dodd lay out how to analyze bonds and stocks through financial statements, earning power, and asset values, emphasizing the protection offered by a margin of safety."
     }
   ]
 }
