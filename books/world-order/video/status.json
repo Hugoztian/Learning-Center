@@ -1,0 +1,72 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "4 episodes · 57:02",
+  "poster": "poster.jpg",
+  "posterAlt": "World Order learning series title card with the study-guide cover",
+  "note": "Four narrated learning videos with English captions, one for each region in the book.",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "ep1",
+      "title": "Westphalia",
+      "chapters": "Introduction, Chapters 1–2",
+      "anchor": "#ep1",
+      "file": "episode-1.mp4",
+      "captions": "episode-1.vtt",
+      "length": "14:34",
+      "duration": "14:34",
+      "ready": true,
+      "status": "ready",
+      "summary": "How the Thirty Years’ War produced the Westphalian rules, why Vienna worked, and why 1914 did not.",
+      "hook": "How the Thirty Years’ War produced the Westphalian rules, why Vienna worked, and why 1914 did not."
+    },
+    {
+      "n": 2,
+      "id": "ep2",
+      "title": "A World in Disorder",
+      "chapters": "Chapters 3–4",
+      "anchor": "#ep2",
+      "file": "episode-2.mp4",
+      "captions": "episode-2.vtt",
+      "length": "14:09",
+      "duration": "14:09",
+      "ready": true,
+      "status": "ready",
+      "summary": "Rival ideas of order in the Middle East: classical Islam, Islamism, the decline of the state, and Iran’s choice.",
+      "hook": "Rival ideas of order in the Middle East: classical Islam, Islamism, the decline of the state, and Iran’s choice."
+    },
+    {
+      "n": 3,
+      "id": "ep3",
+      "title": "Asia’s Many Orders",
+      "chapters": "Chapters 5–6",
+      "anchor": "#ep3",
+      "file": "episode-3.mp4",
+      "captions": "episode-3.vtt",
+      "length": "13:58",
+      "duration": "13:58",
+      "ready": true,
+      "status": "ready",
+      "summary": "Why Asia balances power without shared legitimacy, from Japan and India to China’s return.",
+      "hook": "Why Asia balances power without shared legitimacy, from Japan and India to China’s return."
+    },
+    {
+      "n": 4,
+      "id": "ep4",
+      "title": "Acting for All Mankind",
+      "chapters": "Chapters 7–9, Conclusion",
+      "anchor": "#ep4",
+      "file": "episode-4.mp4",
+      "captions": "episode-4.vtt",
+      "length": "14:21",
+      "duration": "14:21",
+      "ready": true,
+      "status": "ready",
+      "summary": "America’s universal mission, Roosevelt vs Wilson, the Cold War, technology, and Kissinger’s conclusion.",
+      "hook": "America’s universal mission, Roosevelt vs Wilson, the Cold War, technology, and Kissinger’s conclusion."
+    }
+  ]
+}

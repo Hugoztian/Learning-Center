@@ -1,0 +1,282 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "World Order knowledge map for assets/viz.js. Six branches: the two pillars of order, four regional concepts of order, and technology and the future. Click any node to jump to its part of the guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "World",
+   "Order"
+  ],
+  "title": "World Order",
+  "chip": "Intro + 9 chapters + Conclusion",
+  "anchor": "#overview",
+  "explain": "Henry Kissinger’s 2014 survey of how Europe, the Islamic world, Asia and America each imagined a just order, and what that means for peace today.",
+  "example": "“There has never been a true world order.”"
+ },
+ "pillars": [
+  {
+   "id": "pillars",
+   "label": [
+    "Two pillars",
+    "of order"
+   ],
+   "title": "Two Pillars of Order",
+   "chip": "Episode 1",
+   "anchor": "#ep1",
+   "side": "left",
+   "explain": "Every order rests on legitimacy (agreed rules) and a balance of power (the means to enforce restraint).",
+   "example": "Truman was proudest of defeating America’s enemies and then bringing them back into the community of nations.",
+   "link": "Episode 1 · Introduction",
+   "children": [
+    {
+     "id": "levels",
+     "label": "World, international, regional",
+     "title": "World, international, regional",
+     "explain": "A world order is a civilization’s idea of justice applied to the globe; international and regional orders apply it to smaller areas.",
+     "example": "Europe after 1815 was a regional order; no single order has ever covered the world.",
+     "link": "Episode 1 · Introduction"
+    },
+    {
+     "id": "legit",
+     "label": "Legitimacy",
+     "title": "Legitimacy",
+     "explain": "A commonly accepted set of rules defining permissible action. Without power behind it, it invites challenge.",
+     "example": "A residents’ association with rules but no one willing to enforce them.",
+     "link": "Episode 1 · Introduction"
+    },
+    {
+     "id": "balance",
+     "label": "Balance of power",
+     "title": "Balance of power",
+     "explain": "An equilibrium in which no state can dominate because others will combine against it. Without legitimacy, it invites tests of strength.",
+     "example": "Coalitions against Louis XIV and Napoleon.",
+     "link": "Episode 1 · Introduction"
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "label": [
+    "Europe’s",
+    "rules"
+   ],
+   "title": "Europe: The Westphalian Order",
+   "chip": "Episode 1",
+   "anchor": "#ep1",
+   "side": "left",
+   "explain": "After the Thirty Years’ War, Europe turned its fragmentation into a system of sovereign equals that share rules, not values.",
+   "example": "Catholic France funded Protestant armies to keep Central Europe divided.",
+   "link": "Episode 1 · Chapters 1–2",
+   "children": [
+    {
+     "id": "westphalia",
+     "label": "Westphalia, 1648",
+     "title": "Westphalia, 1648",
+     "explain": "In Kissinger’s reading: sovereign equality, non-intervention, permanent diplomacy and a balance of power. Many historians say these norms took shape gradually after 1648.",
+     "example": "Neighbours who disagree about everything but agree on quiet hours.",
+     "link": "Episode 1 · Chapters 1–2"
+    },
+    {
+     "id": "raison",
+     "label": "Raison d’état",
+     "title": "Raison d’état",
+     "explain": "Richelieu’s principle that the state’s lasting interest outranks faith and dynasty.",
+     "example": "A company partnering with a rival to stop one giant dominating.",
+     "link": "Episode 1 · Chapters 1–2"
+    },
+    {
+     "id": "vienna",
+     "label": "Vienna, 1815",
+     "title": "Vienna, 1815",
+     "explain": "Balance plus shared legitimacy: wars continued (Crimea, Italian and German unification), but none involved all the great powers until 1914.",
+     "example": "Five great powers checking each other while meeting regularly to manage crises.",
+     "link": "Episode 1 · Chapters 1–2"
+    },
+    {
+     "id": "rigid",
+     "label": "Rigid alliances, 1914",
+     "title": "Rigid alliances, 1914",
+     "explain": "When calculation replaced shared values and alliances hardened, a regional crisis became a world war.",
+     "example": "Friends who promise to back each other in every quarrel, no matter what.",
+     "link": "Episode 1 · Chapters 1–2"
+    }
+   ]
+  },
+  {
+   "id": "mideast",
+   "label": [
+    "Middle",
+    "East"
+   ],
+   "title": "The Middle East: A World in Disorder",
+   "chip": "Episode 2",
+   "anchor": "#ep2",
+   "side": "left",
+   "explain": "Here rival ideas of order collide most directly, and states themselves have weakened.",
+   "example": "Iran holds a UN seat while backing militias abroad.",
+   "link": "Episode 2 · Chapters 3–4",
+   "children": [
+    {
+     "id": "realm",
+     "label": "Realm of Islam / realm of war",
+     "title": "Realm of Islam / realm of war",
+     "explain": "Classical jurisprudence divided the world in two and allowed truces rather than permanent equality.",
+     "example": "Truces, not treaties of equals.",
+     "link": "Episode 2 · Chapters 3–4"
+    },
+    {
+     "id": "islamism",
+     "label": "Islamism’s challenge",
+     "title": "Islamism’s challenge",
+     "explain": "Revolutionary movements that reject the state system itself rather than seeking a better place in it.",
+     "example": "Not a better seat at the table; a different table.",
+     "link": "Episode 2 · Chapters 3–4"
+    },
+    {
+     "id": "decline",
+     "label": "Decline of the state",
+     "title": "Decline of the state",
+     "explain": "After 2011, Syria, Iraq, Libya and Yemen fragmented, and a balance needs states to balance.",
+     "example": "No state, no signature, no order.",
+     "link": "Episode 2 · Chapters 3–4"
+    },
+    {
+     "id": "cause",
+     "label": "Country or cause",
+     "title": "Country or cause",
+     "explain": "Iran combines ancient statecraft with revolutionary ideology and must choose which it is.",
+     "example": "A partner who signs your agreements but calls the whole framework illegitimate.",
+     "link": "Episode 2 · Chapters 3–4"
+    }
+   ]
+  },
+  {
+   "id": "asia",
+   "label": [
+    "Asia’s",
+    "many orders"
+   ],
+   "title": "Asia: Many Orders",
+   "chip": "Episode 3",
+   "anchor": "#ep3",
+   "side": "right",
+   "explain": "“Asia” is a Western label for many civilizations that now balance power without shared legitimacy.",
+   "example": "Asia today looks more like Europe before 1914 than after 1815.",
+   "link": "Episode 3 · Chapters 5–6",
+   "children": [
+    {
+     "id": "asiabal",
+     "label": "Balance without legitimacy",
+     "title": "Balance without legitimacy",
+     "explain": "Japan, India and China act as sovereign states, but without the shared values or balancer of 19th-century Europe.",
+     "example": "Rivals in one market with no trade association.",
+     "link": "Episode 3 · Chapters 5–6"
+    },
+    {
+     "id": "tianxia",
+     "label": "All Under Heaven",
+     "title": "All Under Heaven",
+     "explain": "China’s traditional order put the emperor at the centre of civilization, with tributaries rather than equals.",
+     "example": "China had no foreign ministry until the 1860s.",
+     "link": "Episode 3 · Chapters 5–6"
+    },
+    {
+     "id": "humiliation",
+     "label": "Century of humiliation",
+     "title": "Century of humiliation",
+     "explain": "From Macartney’s rebuff (1793) through the Opium Wars to 1949, a memory that still shapes China’s view of Western rules.",
+     "example": "“We need nothing from you,” then the Opium War.",
+     "link": "Episode 3 · Chapters 5–6"
+    },
+    {
+     "id": "rising",
+     "label": "Rising vs established power",
+     "title": "Rising vs established power",
+     "explain": "Ten of fifteen such cases ended in war; Kissinger argues the pattern can be broken by balance plus partnership.",
+     "example": "A fast-growing start-up and the market leader learning to coexist.",
+     "link": "Episode 3 · Chapters 5–6"
+    }
+   ]
+  },
+  {
+   "id": "america",
+   "label": [
+    "America’s",
+    "mission"
+   ],
+   "title": "America: Acting for All Mankind",
+   "chip": "Episode 4",
+   "anchor": "#ep4",
+   "side": "right",
+   "explain": "The only great power founded on the belief that its principles apply to everyone: a strength and a trap.",
+   "example": "A city upon a hill that wants the whole world to see it.",
+   "link": "Episode 4 · Chapters 7–8",
+   "children": [
+    {
+     "id": "exceptional",
+     "label": "American exceptionalism",
+     "title": "American exceptionalism",
+     "explain": "The conviction that America’s values are universal, bringing energy, generosity and impatience.",
+     "example": "Winthrop’s “city upon a hill”, 1630.",
+     "link": "Episode 4 · Chapters 7–8"
+    },
+    {
+     "id": "trw",
+     "label": "Roosevelt vs Wilson",
+     "title": "Roosevelt vs Wilson",
+     "explain": "Theodore Roosevelt weighed power and balance; Wilson gave America its moral vocabulary of self-determination.",
+     "example": "Roosevelt mediated the Russo-Japanese War at Portsmouth, 1905.",
+     "link": "Episode 4 · Chapters 7–8"
+    },
+    {
+     "id": "purpose",
+     "label": "The purpose and the possible",
+     "title": "The purpose and the possible",
+     "explain": "Strategy must match purpose with capacity and national consensus. Five questions test any plan.",
+     "example": "What do we prevent alone, achieve alone, do only with allies, refuse, and believe?",
+     "link": "Episode 4 · Chapters 7–8"
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "label": [
+    "Technology &",
+    "the future"
+   ],
+   "title": "Technology and World Order in Our Time",
+   "chip": "Episode 4",
+   "anchor": "#ep4",
+   "side": "right",
+   "explain": "Nuclear, cyber and digital technologies raise the stakes and shrink the time for judgment.",
+   "example": "Information is not knowledge; knowledge is not wisdom.",
+   "link": "Episode 4 · Chapter 9 and Conclusion",
+   "children": [
+    {
+     "id": "tech",
+     "label": "Technology and judgment",
+     "title": "Technology and judgment",
+     "explain": "Proliferation and cyber weapons strain the old rules (UN reports now say international law applies online; how it applies is the open question), and constant information can crowd out reflection.",
+     "example": "A cyberattack that cannot be clearly attributed.",
+     "link": "Episode 4 · Chapter 9 and Conclusion"
+    },
+    {
+     "id": "linked",
+     "label": "Linked regional orders",
+     "title": "Linked regional orders",
+     "explain": "Build order region by region and link the regions through shared restraint.",
+     "example": "Order must be cultivated, not imposed.",
+     "link": "Episode 4 · Chapter 9 and Conclusion"
+    },
+    {
+     "id": "critics",
+     "label": "Read it critically",
+     "title": "Read it critically",
+     "explain": "Critics note gaps (Africa, Latin America), broad generalizations about civilizations, and the author’s own record in office.",
+     "example": "Weigh the argument and the arguer separately.",
+     "link": "Episode 4 · Chapter 9 and Conclusion"
+    }
+   ]
+  }
+ ]
+}
