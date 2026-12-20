@@ -37,6 +37,12 @@
 #view-stats .monthly-books { display:block !important; box-sizing:border-box; width:100% !important; max-width:100% !important; margin-inline:0 !important; }
 #view-stats #readLine { width:100%; min-width:0; }
 </style>
+<style>
+#bookSortField { font:inherit; color:inherit; background:transparent; border:1px solid currentColor; border-radius:.45rem; padding:.23rem .34rem; }
+#bookSortField option { color:CanvasText; background:Canvas; }
+#bookSortDirection { white-space:nowrap; }
+.books-pop-item { grid-template-columns:minmax(0,1fr)!important; }
+</style>
 </head>
 <body data-page="hub">
 <header class="topbar"><div class="wrap wide">
@@ -71,7 +77,7 @@
       </div>
       <div class="catpills" id="catpills" role="group" aria-label="Category filter"></div>
     </div>
-    <div class="results-line"><span id="resultsCount"></span><div style="margin-inline-start:auto;display:flex;align-items:center;gap:.65rem;flex-wrap:wrap"><div class="seg"><button type="button" id="guideReadyFilter" aria-pressed="false">Guide Ready</button></div><button class="linkbtn" type="button" id="clearFilters" hidden>Clear filters</button></div></div>
+    <div class="results-line"><span id="resultsCount"></span><div style="margin-inline-start:auto;display:flex;align-items:center;gap:.65rem;flex-wrap:wrap"><label for="bookSortField" style="display:flex;align-items:center;gap:.35rem">Sort by <select id="bookSortField"><option value="read">Read date</option><option value="title">Title</option><option value="published">Publication date</option></select></label><button class="linkbtn" type="button" id="bookSortDirection" aria-label="Reverse sort order. Current order: Newest first">Newest first</button><div class="seg"><button type="button" id="guideReadyFilter" aria-pressed="false">Guide Ready</button></div><button class="linkbtn" type="button" id="clearFilters" hidden>Clear filters</button></div></div>
     <div class="grid" id="grid"><noscript>Please enable JavaScript to load the library, or open <a href="books/thinking-in-systems/">Thinking in Systems</a>.</noscript></div>
     <div class="addhint" id="addHint" hidden><span>＋</span><span><b>Add next book:</b> add an entry to <code>data/books.json</code> and a folder under <code>books/</code> — see README.</span></div>
   </div>
@@ -98,6 +104,6 @@
   <span>Learning notes, not a substitute for the original books.</span>
 </div></footer>
 <script src="assets/site.js"></script>
-<script src="assets/hub.js?v=date-read-guide-ready-20261220"></script>
+<script src="assets/hub.js?v=library-sort-20261220"></script>
 </body>
 </html>
