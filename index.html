@@ -64,14 +64,14 @@
     <div class="filters" aria-label="Filter books">
       <div class="filter-row">
         <label class="searchbox"><input id="search" type="search" placeholder="Search title, author, description, category, memory hooks…" aria-label="Search books" autocomplete="off"></label>
-        <div class="seg" role="group" aria-label="Video filter">
-          <button type="button" data-video="all" aria-pressed="true">All</button>
-          <button type="button" data-video="ready" aria-pressed="false">Video Ready</button>
+        <div class="seg" role="group" aria-label="Learning resources filter">
+          <button type="button" data-resource="all" aria-pressed="true">All</button>
+          <button type="button" data-resource="video" aria-pressed="false">Video Ready</button>
         </div>
       </div>
       <div class="catpills" id="catpills" role="group" aria-label="Category filter"></div>
     </div>
-    <div class="results-line"><span id="resultsCount"></span><button class="linkbtn" type="button" id="clearFilters" hidden>Clear filters</button></div>
+    <div class="results-line"><span id="resultsCount"></span><div style="margin-inline-start:auto;display:flex;align-items:center;gap:.65rem;flex-wrap:wrap"><div class="seg"><button type="button" id="guideReadyFilter" aria-pressed="false">Guide Ready</button></div><button class="linkbtn" type="button" id="clearFilters" hidden>Clear filters</button></div></div>
     <div class="grid" id="grid"><noscript>Please enable JavaScript to load the library, or open <a href="books/thinking-in-systems/">Thinking in Systems</a>.</noscript></div>
     <div class="addhint" id="addHint" hidden><span>＋</span><span><b>Add next book:</b> add an entry to <code>data/books.json</code> and a folder under <code>books/</code> — see README.</span></div>
   </div>
@@ -98,6 +98,6 @@
   <span>Learning notes, not a substitute for the original books.</span>
 </div></footer>
 <script src="assets/site.js"></script>
-<script src="assets/hub.js?v=aligned-stats-20261220"></script>
+<script src="assets/hub.js?v=date-read-guide-ready-20261220"></script>
 </body>
 </html>
