@@ -8920,6 +8920,130 @@
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1391275632i/3540782.jpg",
       "pageCount": 700,
       "description": "Benjamin Graham and David Dodd lay out how to analyze bonds and stocks through financial statements, earning power, and asset values, emphasizing the protection offered by a margin of safety."
+    },
+    {
+      "number": 317,
+      "slug": "a-true-history-of-the-united-states",
+      "title": "A True History of the United States",
+      "author": "Daniel A. Sjursen",
+      "description": "A study companion to Daniel Sjursen’s critical history of the United States. Eight episodes follow the tension between democratic ideals and the institutions that shaped whose freedom, power, and rights counted.",
+      "categories": [
+        "history"
+      ],
+      "href": "books/a-true-history-of-the-united-states/",
+      "cover": "books/a-true-history-of-the-united-states/cover.jpg",
+      "coverStyle": "teal",
+      "status": "available",
+      "guideStatus": "ready",
+      "chapters": 37,
+      "chaptersLabel": "Preface + 37 chapters + Epilogue",
+      "datePublished": "2021",
+      "pageCount": 688,
+      "map": "books/a-true-history-of-the-united-states/#knowledge-map",
+      "video": {
+        "status": "ready",
+        "length": "8 eps · 1:32:16"
+      },
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Original Sin",
+          "ready": true,
+          "duration": "11:11"
+        },
+        {
+          "num": 2,
+          "title": "Patriots or Insurgents?",
+          "ready": true,
+          "duration": "12:52"
+        },
+        {
+          "num": 3,
+          "title": "A Republic on the Edge",
+          "ready": true,
+          "duration": "11:19"
+        },
+        {
+          "num": 4,
+          "title": "White Men’s Democracy",
+          "ready": true,
+          "duration": "11:32"
+        },
+        {
+          "num": 5,
+          "title": "Frontier, Factory and Empire",
+          "ready": true,
+          "duration": "11:19"
+        },
+        {
+          "num": 6,
+          "title": "The Good War and the Cold War",
+          "ready": true,
+          "duration": "12:33"
+        },
+        {
+          "num": 7,
+          "title": "Vietnam, Civil Rights and the Turn to the Right",
+          "ready": true,
+          "duration": "10:08"
+        },
+        {
+          "num": 8,
+          "title": "Forever War",
+          "ready": true,
+          "duration": "11:22"
+        }
+      ],
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Original Sin",
+          "hook": "Whose freedom did colonial institutions protect?",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 2,
+          "label": "Patriots or Insurgents?",
+          "hook": "Independence answers who rules from abroad, not who rules at home.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 3,
+          "label": "A Republic on the Edge",
+          "hook": "Follow the certificate: who was paid, and who eventually collected?",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 4,
+          "label": "White Men’s Democracy",
+          "hook": "A larger electorate isn’t necessarily a more inclusive one.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 5,
+          "label": "Frontier, Factory and Empire",
+          "hook": "The self-made frontier had public backing.",
+          "anchor": "#ep5"
+        },
+        {
+          "n": 6,
+          "label": "The Good War and the Cold War",
+          "hook": "Necessary is not the same as uncomplicated.",
+          "anchor": "#ep6"
+        },
+        {
+          "n": 7,
+          "label": "Vietnam, Civil Rights and the Turn to the Right",
+          "hook": "A movement is bigger than its best-known moments.",
+          "anchor": "#ep7"
+        },
+        {
+          "n": 8,
+          "label": "Forever War",
+          "hook": "A policy can outlast the president who announced it.",
+          "anchor": "#ep8"
+        }
+      ]
     }
   ]
 }
