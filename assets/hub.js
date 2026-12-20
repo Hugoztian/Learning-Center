@@ -390,13 +390,13 @@
         var monthPanel=document.createElement('div');
         monthPanel.className='month-stats';
         monthPanel.style.cssText='display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin-bottom:1rem';
-        monthPanel.innerHTML='<section class="rcard monthly-trend" style="padding:clamp(.8rem,2vw,1.4rem);min-width:0"><h3>Reading history</h3>'
+        monthPanel.innerHTML='<section class="rcard monthly-trend" style="display:block;box-sizing:border-box;min-width:0;width:calc(100vw - 2 * clamp(12px,2vw,32px));max-width:none;margin-inline:calc(50% - 50vw + clamp(12px,2vw,32px));padding:clamp(.8rem,2vw,1.4rem)"><h3>Reading history</h3>'
           +'<style>.month-stats .trend-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.65rem 0}.month-stats .trend-controls[hidden]{display:none}.month-stats .trend-controls strong{font-size:.78rem;margin-right:.25rem}.month-stats .trend-controls button{border:1px solid var(--line,currentColor);background:transparent;color:inherit;border-radius:.55rem;padding:.32rem .6rem;font:inherit;font-size:.8rem;cursor:pointer}.month-stats .trend-controls button[aria-pressed=true]{background:#0e7490;color:#fff;border-color:#0e7490}.month-stats .trend-controls button:focus-visible{outline:2px solid currentColor;outline-offset:2px}.month-stats #readLine svg{display:block;width:100%}.month-stats #readLine [data-point]{cursor:pointer}</style>'
           +'<div id="trendScale" class="trend-controls" role="group" aria-label="Chart interval"><strong>View</strong><button type="button" data-scale="month">Month</button><button type="button" data-scale="year">Year</button></div>'
           +'<div id="trendMetric" class="trend-controls" role="group" aria-label="Chart measure"><strong>Show</strong><button type="button" data-metric="books">Books</button><button type="button" data-metric="pages">Pages</button></div>'
           +'<div id="trendYears" class="trend-controls" role="group" aria-label="Filter history by reading year"><strong>Range</strong><button type="button" data-range="all">All years</button>'+names.map(function(y){return '<button type="button" data-range="'+y+'">'+y+'</button>';}).join('')+'</div>'
           +'<p id="readSummary" role="status"></p><div id="readLine"></div><p class="stats-note" id="readPeak"></p></section>'
-          +'<section class="rcard monthly-books" style="padding:1rem;min-width:0"><h3>Books in the selected period</h3>'
+          +'<section class="rcard monthly-books" style="display:block;padding:1rem;min-width:0"><h3>Books in the selected period</h3>'
           +'<div id="trendDetailYears" class="trend-controls" role="group" aria-label="Choose the year to inspect"><strong>Year</strong>'+names.map(function(y){return '<button type="button" data-detail-year="'+y+'">'+y+'</button>';}).join('')+'</div>'
           +'<div id="trendMonths" class="trend-controls" role="group" aria-label="Choose the month to inspect"><strong>Month</strong>'+monthNames.map(function(n,i){return '<button type="button" data-month="'+i+'" aria-label="'+n+'">'+n.slice(0,3)+'</button>';}).join('')+'</div>'
           +'<h4 id="readMonthTitle" aria-live="polite"></h4><p id="readPages" class="stats-note"></p><ul id="readBooks" style="padding-inline-start:1.25rem;overflow-wrap:anywhere"></ul></section>';
@@ -434,7 +434,7 @@
           $('readSummary').textContent=sum.toLocaleString()+(pagesMode?' recorded pages':' books finished')+' · '+span;
           var peaks=plotted.filter(function(p){return p.n===max;});
           $('readPeak').textContent=(max?'Peak: '+peaks.slice(0,4).map(function(p){return p.label;}).join(', ')+(peaks.length>4?' and '+(peaks.length-4)+' more':'')+' ('+max.toLocaleString()+unit+').':'')+(pagesMode?' Edition pages are counted when each book was finished. Books without page counts are excluded.':'');
-          var W=Math.max(300,$('readLine').clientWidth||900),H=W<480?220:300,L=pagesMode?57:33,R=22,T=17,base=H-35;
+          var W=Math.max(240,$('readLine').clientWidth||900),H=W<480?220:300,L=pagesMode?57:33,R=22,T=17,base=H-35;
           var raw=Math.max(max,4)/4, mag=Math.pow(10,Math.floor(Math.log10(raw))), f=raw/mag;
           var rounded=(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*mag*4;
           var px=function(i){return L+i*(W-L-R)/Math.max(1,plotted.length-1);};
