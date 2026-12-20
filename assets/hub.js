@@ -38,10 +38,31 @@
       var m=s.match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
       return m ? (m[1]+'-'+(m[2]||'00')+'-'+(m[3]||'00')) : '0000-00-00';
     }
-    // Keep catalog numbers stable; display the most recently finished books first.
-    books.sort(function(a,b){
-      return dateSortKey(b).localeCompare(dateSortKey(a)) || (a.number||0)-(b.number||0);
-    });
+    var titleOrder = new Intl.Collator('en', { sensitivity:'base', numeric:true });
+    function publicationSortKey(b){
+      var m=String(b.datePublished || '').match(/\b\d{4}\b/);
+      return m && m[0]!=='0000' ? m[0] : '';
+    }
+    function sortedBooks(list, field, direction){
+      return list.slice().sort(function(a,b){
+        var titleA=String(a.title||''), titleB=String(b.title||'');
+        var result=0;
+        if(field==='title'){
+          result=titleOrder.compare(titleA,titleB)*direction;
+        }else{
+          var x=field==='published'?publicationSortKey(a):dateSortKey(a);
+          var y=field==='published'?publicationSortKey(b):dateSortKey(b);
+          var unknown=field==='published'?'':'0000-00-00';
+          if(x===unknown || y===unknown){
+            if(x!==y) return x===unknown?1:-1;
+          }else{
+            result=x.localeCompare(y)*direction;
+          }
+        }
+        return result || titleOrder.compare(titleA,titleB) || String(a.slug||'').localeCompare(String(b.slug||''));
+      });
+    }
+    books=sortedBooks(books,'read',-1);
 
     // Live video status: a book's video/status.json overrides the JSON flag once the MP4 is dropped in.
     var statusChecks = books.map(function(b){
@@ -69,7 +90,7 @@
         }).join('');
       }
 
-      var state={ cat:'all', q:'', resource:'all', guideOnly:false, hcat:'all', hq:'' };
+      var state={ cat:'all', q:'', resource:'all', guideOnly:false, sortField:'read', sortDirection:-1, hcat:'all', hq:'' };
       var renderBooksPopList=function(){};
 
       function bookText(b){
@@ -102,7 +123,7 @@
         };
         var title=esc(fullTitle(b)), author=esc(b.author||'');
         var cover='<div class="cover c-'+esc(b.coverStyle||'teal')+'" aria-hidden="true"><span class="ca">'+author+'</span>'
-          +'<span class="ct" style="display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:.83rem">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
+          +'<span class="ct" style="display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:.83rem">'+esc(b.title)+'</span></div>';
         cover=verifiedEditionCover(b,cover);
         var mind='<svg data-icon="mind-map" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="vertical-align:-.16em;flex:none"><path d="M8.8 10.6 15.8 5.7M9.2 12h8M8.8 13.4l7 4.9"/><circle cx="6" cy="12" r="3.2"/><circle cx="18" cy="4.5" r="2.3"/><circle cx="19.5" cy="12" r="2.3"/><circle cx="18" cy="19.5" r="2.3"/></svg>';
         return '<article class="rcard shelf-card" data-slug="'+esc(b.slug)+'">'
@@ -119,7 +140,7 @@
         if(b.shelfOnly || !b.href) return shelfCard(b);
         var href=esc(b.href||'#');
         var isImg=/\.(jpe?g|png|webp|avif)$/i.test(b.cover||'');
-        var cssCover='<div class="cover c-'+esc(b.coverStyle||b.cover||'teal')+'"><span class="ca">'+esc(b.author||'')+'</span><span class="ct">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
+        var cssCover='<div class="cover c-'+esc(b.coverStyle||b.cover||'teal')+'"><span class="ca">'+esc(b.author||'')+'</span><span class="ct">'+esc(b.title)+'</span></div>';
         var cover = isImg ? '<img class="cover-img" src="'+esc(b.cover)+'" alt="Cover of '+esc(fullTitle(b))+'" width="332" height="500" loading="lazy" data-fallback="'+esc(cssCover)+'">' : cssCover;
         cover=verifiedEditionCover(b,cover);
         // Multi-episode series keep ONE button: "▶ Watch Video · N eps" once ready, "▶ Watch Video (soon)" until then.
@@ -141,7 +162,7 @@
       }
       function renderLibrary(){
         $('catpills').innerHTML = pillHtml(state.cat, true);
-        var list=books.filter(matches);
+        var list=sortedBooks(books.filter(matches),state.sortField,state.sortDirection);
         $('grid').innerHTML = list.length ? list.map(card).join('')
           : '<div class="empty">'+(state.resource==='video' && !books.some(videoReady) && !state.q && state.cat==='all' ? 'No videos are ready yet — the first learning video is in production.' : 'No books match these filters.')+'</div>';
         var filtered = state.cat!=='all' || state.q || state.resource!=='all' || state.guideOnly;
@@ -179,6 +200,25 @@
       document.querySelectorAll('.seg [data-resource]').forEach(function(btn){
         btn.addEventListener('click', function(){ state.resource=btn.dataset.resource; document.querySelectorAll('.seg [data-resource]').forEach(function(x){ x.setAttribute('aria-pressed', String(x===btn)); }); renderLibrary(); });
       });
+      var sortField=$('bookSortField'), sortDirection=$('bookSortDirection');
+      function paintSortDirection(){
+        var ascending=state.sortDirection===1;
+        var label=state.sortField==='title'?(ascending?'A to Z':'Z to A'):(ascending?'Oldest first':'Newest first');
+        sortDirection.textContent=label;
+        sortDirection.setAttribute('aria-label','Reverse sort order. Current order: '+label);
+      }
+      if(sortField && sortDirection){
+        sortField.addEventListener('change',function(){
+          state.sortField=this.value;
+          state.sortDirection=this.value==='title'?1:-1;
+          paintSortDirection(); renderLibrary(); renderBooksPopList();
+        });
+        sortDirection.addEventListener('click',function(){
+          state.sortDirection*=-1;
+          paintSortDirection(); renderLibrary(); renderBooksPopList();
+        });
+        paintSortDirection();
+      }
       var guideBtn=$('guideReadyFilter');
       if(guideBtn) guideBtn.addEventListener('click',function(){ state.guideOnly=!state.guideOnly; renderLibrary(); });
       $('clearFilters').addEventListener('click', function(){
@@ -210,10 +250,10 @@
         if(!stat || !btn || !pop || !list) return;
         pop.hidden=false;
         renderBooksPopList = function(){
-          list.innerHTML = books.map(function(b){
+          list.innerHTML = sortedBooks(books,state.sortField,state.sortDirection).map(function(b){
             var d=formatDateRead(b.dateRead);
             return '<li role="none"><button type="button" class="books-pop-item" data-jump="'+esc(b.slug)+'">'
-              + '<span class="bp-n">#'+esc(b.number)+'</span><span><span class="bp-t">'+esc(fullTitle(b))+'</span>'
+              + '<span><span class="bp-t">'+esc(fullTitle(b))+'</span>'
               + '<span class="bp-m">'+esc(b.author||'')+(d?' · <span class="bp-d">'+esc(d)+'</span>':'')+'</span></span></button></li>';
           }).join('');
         };
