@@ -2282,24 +2282,262 @@
     },
     {
       "number": 12,
-      "slug": "shelf-world-order-95572b7d34",
+      "slug": "world-order",
       "title": "World Order",
+      "subtitle": "Reflections on the Character of Nations and the Course of History",
       "author": "Henry Kissinger",
-      "dateRead": "2018-04-15",
+      "description": "A study companion to Henry Kissinger’s history of rival world orders: four narrated episodes, an interactive knowledge map, four concepts of order compared, 17 core concepts, a scenario workbook and spaced-repetition prompts.",
       "categories": [
         "history"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "href": "books/world-order/",
+      "cover": "books/world-order/cover.jpg",
+      "status": "available",
+      "chapters": 11,
+      "chaptersLabel": "Intro + 9 chapters + Conclusion",
+      "guideStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "length": "4 eps · 57:02"
       },
-      "mapStatus": "coming-soon",
+      "coverStyle": "teal",
+      "map": "books/world-order/#knowledge-map",
+      "dateRead": "2018-04-15",
       "datePublished": "2014",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Westphalia",
+          "ready": true,
+          "duration": "14:34"
+        },
+        {
+          "num": 2,
+          "title": "A World in Disorder",
+          "ready": true,
+          "duration": "14:09"
+        },
+        {
+          "num": 3,
+          "title": "Asia’s Many Orders",
+          "ready": true,
+          "duration": "13:58"
+        },
+        {
+          "num": 4,
+          "title": "Acting for All Mankind",
+          "ready": true,
+          "duration": "14:21"
+        }
+      ],
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Legitimacy and Power",
+          "hook": "Rules without force invite challenge; force without rules invites war.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 2,
+          "label": "Legitimacy and Power",
+          "hook": "Order stands on two legs: agreed rules and a balance to back them.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 3,
+          "label": "The Westphalian System",
+          "hook": "1648: you may pray differently, but we play by the same rules.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 4,
+          "label": "The Westphalian System",
+          "hook": "Westphalia asked for procedure, not agreement.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 5,
+          "label": "Raison d’État",
+          "hook": "Richelieu: the state outlives the king, so its interests come first.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 6,
+          "label": "Raison d’État",
+          "hook": "A Catholic cardinal funding Protestant armies: interest over faith.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 7,
+          "label": "Balance plus Legitimacy",
+          "hook": "Vienna 1815: balance in the arsenal, legitimacy in the drawing room.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 8,
+          "label": "Balance plus Legitimacy",
+          "hook": "When alliances turned rigid, a regional crisis became a world war.",
+          "anchor": "#ep1"
+        },
+        {
+          "n": 9,
+          "label": "Realm of Islam and Realm of War",
+          "hook": "Truces, not treaties of equals.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 10,
+          "label": "Realm of Islam and Realm of War",
+          "hook": "Two houses, one destiny: the classical map of the faith.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 11,
+          "label": "Islamism’s Revolutionary Challenge",
+          "hook": "Not a better seat at the table; a different table.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 12,
+          "label": "Islamism’s Revolutionary Challenge",
+          "hook": "Qutb’s Milestones: reject the state system, rebuild the community.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 13,
+          "label": "The Decline of the State",
+          "hook": "No state, no signature, no order.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 14,
+          "label": "The Decline of the State",
+          "hook": "Borders drawn by outsiders, broken by insiders.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 15,
+          "label": "Country or Cause",
+          "hook": "Iran must decide: a country or a cause.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 16,
+          "label": "Country or Cause",
+          "hook": "A UN seat in one hand, a militia in the other.",
+          "anchor": "#ep2"
+        },
+        {
+          "n": 17,
+          "label": "Asia’s Balance Without Shared Legitimacy",
+          "hook": "Europe 1815 had a club; Asia today has rivals.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 18,
+          "label": "Asia’s Balance Without Shared Legitimacy",
+          "hook": "Asia looks more like Europe before 1914 than after 1815.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 19,
+          "label": "China’s All Under Heaven",
+          "hook": "Not equals, but pupils: the tribute system.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 20,
+          "label": "China’s All Under Heaven",
+          "hook": "A foreign ministry? Only in the 1860s.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 21,
+          "label": "Century of Humiliation",
+          "hook": "1793: ‘We need nothing from you.’ 1842: the Opium War disagreed.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 22,
+          "label": "Century of Humiliation",
+          "hook": "China now accepts rules it didn’t write, and wants a pen.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 23,
+          "label": "Rising Power, Established Power",
+          "hook": "Ten of fifteen rising-power clashes ended in war.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 24,
+          "label": "Rising Power, Established Power",
+          "hook": "Balance plus partnership, or bloc against bloc.",
+          "anchor": "#ep3"
+        },
+        {
+          "n": 25,
+          "label": "American Exceptionalism",
+          "hook": "A city upon a hill wants the whole world to see it.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 26,
+          "label": "American Exceptionalism",
+          "hook": "America’s principles travel; so does its impatience.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 27,
+          "label": "Roosevelt vs Wilson",
+          "hook": "Teddy weighed power; Wilson preached peace.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 28,
+          "label": "Roosevelt vs Wilson",
+          "hook": "Self-determination built small states and big vulnerabilities.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 29,
+          "label": "The Purpose and the Possible",
+          "hook": "Prevent, achieve, ally, refuse, believe: the five questions.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 30,
+          "label": "The Purpose and the Possible",
+          "hook": "Purpose without capacity ends in retreat.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 31,
+          "label": "Technology and Judgment",
+          "hook": "Information is not knowledge; knowledge is not wisdom.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 32,
+          "label": "Technology and Judgment",
+          "hook": "Cyber weapons: cheap to use, hard to trace, and the rules still being worked out.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 33,
+          "label": "Linked Regional Orders",
+          "hook": "Build order region by region, then link the regions.",
+          "anchor": "#ep4"
+        },
+        {
+          "n": 34,
+          "label": "Linked Regional Orders",
+          "hook": "Order must be cultivated, not imposed.",
+          "anchor": "#ep4"
+        }
+      ],
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742138380i/20821140.jpg",
-      "pageCount": 420,
-      "description": "Henry Kissinger compares how different regions have understood political order, from European balances of power to Chinese and American traditions. He asks whether these visions can coexist."
+      "pageCount": 420
     },
     {
       "number": 13,
