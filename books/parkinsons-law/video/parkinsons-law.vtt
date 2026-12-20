@@ -1,1298 +1,1299 @@
 WEBVTT
 
 1
-00:00:00.700 --> 00:00:04.603
+00:00:00.700 --> 00:00:04.273
 A finance committee has
 three items on its agenda.
 
 2
-00:00:04.603 --> 00:00:09.048
+00:00:04.273 --> 00:00:09.002
 Item nine: an atomic reactor,
 costing ten million dollars.
 
 3
-00:00:09.048 --> 00:00:11.614
+00:00:09.002 --> 00:00:11.619
 Approved in two and a half minutes.
 
 4
-00:00:11.614 --> 00:00:17.491
+00:00:11.619 --> 00:00:17.144
 Item ten: a bicycle shed, costing two
 thousand three hundred and fifty dollars.
 
 5
-00:00:17.491 --> 00:00:19.901
+00:00:17.144 --> 00:00:19.338
 Forty-five minutes of debate.
 
 6
-00:00:19.901 --> 00:00:25.108
+00:00:19.338 --> 00:00:24.267
 Item eleven: coffee for a welfare
 committee, fifty-seven dollars a year.
 
 7
-00:00:25.108 --> 00:00:29.577
+00:00:24.267 --> 00:00:28.085
 An hour and a quarter, and then
 deferred for more information.
 
 8
-00:00:29.577 --> 00:00:31.403
+00:00:28.085 --> 00:00:29.707
 That committee is fiction.
 
 9
-00:00:31.403 --> 00:00:34.825
+00:00:29.707 --> 00:00:32.588
 It comes from a book published
 in nineteen fifty-seven.
 
 10
-00:00:34.825 --> 00:00:37.915
+00:00:32.588 --> 00:00:36.096
 And it still describes meetings everywhere.
 
 11
-00:00:38.700 --> 00:00:40.157
+00:00:36.900 --> 00:00:38.202
 Parkinson’s Law.
 
 12
-00:00:40.157 --> 00:00:44.608
+00:00:38.202 --> 00:00:42.275
 A learning guide to C.
 Northcote Parkinson’s classic.
 
 13
-00:00:44.608 --> 00:00:48.153
+00:00:42.275 --> 00:00:45.351
 You have probably heard its
 famous line: work expands so
 
 14
-00:00:48.153 --> 00:00:51.563
+00:00:45.351 --> 00:00:48.350
 as to fill the time
 available for its completion.
 
 15
-00:00:51.563 --> 00:00:54.142
+00:00:48.350 --> 00:00:50.859
 But the book behind that line is stranger,
 
 16
-00:00:54.142 --> 00:00:57.201
+00:00:50.859 --> 00:00:53.850
 funnier and more useful than the slogan.
 
 17
-00:00:57.201 --> 00:01:02.852
+00:00:53.850 --> 00:00:59.170
 It is ten short essays about how
 organizations really behave: how they grow,
 
 18
-00:01:02.852 --> 00:01:08.215
+00:00:59.170 --> 00:01:04.237
 how they decide, how they choose
 people, and how they quietly decay.
 
 19
-00:01:08.215 --> 00:01:10.901
+00:01:04.237 --> 00:01:06.218
 Let’s take them one at a time.
 
 20
-00:01:11.700 --> 00:01:13.591
+00:01:07.033 --> 00:01:08.657
 First, who was Parkinson?
 
 21
-00:01:13.591 --> 00:01:17.860
+00:01:08.657 --> 00:01:12.356
 Cyril Northcote Parkinson was
 a British naval historian.
 
 22
-00:01:17.860 --> 00:01:21.158
+00:01:12.356 --> 00:01:15.308
 When he wrote this book,
 he was Raffles Professor
 
 23
-00:01:21.158 --> 00:01:25.320
+00:01:15.308 --> 00:01:19.096
 of History at the University
 of Malaya, in Singapore.
 
 24
-00:01:25.320 --> 00:01:29.362
+00:01:19.096 --> 00:01:22.688
 The title essay first appeared
 in The Economist in November
 
 25
-00:01:29.362 --> 00:01:33.300
+00:01:22.688 --> 00:01:26.221
 nineteen fifty-five, as a
 joke dressed up as science.
 
 26
-00:01:33.300 --> 00:01:35.667
+00:01:26.221 --> 00:01:28.505
 And that is the key to reading it.
 
 27
-00:01:35.667 --> 00:01:38.836
+00:01:28.505 --> 00:01:31.726
 Parkinson writes deadpan
 satire, complete with
 
 28
-00:01:38.836 --> 00:01:42.439
+00:01:31.726 --> 00:01:35.384
 tables, formulas and
 invented committee members.
 
 29
-00:01:42.439 --> 00:01:45.949
+00:01:35.384 --> 00:01:38.331
 But underneath the jokes
 are patterns that anyone who
 
 30
-00:01:45.949 --> 00:01:49.864
+00:01:38.331 --> 00:01:41.714
 has worked in a large
 organization will recognize.
 
 31
-00:01:49.864 --> 00:01:53.028
+00:01:41.714 --> 00:01:44.450
 So as we go, keep two questions in mind.
 
 32
-00:01:53.028 --> 00:01:54.550
+00:01:44.450 --> 00:01:45.465
 What is the joke?
 
 33
-00:01:54.550 --> 00:01:57.948
+00:01:45.465 --> 00:01:48.869
 And what is the real
 mechanism underneath it?
 
 34
-00:01:58.733 --> 00:02:03.044
+00:01:49.667 --> 00:01:54.070
 Chapter one: Parkinson’s
 Law, or the Rising Pyramid.
 
 35
-00:02:03.044 --> 00:02:06.456
+00:01:54.070 --> 00:01:57.053
 It opens with an elderly
 lady who has a whole day
 
 36
-00:02:06.456 --> 00:02:10.440
+00:01:57.053 --> 00:02:00.574
 free, and sets out to send
 one postcard to her niece.
 
 37
-00:02:10.440 --> 00:02:13.318
+00:02:00.574 --> 00:02:02.880
 An hour goes on finding the postcard.
 
 38
-00:02:13.318 --> 00:02:16.242
+00:02:02.880 --> 00:02:05.459
 Another hour on hunting for her glasses.
 
 39
-00:02:16.242 --> 00:02:20.524
+00:02:05.459 --> 00:02:09.159
 Half an hour on the address, an
 hour and a quarter on writing it,
 
 40
-00:02:20.524 --> 00:02:25.860
+00:02:09.159 --> 00:02:13.852
 and twenty minutes deciding whether
 to take an umbrella to the post box.
 
 41
-00:02:25.860 --> 00:02:29.699
+00:02:13.852 --> 00:02:17.994
 A busy person would have done
 the whole thing in three minutes.
 
 42
-00:02:29.699 --> 00:02:31.880
+00:02:17.994 --> 00:02:20.115
 The point is not that she is slow.
 
 43
-00:02:31.880 --> 00:02:34.363
+00:02:20.115 --> 00:02:22.579
 The point is that work is elastic.
 
 44
-00:02:34.363 --> 00:02:37.528
+00:02:22.579 --> 00:02:25.590
 Given more time, a task grows to use it.
 
 45
-00:02:37.528 --> 00:02:41.907
+00:02:25.590 --> 00:02:29.432
 And if work is elastic, there need
 be little connection between how much
 
 46
-00:02:41.907 --> 00:02:46.186
+00:02:29.432 --> 00:02:33.284
 work there is, and how many
 people are employed to do it.
 
 47
-00:02:47.000 --> 00:02:50.958
+00:02:34.100 --> 00:02:37.706
 Parkinson says staff growth
 is driven by two forces.
 
 48
-00:02:50.958 --> 00:02:56.196
+00:02:37.706 --> 00:02:42.534
 Factor one: an official wants to
 multiply subordinates, not rivals.
 
 49
-00:02:56.196 --> 00:02:59.721
+00:02:42.534 --> 00:02:45.965
 Factor two: officials
 make work for each other.
 
 50
-00:02:59.721 --> 00:03:02.848
+00:02:45.965 --> 00:02:49.804
 Picture an official, A,
 who feels overworked.
 
 51
-00:03:02.848 --> 00:03:04.577
+00:02:49.804 --> 00:02:51.483
 He has three options.
 
 52
-00:03:04.577 --> 00:03:06.012
+00:02:51.483 --> 00:02:52.507
 He can resign.
 
 53
-00:03:06.012 --> 00:03:08.575
+00:02:52.507 --> 00:02:54.684
 He can share the work with a colleague,
 
 54
-00:03:08.575 --> 00:03:12.123
+00:02:54.684 --> 00:02:57.788
 B. Or he can ask for
 two assistants, C and D.
 
 55
-00:03:12.123 --> 00:03:14.512
+00:02:57.788 --> 00:02:59.868
 Resigning would cost him his pension.
 
 56
-00:03:14.512 --> 00:03:18.055
+00:02:59.868 --> 00:03:03.130
 Sharing with B would create
 a rival for promotion.
 
 57
-00:03:18.055 --> 00:03:20.186
+00:03:03.130 --> 00:03:05.167
 So he asks for two juniors.
 
 58
-00:03:20.186 --> 00:03:22.511
+00:03:05.167 --> 00:03:07.270
 And it must be two, because a single
 
 59
-00:03:22.511 --> 00:03:25.750
+00:03:07.270 --> 00:03:10.256
 junior would simply become the new rival.
 
 60
-00:03:25.750 --> 00:03:30.885
+00:03:10.256 --> 00:03:15.194
 Later, C complains of overwork
 too, and gets two assistants of his
 
 61
-00:03:30.885 --> 00:03:34.564
+00:03:15.194 --> 00:03:18.731
 own, E and F. To keep
 things fair, D gets G and
 
 62
-00:03:34.564 --> 00:03:39.072
+00:03:18.731 --> 00:03:23.089
 H. Seven people now do
 what one person did before.
 
 63
-00:03:39.072 --> 00:03:40.863
+00:03:23.089 --> 00:03:24.746
 And here is factor two.
 
 64
-00:03:40.863 --> 00:03:42.669
+00:03:24.746 --> 00:03:26.133
 They keep each other busy.
 
 65
-00:03:42.669 --> 00:03:45.251
+00:03:26.133 --> 00:03:28.641
 A draft passes from E to C, from C to
 
 66
-00:03:45.251 --> 00:03:48.105
+00:03:28.641 --> 00:03:31.412
 D, and back up to A, who rewrites it much
 
 67
-00:03:48.105 --> 00:03:51.666
+00:03:31.412 --> 00:03:34.879
 as he would have written
 it in the first place.
 
 68
-00:03:51.666 --> 00:03:53.583
+00:03:34.879 --> 00:03:36.213
 Everyone has worked hard.
 
 69
-00:03:53.583 --> 00:03:55.118
+00:03:36.213 --> 00:03:37.337
 A goes home late.
 
 70
-00:03:55.118 --> 00:03:57.739
+00:03:37.337 --> 00:03:39.629
 Nothing extra was produced.
 
 71
-00:03:58.533 --> 00:04:00.380
+00:03:40.433 --> 00:03:42.347
 Then comes the evidence.
 
 72
-00:04:00.380 --> 00:04:06.382
+00:03:42.347 --> 00:03:47.879
 Parkinson compares the Royal Navy in nineteen
 fourteen and in nineteen twenty-eight.
 
 73
-00:04:06.382 --> 00:04:11.815
+00:03:47.879 --> 00:03:53.167
 Capital ships in commission fell from
 sixty-two to twenty, down by two thirds.
 
 74
-00:04:11.815 --> 00:04:17.810
+00:03:53.167 --> 00:03:58.310
 Officers and men fell from a hundred and
 forty-six thousand to a hundred thousand.
 
 75
-00:04:17.810 --> 00:04:21.671
+00:03:58.310 --> 00:04:01.705
 Dockyard workers rose by
 only about ten percent.
 
 76
-00:04:21.671 --> 00:04:25.650
+00:04:01.705 --> 00:04:06.175
 But dockyard officials and
 clerks rose by forty percent.
 
 77
-00:04:25.650 --> 00:04:28.969
+00:04:06.175 --> 00:04:09.050
 And Admiralty officials
 in London rose from two
 
 78
-00:04:28.969 --> 00:04:33.210
+00:04:09.050 --> 00:04:12.765
 thousand to three thousand,
 five hundred and sixty-nine.
 
 79
-00:04:33.210 --> 00:04:37.915
+00:04:12.765 --> 00:04:17.435
 That is up seventy-eight percent,
 for a fleet a third of the size.
 
 80
-00:04:37.915 --> 00:04:41.991
+00:04:17.435 --> 00:04:20.933
 The Colonial Office showed the
 same pattern, growing almost six
 
 81
-00:04:41.991 --> 00:04:46.031
+00:04:20.933 --> 00:04:24.485
 percent a year while the
 empire it ran was shrinking.
 
 82
-00:04:46.031 --> 00:04:50.119
+00:04:24.485 --> 00:04:27.996
 Parkinson’s conclusion, delivered
 with a mock formula, is that
 
 83
-00:04:50.119 --> 00:04:53.493
+00:04:27.996 --> 00:04:30.893
 administrative staff grows
 by about five to six and
 
 84
-00:04:53.493 --> 00:04:56.519
+00:04:30.893 --> 00:04:33.534
 a half percent a year, whatever the work.
 
 85
-00:04:56.519 --> 00:05:00.528
+00:04:33.534 --> 00:04:37.981
 That number is satire, built
 on a few chosen departments.
 
 86
-00:05:00.528 --> 00:05:03.890
+00:04:37.981 --> 00:04:41.052
 The real point survives the
 joke: headcount can keep
 
 87
-00:05:03.890 --> 00:05:07.862
+00:04:41.052 --> 00:04:44.748
 rising even when the work
 it serves is shrinking.
 
 88
-00:05:08.667 --> 00:05:10.614
+00:04:45.533 --> 00:04:46.922
 So what do you do with this?
 
 89
-00:05:10.614 --> 00:05:12.697
+00:04:46.922 --> 00:04:48.889
 Two practical habits.
 
 90
-00:05:12.697 --> 00:05:16.051
+00:04:48.889 --> 00:04:51.465
 For your own work, set the
 time box before you start,
 
 91
-00:05:16.051 --> 00:05:20.812
+00:04:51.465 --> 00:04:55.262
 because the task will take the
 shape of whatever time you give it.
 
 92
-00:05:20.812 --> 00:05:25.778
+00:04:55.262 --> 00:04:59.858
 For teams, ask what the work actually
 is before asking for headcount.
 
 93
-00:05:25.778 --> 00:05:29.134
+00:04:59.858 --> 00:05:03.044
 Every new role also
 creates coordination work:
 
 94
-00:05:29.134 --> 00:05:33.433
+00:05:03.044 --> 00:05:07.141
 drafts to review, meetings
 to attend, people to update.
 
 95
-00:05:33.433 --> 00:05:35.918
+00:05:07.141 --> 00:05:09.604
 That is the rising pyramid, and it can
 
 96
-00:05:35.918 --> 00:05:39.520
+00:05:09.604 --> 00:05:13.182
 keep growing even when the output does not.
 
 97
-00:05:40.333 --> 00:05:45.270
+00:05:13.967 --> 00:05:18.591
 Chapter two: The Will of the People,
 or the Annual General Meeting.
 
 98
-00:05:45.270 --> 00:05:49.851
+00:05:18.591 --> 00:05:22.838
 Parkinson argues that most votes
 are not won by the best argument.
 
 99
-00:05:49.851 --> 00:05:51.615
+00:05:22.838 --> 00:05:24.257
 They are won in the middle.
 
 100
-00:05:51.615 --> 00:05:57.079
+00:05:24.257 --> 00:05:29.491
 In any meeting, the committed people on
 each side mostly cancel each other out.
 
 101
-00:05:57.079 --> 00:06:00.886
+00:05:29.491 --> 00:05:32.890
 The result is decided by a
 center bloc: people who have
 
 102
-00:06:00.886 --> 00:06:05.102
+00:05:32.890 --> 00:05:36.652
 not read the papers, who cannot
 follow the debate, who cannot
 
 103
-00:06:05.102 --> 00:06:09.169
+00:05:36.652 --> 00:05:40.347
 hear it, or who simply
 cannot make up their minds.
 
 104
-00:06:09.169 --> 00:06:13.462
+00:05:40.347 --> 00:05:44.188
 So the skilled operator works on
 the room, not on the argument.
 
 105
-00:06:13.462 --> 00:06:17.488
+00:05:44.188 --> 00:05:47.956
 Supporters chat with the undecided
 before the meeting starts,
 
 106
-00:06:17.488 --> 00:06:21.230
+00:05:47.956 --> 00:05:51.477
 and steer each waverer to
 a seat between two allies.
 
 107
-00:06:21.230 --> 00:06:25.434
+00:05:51.477 --> 00:05:55.410
 Then they create the impression
 that the matter is already settled,
 
 108
-00:06:25.434 --> 00:06:29.496
+00:05:55.410 --> 00:05:59.250
 so that raising a hand with
 the majority feels natural.
 
 109
-00:06:29.496 --> 00:06:32.636
+00:05:59.250 --> 00:06:02.232
 He even contrasts the
 British House of Commons,
 
 110
-00:06:32.636 --> 00:06:35.907
+00:06:02.232 --> 00:06:05.338
 whose facing benches push
 members to pick a side,
 
 111
-00:06:35.907 --> 00:06:41.806
+00:06:05.338 --> 00:06:10.969
 with the French semicircle, which spreads
 them across many overlapping factions.
 
 112
-00:06:41.806 --> 00:06:45.707
+00:06:10.969 --> 00:06:14.913
 The lesson: seating, sequence
 and the feeling of momentum
 
 113
-00:06:45.707 --> 00:06:49.264
+00:06:14.913 --> 00:06:18.501
 shape decisions as much as the facts do.
 
 114
-00:06:50.067 --> 00:06:54.416
+00:06:19.300 --> 00:06:23.987
 Chapter three: High Finance, or
 the Point of Vanishing Interest.
 
 115
-00:06:54.416 --> 00:06:58.027
+00:06:23.987 --> 00:06:27.083
 This is where the committee
 from the opening comes from.
 
 116
-00:06:58.027 --> 00:07:02.842
+00:06:27.083 --> 00:06:31.133
 Parkinson states the Law of
 Triviality: the time spent on any item
 
 117
-00:07:02.842 --> 00:07:08.114
+00:06:31.133 --> 00:06:35.663
 of the agenda will be in inverse
 proportion to the sum involved.
 
 118
-00:07:08.114 --> 00:07:10.599
+00:06:35.663 --> 00:06:38.413
 Why does the reactor pass so fast?
 
 119
-00:07:10.599 --> 00:07:14.801
+00:06:38.413 --> 00:06:42.276
 Of the eleven members, four
 do not know what a reactor is.
 
 120
-00:07:14.801 --> 00:07:17.363
+00:06:42.276 --> 00:06:44.494
 Three more do not know what it is for.
 
 121
-00:07:17.363 --> 00:07:20.197
+00:06:44.494 --> 00:06:47.081
 Only two have any idea what it should cost.
 
 122
-00:07:20.197 --> 00:07:25.453
+00:06:47.081 --> 00:06:52.194
 Nobody wants to admit ignorance,
 so silence passes for agreement.
 
 123
-00:07:26.267 --> 00:07:28.372
+00:06:53.000 --> 00:06:54.989
 The bicycle shed is different.
 
 124
-00:07:28.372 --> 00:07:30.978
+00:06:54.989 --> 00:06:57.143
 Everyone knows what a bicycle shed is,
 
 125
-00:07:30.978 --> 00:07:34.217
+00:06:57.143 --> 00:06:59.874
 and everyone has an opinion about the roof.
 
 126
-00:07:34.217 --> 00:07:39.182
+00:06:59.874 --> 00:07:04.484
 Forty-five minutes of debate, to
 save perhaps three hundred dollars.
 
 127
-00:07:39.182 --> 00:07:41.549
+00:07:04.484 --> 00:07:06.397
 And everyone understands coffee.
 
 128
-00:07:41.549 --> 00:07:44.733
+00:07:06.397 --> 00:07:09.402
 Members who felt uneasy
 saying nothing about the
 
 129
-00:07:44.733 --> 00:07:49.101
+00:07:09.402 --> 00:07:13.559
 reactor prove their diligence
 on the fifty-seven dollars.
 
 130
-00:07:49.101 --> 00:07:52.816
+00:07:13.559 --> 00:07:17.142
 Parkinson’s bicycle shed
 later gave software developers
 
 131
-00:07:52.816 --> 00:07:55.937
+00:07:17.142 --> 00:07:20.173
 a word for this habit: bike-shedding.
 
 132
-00:07:55.937 --> 00:08:00.900
+00:07:20.173 --> 00:07:24.980
 The lesson: attention follows what
 people understand, not what matters.
 
 133
-00:08:00.900 --> 00:08:03.406
+00:07:24.980 --> 00:07:27.667
 Put the big, hard decisions first.
 
 134
-00:08:03.406 --> 00:08:05.163
+00:07:27.667 --> 00:07:29.018
 Prepare people for them.
 
 135
-00:08:05.163 --> 00:08:08.292
+00:07:29.018 --> 00:07:31.965
 And put a time limit on the small ones.
 
 136
-00:08:09.100 --> 00:08:14.749
+00:07:32.767 --> 00:07:38.325
 Chapter four: Directors and Councils,
 or the Coefficient of Inefficiency.
 
 137
-00:08:14.749 --> 00:08:18.769
+00:07:38.325 --> 00:07:42.642
 Parkinson treats committees as
 living things with a life cycle.
 
 138
-00:08:18.769 --> 00:08:23.353
+00:07:42.642 --> 00:07:46.981
 A governing body starts small, with
 about five people, and it works.
 
 139
-00:08:23.353 --> 00:08:26.116
+00:07:46.981 --> 00:07:49.746
 It grows to about nine, and then toward
 
 140
-00:08:26.116 --> 00:08:29.963
+00:07:49.746 --> 00:07:53.596
 twenty, as every outside
 group demands a seat.
 
 141
-00:08:29.963 --> 00:08:34.189
+00:07:53.596 --> 00:07:57.230
 Somewhere between nineteen point
 nine and twenty-two point four
 
 142
-00:08:34.189 --> 00:08:38.319
+00:07:57.230 --> 00:08:00.823
 members, according to his mock
 formula, it stops working.
 
 143
-00:08:38.319 --> 00:08:41.845
+00:08:00.823 --> 00:08:04.284
 The real decisions move to
 a smaller group that meets
 
 144
-00:08:41.845 --> 00:08:45.801
+00:08:04.284 --> 00:08:08.172
 beforehand, and the big body
 carries on as a formality.
 
 145
-00:08:45.801 --> 00:08:48.601
+00:08:08.172 --> 00:08:11.006
 Then the small group grows in its turn.
 
 146
-00:08:48.601 --> 00:08:53.682
+00:08:11.006 --> 00:08:15.274
 He traces the pattern through English
 history: the King’s Council, the Privy
 
 147
-00:08:53.682 --> 00:08:58.565
+00:08:15.274 --> 00:08:19.377
 Council, the Cabinet Council, and then
 the Cabinet, which began with five
 
 148
-00:08:58.565 --> 00:09:04.774
+00:08:19.377 --> 00:08:24.690
 members around seventeen forty and had
 reached twenty-three by nineteen thirty-nine.
 
 149
-00:09:04.774 --> 00:09:07.900
+00:08:24.690 --> 00:08:27.546
 His formula includes how
 far apart members sit,
 
 150
-00:09:07.900 --> 00:09:11.066
+00:08:27.546 --> 00:08:30.465
 and the blood pressure of the three oldest.
 
 151
-00:09:11.066 --> 00:09:12.905
+00:08:30.465 --> 00:08:31.678
 The number is a joke.
 
 152
-00:09:12.905 --> 00:09:18.411
+00:08:31.678 --> 00:08:36.362
 But in two thousand and eight, a team of
 physicists modeled decision-making groups,
 
 153
-00:09:18.411 --> 00:09:23.758
+00:08:36.362 --> 00:08:40.956
 and found that larger national cabinets
 tended to go with weaker governance.
 
 154
-00:09:23.758 --> 00:09:27.989
+00:08:40.956 --> 00:08:44.948
 That is an association, not
 a rule for every committee.
 
 155
-00:09:27.989 --> 00:09:32.482
+00:08:44.948 --> 00:08:49.019
 The lesson: if a group struggles
 to decide, check who actually needs
 
 156
-00:09:32.482 --> 00:09:37.253
+00:08:49.019 --> 00:08:53.418
 decision authority, and give
 it to a small group on purpose.
 
 157
-00:09:38.067 --> 00:09:42.497
+00:08:54.233 --> 00:08:58.380
 Chapter five: The Short List,
 or Principles of Selection.
 
 158
-00:09:42.497 --> 00:09:44.725
+00:08:58.380 --> 00:09:00.140
 How do you choose the right person?
 
 159
-00:09:44.725 --> 00:09:46.732
+00:09:00.140 --> 00:09:02.477
 Parkinson tours the methods.
 
 160
-00:09:46.732 --> 00:09:49.879
+00:09:02.477 --> 00:09:05.183
 The old British way asked about your family.
 
 161
-00:09:49.879 --> 00:09:53.838
+00:09:05.183 --> 00:09:08.624
 The newer British way asked about
 your school and your sports.
 
 162
-00:09:53.838 --> 00:09:58.878
+00:09:08.624 --> 00:09:13.226
 The Chinese way was written examinations,
 and Parkinson draws a parallel
 
 163
-00:09:58.878 --> 00:10:04.380
+00:09:13.226 --> 00:09:18.301
 with the competitive exams Britain
 introduced in the eighteen fifties.
 
 164
-00:10:04.380 --> 00:10:07.751
+00:09:18.301 --> 00:09:21.282
 Each method has blind
 spots, and he finds modern
 
 165
-00:10:07.751 --> 00:10:12.893
+00:09:21.282 --> 00:09:25.897
 intelligence tests and house-party
 interviews even less reliable.
 
 166
-00:10:12.893 --> 00:10:18.126
+00:09:25.897 --> 00:09:30.268
 His tongue-in-cheek solution is to
 solve the problem before anyone applies.
 
 167
-00:10:18.126 --> 00:10:23.248
+00:09:30.268 --> 00:09:35.473
 Write the advertisement so precisely,
 balancing pay against difficulty
 
 168
-00:10:23.248 --> 00:10:27.299
+00:09:35.473 --> 00:09:39.585
 and risk, that exactly one
 suitable person applies.
 
 169
-00:10:27.299 --> 00:10:29.026
+00:09:39.585 --> 00:09:40.976
 Then simply hire them.
 
 170
-00:10:29.026 --> 00:10:34.864
+00:09:40.976 --> 00:09:46.061
 A vague advertisement attracts hundreds
 of applicants and buries the committee.
 
 171
-00:10:34.864 --> 00:10:39.059
+00:09:46.061 --> 00:09:49.623
 The lesson: the quality of a
 hire is decided mostly by how
 
 172
-00:10:39.059 --> 00:10:43.628
+00:09:49.623 --> 00:09:53.623
 you define the role, and
 by who you invite to apply.
 
 173
-00:10:44.433 --> 00:10:49.108
+00:09:54.433 --> 00:09:59.263
 Chapter six: Plans and Plants,
 or the Administration Block.
 
 174
-00:10:49.108 --> 00:10:52.671
+00:09:59.263 --> 00:10:02.595
 Here is one of Parkinson’s
 sharpest observations.
 
 175
-00:10:52.671 --> 00:10:55.839
+00:10:02.595 --> 00:10:05.200
 A perfection of planned
 layout is achieved only
 
 176
-00:10:55.839 --> 00:10:59.211
+00:10:05.200 --> 00:10:08.079
 by institutions on the point of collapse.
 
 177
-00:10:59.211 --> 00:11:01.878
+00:10:08.079 --> 00:10:10.868
 Organizations do their best work in cramped,
 
 178
-00:11:01.878 --> 00:11:05.498
+00:10:10.868 --> 00:10:14.639
 makeshift quarters, while
 they are busy doing the work.
 
 179
-00:11:05.498 --> 00:11:11.537
+00:10:14.639 --> 00:10:19.854
 The grand, purpose-built headquarters tends
 to arrive when the real energy has gone.
 
 180
-00:11:11.537 --> 00:11:14.733
+00:10:19.854 --> 00:10:22.894
 His examples: St Peter’s
 in Rome, finished long
 
 181
-00:11:14.733 --> 00:11:18.230
+00:10:22.894 --> 00:10:26.235
 after the great Renaissance
 popes who began it.
 
 182
-00:11:18.230 --> 00:11:22.983
+00:10:26.235 --> 00:10:30.871
 Versailles, where Louis the Fourteenth
 moved his court in sixteen eighty-two,
 
 183
-00:11:22.983 --> 00:11:26.696
+00:10:30.871 --> 00:10:34.499
 while building went on, around
 the height of his power.
 
 184
-00:11:26.696 --> 00:11:30.258
+00:10:34.499 --> 00:10:37.557
 The League of Nations, which
 moved into its palace in
 
 185
-00:11:30.258 --> 00:11:34.714
+00:10:37.557 --> 00:10:41.424
 Geneva in nineteen thirty-six,
 when it had effectively failed.
 
 186
-00:11:34.714 --> 00:11:39.095
+00:10:41.424 --> 00:10:45.073
 And New Delhi, planned from
 nineteen eleven, which received its
 
 187
-00:11:39.095 --> 00:11:44.967
+00:10:45.073 --> 00:10:50.063
 Viceroy in nineteen twenty-nine, less
 than twenty years before independence.
 
 188
-00:11:44.967 --> 00:11:50.261
+00:10:50.063 --> 00:10:54.916
 These are Parkinson’s readings, not
 proof that new buildings predict decline.
 
 189
-00:11:50.261 --> 00:11:53.432
+00:10:54.916 --> 00:10:58.025
 But the lesson holds: a
 glossy new headquarters
 
 190
-00:11:53.432 --> 00:11:56.044
+00:10:58.025 --> 00:11:00.592
 can be a monument to past success.
 
 191
-00:11:56.044 --> 00:12:00.750
+00:11:00.592 --> 00:11:04.808
 Watch what an organization is
 doing, not what it is building.
 
 192
-00:12:01.533 --> 00:12:06.287
+00:11:05.600 --> 00:11:10.388
 Chapter seven: Personality
 Screen, or the Cocktail Formula.
 
 193
-00:12:06.287 --> 00:12:09.283
+00:11:10.388 --> 00:11:12.839
 How do you spot who really
 matters at a reception?
 
 194
-00:12:09.283 --> 00:12:12.448
+00:11:12.839 --> 00:11:15.611
 Parkinson offers a mock-scientific method.
 
 195
-00:12:12.448 --> 00:12:16.829
+00:11:15.611 --> 00:11:19.668
 Guests drift around the room in one
 direction, and avoid the middle.
 
 196
-00:12:16.829 --> 00:12:22.465
+00:11:19.668 --> 00:11:24.378
 The important people arrive late, about
 three quarters of an hour after the start.
 
 197
-00:12:22.465 --> 00:12:24.886
+00:11:24.378 --> 00:11:26.345
 Now divide the floor into a grid.
 
 198
-00:12:24.886 --> 00:12:30.060
+00:11:26.345 --> 00:11:31.007
 Between seventy-five and ninety minutes
 after the party begins, the people who
 
 199
-00:12:30.060 --> 00:12:34.289
+00:11:31.007 --> 00:11:34.848
 matter will be clustered in
 one far corner, square E seven.
 
 200
-00:12:34.289 --> 00:12:38.621
+00:11:34.848 --> 00:11:39.052
 And the most important person will
 be at the center of that group.
 
 201
-00:12:38.621 --> 00:12:41.157
+00:11:39.052 --> 00:11:41.203
 It is a joke, but a pointed one.
 
 202
-00:12:41.157 --> 00:12:44.427
+00:11:41.203 --> 00:11:44.617
 Influence leaves patterns
 in timing and position.
 
 203
-00:12:44.427 --> 00:12:49.577
+00:11:44.617 --> 00:11:49.170
 You learn more by watching behavior
 than by reading job titles.
 
 204
-00:12:50.367 --> 00:12:54.471
+00:11:49.967 --> 00:11:54.328
 Chapter eight: Injelititis,
 or Palsied Paralysis.
 
 205
-00:12:54.471 --> 00:12:58.405
+00:11:54.328 --> 00:11:57.903
 This is Parkinson’s darkest
 chapter, written as a mock
 
 206
-00:12:58.405 --> 00:13:03.441
+00:11:57.903 --> 00:12:02.534
 medical case: a disease that
 kills organizations from within.
 
 207
-00:13:03.441 --> 00:13:06.460
+00:12:02.534 --> 00:12:05.733
 The name combines incompetence and jealousy.
 
 208
-00:13:06.460 --> 00:13:12.049
+00:12:05.733 --> 00:12:10.997
 The first symptom is a person in the
 hierarchy with a high concentration of
 
 209
-00:13:12.049 --> 00:13:17.351
+00:12:10.997 --> 00:12:16.007
 both, a mix he writes, like a
 chemical formula, as I three, J five.
 
 210
-00:13:17.351 --> 00:13:22.204
+00:12:16.007 --> 00:12:20.643
 Unable to do the job well, this
 person resents anyone who can.
 
 211
-00:13:22.204 --> 00:13:28.194
+00:12:20.643 --> 00:12:26.416
 In the second stage, the infected person
 gains control, and keeps abler people out.
 
 212
-00:13:28.194 --> 00:13:33.043
+00:12:26.416 --> 00:12:30.561
 Promotions go to the safely mediocre,
 praised for their better judgment,
 
 213
-00:13:33.043 --> 00:13:37.196
+00:12:30.561 --> 00:12:34.154
 which Parkinson defines as
 doing what was done last time.
 
 214
-00:13:37.196 --> 00:13:40.883
+00:12:34.154 --> 00:12:38.290
 Standards are quietly lowered,
 and the organization starts
 
 215
-00:13:40.883 --> 00:13:43.982
+00:12:38.290 --> 00:12:41.694
 to say it never aimed to be first-rate.
 
 216
-00:13:43.982 --> 00:13:46.633
+00:12:41.694 --> 00:12:44.726
 Then comes smugness, and finally apathy:
 
 217
-00:13:46.633 --> 00:13:51.952
+00:12:44.726 --> 00:12:50.723
 out-of-date name plates, broken
 fittings, an indifferent reception desk.
 
 218
-00:13:51.952 --> 00:13:54.442
+00:12:50.723 --> 00:12:53.315
 His treatment plan is grimly funny.
 
 219
-00:13:54.442 --> 00:13:59.052
+00:12:53.315 --> 00:12:57.958
 Early cases respond to injections
 of intolerance and ridicule.
 
 220
-00:13:59.052 --> 00:14:01.458
+00:12:57.958 --> 00:13:00.525
 Middle cases may need surgery.
 
 221
-00:14:01.458 --> 00:14:05.903
+00:13:00.525 --> 00:13:04.735
 Late cases are incurable, and
 the only cure is to refound the
 
 222
-00:14:05.903 --> 00:14:10.590
+00:13:04.735 --> 00:13:09.205
 institution, with a new name,
 a new site and new people.
 
 223
-00:14:10.590 --> 00:14:13.804
+00:13:09.205 --> 00:13:11.981
 The lesson: protect the
 talent bar at the top.
 
 224
-00:14:13.804 --> 00:14:18.806
+00:13:11.981 --> 00:13:17.171
 Once mediocrity controls
 hiring, it reproduces itself.
 
 225
-00:14:19.600 --> 00:14:24.208
+00:13:17.967 --> 00:13:22.965
 Chapter nine: Palm Thatch to
 Packard, or a Formula for Success.
 
 226
-00:14:24.208 --> 00:14:27.517
+00:13:22.965 --> 00:13:25.964
 Parkinson turns to how
 people actually get rich,
 
 227
-00:14:27.517 --> 00:14:33.451
+00:13:25.964 --> 00:13:31.401
 drawing on the self-made businessmen of
 nineteen-fifties Malaya and Singapore.
 
 228
-00:14:33.451 --> 00:14:37.824
+00:13:31.401 --> 00:13:35.721
 His successful man starts in a
 palm-thatched hut, eating rice.
 
 229
-00:14:37.824 --> 00:14:40.755
+00:13:35.721 --> 00:13:38.315
 He becomes a peanut seller, then a dealer in
 
 230
-00:14:40.755 --> 00:14:44.051
+00:13:38.315 --> 00:13:41.267
 bicycle parts, and he
 still lives in the hut.
 
 231
-00:14:44.051 --> 00:14:46.791
+00:13:41.267 --> 00:13:44.161
 In this satirical sketch, of ten men at
 
 232
-00:14:46.791 --> 00:14:50.516
+00:13:44.161 --> 00:13:48.079
 that stage, nine lose
 their money in speculation.
 
 233
-00:14:50.516 --> 00:14:54.484
+00:13:48.079 --> 00:13:51.786
 The tenth succeeds, and often
 keeps the hut as his office for
 
 234
-00:14:54.484 --> 00:15:00.524
+00:13:51.786 --> 00:13:57.469
 life, because display attracts the tax
 collector, the blackmailer and the kidnapper.
 
 235
-00:15:00.524 --> 00:15:04.035
+00:13:57.469 --> 00:14:00.423
 Only when the wealth can no
 longer be hidden does he buy
 
 236
-00:15:04.035 --> 00:15:08.208
+00:14:00.423 --> 00:14:04.028
 the Packard, and then the
 fenced house and the guard dog.
 
 237
-00:15:08.208 --> 00:15:10.764
+00:14:04.028 --> 00:14:06.437
 It is satire of a particular time and
 
 238
-00:15:10.764 --> 00:15:13.755
+00:14:06.437 --> 00:14:09.272
 place, with the stereotypes of its era.
 
 239
-00:15:13.755 --> 00:15:18.089
+00:14:09.272 --> 00:14:13.823
 But one idea travels well:
 success is often built quietly,
 
 240
-00:15:18.089 --> 00:15:23.222
+00:14:13.823 --> 00:14:19.174
 and visible status usually
 comes late, and carries a cost.
 
 241
-00:15:24.033 --> 00:15:28.386
+00:14:19.967 --> 00:14:24.369
 Chapter ten: Pension Point,
 or the Age of Retirement.
 
 242
-00:15:28.386 --> 00:15:30.279
+00:14:24.369 --> 00:14:25.833
 When should people retire?
 
 243
-00:15:30.279 --> 00:15:35.683
+00:14:25.833 --> 00:14:31.129
 Parkinson starts with a comic premise:
 whatever retirement age an organization
 
 244
-00:15:35.683 --> 00:15:39.815
+00:14:31.129 --> 00:14:35.184
 sets, energy seems to fade
 about three years before it.
 
 245
-00:15:39.815 --> 00:15:42.344
+00:14:35.184 --> 00:14:37.345
 He calls this R minus three.
 
 246
-00:15:42.344 --> 00:15:44.073
+00:14:37.345 --> 00:14:38.846
 Then he flips the question.
 
 247
-00:15:44.073 --> 00:15:47.035
+00:14:38.846 --> 00:14:41.389
 Don’t set retirement by the person leaving.
 
 248
-00:15:47.035 --> 00:15:50.326
+00:14:41.389 --> 00:14:44.083
 Set it by the person waiting to take over.
 
 249
-00:15:50.326 --> 00:15:52.302
+00:14:44.083 --> 00:14:46.216
 He maps a career in stages:
 
 250
-00:15:52.302 --> 00:15:58.108
+00:14:46.216 --> 00:14:52.460
 qualification, discretion, promotion,
 responsibility, authority, achievement.
 
 251
-00:15:58.108 --> 00:16:03.179
+00:14:52.460 --> 00:14:59.679
 And later: distinction, dignity,
 wisdom, and, eventually, obstruction.
 
 252
-00:16:03.179 --> 00:16:06.749
+00:14:59.679 --> 00:15:02.831
 In his comic arithmetic,
 if the successor is fifteen
 
 253
-00:16:06.749 --> 00:16:10.385
+00:15:02.831 --> 00:15:06.041
 years younger, they reach
 the stage of achievement at
 
 254
-00:16:10.385 --> 00:16:13.850
+00:15:06.041 --> 00:15:09.136
 about forty-seven, when
 the boss is sixty-two.
 
 255
-00:16:13.850 --> 00:16:16.384
+00:15:09.136 --> 00:15:11.731
 If the boss stays on, the successor
 
 256
-00:16:16.384 --> 00:16:20.837
+00:15:11.731 --> 00:15:16.285
 slides instead into frustration,
 jealousy and resignation.
 
 257
-00:16:20.837 --> 00:16:24.373
+00:15:16.285 --> 00:15:19.701
 By the time the boss finally
 leaves at seventy-two,
 
 258
-00:16:24.373 --> 00:16:28.645
+00:15:19.701 --> 00:15:23.849
 the successor is fifty-seven,
 and ten years too late.
 
 259
-00:16:28.645 --> 00:16:33.654
+00:15:23.849 --> 00:15:28.671
 So, tongue in cheek, his rule is
 to retire people at about sixty.
 
 260
-00:16:33.654 --> 00:16:36.101
+00:15:28.671 --> 00:15:30.856
 Behind the joke is a useful point:
 
 261
-00:16:36.101 --> 00:16:41.094
+00:15:30.856 --> 00:15:35.403
 hand over real responsibility
 while the successor is ready.
 
 262
-00:16:41.900 --> 00:16:43.894
+00:15:36.200 --> 00:15:37.639
 So what is the big picture?
 
 263
-00:16:43.894 --> 00:16:47.399
+00:15:37.639 --> 00:15:41.635
 Parkinson’s ten essays describe one machine.
 
 264
-00:16:47.399 --> 00:16:52.121
+00:15:41.635 --> 00:15:46.394
 Work expands to fill the time, and
 staff expands to fill the budget.
 
 265
-00:16:52.121 --> 00:16:55.582
+00:15:46.394 --> 00:15:49.441
 Meetings spend their attention
 on what they understand.
 
 266
-00:16:55.582 --> 00:16:59.500
+00:15:49.441 --> 00:15:53.154
 Committees grow until the
 real decisions leave the room.
 
 267
-00:16:59.500 --> 00:17:03.213
+00:15:53.154 --> 00:15:56.694
 Selection and promotion
 can quietly lower the bar.
 
 268
-00:17:03.213 --> 00:17:07.150
+00:15:56.694 --> 00:16:00.544
 And grand buildings arrive
 after the energy has gone.
 
 269
-00:17:07.150 --> 00:17:09.213
+00:16:00.544 --> 00:16:02.626
 None of this is inevitable.
 
 270
-00:17:09.213 --> 00:17:11.606
+00:16:02.626 --> 00:16:04.505
 But all of it is the default.
 
 271
-00:17:11.606 --> 00:17:14.108
+00:16:04.505 --> 00:16:07.231
 Here are three habits to take away.
 
 272
-00:17:14.108 --> 00:17:17.394
+00:16:07.231 --> 00:16:10.297
 Set the time and the scope
 before the work starts.
 
 273
-00:17:17.394 --> 00:17:21.646
+00:16:10.297 --> 00:16:14.863
 Put the big decisions first, in a
 small room, with the right people.
 
 274
-00:17:21.646 --> 00:17:25.294
+00:16:14.863 --> 00:16:17.903
 And guard the talent bar,
 especially at the top.
 
 275
-00:17:25.294 --> 00:17:27.328
+00:16:17.903 --> 00:16:19.356
 Then go and read the book.
 
 276
-00:17:27.328 --> 00:17:31.720
+00:16:19.356 --> 00:16:23.492
 It is short, it is funny, and it
 still describes your last meeting.
 
 277
-00:17:31.720 --> 00:17:32.982
+00:16:23.492 --> 00:16:24.314
 Thanks for watching.
+
