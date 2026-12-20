@@ -90,22 +90,41 @@
         if(b.video && b.video.status==='production') return '<span class="badge">Guide Ready · Video in Production</span>';
         return '<span class="badge ready">Guide Ready</span>';
       }
-      function shelfCard(b){
-        var soon = function(label){ return '<span class="shelf-status"><b>'+label+'</b> <small>Coming soon</small></span>'; };
-        return '<article class="rcard shelf-card" data-slug="'+esc(b.slug)+'">'
-          + '<div class="rcard-main"><div class="cats">'+(b.categories||[]).map(catLabel).join('')+'</div>'
-          + '<h3>'+esc(fullTitle(b))+'</h3><div class="by">'+esc(b.author||'')+'</div></div>'
-          + '<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')
-          + (b.datePublished?'<span class="m date-pub">'+esc(formatDatePublished(b.datePublished))+'</span>':'')+'</div>'
-          + '<div class="shelf-statuses" aria-label="Learning resources">'+soon('Learning Guide')+soon('Video')+soon('Knowledge Map')+'</div>'
-          + '</article>';
+      function verifiedEditionCover(b,fallback){
+        var url=String(b.goodreadsCover||'');
+        if(!/^https:\/\/(m\.media-amazon\.com|i\.gr-assets\.com)\/images\/S\/compressed\.photo\.goodreads\.com\/books\//i.test(url)) {
+          url=String(b.goodreadsCoverLocal||'');
+          if(!/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(url)) return fallback;
+        }
+        return '<img class="cover-img" src="'+esc(url)+'" alt="Cover of '+esc(fullTitle(b))+'" width="332" height="500" loading="lazy" referrerpolicy="no-referrer" data-fallback="'+esc(fallback)+'">';
       }
+      function shelfCard(b){
+        var soon=function(label,kind,icon){
+          return '<span class="btn '+kind+' pending" style="opacity:.78;cursor:default;text-align:center;justify-content:center" aria-disabled="true">'
+            +(icon?icon+' ':'')+label+' <small>(Coming soon)</small></span>';
+        };
+        var title=esc(fullTitle(b)), author=esc(b.author||'');
+        var cover='<div class="cover c-'+esc(b.coverStyle||'teal')+'" aria-hidden="true"><span class="ca">'+author+'</span>'
+          +'<span class="ct" style="display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:.83rem">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
+        cover=verifiedEditionCover(b,cover);
+        var mind='<svg data-icon="mind-map" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="vertical-align:-.16em;flex:none"><path d="M8.8 10.6 15.8 5.7M9.2 12h8M8.8 13.4l7 4.9"/><circle cx="6" cy="12" r="3.2"/><circle cx="18" cy="4.5" r="2.3"/><circle cx="19.5" cy="12" r="2.3"/><circle cx="18" cy="19.5" r="2.3"/></svg>';
+        return '<article class="rcard shelf-card" data-slug="'+esc(b.slug)+'">'
+          +'<div class="rcard-top">'+cover+'<div class="rcard-main"><div class="cats">'+(b.categories||[]).map(catLabel).join('')+'</div>'
+          +'<h3>'+title+'</h3><div class="by">'+author+'</div></div></div>'
+          +(b.description?'<p class="desc">'+esc(b.description)+'</p>':'')
+          +'<div class="meta">'+(b.dateRead?'<span class="m date-read">'+esc(formatDateRead(b.dateRead))+'</span>':'')
+          +(b.datePublished?'<span class="m date-pub">'+esc(formatDatePublished(b.datePublished))+'</span>':'')+'</div>'
+          +'<div class="rcard-actions" aria-label="Learning resources">'+soon('Learning Guide','primary','')+soon('Watch Video','secondary','&#9654;')+soon('Knowledge Map','tertiary',mind)+'</div>'
+          +'</article>';
+      }
+
       function card(b){
         if(b.shelfOnly || !b.href) return shelfCard(b);
         var href=esc(b.href||'#');
         var isImg=/\.(jpe?g|png|webp|avif)$/i.test(b.cover||'');
         var cssCover='<div class="cover c-'+esc(b.coverStyle||b.cover||'teal')+'"><span class="ca">'+esc(b.author||'')+'</span><span class="ct">'+esc(b.title)+'</span><span class="cn">#'+esc(b.number)+'</span></div>';
         var cover = isImg ? '<img class="cover-img" src="'+esc(b.cover)+'" alt="Cover of '+esc(fullTitle(b))+'" width="332" height="500" loading="lazy" data-fallback="'+esc(cssCover)+'">' : cssCover;
+        cover=verifiedEditionCover(b,cover);
         // Multi-episode series keep ONE button: "▶ Watch Video · N eps" once ready, "▶ Watch Video (soon)" until then.
         var eps = Array.isArray(b.episodes) ? b.episodes.filter(function(e){ return e && e.num!=null; }) : [];
         var multi = eps.length>1;
@@ -356,23 +375,85 @@
       })();
 
       function renderStats(){
-        if(!$('statsYears') || !$('statsCategories')) return;
+        var view=$('view-stats');
+        if(!view || !$('statsYears')) return;
+        var palette=['#0891b2','#ea580c','#7c3aed','#059669','#db2777','#a16207','#2563eb','#dc2626','#0f766e','#9333ea','#4d7c0f','#57534e'];
+        var monthNames=['January','February','March','April','May','June','July','August','September','October','November','December'];
         var years={}, byCat={};
         books.forEach(function(b){
-          var y=String(b.dateRead||'').match(/^(\d{4})/);
-          if(y) years[y[1]]=(years[y[1]]||0)+1;
+          var m=String(b.dateRead||'').match(/^(\d{4})-(0[1-9]|1[0-2])/);
+          if(m){ (years[m[1]]||(years[m[1]]=monthNames.map(function(){return [];})))[Number(m[2])-1].push(b); }
           (b.categories||[]).forEach(function(c){byCat[c]=(byCat[c]||0)+1;});
         });
-        var yearRows=Object.keys(years).sort().map(function(y){return [y,years[y]];});
-        var categoryRows=cats.map(function(c){return [c.label,byCat[c.id]||0];})
-          .filter(function(r){return r[1]>0;}).sort(function(a,b){return b[1]-a[1] || a[0].localeCompare(b[0]);});
+        var names=Object.keys(years).sort();
+        if(!names.length) return;
+        var monthPanel=document.createElement('div');
+        monthPanel.className='stats-grid month-stats';
+        monthPanel.style.cssText='margin-bottom:1rem;align-items:stretch';
+        monthPanel.innerHTML='<section class="rcard monthly-trend" style="padding:1rem;min-width:0"><h3>Reading by month</h3>'
+          +'<div style="display:flex;flex-wrap:wrap;gap:.6rem 1rem;margin:.7rem 0"><label>Reading year <select id="readYear"></select></label><label>Month <select id="readMonth"></select></label><label>Show <select id="readMetric"><option value="books">Books finished</option><option value="pages">Pages in finished books</option></select></label></div>'
+          +'<p id="readSummary" role="status"></p><div id="readLine"></div><p class="stats-note" id="readPeak"></p></section>'
+          +'<section class="rcard monthly-books" style="padding:1rem;min-width:0"><h3 id="readMonthTitle">Books finished</h3><p id="readPages" class="stats-note"></p><ul id="readBooks" style="padding-inline-start:1.25rem;overflow-wrap:anywhere"></ul></section>';
+        var oldGrid=view.querySelector('.stats-grid');
+        oldGrid.before(monthPanel);
+        var yearSel=$('readYear'),monthSel=$('readMonth'),metricSel=$('readMetric');
+        yearSel.innerHTML=names.slice().reverse().map(function(y){return '<option>'+y+'</option>';}).join('');
+        monthSel.innerHTML=monthNames.map(function(n,i){return '<option value="'+i+'">'+n+'</option>';}).join('');
+        function total(bucket){return bucket.reduce(function(a,b){return a+b.length;},0);}
+        function lastMonth(bucket){ for(var i=11;i>=0;i--) if(bucket[i].length) return i; return 0; }
+        function fullYear(b){ var y=String(b.datePublished||'').match(/\b\d{4}\b/); return y?y[0]:''; }
+        function bookPages(b){ var n=Number(b.pageCount||b.pages); return Number.isInteger(n)&&n>0?n:0; }
+        function current(){
+          var yr=yearSel.value, mon=Number(monthSel.value), buckets=years[yr], count=total(buckets);
+          var pagesMode=metricSel.value==='pages';
+          var pageTotal=function(list){return list.reduce(function(sum,b){return sum+bookPages(b);},0);};
+          var bookValues=buckets.map(function(b){return b.length;});
+          var values=pagesMode?buckets.map(pageTotal):bookValues;
+          var missing=buckets.reduce(function(sum,list){return sum+list.filter(function(b){return !bookPages(b);}).length;},0);
+          var max=Math.max(1,Math.max.apply(null,values));
+          var curve=palette[names.indexOf(yr)%palette.length];
+          $('readSummary').textContent=pagesMode?pageTotal(buckets.flat()).toLocaleString()+' recorded pages in '+yr+' | '+(pageTotal(buckets.flat())/12).toFixed(0)+' per calendar month':count+' books in '+yr+' | '+(count/12).toFixed(1)+' per calendar month';
+          var peak=Math.max.apply(null,bookValues);
+          $('readPeak').textContent='Busiest: '+monthNames.filter(function(_,i){return bookValues[i]===peak;}).join(', ')+' ('+peak+' books)'+(pagesMode?' | Edition page totals are counted in the month each book was finished.'+(missing?' '+missing+' books without page counts are excluded.':''):'');
+          var W=540,H=186,L=pagesMode?48:29,R=24,T=14,B=36, base=H-B;
+          var roundStep=pagesMode?Math.max(4,4*Math.pow(10,Math.max(0,Math.floor(Math.log10(max/4))))):4;
+          var rounded=Math.ceil(max/roundStep)*roundStep;
+          var unit=pagesMode?' pages':' books';
+          var px=function(i){return L+i*(W-L-R)/11;};
+          var py=function(n){return base-n*(base-T)/rounded;};
+          var dataText=values.map(function(n,i){return monthNames[i]+': '+n.toLocaleString()+unit;}).join('; ');
+          var ticks=[0,1,2,3,4].map(function(i){
+            var n=rounded*i/4,y=py(n);
+            return '<line x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'" stroke="currentColor" opacity=".18"/><text x="'+(L-7)+'" y="'+(y+4)+'" text-anchor="end">'+n.toLocaleString()+'</text>';
+          }).join('');
+          var months=monthNames.map(function(n,i){return '<text x="'+px(i)+'" y="'+(base+22)+'" text-anchor="middle">'+n.slice(0,3)+'</text>';}).join('');
+          var pts=values.map(function(n,i){return px(i)+','+py(n);}).join(' ');
+          var dots=values.map(function(n,i){return '<circle cx="'+px(i)+'" cy="'+py(n)+'" r="'+(i===mon?5.8:3.6)+'" fill="'+curve+'"><title>'+monthNames[i]+': '+n.toLocaleString()+unit+'</title></circle>';}).join('');
+          $('readLine').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="'+esc((pagesMode?'Pages in books finished by month in ':'Books finished by month in ')+yr+'. '+dataText)+'" style="display:block;overflow:visible"><g fill="currentColor" font-size="13" font-family="inherit">'+ticks+months+'</g><line x1="'+px(mon)+'" y1="'+T+'" x2="'+px(mon)+'" y2="'+base+'" stroke="'+curve+'" opacity=".4" stroke-dasharray="4 4"/><polyline points="'+pts+'" fill="none" stroke="'+curve+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'+dots+'</svg>';
+          var list=buckets[mon].slice().sort(function(a,b){return fullYear(a).localeCompare(fullYear(b))||a.title.localeCompare(b.title);});
+          $('readMonthTitle').textContent=monthNames[mon]+' '+yr+' | '+list.length+' '+(list.length===1?'book':'books');
+          var known=list.filter(function(b){return bookPages(b)>0;});
+          $('readPages').textContent=!list.length?'No books finished this month.':known.length===0?'Page counts are not recorded for these books.':known.reduce(function(a,b){return a+bookPages(b);},0).toLocaleString()+' pages across '+known.length+' of '+list.length+' books with recorded page counts.';
+          $('readBooks').innerHTML=list.map(function(b){
+            var t=esc(fullTitle(b)), y=fullYear(b);
+            var name=b.href?'<a href="'+esc(b.href)+'">'+t+'</a>':t;
+            return '<li style="margin:.45rem 0"><strong>'+name+'</strong><br><small>'+esc(b.author||'')+(b.author?' | ':'')+(y?'Published '+y:'Publication year not recorded')+(bookPages(b)?' | '+bookPages(b)+' pages':'')+'</small></li>';
+          }).join('');
+        }
+        function chooseYear(){monthSel.value=String(lastMonth(years[yearSel.value]));current();}
+        yearSel.addEventListener('change',chooseYear);monthSel.addEventListener('change',current);metricSel.addEventListener('change',current);
+        var yearRows=names.map(function(y,i){return [y,total(years[y]),palette[i%palette.length]];});
+        var categoryRows=cats.map(function(c,i){return [c.label,byCat[c.id]||0,palette[i%palette.length]];})
+          .filter(function(r){return r[1]>0;}).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0]);});
         function bars(rows){
           var max=Math.max.apply(null,rows.map(function(r){return r[1];}).concat([1]));
-          return rows.map(function(r){return '<li class="stat-bar"><span>'+esc(r[0])+'</span><span class="stat-track" aria-hidden="true"><i style="width:'+Math.round(100*r[1]/max)+'%"></i></span><strong>'+r[1]+'</strong></li>';}).join('');
+          return rows.map(function(r){return '<li class="stat-bar"><span>'+esc(r[0])+'</span><span class="stat-track" aria-hidden="true"><i style="background:'+r[2]+';width:'+Math.round(100*r[1]/max)+'%"></i></span><strong>'+r[1]+'</strong></li>';}).join('');
         }
         $('statsYears').innerHTML=bars(yearRows);
         $('statsCategories').innerHTML=bars(categoryRows);
+        chooseYear();
       }
+
       renderLibrary(); renderHooks(); renderStats();
       setView(location.hash.slice(1), false);
     });
