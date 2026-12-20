@@ -32,6 +32,11 @@
 .stats-note{font-size:.8rem;color:var(--mut,currentColor)}
 @media (max-width:720px){.stats-grid{grid-template-columns:1fr}.topnav{flex-wrap:wrap;justify-content:flex-end}.topnav a{white-space:nowrap}}
 </style>
+<style id="aligned-reading-charts">
+#view-stats .monthly-trend,
+#view-stats .monthly-books { display:block !important; box-sizing:border-box; width:100% !important; max-width:100% !important; margin-inline:0 !important; }
+#view-stats #readLine { width:100%; min-width:0; }
+</style>
 </head>
 <body data-page="hub">
 <header class="topbar"><div class="wrap wide">
@@ -93,6 +98,6 @@
   <span>Learning notes, not a substitute for the original books.</span>
 </div></footer>
 <script src="assets/site.js"></script>
-<script src="assets/hub.js?v=read-shelf-2026"></script>
+<script src="assets/hub.js?v=aligned-stats-20261220"></script>
 </body>
 </html>
