@@ -1,0 +1,266 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Parkinson’s Law interactives for assets/viz.js: data-viz=\"flows\" (rising pyramid, elastic work, injelititis) and data-viz=\"ladder\" (the Law of Triviality).",
+ "diagram": {
+  "common": {
+   "inflow": {
+    "title": "Growth Pressure (Inflow)",
+    "chip": "What adds",
+    "explain": "Requests for more staff, more time or more process — each justified by the workload it creates.",
+    "example": "A asks for C and D; C asks for E and F."
+   },
+   "stock": {
+    "title": "Organizational Stock",
+    "chip": "What builds up",
+    "explain": "What accumulates: headcount, time spent, layers of review or institutional vitality.",
+    "example": "Admiralty officials, or hours spent on one postcard."
+   },
+   "outflow": {
+    "title": "Drain or Correction (Outflow)",
+    "chip": "What removes",
+    "explain": "What reduces the stock: retirements, budget cuts, deadlines, or the loss of able people.",
+    "example": "Talent pushed out by injelititis."
+   },
+   "feedback": {
+    "title": "Feedback Loop",
+    "chip": "Loop engine",
+    "explain": "How the stock feeds back on its own growth: more officials make more work, which justifies more officials.",
+    "example": "Officials make work for each other."
+   },
+   "delay": {
+    "title": "Delay",
+    "chip": "Lag",
+    "explain": "The gap between a change and anyone noticing it.",
+    "example": "Headcount reviews happen once a year; growth happens every month."
+   },
+   "limit": {
+    "title": "Capacity / Limit",
+    "chip": "Boundary",
+    "explain": "The ceiling the system runs into: the time available, the budget, or the institution’s ability to renew itself.",
+    "example": "A day has only so many hours."
+   }
+  }
+ },
+ "modes": [
+  {
+   "tab": "Rising pyramid",
+   "sub": "Reinforcing loop (R)",
+   "type": "reinforcing",
+   "loop": "R",
+   "loopLabel": "Officials make work for each other",
+   "yLabel": "Admiralty officials (hundreds)",
+   "caption": "Chapter 1, on Parkinson’s figures: Admiralty officials grew from 2,000 in 1914 to 3,569 in 1928 (+78.45%) while capital ships fell from 62 to 20 — headcount rose as one measure of activity fell.",
+   "params": {
+    "s0": 20,
+    "rate": 0.0414,
+    "T": 14,
+    "ymax": 40
+   },
+   "regions": [
+    {
+     "from": 0,
+     "to": 4,
+     "title": "1914–1918 · War",
+     "explain": "Wartime expansion gives every department a reason to hire."
+    },
+    {
+     "from": 4,
+     "to": 14,
+     "title": "1918–1928 · Peace",
+     "explain": "The fleet shrinks by two-thirds, yet the officials keep multiplying."
+    }
+   ],
+   "annotations": [
+    {
+     "at": 0.5,
+     "label": "1914 · 2,000",
+     "pos": "above",
+     "title": "Starting staff",
+     "explain": "2,000 Admiralty officials run a navy of 62 capital ships.",
+     "example": "Officers and men: 146,000."
+    },
+    {
+     "at": 13.5,
+     "label": "1928 · 3,569",
+     "pos": "below",
+     "title": "More officials, fewer ships",
+     "explain": "3,569 officials now run a navy of 20 capital ships.",
+     "example": "Officers and men down to 100,000 (−31.5%)."
+    }
+   ],
+   "tips": {
+    "stock": {
+     "title": "Admiralty Officials",
+     "chip": "Chapter 1",
+     "explain": "The administrative staff in London: +78% over 14 years on Parkinson’s figures.",
+     "example": "2,000 → 3,569, 1914–1928."
+    },
+    "feedback": {
+     "title": "Factor I + Factor II",
+     "chip": "Loop R",
+     "explain": "Officials want subordinates, not rivals, and officials make work for each other — so each hire creates the case for the next.",
+     "example": "A → C, D → E, F, G, H."
+    }
+   }
+  },
+  {
+   "tab": "Work fills the time",
+   "sub": "Goal-seeking loop (B)",
+   "type": "balancing",
+   "loop": "B",
+   "loopLabel": "Effort expands toward the deadline",
+   "yLabel": "Time used (% of time available)",
+   "goalLabel": "Time available",
+   "caption": "Chapter 1’s opening law: effort on a task keeps expanding until it meets the time available. The busy person’s three-minute postcard becomes the free person’s whole day.",
+   "params": {
+    "s0": 3,
+    "goal": 100,
+    "tau": 2.6,
+    "T": 14,
+    "ymax": 110
+   },
+   "regions": [
+    {
+     "from": 0,
+     "to": 3,
+     "title": "The real work",
+     "explain": "The essential part of the task is done quickly."
+    },
+    {
+     "from": 3,
+     "to": 14,
+     "title": "Expansion",
+     "explain": "Searching, polishing, worrying and waiting fill the rest of the time."
+    }
+   ],
+   "annotations": [
+    {
+     "at": 0.4,
+     "label": "3 minutes",
+     "pos": "below",
+     "title": "The busy person’s version",
+     "explain": "Find card, write, post: three minutes in all.",
+     "example": "Done between two other jobs."
+    },
+    {
+     "at": 11,
+     "label": "Whole day",
+     "pos": "below",
+     "title": "The free person’s version",
+     "explain": "An hour to find the card, an hour for the glasses, an hour and a quarter to write, twenty minutes on the umbrella.",
+     "example": "The same postcard."
+    }
+   ],
+   "tips": {
+    "stock": {
+     "title": "Time Consumed",
+     "chip": "Chapter 1",
+     "explain": "How much of the available time the task ends up using.",
+     "example": "Set a smaller goal line and the task shrinks with it."
+    }
+   }
+  },
+  {
+   "tab": "Injelititis",
+   "sub": "A satirical model",
+   "type": "limits",
+   "loop": "R",
+   "loopLabel": "Talent attracts talent",
+   "showLimit": true,
+   "yLabel": "Institutional vitality",
+   "goalLabel": "Capacity to renew",
+   "caption": "Chapter 8, as a satirical model: a healthy institution renews itself by attracting able people. Once incompetence plus jealousy controls hiring, able people are drained faster than they can be replaced, and vitality collapses.",
+   "params": {
+    "s0": 25,
+    "r": 0.35,
+    "K": 85,
+    "startHarvest": 6,
+    "quota": 11.5,
+    "T": 24,
+    "ymax": 105
+   },
+   "variants": [
+    {
+     "label": "Talent welcomed",
+     "params": {
+      "quota": 5
+     },
+     "caption": "Leaders hire people better than themselves; departures are replaced and vitality stabilizes high."
+    },
+    {
+     "label": "Injelititis (I³J⁵)",
+     "params": {
+      "quota": 11.5
+     },
+     "caption": "Abler people are blocked and pushed out faster than the institution can renew itself: smugness, then apathy, then collapse."
+    }
+   ],
+   "annotations": [
+    {
+     "at": 6,
+     "label": "I³J⁵ arrives",
+     "pos": "above",
+     "title": "Primary stage",
+     "explain": "A person high in incompetence and jealousy reaches a position of influence.",
+     "example": "Strong candidates start being turned away."
+    },
+    {
+     "at": "end",
+     "label": "Outcome",
+     "pos": "below",
+     "title": "Renewal or paralysis",
+     "explain": "Early treatment works; late-stage injelititis can only be cured by refounding.",
+     "example": "New name, new site, new people."
+    }
+   ]
+  }
+ ],
+ "ladder": {
+  "title": "The Law of Triviality — minutes of debate vs. the sum involved",
+  "hint": "Hover (or tap) an agenda item for the sum, the debate and the lesson. Longer bar = more minutes of debate. Notice the order is the reverse of the money.",
+  "anchor": "#ch3",
+  "groups": [
+   {
+    "id": "small",
+    "label": "Small sums",
+    "color": 2
+   },
+   {
+    "id": "medium",
+    "label": "Middling sums",
+    "color": 1
+   },
+   {
+    "id": "huge",
+    "label": "Huge sums",
+    "color": 0
+   }
+  ],
+  "items": [
+   {
+    "label": "Item 11 · Refreshments — $57 a year",
+    "score": 75,
+    "group": "small",
+    "anchor": "#ch3",
+    "explain": "Coffee for the Joint Welfare Committee, $4.75 a month: an hour and a quarter of debate, then deferred for more information.",
+    "example": "Everyone understands coffee, so everyone has an opinion."
+   },
+   {
+    "label": "Item 10 · Bicycle shed — $2,350",
+    "score": 45,
+    "group": "medium",
+    "anchor": "#ch3",
+    "explain": "A shed for the clerical staff: about forty-five minutes of debate on roofing and cost, to save perhaps $300.",
+    "example": "The example behind the later term “bike-shedding.”"
+   },
+   {
+    "label": "Item 9 · Atomic reactor — $10,000,000",
+    "score": 2.5,
+    "group": "huge",
+    "anchor": "#ch3",
+    "explain": "Four of the eleven don’t know what a reactor is, three more don’t know what it’s for, and nobody will admit it: approved in about two and a half minutes.",
+    "example": "Silence looks like agreement."
+   }
+  ]
+ }
+}

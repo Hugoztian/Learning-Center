@@ -1,0 +1,290 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Parkinson’s Law knowledge map for assets/viz.js. Six pillars covering the introduction and all 10 chapters; click any node to jump to its chapter.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Parkinson’s",
+   "Law"
+  ],
+  "title": "Parkinson’s Law",
+  "chip": "Intro + 10 chapters",
+  "anchor": "#overview",
+  "explain": "C. Northcote Parkinson’s 1957 satire of administration: ten deadpan studies of how organizations grow, decide, choose people and decay.",
+  "example": "“Work expands so as to fill the time available for its completion.”"
+ },
+ "pillars": [
+  {
+   "id": "growth",
+   "label": [
+    "How organizations",
+    "grow"
+   ],
+   "title": "How Organizations Grow",
+   "chip": "Ch. 1",
+   "anchor": "#ch1",
+   "side": "left",
+   "explain": "Work is elastic, and headcount can keep growing even when the work it serves shrinks.",
+   "example": "Admiralty officials rose 78% while capital ships fell from 62 to 20.",
+   "link": "Chapter 1 · The Rising Pyramid.",
+   "children": [
+    {
+     "id": "elastic",
+     "label": "Work Is Elastic",
+     "title": "Work Is Elastic",
+     "explain": "A task swells to fill the time allowed for it.",
+     "example": "An elderly lady spends a whole day sending one postcard.",
+     "link": "Chapter 1 · The Rising Pyramid."
+    },
+    {
+     "id": "factor1",
+     "label": "Subordinates, Not Rivals",
+     "title": "Subordinates, Not Rivals",
+     "explain": "Officials ask for two juniors rather than share work with a peer who could compete for promotion.",
+     "example": "A asks for C and D, never for B.",
+     "link": "Chapter 1 · The Rising Pyramid."
+    },
+    {
+     "id": "factor2",
+     "label": "Work for Each Other",
+     "title": "Work for Each Other",
+     "explain": "Each new layer generates drafts, reviews and minutes for the others.",
+     "example": "Seven people now do what one did, and A still rewrites the draft.",
+     "link": "Chapter 1 · The Rising Pyramid."
+    },
+    {
+     "id": "rate",
+     "label": "A Mock Growth Rate",
+     "title": "A Mock Growth Rate",
+     "explain": "Parkinson’s tongue-in-cheek formula “predicts” 5.17%–6.56% a year whatever the work — satire, not a measured law.",
+     "example": "The real point: overhead can rise while a measure of activity falls.",
+     "link": "Chapter 1 · The Rising Pyramid."
+    }
+   ]
+  },
+  {
+   "id": "meetings",
+   "label": [
+    "How meetings",
+    "decide"
+   ],
+   "title": "How Meetings Decide",
+   "chip": "Ch. 2–3",
+   "anchor": "#ch2",
+   "side": "left",
+   "explain": "Votes turn on the undecided middle and the room’s layout; attention goes to what people understand, not to what matters.",
+   "example": "A $10M reactor passes in 2½ minutes; $57 of coffee takes 75.",
+   "link": "Chapters 2–3 · The AGM and the Law of Triviality.",
+   "children": [
+    {
+     "id": "center",
+     "label": "The Center Bloc",
+     "title": "The Center Bloc",
+     "explain": "The uninformed, the inattentive and the undecided decide most votes.",
+     "example": "Waverers seated between two supporters vote with them.",
+     "link": "Chapters 2–3 · The AGM and the Law of Triviality."
+    },
+    {
+     "id": "momentum",
+     "label": "Manufactured Momentum",
+     "title": "Manufactured Momentum",
+     "explain": "Making a matter look already decided turns doubters into followers.",
+     "example": "Hands go up once the room ‘knows’ the result.",
+     "link": "Chapters 2–3 · The AGM and the Law of Triviality."
+    },
+    {
+     "id": "triviality",
+     "label": "Law of Triviality",
+     "title": "Law of Triviality",
+     "explain": "Time spent on an item is in inverse proportion to the sum involved.",
+     "example": "The bicycle shed gets 45 minutes; the reactor 2½.",
+     "link": "Chapters 2–3 · The AGM and the Law of Triviality."
+    },
+    {
+     "id": "vanishing",
+     "label": "Point of Vanishing Interest",
+     "title": "Point of Vanishing Interest",
+     "explain": "Sums too large to picture, or too small to matter, get little debate.",
+     "example": "Translate big numbers into per-person units to engage people.",
+     "link": "Chapters 2–3 · The AGM and the Law of Triviality."
+    }
+   ]
+  },
+  {
+   "id": "committees",
+   "label": [
+    "Why committees",
+    "fail"
+   ],
+   "title": "Why Committees Fail",
+   "chip": "Ch. 4",
+   "anchor": "#ch4",
+   "side": "left",
+   "explain": "Governing bodies grow until they pass about 20 members, then real power moves to a smaller inner group.",
+   "example": "The British Cabinet grew from 5 members (1740) to 23 (1939).",
+   "link": "Chapter 4 · Coefficient of Inefficiency.",
+   "children": [
+    {
+     "id": "lifecycle",
+     "label": "Committee Life Cycle",
+     "title": "Committee Life Cycle",
+     "explain": "5 → 9 → 20 → ineffective → superseded.",
+     "example": "King’s Council → Privy Council → Cabinet Council → Cabinet.",
+     "link": "Chapter 4 · Coefficient of Inefficiency."
+    },
+    {
+     "id": "coefficient",
+     "label": "19.9–22.4 Members",
+     "title": "19.9–22.4 Members",
+     "explain": "The coefficient of inefficiency from Parkinson’s mock formula — a joke number.",
+     "example": "A 2008 model linked larger cabinets with weaker governance: an association, not a rule.",
+     "link": "Chapter 4 · Coefficient of Inefficiency."
+    },
+    {
+     "id": "innercircle",
+     "label": "The Inner Circle",
+     "title": "The Inner Circle",
+     "explain": "When the big body stops working, a small one quietly takes over.",
+     "example": "Pre-meetings decide; the formal meeting ratifies.",
+     "link": "Chapter 4 · Coefficient of Inefficiency."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "label": [
+    "Who gets",
+    "chosen"
+   ],
+   "title": "Who Gets Chosen",
+   "chip": "Ch. 5, 7, 9",
+   "anchor": "#ch5",
+   "side": "right",
+   "explain": "Selection, influence and success leave patterns: how we pick people, where the powerful stand, and how fortunes grow quietly.",
+   "example": "Write the job ad so precisely that only one suitable person applies.",
+   "link": "Chapters 5, 7 and 9.",
+   "children": [
+    {
+     "id": "shortlist",
+     "label": "The Perfect Advertisement",
+     "title": "The Perfect Advertisement",
+     "explain": "Define the role so sharply that the right person self-selects.",
+     "example": "Vague ads bring hundreds of applicants and bury the committee.",
+     "link": "Chapters 5, 7 and 9."
+    },
+    {
+     "id": "methods",
+     "label": "Family, School, Exam",
+     "title": "Family, School, Exam",
+     "explain": "Old British, newer British and Chinese methods of selection — each with blind spots.",
+     "example": "Parkinson parallels China’s exams with Britain’s from 1855.",
+     "link": "Chapters 5, 7 and 9."
+    },
+    {
+     "id": "e7",
+     "label": "The E7 Corner",
+     "title": "The E7 Corner",
+     "explain": "Important people arrive late and gather in one far corner, 75–90 minutes in.",
+     "example": "Watch behavior, not titles, to find the real hierarchy.",
+     "link": "Chapters 5, 7 and 9."
+    },
+    {
+     "id": "palm",
+     "label": "Palm Thatch to Packard",
+     "title": "Palm Thatch to Packard",
+     "explain": "In a satirical Singapore vignette, fortunes grow out of sight; display comes late and attracts predators.",
+     "example": "In the sketch, nine of ten lose; the tenth stays in the hut.",
+     "link": "Chapters 5, 7 and 9."
+    }
+   ]
+  },
+  {
+   "id": "decay",
+   "label": [
+    "How institutions",
+    "decay"
+   ],
+   "title": "How Institutions Decay",
+   "chip": "Ch. 6, 8",
+   "anchor": "#ch6",
+   "side": "right",
+   "explain": "Perfect buildings arrive after the peak, and injelititis — incompetence plus jealousy — fills the top with the second-rate.",
+   "example": "The League of Nations moved into its Geneva palace in 1936, after it had effectively failed.",
+   "link": "Chapters 6 and 8.",
+   "children": [
+    {
+     "id": "monument",
+     "label": "Perfection Is Finality",
+     "title": "Perfection Is Finality",
+     "explain": "Parkinson’s claim: a perfect planned layout comes only to institutions near collapse.",
+     "example": "St Peter’s, Versailles, Geneva, New Delhi — his interpretation, not proof.",
+     "link": "Chapters 6 and 8."
+    },
+    {
+     "id": "i3j5",
+     "label": "I³J⁵",
+     "title": "I³J⁵",
+     "explain": "Injelititis begins with a person high in incompetence and jealousy.",
+     "example": "Abler colleagues are blocked or pushed out.",
+     "link": "Chapters 6 and 8."
+    },
+    {
+     "id": "judgment",
+     "label": "“Better Judgment”",
+     "title": "“Better Judgment”",
+     "explain": "Promoting the safely mediocre: doing what was done last time.",
+     "example": "Standards drop; smugness, then apathy follow.",
+     "link": "Chapters 6 and 8."
+    },
+    {
+     "id": "refound",
+     "label": "Refound, Don’t Repair",
+     "title": "Refound, Don’t Repair",
+     "explain": "In his mock-medical terms, late-stage injelititis is incurable: start again with a new name, site and staff.",
+     "example": "Early cases respond to intolerance and ridicule.",
+     "link": "Chapters 6 and 8."
+    }
+   ]
+  },
+  {
+   "id": "succession",
+   "label": [
+    "When to",
+    "step aside"
+   ],
+   "title": "When to Step Aside",
+   "chip": "Ch. 10",
+   "anchor": "#ch10",
+   "side": "right",
+   "explain": "Parkinson’s comic premise: time retirement to the successor’s readiness, not the incumbent’s decline.",
+   "example": "Useful point: hand over real responsibility while the successor is ready.",
+   "link": "Chapter 10 · Pension Point.",
+   "children": [
+    {
+     "id": "r3",
+     "label": "R − 3",
+     "title": "R − 3",
+     "explain": "His comic premise: energy fades about three years before any fixed retirement age.",
+     "example": "A joke about fixed end dates, not evidence about age.",
+     "link": "Chapter 10 · Pension Point."
+    },
+    {
+     "id": "scale",
+     "label": "The Career Scale",
+     "title": "The Career Scale",
+     "explain": "Qualification → … → achievement → distinction → dignity → wisdom → obstruction.",
+     "example": "Blocked successors slide into frustration and resignation.",
+     "link": "Chapter 10 · Pension Point."
+    },
+    {
+     "id": "toolate",
+     "label": "Ten Years Too Late",
+     "title": "Ten Years Too Late",
+     "explain": "In his comic arithmetic, if the boss stays to 72, the successor is 57 and has given up.",
+     "example": "Hand over real responsibility while the successor is ready.",
+     "link": "Chapter 10 · Pension Point."
+    }
+   ]
+  }
+ ]
+}

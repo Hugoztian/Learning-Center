@@ -2149,6 +2149,95 @@
       ],
       "flows": "books/the-jakarta-method/#interactive-flows",
       "dateRead": "2026-12-19"
+    },
+    {
+      "number": 10,
+      "slug": "parkinsons-law",
+      "title": "Parkinson's Law",
+      "subtitle": "And Other Studies in Administration",
+      "author": "C. Northcote Parkinson",
+      "description": "Naval historian C. Northcote Parkinson’s 1957 satire of bureaucracy opens with its famous law — work expands so as to fill the time available — and shows how administrative headcount can keep rising even while the work it serves shrinks. Ten short, deadpan studies go on to lampoon bike-shedding committees, councils that grow until the real decisions move elsewhere, grand headquarters finished after an institution’s prime, and the incompetence-plus-jealousy disease that paralyzes organizations.",
+      "categories": [
+        "systems",
+        "strategy"
+      ],
+      "href": "books/parkinsons-law/",
+      "cover": "books/parkinsons-law/cover.jpg",
+      "status": "available",
+      "chapters": 11,
+      "chaptersLabel": "Intro + 10 chapters",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "17:34"
+      },
+      "coverStyle": "gold",
+      "map": "books/parkinsons-law/#knowledge-map",
+      "flows": "books/parkinsons-law/#interactive-flows",
+      "dateRead": "2026-11-12",
+      "datePublished": "1957",
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Chapter 1 · The Rising Pyramid",
+          "hook": "Work swells to fill the time; headcount can grow even as the work shrinks.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 2,
+          "label": "Chapter 2 · The Annual General Meeting",
+          "hook": "Votes are won in the seating plan, not in the debate.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 3,
+          "label": "Chapter 3 · The Law of Triviality",
+          "hook": "$10 million passes in 2½ minutes; $57 of coffee takes 75.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 4,
+          "label": "Chapter 4 · Coefficient of Inefficiency",
+          "hook": "As a committee grows, the real decisions can move to a smaller room.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 5,
+          "label": "Chapter 5 · The Short List",
+          "hook": "Write the job ad so only the right person applies.",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 6,
+          "label": "Chapter 6 · The Administration Block",
+          "hook": "The perfect headquarters arrives after the institution’s prime.",
+          "anchor": "#ch6"
+        },
+        {
+          "n": 7,
+          "label": "Chapter 7 · The Cocktail Formula",
+          "hook": "Important people arrive late and gather in the far corner.",
+          "anchor": "#ch7"
+        },
+        {
+          "n": 8,
+          "label": "Chapter 8 · Injelititis",
+          "hook": "Incompetence plus jealousy hires the second-rate and calls it judgment.",
+          "anchor": "#ch8"
+        },
+        {
+          "n": 9,
+          "label": "Chapter 9 · Palm Thatch to Packard",
+          "hook": "Fortunes grow quietly in the hut; display invites predators.",
+          "anchor": "#ch9"
+        },
+        {
+          "n": 10,
+          "label": "Chapter 10 · Pension Point",
+          "hook": "Hand over real responsibility while the successor is ready.",
+          "anchor": "#ch10"
+        }
+      ]
     }
   ]
 }
