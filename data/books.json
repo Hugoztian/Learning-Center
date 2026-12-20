@@ -2282,6 +2282,27 @@
     },
     {
       "number": 12,
+      "slug": "shelf-world-order-95572b7d34",
+      "title": "World Order",
+      "author": "Henry Kissinger",
+      "dateRead": "2018-04-15",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742138380i/20821140.jpg",
+      "pageCount": 420,
+      "description": "Henry Kissinger compares how different regions have understood political order, from European balances of power to Chinese and American traditions. He asks whether these visions can coexist."
+    },
+    {
+      "number": 13,
       "slug": "shelf-the-managerial-revolution-what-is-happening-in-the-world-2af4eab95b",
       "title": "The Managerial Revolution: What is Happening in the World",
       "author": "James Burnham",
@@ -2302,7 +2323,7 @@
       "description": "Writing during the Second World War, Burnham predicts that control will shift from private owners to managers who run large organizations, in both business and government."
     },
     {
-      "number": 13,
+      "number": 14,
       "slug": "shelf-the-winner-s-curse-paradoxes-and-anomalies-of-economic-lif-71602822d5",
       "title": "The Winner's Curse: Paradoxes and Anomalies of Economic Life",
       "author": "Richard H. Thaler",
@@ -2323,7 +2344,7 @@
       "description": "From overbidding in auctions to inconsistent saving habits, Thaler uses recurring puzzles to show what standard economic models miss when they assume people always act rationally."
     },
     {
-      "number": 14,
+      "number": 15,
       "slug": "shelf-how-to-retire-20-lessons-for-a-happy-successful-and-wealth-6bdc647569",
       "title": "How to Retire: 20 Lessons For a Happy, Successful, and Wealthy Retirement",
       "author": "Christine Benz",
@@ -2344,7 +2365,7 @@
       "description": "Through interviews with specialists, Benz examines the money and life decisions that shape retirement, from building a sustainable income to finding purpose and maintaining relationships after work."
     },
     {
-      "number": 15,
+      "number": 16,
       "slug": "shelf-stop-overthinking-23-techniques-to-relieve-stress-stop-neg-13a9eca8e7",
       "title": "Stop Overthinking: 23 Techniques to Relieve Stress, Stop Negative Spirals, Declutter Your Mind, and Focus on the Present (The Path to Calm Book 1)",
       "author": "Nick Trenton",
@@ -2365,7 +2386,7 @@
       "description": "Short exercises for interrupting repetitive thoughts, noticing what triggers them and shifting attention back to the present. The emphasis is on practical habits for everyday situations."
     },
     {
-      "number": 16,
+      "number": 17,
       "slug": "shelf-the-eye-of-the-master-a-social-history-of-artificial-intel-71f7b09ce1",
       "title": "The Eye of the Master: A Social History of Artificial Intelligence",
       "author": "Matteo Pasquinelli",
@@ -2386,7 +2407,7 @@
       "description": "Pasquinelli traces ideas behind artificial intelligence to the division of labor and efforts to measure, formalize and automate work. The book approaches AI as a social history as much as a technical one."
     },
     {
-      "number": 17,
+      "number": 18,
       "slug": "shelf-runnin-down-a-dream-how-to-thrive-in-a-career-you-actually-58a8737ba8",
       "title": "Runnin' Down a Dream: How to Thrive in a Career You Actually Love",
       "author": "Bill Gurley",
@@ -2407,7 +2428,7 @@
       "description": "Drawing on career stories, venture capitalist Bill Gurley looks at how people find work worth getting better at, learn from others and deliberately create opportunities in their fields."
     },
     {
-      "number": 18,
+      "number": 19,
       "slug": "shelf-apple-in-china-the-capture-of-the-world-s-greatest-company-dced5c3359",
       "title": "Apple in China: The Capture of the World's Greatest Company",
       "author": "Patrick McGee",
@@ -2428,7 +2449,7 @@
       "description": "An account of how Apple built its manufacturing operations in China and how that relationship helped develop Chinese industrial capabilities while leaving Apple deeply dependent on its production network."
     },
     {
-      "number": 19,
+      "number": 20,
       "slug": "shelf-surrounded-by-narcissists-how-to-effectively-recognize-avo-b54c5ad71f",
       "title": "Surrounded by Narcissists: How to Effectively Recognize, Avoid, and Defend Yourself Against Toxic People (and Not Lose Your Mind)",
       "author": "Thomas Erikson",
@@ -2449,7 +2470,7 @@
       "description": "Erikson offers popular advice on recognizing manipulative behavior, setting boundaries and responding to difficult interpersonal dynamics. The book approaches narcissism from a self-help rather than a clinical perspective."
     },
     {
-      "number": 20,
+      "number": 21,
       "slug": "shelf-the-worlds-i-see-curiosity-exploration-and-discovery-at-th-ea7457e65f",
       "title": "The Worlds I See: Curiosity, Exploration, and Discovery at the Dawn of AI",
       "author": "Fei-Fei Li",
@@ -2470,7 +2491,7 @@
       "description": "Fei-Fei Li connects her path from teenage immigrant to AI researcher with the story of ImageNet, the large labeled image collection her team built to advance computer vision."
     },
     {
-      "number": 21,
+      "number": 22,
       "slug": "shelf-psych-the-story-of-the-human-mind-e36be7bc71",
       "title": "Psych: The Story of the Human Mind",
       "author": "Paul Bloom",
@@ -2491,7 +2512,7 @@
       "description": "A tour of psychological science through big questions about perception, consciousness, development and morality. Bloom considers what experiments can explain and where competing accounts of the mind still disagree."
     },
     {
-      "number": 22,
+      "number": 23,
       "slug": "shelf-the-nature-of-the-judicial-process-11d8c92a93",
       "title": "The Nature of the Judicial Process",
       "author": "Benjamin N. Cardozo",
@@ -2512,7 +2533,7 @@
       "description": "In these lectures, Cardozo explains what judges do when precedent alone does not settle a case. He weighs the claims of logic, legal history, custom and social welfare."
     },
     {
-      "number": 23,
+      "number": 24,
       "slug": "shelf-introductory-human-physiology-af2329ba51",
       "title": "Introductory Human Physiology",
       "author": "Emma Jakoi",
@@ -2533,7 +2554,7 @@
       "description": "Duke’s introductory physiology course examines how organ systems work together to maintain stable internal conditions, covering the nervous, cardiovascular, respiratory and other systems."
     },
     {
-      "number": 24,
+      "number": 25,
       "slug": "shelf-dr-fei-fei-li-how-imagenet-transformed-ai-the-story-and-vi-766ef6dffd",
       "title": "Dr Fei-Fei Li: How ImageNet Transformed AI: The Story and Vision of Fei-Fei Li",
       "author": "Shaelin Vordale",
@@ -2553,7 +2574,7 @@
       "description": "A short account centered on computer vision researcher Fei-Fei Li and ImageNet, the large collection of labeled images that became a benchmark for training and testing recognition systems."
     },
     {
-      "number": 25,
+      "number": 26,
       "slug": "shelf-the-body-keeps-the-score-brain-mind-and-body-in-the-healin-84fb54b46b",
       "title": "The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma",
       "author": "Bessel van der Kolk",
@@ -2574,7 +2595,7 @@
       "description": "Drawing on clinical work, van der Kolk describes how trauma can affect memory, emotional regulation and bodily responses. He discusses several approaches to recovery beyond conventional talk therapy."
     },
     {
-      "number": 26,
+      "number": 27,
       "slug": "shelf-breakneck-china-s-quest-to-engineer-the-future-b5b66e272a",
       "title": "Breakneck: China's Quest to Engineer the Future",
       "author": "Dan Wang",
@@ -2595,7 +2616,7 @@
       "description": "Dan Wang contrasts China’s ability to build infrastructure quickly with American institutions that make construction difficult. He also considers the costs of treating people and society as engineering problems."
     },
     {
-      "number": 27,
+      "number": 28,
       "slug": "shelf-contracts-law-essentials-governing-law-for-law-school-and-eff7b93d89",
       "title": "Contracts, Law Essentials: Governing Law for Law School and Bar Exam Prep",
       "author": "Sterling Test Prep",
@@ -2616,7 +2637,7 @@
       "description": "A study aid for law school and bar examinations that organizes substantive contract rules for review and helps readers distinguish closely related legal principles when working through exam questions."
     },
     {
-      "number": 28,
+      "number": 29,
       "slug": "shelf-everything-is-tuberculosis-the-history-and-persistence-of-903676c6f6",
       "title": "Everything Is Tuberculosis: The History and Persistence of Our Deadliest Infection",
       "author": "John Green",
@@ -2637,7 +2658,7 @@
       "description": "John Green follows the story of a young tuberculosis patient in Sierra Leone to explore how a treatable disease persists where access to diagnosis and care is unequal."
     },
     {
-      "number": 29,
+      "number": 30,
       "slug": "shelf-technological-revolutions-and-financial-capital-the-dynami-67e561364f",
       "title": "Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages",
       "author": "Carlota Pérez",
@@ -2658,7 +2679,7 @@
       "description": "Pérez links waves of technological innovation with financial speculation and institutional change, distinguishing an early period of rapid investment from later phases when new technologies spread through the economy."
     },
     {
-      "number": 30,
+      "number": 31,
       "slug": "shelf-immune-a-journey-into-the-mysterious-system-that-keeps-you-b523799add",
       "title": "Immune: A Journey Into the Mysterious System That Keeps You Alive",
       "author": "Philipp Dettmer",
@@ -2679,7 +2700,7 @@
       "description": "Dettmer follows the immune response from everyday barriers to specialized cells and antibodies, using illustrations and concrete examples to explain how the body recognizes threats and remembers them."
     },
     {
-      "number": 31,
+      "number": 32,
       "slug": "shelf-the-law-book-big-ideas-simply-explained-c76d2bb368",
       "title": "The Law Book: Big Ideas Simply Explained",
       "author": "D.K. Publishing",
@@ -2700,7 +2721,7 @@
       "description": "An illustrated survey of major developments in legal history, from early written codes to modern rights and landmark cases. It is an introduction to legal ideas, not a practice manual."
     },
     {
-      "number": 32,
+      "number": 33,
       "slug": "shelf-1929-inside-the-greatest-crash-in-history-and-how-it-shatt-546cf9e3bb",
       "title": "1929: Inside the Greatest Crash in History – and How It Shattered a Nation",
       "author": "Andrew Ross Sorkin",
@@ -2721,7 +2742,7 @@
       "description": "Sorkin reconstructs the 1929 stock market crash through the bankers, investors and public officials who experienced it, tracing the speculative boom and the financial and political fallout."
     },
     {
-      "number": 33,
+      "number": 34,
       "slug": "shelf-the-power-of-regret-how-looking-backward-moves-us-forward-d476b05c70",
       "title": "The Power of Regret: How Looking Backward Moves Us Forward",
       "author": "Daniel H. Pink",
@@ -2742,7 +2763,7 @@
       "description": "Pink distinguishes regrets about stability, courage, moral choices and relationships, then considers how revisiting past decisions can inform what people do differently next time."
     },
     {
-      "number": 34,
+      "number": 35,
       "slug": "shelf-book-c3af00fcd5",
       "title": "大道：段永平投资问答录",
       "author": "赵理亚",
@@ -2763,7 +2784,7 @@
       "description": "A collection of investment questions and answers with Duan Yongping, compiled by Zhao Liya. The exchanges offer a view of how one investor thinks through business decisions and long-term ownership."
     },
     {
-      "number": 35,
+      "number": 36,
       "slug": "shelf-the-code-of-capital-how-the-law-creates-wealth-and-inequal-522dd9b8c7",
       "title": "The Code of Capital: How the Law Creates Wealth and Inequality",
       "author": "Katharina Pistor",
@@ -2784,7 +2805,7 @@
       "description": "Pistor argues that legal tools such as contracts, property rights and trusts turn assets into durable forms of capital, helping explain why some claims on wealth enjoy greater protection."
     },
     {
-      "number": 36,
+      "number": 37,
       "slug": "shelf-why-machines-learn-the-elegant-maths-behind-modern-ai-787e872f0a",
       "title": "Why Machines Learn: The Elegant Maths Behind Modern AI",
       "author": "Anil Ananthaswamy",
@@ -2805,7 +2826,7 @@
       "description": "Ananthaswamy explains the mathematics behind machine learning by following ideas from simple classifiers to neural networks. The focus is on what learning algorithms do and why those methods can work."
     },
     {
-      "number": 37,
+      "number": 38,
       "slug": "shelf-federal-rules-of-evidence-2025-edition-with-internal-cross-d035da0b53",
       "title": "Federal Rules of Evidence; 2025 Edition: With Internal Cross-References",
       "author": "Michigan Legal Publishing Ltd",
@@ -2826,7 +2847,7 @@
       "description": "A cross-referenced edition of the U.S. Federal Rules of Evidence for 2025, covering how federal courts handle testimony, documents and other forms of evidence."
     },
     {
-      "number": 38,
+      "number": 39,
       "slug": "shelf-the-wright-brothers-e30167fb36",
       "title": "The Wright Brothers",
       "author": "David McCullough",
@@ -2847,7 +2868,7 @@
       "description": "McCullough follows Wilbur and Orville Wright from their Dayton bicycle shop to their flight experiments at Kitty Hawk, showing how repeated tests transformed a theory into a working airplane."
     },
     {
-      "number": 39,
+      "number": 40,
       "slug": "shelf-the-optimist-sam-altman-openai-and-the-race-to-invent-the-f850090729",
       "title": "The Optimist: Sam Altman, OpenAI, and the Race to Invent the Future",
       "author": "Keach Hagey",
@@ -2868,7 +2889,7 @@
       "description": "Hagey follows Sam Altman from the startup world through OpenAI’s rise and leadership crisis, examining the tensions between its founding mission, commercial demands and ambitions for artificial intelligence."
     },
     {
-      "number": 40,
+      "number": 41,
       "slug": "shelf-the-little-book-of-bitcoin-what-you-need-to-know-that-wall-8a42526f14",
       "title": "The Little Book of Bitcoin: What You Need to Know that Wall Street Has Already Figured Out",
       "author": "Anthony Scaramucci",
@@ -2889,7 +2910,7 @@
       "description": "Scaramucci introduces Bitcoin and its investment case, covering why some financial institutions have embraced it and how advocates compare it with established stores of value."
     },
     {
-      "number": 41,
+      "number": 42,
       "slug": "shelf-the-thinking-machine-jensen-huang-nvidia-and-the-world-s-m-c5df773320",
       "title": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
       "author": "Stephen Witt",
@@ -2910,7 +2931,7 @@
       "description": "Witt follows Jensen Huang and Nvidia from graphics chips to their central role in the AI boom, explaining how the company’s long bet on parallel computing paid off."
     },
     {
-      "number": 42,
+      "number": 43,
       "slug": "shelf-the-technological-republic-hard-power-soft-belief-and-the-2f409de9de",
       "title": "The Technological Republic: Hard Power, Soft Belief, and the Future of the West",
       "author": "Alexander C. Karp",
@@ -2931,7 +2952,7 @@
       "description": "Karp and coauthor Nicholas Zamiska argue that Silicon Valley should engage more directly with public institutions and national security, rather than focus its talent chiefly on consumer products."
     },
     {
-      "number": 43,
+      "number": 44,
       "slug": "shelf-surrounded-by-idiots-8f49360a1d",
       "title": "Surrounded by Idiots",
       "author": "Thomas Erikson",
@@ -2952,7 +2973,7 @@
       "description": "Erikson sorts communication habits into four color-coded styles and offers advice for adapting to them. The framework is presented as a popular workplace heuristic, not a personality diagnosis."
     },
     {
-      "number": 44,
+      "number": 45,
       "slug": "shelf-trump-the-art-of-the-deal-70c99f393a",
       "title": "Trump: The Art of the Deal",
       "author": "Donald J. Trump",
@@ -2973,7 +2994,7 @@
       "description": "Part memoir and part business advice, this book follows several deals and projects in Trump’s real-estate career, presenting his own account of the negotiations and publicity around them."
     },
     {
-      "number": 45,
+      "number": 46,
       "slug": "shelf-business-law-contracts-6946ad76d0",
       "title": "Business Law: Contracts",
       "author": "Frank B. Cross",
@@ -2993,7 +3014,7 @@
       "description": "In this lecture series, Frank Cross uses business scenarios and cases to explain how agreements are formed, when they become enforceable and what happens when a party breaches."
     },
     {
-      "number": 46,
+      "number": 47,
       "slug": "shelf-federal-rules-of-civil-procedure-2026-edition-including-ta-71d787fa4e",
       "title": "Federal Rules of Civil Procedure: 2026 Edition. Including table of contents with hyperlinks",
       "author": "Legisfor Publishing",
@@ -3014,7 +3035,7 @@
       "description": "A hyperlinked 2026 edition of the U.S. Federal Rules of Civil Procedure, a reference for the rules governing civil cases in federal district courts."
     },
     {
-      "number": 47,
+      "number": 48,
       "slug": "shelf-legal-principles-of-contracts-and-commercial-law-b14f3797cd",
       "title": "Legal Principles of Contracts and Commercial Law",
       "author": "M.A. Fouché",
@@ -3035,7 +3056,7 @@
       "description": "A South African legal reference that explains general contract principles before turning to specific types of agreements, commercial transactions and company law."
     },
     {
-      "number": 48,
+      "number": 49,
       "slug": "shelf-the-third-door-the-wild-quest-to-uncover-how-the-world-s-m-0230d90130",
       "title": "The Third Door: The Wild Quest to Uncover How the World's Most Successful People Launched Their Careers",
       "author": "Alex Banayan",
@@ -3056,7 +3077,7 @@
       "description": "After a game-show win funds his quest, Banayan pursues conversations with accomplished people to find out how they got started and what they did when the usual routes were closed."
     },
     {
-      "number": 49,
+      "number": 50,
       "slug": "shelf-stress-test-reflections-on-financial-crises-21236cee7c",
       "title": "Stress Test: Reflections on Financial Crises",
       "author": "Timothy F. Geithner",
@@ -3077,7 +3098,7 @@
       "description": "Geithner recounts decisions made during the global financial crisis from his positions at the New York Fed and U.S. Treasury, offering an insider’s defense of controversial emergency interventions."
     },
     {
-      "number": 50,
+      "number": 51,
       "slug": "shelf-good-energy-the-surprising-connection-between-metabolism-a-09747ce49e",
       "title": "Good Energy: The Surprising Connection Between Metabolism and Limitless Health",
       "author": "Casey Means",
@@ -3098,7 +3119,7 @@
       "description": "Means puts metabolic health at the center of her account of chronic illness. The book presents her argument about how food, movement, sleep and other daily habits affect energy use."
     },
     {
-      "number": 51,
+      "number": 52,
       "slug": "shelf-unreasonable-hospitality-the-remarkable-power-of-giving-pe-03d809e243",
       "title": "Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect",
       "author": "Will Guidara",
@@ -3119,7 +3140,7 @@
       "description": "Guidara draws on his years at Eleven Madison Park to distinguish good service from genuine hospitality, showing how staff can notice details and turn them into memorable gestures."
     },
     {
-      "number": 52,
+      "number": 53,
       "slug": "shelf-the-nvidia-way-jensen-huang-and-the-making-of-a-tech-giant-a0d0ce8241",
       "title": "The Nvidia Way: Jensen Huang and the Making of a Tech Giant",
       "author": "Tae Kim",
@@ -3140,7 +3161,7 @@
       "description": "Kim traces Nvidia’s evolution from a graphics company to an AI computing leader, with attention to Huang’s management style and the company’s willingness to invest before demand was obvious."
     },
     {
-      "number": 53,
+      "number": 54,
       "slug": "shelf-scarcity-brain-fix-your-craving-mindset-and-rewire-your-ha-5d1bc44abb",
       "title": "Scarcity Brain: Fix Your Craving Mindset and Rewire Your Habits to Thrive with Enough",
       "author": "Michael Easter",
@@ -3161,7 +3182,7 @@
       "description": "Easter investigates why cues for food, gambling and other rewards can keep people chasing more, then asks how everyday environments can be changed to interrupt that cycle."
     },
     {
-      "number": 54,
+      "number": 55,
       "slug": "shelf-grinding-it-out-the-making-of-mcdonald-s-e36b96da55",
       "title": "Grinding It Out: The Making of McDonald's",
       "author": "Ray Kroc",
@@ -3182,7 +3203,7 @@
       "description": "Kroc recounts how he grew a restaurant concept developed by the McDonald brothers into a franchise network, emphasizing operational consistency and his relationships with owners and suppliers."
     },
     {
-      "number": 55,
+      "number": 56,
       "slug": "shelf-speed-reading-learn-to-read-a-200-page-book-in-1-hour-ment-9d83b5fa7e",
       "title": "Speed Reading: Learn to Read a 200+ Page Book in 1 Hour (Mental Performance)",
       "author": "Kam Knight",
@@ -3203,7 +3224,7 @@
       "description": "Knight offers exercises for changing reading habits, including how the eyes move across a page and when to vary pace. The focus is on reading technique and practice."
     },
     {
-      "number": 56,
+      "number": 57,
       "slug": "shelf-the-intelligence-trap-why-smart-people-make-dumb-mistakes-c9a478ca9c",
       "title": "The Intelligence Trap: Why Smart People Make Dumb Mistakes",
       "author": "David Robson",
@@ -3224,7 +3245,7 @@
       "description": "Robson examines why intelligence and expertise do not automatically produce good judgment, drawing on psychology to explain motivated reasoning and the practical value of intellectual humility."
     },
     {
-      "number": 57,
+      "number": 58,
       "slug": "shelf-the-fearless-organization-creating-psychological-safety-in-bc06bc22ad",
       "title": "The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth",
       "author": "Amy C. Edmondson",
@@ -3245,7 +3266,7 @@
       "description": "Edmondson explains how teams learn when people can ask questions, acknowledge mistakes and challenge an assumption without fear of humiliation. Psychological safety is not the same as lowering standards."
     },
     {
-      "number": 58,
+      "number": 59,
       "slug": "shelf-the-sovereign-individual-mastering-the-transition-to-the-i-35b6a5dad0",
       "title": "The Sovereign Individual: Mastering the Transition to the Information Age",
       "author": "James Dale Davidson",
@@ -3266,7 +3287,7 @@
       "description": "Davidson and Rees-Mogg predict that digital networks will change how individuals earn, move and hold wealth relative to nation-states. It is a 1990s forecast to assess, not a settled account."
     },
     {
-      "number": 59,
+      "number": 60,
       "slug": "shelf-sell-with-a-story-how-to-capture-attention-build-trust-and-60ce8bead4",
       "title": "Sell with a Story: How to Capture Attention, Build Trust, and Close the Sale",
       "author": "Paul Smith",
@@ -3287,7 +3308,7 @@
       "description": "Smith shows how sellers can use short stories to explain why a product matters, illustrate customer problems or make a point memorable without turning the conversation into a pitch."
     },
     {
-      "number": 60,
+      "number": 61,
       "slug": "shelf-a-brief-history-of-intelligence-evolution-ai-and-the-five-0c23eb6937",
       "title": "A Brief History of Intelligence: Evolution, AI, and the Five Breakthroughs That Made Our Brains",
       "author": "Max Solomon Bennett",
@@ -3308,7 +3329,7 @@
       "description": "Bennett organizes the evolution of intelligence around five changes in how brains learn and act, then relates those developments to the capabilities and limitations of modern AI."
     },
     {
-      "number": 61,
+      "number": 62,
       "slug": "shelf-the-body-a-guide-for-occupants-70b67e3078",
       "title": "The Body: A Guide for Occupants",
       "author": "Bill Bryson",
@@ -3329,7 +3350,7 @@
       "description": "Bryson tours the human body through its organs, cells and surprising adaptations, weaving in stories about the people and discoveries that changed how we understand them."
     },
     {
-      "number": 62,
+      "number": 63,
       "slug": "shelf-the-beginning-of-infinity-explanations-that-transform-the-b3166987e4",
       "title": "The Beginning of Infinity: Explanations That Transform the World",
       "author": "David Deutsch",
@@ -3350,7 +3371,7 @@
       "description": "Deutsch argues that humans can create new knowledge through better explanations and criticism. He connects that idea to science, creativity and the possibility of open-ended progress."
     },
     {
-      "number": 63,
+      "number": 64,
       "slug": "shelf-company-of-one-why-staying-small-is-the-next-big-thing-for-f743580dfc",
       "title": "Company Of One: Why Staying Small Is the Next Big Thing for Business",
       "author": "Paul Jarvis",
@@ -3371,7 +3392,7 @@
       "description": "Jarvis questions whether growth should be the default goal for a business, exploring how small teams and solo owners can protect autonomy while serving customers well."
     },
     {
-      "number": 64,
+      "number": 65,
       "slug": "shelf-the-happiness-trap-how-to-stop-struggling-and-start-living-f75f969bed",
       "title": "The Happiness Trap: How to Stop Struggling and Start Living (Second Edition)",
       "author": "Russ Harris",
@@ -3392,7 +3413,7 @@
       "description": "Based on acceptance and commitment therapy, Harris teaches readers to make room for difficult thoughts and feelings while taking actions that reflect what matters to them."
     },
     {
-      "number": 65,
+      "number": 66,
       "slug": "shelf-the-fund-ray-dalio-bridgewater-associates-and-the-unraveli-110adee4ca",
       "title": "The Fund: Ray Dalio, Bridgewater Associates and The Unraveling of a Wall Street Legend",
       "author": "Rob Copeland",
@@ -3413,7 +3434,7 @@
       "description": "Through reporting on Bridgewater Associates, Copeland examines the gap between Ray Dalio’s public management principles and how former employees describe the firm’s culture and internal power dynamics."
     },
     {
-      "number": 66,
+      "number": 67,
       "slug": "shelf-how-the-mighty-fall-and-why-some-companies-never-give-in-g-31225ee4ad",
       "title": "How The Mighty Fall: And Why Some Companies Never Give In (Good to Great, 4)",
       "author": "Jim Collins",
@@ -3434,7 +3455,7 @@
       "description": "Collins uses corporate case studies to describe how successful organizations decline, from early overconfidence through denial and desperation, and considers how leaders might recognize trouble sooner."
     },
     {
-      "number": 67,
+      "number": 68,
       "slug": "shelf-can-we-talk-about-israel-a-guide-for-the-curious-confused-14e84eddf4",
       "title": "Can We Talk About Israel?: A Guide for the Curious, Confused, and Conflicted",
       "author": "Daniel Sokatch",
@@ -3455,7 +3476,7 @@
       "description": "Sokatch provides historical background and explains competing narratives around Israel and Palestine. The aim is to help readers understand why familiar terms and events are interpreted so differently."
     },
     {
-      "number": 68,
+      "number": 69,
       "slug": "shelf-calling-bullshit-the-art-of-skepticism-in-a-data-driven-wo-864b20741a",
       "title": "Calling Bullshit: The Art of Skepticism in a Data-Driven World",
       "author": "Carl T. Bergstrom",
@@ -3476,7 +3497,7 @@
       "description": "Bergstrom and West show how to question claims made with statistics, charts and algorithms by asking about causation, framing and what was left out of the data."
     },
     {
-      "number": 69,
+      "number": 70,
       "slug": "shelf-the-things-you-can-see-only-when-you-slow-down-fd7b5df392",
       "title": "The Things You Can See Only When You Slow Down",
       "author": "Haemin Sunim",
@@ -3497,7 +3518,7 @@
       "description": "Short reflections on attention, relationships and rest from a Korean Buddhist teacher, inviting readers to notice how a hurried pace shapes everyday decisions and emotions."
     },
     {
-      "number": 70,
+      "number": 71,
       "slug": "shelf-clear-thinking-turning-ordinary-moments-into-extraordinary-6866a19d3f",
       "title": "Clear Thinking: Turning Ordinary Moments into Extraordinary Results",
       "author": "Shane Parrish",
@@ -3518,7 +3539,7 @@
       "description": "Parrish looks at the ordinary moments when people fall back on habit, ego or emotion, then describes routines and safeguards that make deliberate decisions easier."
     },
     {
-      "number": 71,
+      "number": 72,
       "slug": "shelf-the-coming-wave-technology-power-and-the-twenty-first-cent-efcc4d7f8f",
       "title": "The Coming Wave: Technology, Power, and the Twenty-first Century's Greatest Dilemma",
       "author": "Mustafa Suleyman",
@@ -3539,7 +3560,7 @@
       "description": "Suleyman and coauthor Michael Bhaskar examine how rapidly AI and synthetic biology could spread, asking how societies might benefit from those technologies while limiting potential harms."
     },
     {
-      "number": 72,
+      "number": 73,
       "slug": "shelf-building-a-second-brain-a-proven-method-to-organize-your-d-6a86ed8d74",
       "title": "Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential",
       "author": "Tiago Forte",
@@ -3560,7 +3581,7 @@
       "description": "Forte describes how to capture notes, organize them around active projects and reuse them, so saved information becomes material for decisions and creative work rather than a static archive."
     },
     {
-      "number": 73,
+      "number": 74,
       "slug": "shelf-the-cold-start-problem-how-to-start-and-scale-network-effe-f628e844d1",
       "title": "The Cold Start Problem: How to Start and Scale Network Effects ― A Venture Capitalist on Building Startups",
       "author": "Andrew Chen",
@@ -3581,7 +3602,7 @@
       "description": "Chen explains how companies build products that become more useful as participation grows, from recruiting the first viable group of users to expanding and defending the network."
     },
     {
-      "number": 74,
+      "number": 75,
       "slug": "shelf-same-as-ever-a-guide-to-what-never-changes-efea93eaaa",
       "title": "Same as Ever: A Guide to What Never Changes",
       "author": "Morgan Housel",
@@ -3602,7 +3623,7 @@
       "description": "Housel explores recurring patterns in risk, expectations and human behavior through short historical stories. His point is that what stays constant can be more useful than trying to predict change."
     },
     {
-      "number": 75,
+      "number": 76,
       "slug": "shelf-on-china-601d0d33c0",
       "title": "On China",
       "author": "Henry Kissinger",
@@ -3623,7 +3644,7 @@
       "description": "Kissinger interprets Chinese strategic thinking and the history of China’s relationship with the United States, incorporating his experience in the diplomatic opening of the 1970s."
     },
     {
-      "number": 76,
+      "number": 77,
       "slug": "shelf-good-economics-for-hard-times-better-answers-to-our-bigges-f2ae25195b",
       "title": "Good Economics for Hard Times: Better Answers to Our Biggest Problems",
       "author": "Abhijit V. Banerjee",
@@ -3644,7 +3665,7 @@
       "description": "Banerjee and coauthor Esther Duflo examine evidence behind arguments about migration, trade, inequality and other policy debates, showing where common assumptions hold up and where they do not."
     },
     {
-      "number": 77,
+      "number": 78,
       "slug": "shelf-the-cold-war-a-world-history-148f9bd15d",
       "title": "The Cold War: A World History",
       "author": "Odd Arne Westad",
@@ -3665,7 +3686,7 @@
       "description": "Odd Arne Westad follows the Cold War beyond Washington and Moscow, showing how ideological rivalry intersected with decolonization and how leaders and movements across Asia, Africa, and Latin America shaped it."
     },
     {
-      "number": 78,
+      "number": 79,
       "slug": "shelf-six-easy-pieces-essentials-of-physics-explained-by-its-mos-861f52f204",
       "title": "Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher",
       "author": "Richard P. Feynman",
@@ -3686,7 +3707,7 @@
       "description": "Adapted from Feynman's lectures, six chapters introduce atoms, energy, gravity, quantum behavior, and the relationship of physics to other sciences through examples that require little mathematics."
     },
     {
-      "number": 79,
+      "number": 80,
       "slug": "shelf-the-almanack-of-naval-ravikant-a-guide-to-wealth-and-happi-15e81402a7",
       "title": "The Almanack of Naval Ravikant: A Guide to Wealth and Happiness",
       "author": "Eric Jorgenson",
@@ -3707,7 +3728,7 @@
       "description": "Eric Jorgenson assembles Naval Ravikant's interviews, posts, and talks into a guide to building wealth through judgment and leverage, and to thinking about happiness separately from financial success."
     },
     {
-      "number": 80,
+      "number": 81,
       "slug": "shelf-skin-in-the-game-the-hidden-asymmetries-in-daily-life-384d404f85",
       "title": "Skin in the Game: The Hidden Asymmetries in Daily Life",
       "author": "Nassim Nicholas Taleb",
@@ -3728,7 +3749,7 @@
       "description": "Nassim Nicholas Taleb argues that people make different decisions when they bear the consequences themselves. His examples span finance, professional advice, and the ethics of passing risk to others."
     },
     {
-      "number": 81,
+      "number": 82,
       "slug": "shelf-the-coddling-of-the-american-mind-how-good-intentions-and-416ab5a453",
       "title": "The Coddling of the American Mind: How Good Intentions and Bad Ideas Are Setting up a Generation for Failure",
       "author": "Jonathan Haidt",
@@ -3749,7 +3770,7 @@
       "description": "Greg Lukianoff and Jonathan Haidt argue that habits meant to protect young people can make conflict and setbacks harder to handle. They trace these habits through campuses, parenting, and public life."
     },
     {
-      "number": 82,
+      "number": 83,
       "slug": "shelf-how-innovation-works-serendipity-energy-and-the-saving-of-d3717dd374",
       "title": "How Innovation Works: Serendipity, Energy and the Saving of Time",
       "author": "Matt Ridley",
@@ -3770,7 +3791,7 @@
       "description": "Matt Ridley traces breakthroughs in fields such as transport, agriculture, and computing to argue that innovation usually comes from many small improvements rather than one inventor's flash of insight."
     },
     {
-      "number": 83,
+      "number": 84,
       "slug": "shelf-the-power-of-geography-ten-maps-that-reveal-the-future-of-34da97a046",
       "title": "The Power of Geography: Ten Maps That Reveal the Future of Our World",
       "author": "Tim Marshall",
@@ -3791,7 +3812,7 @@
       "description": "Through ten geographical case studies, Tim Marshall shows how features such as mountains, coastlines, and trade routes constrain political choices, while leaving governments room to respond differently."
     },
     {
-      "number": 84,
+      "number": 85,
       "slug": "shelf-elon-musk-abeb88d46c",
       "title": "Elon Musk",
       "author": "Walter Isaacson",
@@ -3812,7 +3833,7 @@
       "description": "Walter Isaacson draws on reporting and access to Elon Musk to trace his childhood, personal relationships, and leadership across several companies, including Tesla, SpaceX, and Twitter."
     },
     {
-      "number": 85,
+      "number": 86,
       "slug": "shelf-the-rational-optimist-how-prosperity-evolves-2d5c845fc0",
       "title": "The Rational Optimist: How Prosperity Evolves",
       "author": "Matt Ridley",
@@ -3833,7 +3854,7 @@
       "description": "Matt Ridley argues that specialization and exchange allow knowledge to accumulate across societies, helping explain long-run gains in living standards. He uses that history to make a case for optimism."
     },
     {
-      "number": 86,
+      "number": 87,
       "slug": "shelf-7-powers-the-foundations-of-business-strategy-970e7a9cd3",
       "title": "7 Powers: The Foundations of Business Strategy",
       "author": "Hamilton Wright Helmer",
@@ -3854,7 +3875,7 @@
       "description": "Hamilton Helmer defines seven ways a business can earn durable advantages over competitors. He uses company examples to show how advantages emerge and why good execution alone is not a strategy."
     },
     {
-      "number": 87,
+      "number": 88,
       "slug": "shelf-on-death-and-dying-what-the-dying-have-to-teach-doctors-nu-8b67eebdfd",
       "title": "On Death and Dying: What the Dying Have to Teach Doctors, Nurses, Clergy and Their Own Families",
       "author": "Elisabeth Kübler-Ross",
@@ -3875,7 +3896,7 @@
       "description": "Drawing on interviews with terminally ill patients, Elisabeth Kübler-Ross explores how people confront their own deaths and what clinicians and families can learn by listening to them."
     },
     {
-      "number": 88,
+      "number": 89,
       "slug": "shelf-you-look-like-a-thing-and-i-love-you-how-artificial-intell-d6ca9ea9cf",
       "title": "You Look Like a Thing and I Love You: How Artificial Intelligence Works and Why It's Making the World a Weirder Place",
       "author": "Janelle Shane",
@@ -3896,7 +3917,7 @@
       "description": "Janelle Shane uses amusing failures in AI-generated names, recipes, and other tasks to explain how machine-learning systems find patterns and why technically successful outputs can miss the point."
     },
     {
-      "number": 89,
+      "number": 90,
       "slug": "shelf-a-little-history-of-the-world-bcf8e4aa85",
       "title": "A Little History of the World",
       "author": "E.H. Gombrich",
@@ -3917,7 +3938,7 @@
       "description": "E. H. Gombrich tells world history in short, conversational chapters, linking ancient civilizations, changes in religion and science, and modern conflicts in an account first written for young readers."
     },
     {
-      "number": 90,
+      "number": 91,
       "slug": "shelf-fashionopolis-the-price-of-fast-fashion-and-the-future-of-d7e537095a",
       "title": "Fashionopolis: The Price of Fast Fashion and the Future of Clothes",
       "author": "Dana Thomas",
@@ -3938,7 +3959,7 @@
       "description": "Dana Thomas follows the clothing supply chain to show how fast fashion affects workers and the environment, then visits people experimenting with more durable garments, cleaner production, and textile reuse."
     },
     {
-      "number": 91,
+      "number": 92,
       "slug": "shelf-an-ugly-truth-inside-facebook-s-battle-for-domination-812f658114",
       "title": "An Ugly Truth: Inside Facebook's Battle for Domination",
       "author": "Sheera Frenkel",
@@ -3959,7 +3980,7 @@
       "description": "Sheera Frenkel and Cecilia Kang investigate Facebook's growth and the choices its executives made as privacy controversies, misinformation, and political pressure exposed the costs of its business model."
     },
     {
-      "number": 92,
+      "number": 93,
       "slug": "shelf-when-we-cease-to-understand-the-world-e043cc9450",
       "title": "When We Cease to Understand the World",
       "author": "Benjamín Labatut",
@@ -3980,7 +4001,7 @@
       "description": "Benjamín Labatut blends fact and fiction in stories about mathematicians and physicists whose discoveries challenged familiar ways of understanding reality, tracing the personal and moral costs of some breakthroughs."
     },
     {
-      "number": 93,
+      "number": 94,
       "slug": "shelf-chip-war-the-fight-for-the-world-s-most-critical-technolog-73ed747bcf",
       "title": "Chip War: The Fight for the World's Most Critical Technology",
       "author": "Chris Miller",
@@ -4001,7 +4022,7 @@
       "description": "Chris Miller traces how semiconductor production became a global industry, why its most difficult manufacturing steps are concentrated in a handful of firms, and how governments compete over access."
     },
     {
-      "number": 94,
+      "number": 95,
       "slug": "shelf-the-psychology-of-money-timeless-lessons-on-wealth-greed-a-90a84ef73d",
       "title": "The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness",
       "author": "Morgan Housel",
@@ -4022,7 +4043,7 @@
       "description": "Morgan Housel uses short stories about saving, investing, and luck to argue that financial outcomes depend as much on behavior, patience, and room for error as on technical knowledge."
     },
     {
-      "number": 95,
+      "number": 96,
       "slug": "shelf-delivering-happiness-a-path-to-profits-passion-and-purpose-16272987e4",
       "title": "Delivering Happiness: A Path to Profits, Passion, and Purpose",
       "author": "Tony Hsieh",
@@ -4043,7 +4064,7 @@
       "description": "Tony Hsieh recounts his path from LinkExchange to Zappos and explains why the retailer treated customer service and employee culture as business priorities rather than as peripheral concerns."
     },
     {
-      "number": 96,
+      "number": 97,
       "slug": "shelf-power-play-tesla-elon-musk-and-the-bet-of-the-century-1ce9f6ce70",
       "title": "Power Play: Tesla, Elon Musk, and the Bet of the Century",
       "author": "Tim Higgins",
@@ -4064,7 +4085,7 @@
       "description": "Tim Higgins reports on Tesla's rise from an electric-car startup to a global automaker, following early collaborators, production crises, and the tensions between Elon Musk's promises and manufacturing realities."
     },
     {
-      "number": 97,
+      "number": 98,
       "slug": "shelf-humankind-a-hopeful-history-f44d627431",
       "title": "Humankind: A Hopeful History",
       "author": "Rutger Bregman",
@@ -4085,7 +4106,7 @@
       "description": "Rutger Bregman revisits familiar stories about human cruelty and social breakdown to argue that cooperation is more common than many accounts suggest, while considering what institutions might do with that trust."
     },
     {
-      "number": 98,
+      "number": 99,
       "slug": "shelf-the-diet-myth-the-real-science-behind-what-we-eat-5bb0be6ad1",
       "title": "The Diet Myth: The Real Science Behind What We Eat",
       "author": "Tim Spector",
@@ -4106,7 +4127,7 @@
       "description": "Tim Spector challenges simple accounts of diet and weight, drawing on research into twins and the gut microbiome to explore why people can respond differently to the same foods."
     },
     {
-      "number": 99,
+      "number": 100,
       "slug": "shelf-how-the-world-really-works-a-scientist-s-guide-to-our-past-39731093dc",
       "title": "How the World Really Works: A Scientist's Guide to Our Past, Present and Future",
       "author": "Vaclav Smil",
@@ -4127,7 +4148,7 @@
       "description": "Vaclav Smil explains how modern societies depend on energy, food production, and materials such as cement and steel. He uses those physical dependencies to assess proposals for rapid change."
     },
     {
-      "number": 100,
+      "number": 101,
       "slug": "shelf-sid-meier-s-memoir-a-life-in-computer-games-940df722d1",
       "title": "Sid Meier's Memoir!: A Life in Computer Games",
       "author": "Sid Meier",
@@ -4148,7 +4169,7 @@
       "description": "The creator of Civilization looks back on designing computer games, building studios, and working with collaborators. He explains how design choices give players meaningful decisions rather than just more rules."
     },
     {
-      "number": 101,
+      "number": 102,
       "slug": "shelf-burn-rate-launching-a-startup-and-losing-my-mind-e7cecbef03",
       "title": "Burn Rate: Launching a Startup and Losing My Mind",
       "author": "Andy Dunn",
@@ -4169,7 +4190,7 @@
       "description": "Bonobos cofounder Andy Dunn recounts building the company while managing bipolar disorder. He reflects on secrecy, ambition, and what happens when startup culture rewards behaviors that can also signal distress."
     },
     {
-      "number": 102,
+      "number": 103,
       "slug": "shelf-noise-a-flaw-in-human-judgment-44eaf99cac",
       "title": "Noise: A Flaw in Human Judgment",
       "author": "Daniel Kahneman",
@@ -4190,7 +4211,7 @@
       "description": "Daniel Kahneman, Olivier Sibony, and Cass Sunstein examine why people making comparable judgments often reach different answers. They distinguish that variability from bias and propose ways organizations can measure and reduce it."
     },
     {
-      "number": 103,
+      "number": 104,
       "slug": "shelf-so-good-they-can-t-ignore-you-why-skills-trump-passion-in-516f72d898",
       "title": "So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love",
       "author": "Cal Newport",
@@ -4211,7 +4232,7 @@
       "description": "Cal Newport challenges the advice to follow a preexisting passion. Through career examples, he argues that valuable skills can create the autonomy and opportunities that make work satisfying."
     },
     {
-      "number": 104,
+      "number": 105,
       "slug": "shelf-destiny-disrupted-a-history-of-the-world-through-islamic-e-961fc946d1",
       "title": "Destiny Disrupted: A History of the World Through Islamic Eyes",
       "author": "Tamim Ansary",
@@ -4232,7 +4253,7 @@
       "description": "Tamim Ansary recounts world history from the perspective of societies shaped by Islam, tracing the early community, later empires, colonial encounters, and their place in the modern world."
     },
     {
-      "number": 105,
+      "number": 106,
       "slug": "shelf-billion-dollar-loser-the-epic-rise-and-spectacular-fall-of-3ab693f978",
       "title": "Billion Dollar Loser: The Epic Rise and Spectacular Fall of Adam Neumann and WeWork",
       "author": "Reeves Wiedeman",
@@ -4253,7 +4274,7 @@
       "description": "Reeves Wiedeman follows WeWork and cofounder Adam Neumann from the company's early coworking spaces to its failed stock-market debut, examining the investors, employees, and ambitions that enabled its growth."
     },
     {
-      "number": 106,
+      "number": 107,
       "slug": "shelf-games-people-play-bc35303c1f",
       "title": "Games People Play",
       "author": "Eric Berne",
@@ -4274,7 +4295,7 @@
       "description": "Psychiatrist Eric Berne describes recurring interactions as social games with implied motives and familiar payoffs. His examples apply the transactional-analysis framework to relationships, work, and everyday conversation."
     },
     {
-      "number": 107,
+      "number": 108,
       "slug": "shelf-the-war-on-the-west-9dbfb424c5",
       "title": "The War on the West",
       "author": "Douglas Murray",
@@ -4295,7 +4316,7 @@
       "description": "Douglas Murray argues that Western institutions have become too willing to dismiss their own traditions. The book is a polemic about disputes over race, history, education, and cultural inheritance."
     },
     {
-      "number": 108,
+      "number": 109,
       "slug": "shelf-moonshot-inside-pfizer-s-nine-month-race-to-make-the-impos-5dbe7f28d1",
       "title": "Moonshot: Inside Pfizer's Nine-Month Race to Make the Impossible Possible – A WSJ Bestseller on Crisis Leadership and Vaccine Innovation",
       "author": "Albert Bourla",
@@ -4316,7 +4337,7 @@
       "description": "Pfizer chief executive Albert Bourla recounts the company's response to COVID-19, focusing on its partnership with BioNTech, the organizational decisions behind the vaccine program, and the pressures of working quickly."
     },
     {
-      "number": 109,
+      "number": 110,
       "slug": "shelf-the-culture-map-decoding-how-people-think-lead-and-get-thi-36a67ca091",
       "title": "The Culture Map: Decoding How People Think, Lead, and Get Things Done Across Cultures",
       "author": "Erin Meyer",
@@ -4337,7 +4358,7 @@
       "description": "Erin Meyer compares how workplace cultures approach feedback, trust, authority, and disagreement. Her framework helps teams distinguish personal friction from mismatched expectations about how colleagues should work together."
     },
     {
-      "number": 110,
+      "number": 111,
       "slug": "shelf-the-quest-energy-security-and-the-remaking-of-the-modern-w-24e4830324",
       "title": "The Quest: Energy, Security, and the Remaking of the Modern World",
       "author": "Daniel Yergin",
@@ -4358,7 +4379,7 @@
       "description": "Daniel Yergin follows the forces that shape modern energy systems, from oil security and global markets to electricity, climate policy, and the development of alternatives to fossil fuels."
     },
     {
-      "number": 111,
+      "number": 112,
       "slug": "shelf-pour-your-heart-into-it-how-starbucks-built-a-company-one-7e000ffb8d",
       "title": "Pour Your Heart Into It: How Starbucks Built a Company One Cup at a Time",
       "author": "Howard Schultz",
@@ -4379,7 +4400,7 @@
       "description": "Howard Schultz recounts how he turned Starbucks into a national coffee chain, describing the influence of Italian cafés and the choices he made about the customer experience and employee benefits."
     },
     {
-      "number": 112,
+      "number": 113,
       "slug": "shelf-think-and-grow-rich-c22375438b",
       "title": "Think and Grow Rich",
       "author": "Napoleon Hill",
@@ -4400,7 +4421,7 @@
       "description": "Napoleon Hill presents a classic self-help philosophy that connects purposeful goals, persistence, and cooperation with financial ambition. Its anecdotes illustrate Hill's principles rather than establishing them as guaranteed results."
     },
     {
-      "number": 113,
+      "number": 114,
       "slug": "shelf-numbers-don-t-lie-71-things-you-need-to-know-about-the-wor-7c54f9fe2b",
       "title": "Numbers Don't Lie: 71 Things You Need to Know About the World",
       "author": "Vaclav Smil",
@@ -4421,7 +4442,7 @@
       "description": "Vaclav Smil uses short quantitative essays to put familiar claims about population, food, energy, transport, and technology in perspective, showing how the choice of comparison changes what numbers mean."
     },
     {
-      "number": 114,
+      "number": 115,
       "slug": "shelf-flow-the-psychology-of-optimal-experience-fa2ed93c3a",
       "title": "Flow: The Psychology of Optimal Experience",
       "author": "Mihály Csíkszentmihályi",
@@ -4442,7 +4463,7 @@
       "description": "Mihaly Csikszentmihalyi examines the experience of becoming fully absorbed in a challenging activity. He describes how clear goals, feedback, and a match between challenge and skill can support that state."
     },
     {
-      "number": 115,
+      "number": 116,
       "slug": "shelf-why-nations-fail-the-origins-of-power-prosperity-and-pover-0cd64a2b08",
       "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
       "author": "Daron Acemoğlu",
@@ -4463,7 +4484,7 @@
       "description": "Daron Acemoglu and James A. Robinson argue that differences in political and economic institutions help explain national prosperity. Historical comparisons illustrate how power can broaden opportunity or preserve privilege."
     },
     {
-      "number": 116,
+      "number": 117,
       "slug": "shelf-trillion-dollar-triage-how-jay-powell-and-the-fed-battled-5215603d58",
       "title": "Trillion Dollar Triage: How Jay Powell and the Fed Battled a President and a Pandemic---and Prevented Economic Disaster",
       "author": "Nick Timiraos",
@@ -4484,7 +4505,7 @@
       "description": "Nick Timiraos reconstructs how Federal Reserve chair Jerome Powell and his colleagues responded to the pandemic economy, weaving interviews into a portrait of decisions taken under extraordinary time pressure."
     },
     {
-      "number": 117,
+      "number": 118,
       "slug": "shelf-benjamin-franklin-an-american-life-a5b79dfc0c",
       "title": "Benjamin Franklin: An American Life",
       "author": "Walter Isaacson",
@@ -4505,7 +4526,7 @@
       "description": "Walter Isaacson follows Benjamin Franklin from printing and scientific inquiry to diplomacy and the founding of the United States, exploring the pragmatism and public-mindedness behind his many roles."
     },
     {
-      "number": 118,
+      "number": 119,
       "slug": "shelf-empire-of-pain-the-secret-history-of-the-sackler-dynasty-36a6b663a0",
       "title": "Empire of Pain: The Secret History of the Sackler Dynasty",
       "author": "Patrick Radden Keefe",
@@ -4526,7 +4547,7 @@
       "description": "Patrick Radden Keefe follows three generations of the Sackler family, linking their wealth and philanthropy to pharmaceutical marketing, Purdue Pharma, and the controversy over OxyContin's role in the opioid crisis."
     },
     {
-      "number": 119,
+      "number": 120,
       "slug": "shelf-think-like-a-rocket-scientist-simple-strategies-you-can-us-d19599617d",
       "title": "Think Like a Rocket Scientist: Simple Strategies You Can Use to Make Giant Leaps in Work and Life",
       "author": "Ozan Varol",
@@ -4547,7 +4568,7 @@
       "description": "Ozan Varol uses examples from space exploration to explain habits of thought such as questioning assumptions, testing competing explanations, and learning from setbacks before the stakes rise."
     },
     {
-      "number": 120,
+      "number": 121,
       "slug": "shelf-principles-for-dealing-with-the-changing-world-order-why-n-4477c1447f",
       "title": "Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail",
       "author": "Ray Dalio",
@@ -4568,7 +4589,7 @@
       "description": "Ray Dalio compares past empires and reserve currencies to propose a pattern linking debt, domestic divisions, and competition among major powers. The pattern is his interpretation, not a fixed forecast."
     },
     {
-      "number": 121,
+      "number": 122,
       "slug": "shelf-atomic-habits-an-easy-proven-way-to-build-good-habits-brea-40617827f8",
       "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
       "author": "James Clear",
@@ -4589,7 +4610,7 @@
       "description": "James Clear explains how small, repeated actions can compound and offers ways to change the cues and rewards that shape them. The emphasis is on routines rather than willpower."
     },
     {
-      "number": 122,
+      "number": 123,
       "slug": "shelf-genghis-birth-of-an-empire-conqueror-1-b50da4a90f",
       "title": "Genghis: Birth of an Empire (Conqueror, #1)",
       "author": "Conn Iggulden",
@@ -4610,7 +4631,7 @@
       "description": "Conn Iggulden fictionalizes the early life of Temujin, the future Genghis Khan, following a family's struggle after exile and the alliances through which he begins to unite Mongol tribes."
     },
     {
-      "number": 123,
+      "number": 124,
       "slug": "shelf-angel-how-to-invest-in-technology-startupstimeless-advice-595c16fe17",
       "title": "Angel: How to Invest in Technology Startups—Timeless Advice from an Angel Investor Who Turned $100,000 into $100,000,000",
       "author": "Jason Calacanis",
@@ -4631,7 +4652,7 @@
       "description": "Jason Calacanis describes how he approaches early-stage technology investing, including how he finds founders, evaluates young companies, and thinks about spreading risk across a portfolio of uncertain bets."
     },
     {
-      "number": 124,
+      "number": 125,
       "slug": "shelf-the-tipping-point-how-little-things-can-make-a-big-differe-a2affc2012",
       "title": "The Tipping Point: How Little Things Can Make a Big Difference",
       "author": "Malcolm Gladwell",
@@ -4652,7 +4673,7 @@
       "description": "Malcolm Gladwell uses stories of changing trends, behaviors, and ideas to ask why some spread rapidly. His framework emphasizes influential people, memorable messages, and the conditions around them."
     },
     {
-      "number": 125,
+      "number": 126,
       "slug": "shelf-the-molecule-of-more-how-a-single-chemical-in-your-brain-d-5cc2ce3cbf",
       "title": "The Molecule of More: How a Single Chemical in Your Brain Drives Love, Sex, and Creativity—and Will Determine the Fate of the Human Race",
       "author": "Daniel Z. Lieberman",
@@ -4673,7 +4694,7 @@
       "description": "Daniel Z. Lieberman and Michael E. Long explore dopamine's role in wanting, anticipation, and novelty. They use examples from relationships, addiction, and creativity to distinguish pursuing a reward from enjoying it."
     },
     {
-      "number": 126,
+      "number": 127,
       "slug": "shelf-difficult-conversations-how-to-discuss-what-matters-most-d0002a901d",
       "title": "Difficult Conversations: How to Discuss What Matters Most",
       "author": "Douglas Stone",
@@ -4694,7 +4715,7 @@
       "description": "Researchers from the Harvard Negotiation Project examine what makes conversations about conflict so difficult. Their approach separates competing accounts, feelings, and threats to identity so people can listen and respond more productively."
     },
     {
-      "number": 127,
+      "number": 128,
       "slug": "shelf-richer-wiser-happier-how-the-world-s-greatest-investors-wi-1181186932",
       "title": "Richer, Wiser, Happier: How the World's Greatest Investors Win in Markets and Life",
       "author": "William Green",
@@ -4715,7 +4736,7 @@
       "description": "William Green profiles investors to explore the habits behind durable decision-making, including patience, independent thinking, and knowing where one's judgment is strongest. He draws lessons for life as well as markets."
     },
     {
-      "number": 128,
+      "number": 129,
       "slug": "shelf-adult-children-of-emotionally-immature-parents-how-to-heal-a1bfdaae59",
       "title": "Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Self-Involved Parents",
       "author": "Lindsay C. Gibson",
@@ -4736,7 +4757,7 @@
       "description": "Lindsay C. Gibson describes patterns common among parents who struggle to respond to their children's emotional needs. She offers ways for adult children to recognize those patterns and set boundaries."
     },
     {
-      "number": 129,
+      "number": 130,
       "slug": "shelf-think-again-the-power-of-knowing-what-you-don-t-know-2e28b18260",
       "title": "Think Again: The Power of Knowing What You Don't Know",
       "author": "Adam Grant",
@@ -4757,7 +4778,7 @@
       "description": "Adam Grant explores why people defend beliefs after the evidence changes. Through examples from workplaces, schools, and public debates, he makes a case for curiosity and practicing how to revise an opinion."
     },
     {
-      "number": 130,
+      "number": 131,
       "slug": "shelf-the-subtle-art-of-not-giving-a-f-ck-a-counterintuitive-app-af7fae3b58",
       "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
       "author": "Mark Manson",
@@ -4778,7 +4799,7 @@
       "description": "Mark Manson challenges the idea that life improves through constant positivity. He argues instead for choosing values carefully and accepting that worthwhile commitments come with problems and trade-offs."
     },
     {
-      "number": 131,
+      "number": 132,
       "slug": "shelf-poor-charlie-s-almanack-the-wit-and-wisdom-of-charles-t-mu-c279925c64",
       "title": "Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger",
       "author": "Charles T. Munger",
@@ -4799,7 +4820,7 @@
       "description": "This collection brings together Charlie Munger's talks and reflections on investing, business, and judgment. It shows how he drew on ideas from different disciplines to challenge assumptions and recognize predictable errors."
     },
     {
-      "number": 132,
+      "number": 133,
       "slug": "shelf-unbroken-a-world-war-ii-story-of-survival-resilience-and-r-654f64c9f8",
       "title": "Unbroken: A World War II Story of Survival, Resilience and Redemption",
       "author": "Laura Hillenbrand",
@@ -4820,7 +4841,7 @@
       "description": "Laura Hillenbrand follows Olympic runner Louis Zamperini through wartime service, survival at sea, and captivity, then examines the difficult process of returning home and rebuilding his life."
     },
     {
-      "number": 133,
+      "number": 134,
       "slug": "shelf-ali-a-life-de0ab347e1",
       "title": "Ali: A Life",
       "author": "Jonathan Eig",
@@ -4841,7 +4862,7 @@
       "description": "Jonathan Eig traces Muhammad Ali's life in and out of boxing, examining how fame, faith, racial politics, and his refusal of military induction shaped his public identity."
     },
     {
-      "number": 134,
+      "number": 135,
       "slug": "shelf-on-certainty-b7450ad3a4",
       "title": "On Certainty",
       "author": "Ludwig Wittgenstein",
@@ -4862,7 +4883,7 @@
       "description": "In notes written near the end of his life, Ludwig Wittgenstein asks what it means to know something. He examines the everyday certainties that make questioning and reasoning possible."
     },
     {
-      "number": 135,
+      "number": 136,
       "slug": "shelf-genius-makers-the-mavericks-who-brought-ai-to-google-faceb-054428b581",
       "title": "Genius Makers: The Mavericks Who Brought AI to Google, Facebook, and the World",
       "author": "Cade Metz",
@@ -4883,7 +4904,7 @@
       "description": "Cade Metz follows the researchers and companies behind the rise of deep learning, tracing how ideas once considered fringe became valuable enough to spark intense corporate competition for talent."
     },
     {
-      "number": 136,
+      "number": 137,
       "slug": "shelf-the-world-for-sale-money-power-and-the-traders-who-barter-bf660674f8",
       "title": "The World for Sale: Money, Power and the Traders Who Barter the Earth’s Resources",
       "author": "Javier Blas",
@@ -4904,7 +4925,7 @@
       "description": "Javier Blas and Jack Farchy profile commodity traders who move oil, metals, and crops across borders. Their reporting shows how private firms gained influence by navigating crises and hard-to-reach markets."
     },
     {
-      "number": 137,
+      "number": 138,
       "slug": "shelf-the-code-breaker-jennifer-doudna-gene-editing-and-the-futu-86bb3b6554",
       "title": "The Code Breaker: Jennifer Doudna, Gene Editing, and the Future of the Human Race",
       "author": "Walter Isaacson",
@@ -4925,7 +4946,7 @@
       "description": "Walter Isaacson tells the story of Jennifer Doudna and the scientists behind CRISPR, following their collaborations and rivalries alongside ethical debates about what should and should not be changed."
     },
     {
-      "number": 138,
+      "number": 139,
       "slug": "shelf-lifespan-why-we-ageand-why-we-don-t-have-to-4914b841ff",
       "title": "Lifespan: Why We Age―and Why We Don't Have To",
       "author": "David A. Sinclair",
@@ -4946,7 +4967,7 @@
       "description": "David Sinclair and Matthew LaPlante present research on aging and argue that aspects of it may be modifiable. The book mixes established findings with hypotheses about what future research might achieve."
     },
     {
-      "number": 139,
+      "number": 140,
       "slug": "shelf-the-years-that-matter-most-how-college-makes-or-breaks-us-4e9de2d177",
       "title": "The Years That Matter Most: How College Makes or Breaks Us",
       "author": "Paul Tough",
@@ -4967,7 +4988,7 @@
       "description": "Paul Tough follows students navigating admissions and college life to ask when higher education expands opportunity and when it reinforces inequality. He examines testing, institutional incentives, and unequal resources."
     },
     {
-      "number": 140,
+      "number": 141,
       "slug": "shelf-liftoff-elon-musk-and-the-desperate-early-days-that-launch-1093eb0f76",
       "title": "Liftoff: Elon Musk and the Desperate Early Days That Launched SpaceX",
       "author": "Eric Berger",
@@ -4988,7 +5009,7 @@
       "description": "Eric Berger reports on SpaceX's early years, when a small team struggled to launch Falcon 1. The account follows the engineers through failed attempts, logistical setbacks, and the company's first orbital success."
     },
     {
-      "number": 141,
+      "number": 142,
       "slug": "shelf-the-mythical-man-month-essays-on-software-engineering-25c2d2f29d",
       "title": "The Mythical Man-Month: Essays on Software Engineering",
       "author": "Frederick P. Brooks Jr.",
@@ -5009,7 +5030,7 @@
       "description": "Frederick P. Brooks Jr. draws on experience managing large software projects to explain why communication, coordination, and coherent design matter, and why adding people to a late project can delay it further."
     },
     {
-      "number": 142,
+      "number": 143,
       "slug": "shelf-how-to-avoid-a-climate-disaster-the-solutions-we-have-and-7e8bf56cf6",
       "title": "How to Avoid a Climate Disaster: The Solutions We Have and the Breakthroughs We Need",
       "author": "Bill Gates",
@@ -5030,7 +5051,7 @@
       "description": "Bill Gates outlines what it would take to bring greenhouse gas emissions to net zero. He distinguishes technologies already available from harder problems in manufacturing, transport, agriculture, and power."
     },
     {
-      "number": 143,
+      "number": 144,
       "slug": "shelf-the-future-is-faster-than-you-think-how-converging-technol-19cf5cb8f0",
       "title": "The Future Is Faster Than You Think: How Converging Technologies Are Transforming Business, Industries, and Our Lives",
       "author": "Peter H. Diamandis",
@@ -5051,7 +5072,7 @@
       "description": "Peter H. Diamandis and Steven Kotler explore how advances such as AI, robotics, and virtual reality might interact to reshape industries. The book offers scenarios rather than settled predictions."
     },
     {
-      "number": 144,
+      "number": 145,
       "slug": "shelf-no-rules-rules-netflix-and-the-culture-of-reinvention-3e65b1818e",
       "title": "No Rules Rules: Netflix and the Culture of Reinvention",
       "author": "Reed Hastings",
@@ -5072,7 +5093,7 @@
       "description": "Reed Hastings and Erin Meyer examine Netflix's approach to hiring, candid feedback, and employee freedom. They explain why the company removed certain formal controls and what it expected employees to do instead."
     },
     {
-      "number": 145,
+      "number": 146,
       "slug": "shelf-geopolitical-alpha-an-investment-framework-for-predicting-d6c76d5445",
       "title": "Geopolitical Alpha: An Investment Framework for Predicting the Future",
       "author": "Marko Papić",
@@ -5093,7 +5114,7 @@
       "description": "Marko Papic presents a way to assess geopolitical developments by asking what materially constrains policymakers. He applies the framework to cases where political rhetoric and feasible action pointed in different directions."
     },
     {
-      "number": 146,
+      "number": 147,
       "slug": "shelf-the-ride-of-a-lifetime-lessons-learned-from-15-years-as-ce-a20d13acd7",
       "title": "The Ride of a Lifetime: Lessons Learned from 15 Years as CEO of the Walt Disney Company",
       "author": "Robert Iger",
@@ -5114,7 +5135,7 @@
       "description": "Robert Iger reflects on his years leading Disney, including acquisitions such as Pixar and Marvel. He describes how he approached creative partnerships, leadership transitions, and decisions made amid technological change."
     },
     {
-      "number": 147,
+      "number": 148,
       "slug": "shelf-hamilton-the-revolution-592a18c819",
       "title": "Hamilton: The Revolution",
       "author": "Lin-Manuel Miranda",
@@ -5135,7 +5156,7 @@
       "description": "Lin-Manuel Miranda and Jeremy McCarter document how Hamilton took shape, pairing the musical's lyrics and Miranda's annotations with accounts of the workshop, creative team, and staging decisions."
     },
     {
-      "number": 148,
+      "number": 149,
       "slug": "shelf-the-little-book-that-builds-wealth-the-knockout-formula-fo-7b2cac8709",
       "title": "The Little Book That Builds Wealth: The Knockout Formula for Finding Great Investments (Little Books. Big Profits)",
       "author": "Pat Dorsey",
@@ -5156,7 +5177,7 @@
       "description": "Pat Dorsey explains how to identify businesses with advantages that are hard for competitors to copy. He distinguishes durable sources of protection from traits that merely look like a competitive edge."
     },
     {
-      "number": 149,
+      "number": 150,
       "slug": "shelf-dark-towers-deutsche-bank-donald-trump-and-an-epic-trail-o-e6cf388e14",
       "title": "Dark Towers: Deutsche Bank, Donald Trump, and an Epic Trail of Destruction",
       "author": "David Enrich",
@@ -5177,7 +5198,7 @@
       "description": "David Enrich traces Deutsche Bank's push to become a global financial powerhouse, examining the risk-taking, scandals, and relationships with clients including Donald Trump that accompanied the expansion."
     },
     {
-      "number": 150,
+      "number": 151,
       "slug": "shelf-the-code-silicon-valley-and-the-remaking-of-america-646c09300d",
       "title": "The Code: Silicon Valley and the Remaking of America",
       "author": "Margaret O'Mara",
@@ -5198,7 +5219,7 @@
       "description": "Margaret O'Mara places Silicon Valley in wider American history, showing how public funding, universities, venture capital, and government policy shaped an industry often credited solely to entrepreneurs."
     },
     {
-      "number": 151,
+      "number": 152,
       "slug": "shelf-the-book-you-wish-your-parents-had-read-and-your-children-aebd299733",
       "title": "The Book You Wish Your Parents Had Read [and Your Children Will Be Glad That You Did]",
       "author": "Philippa Perry",
@@ -5219,7 +5240,7 @@
       "description": "Philippa Perry asks parents to notice how their own childhood shapes their reactions. Her advice centers on listening to children, taking feelings seriously, and repairing the relationship after conflict."
     },
     {
-      "number": 152,
+      "number": 153,
       "slug": "shelf-what-is-life-canto-classics-1d6d525c4c",
       "title": "What is Life? (Canto Classics)",
       "author": "Erwin Schrödinger",
@@ -5240,7 +5261,7 @@
       "description": "Can physics explain how living things stay ordered and pass traits down? Erwin Schrödinger approaches heredity as a physical problem; this edition also includes his writings on mind and matter."
     },
     {
-      "number": 153,
+      "number": 154,
       "slug": "shelf-guns-germs-and-steel-the-fates-of-human-societies-75d0b67f13",
       "title": "Guns, Germs, and Steel: The Fates of Human Societies",
       "author": "Jared Diamond",
@@ -5261,7 +5282,7 @@
       "description": "Why did some societies gain the means to conquer others? Jared Diamond argues that geography and the availability of domesticable plants and animals helped shape radically unequal historical outcomes."
     },
     {
-      "number": 154,
+      "number": 155,
       "slug": "shelf-the-secret-life-of-groceries-the-dark-miracle-of-the-ameri-f34dfe35a0",
       "title": "The Secret Life of Groceries: The Dark Miracle of the American Supermarket",
       "author": "Benjamin Lorr",
@@ -5282,7 +5303,7 @@
       "description": "Benjamin Lorr traces American groceries from the checkout aisle to trucking routes and overseas seafood suppliers, asking who absorbs the costs of convenience, choice, and low prices."
     },
     {
-      "number": 155,
+      "number": 156,
       "slug": "shelf-the-case-for-trump-8f7804d67c",
       "title": "The Case for Trump",
       "author": "Victor Davis Hanson",
@@ -5303,7 +5324,7 @@
       "description": "Victor Davis Hanson offers a sympathetic interpretation of Donald Trump’s 2016 victory, treating his outsider status and clashes with political and media institutions as central to his appeal."
     },
     {
-      "number": 156,
+      "number": 157,
       "slug": "shelf-deep-work-rules-for-focused-success-in-a-distracted-world-7aa5a1e6e6",
       "title": "Deep Work: Rules for Focused Success in a Distracted World",
       "author": "Cal Newport",
@@ -5324,7 +5345,7 @@
       "description": "Cal Newport argues that difficult work requires protected time and undivided attention. He offers ways to schedule concentration, resist distraction, and reduce the shallow tasks that crowd it out."
     },
     {
-      "number": 157,
+      "number": 158,
       "slug": "shelf-the-cult-of-trump-a-leading-cult-expert-explains-how-the-p-6a707216c5",
       "title": "The Cult of Trump: A Leading Cult Expert Explains How the President Uses Mind Control",
       "author": "Steven Hassan",
@@ -5345,7 +5366,7 @@
       "description": "Drawing on his work with high-control groups, Steven Hassan applies a framework of coercive influence to Donald Trump’s political following. The result is an argument, not a clinical diagnosis."
     },
     {
-      "number": 158,
+      "number": 159,
       "slug": "shelf-the-future-home-in-the-5g-era-next-generation-strategies-f-8e0a6cffbd",
       "title": "The Future Home in the 5G Era: Next Generation Strategies for Hyper-connected Living",
       "author": "Jefferson Wang",
@@ -5366,7 +5387,7 @@
       "description": "The authors imagine how 5G might change connected homes, linking devices and services that respond to household needs. They also consider what that shift means for companies, security, and privacy."
     },
     {
-      "number": 159,
+      "number": 160,
       "slug": "shelf-blindspot-hidden-biases-of-good-people-8e72cac2f1",
       "title": "Blindspot: Hidden Biases of Good People",
       "author": "Mahzarin R. Banaji",
@@ -5387,7 +5408,7 @@
       "description": "Psychologists Mahzarin Banaji and Anthony Greenwald examine how learned associations can influence judgment without conscious intent, using the Implicit Association Test to illustrate the distance between stated beliefs and automatic responses."
     },
     {
-      "number": 160,
+      "number": 161,
       "slug": "shelf-this-is-water-some-thoughts-delivered-on-a-significant-occ-6309ff89f7",
       "title": "This Is Water: Some Thoughts, Delivered on a Significant Occasion, about Living a Compassionate Life",
       "author": "David Foster Wallace",
@@ -5408,7 +5429,7 @@
       "description": "In a commencement address about ordinary adult life, David Foster Wallace asks what happens when we notice our default assumptions and deliberately choose how to interpret other people."
     },
     {
-      "number": 161,
+      "number": 162,
       "slug": "shelf-the-gates-of-rome-emperor-1-21264132a8",
       "title": "The Gates of Rome (Emperor, #1)",
       "author": "Conn Iggulden",
@@ -5429,7 +5450,7 @@
       "description": "A historical novel imagines Julius Caesar’s early years, set against rivalry and political upheaval in Rome. It opens Conn Iggulden’s Emperor series with a story of friendship and ambition."
     },
     {
-      "number": 162,
+      "number": 163,
       "slug": "shelf-the-new-new-thing-a-silicon-valley-story-4e2779dc7f",
       "title": "The New New Thing: A Silicon Valley Story",
       "author": "Michael Lewis",
@@ -5450,7 +5471,7 @@
       "description": "Michael Lewis follows entrepreneur Jim Clark through the rise of Silicon Valley’s internet economy, showing how an appetite for the next company reshaped the relationship between inventors and financiers."
     },
     {
-      "number": 163,
+      "number": 164,
       "slug": "shelf-switch-how-to-change-things-when-change-is-hard-52adf4c1ca",
       "title": "Switch: How to Change Things When Change is Hard",
       "author": "Chip Heath",
@@ -5471,7 +5492,7 @@
       "description": "Chip and Dan Heath explain why good intentions often fail to change behavior. Their framework pairs a clearly defined next step with emotional motivation and an environment that makes action easier."
     },
     {
-      "number": 164,
+      "number": 165,
       "slug": "shelf-a-brief-history-of-time-fe1be12f2a",
       "title": "A Brief History of Time",
       "author": "Stephen W. Hawking",
@@ -5492,7 +5513,7 @@
       "description": "Stephen Hawking takes readers from expanding space to black holes and the arrow of time, explaining why modern physics still struggles to reconcile its theories of the very large and very small."
     },
     {
-      "number": 165,
+      "number": 166,
       "slug": "shelf-the-imitation-of-christ-5eae2e6cf5",
       "title": "The Imitation of Christ",
       "author": "Thomas à Kempis",
@@ -5513,7 +5534,7 @@
       "description": "This devotional classic invites readers to shift attention from status and worldly approval toward humility, inward discipline, and a life modeled on Christ. A later section focuses on Communion."
     },
     {
-      "number": 166,
+      "number": 167,
       "slug": "shelf-the-righteous-mind-why-good-people-are-divided-by-politics-a73ccc9303",
       "title": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
       "author": "Jonathan Haidt",
@@ -5534,7 +5555,7 @@
       "description": "Jonathan Haidt argues that moral judgments often begin with intuition. He uses this idea to explore why political and religious groups can reason sincerely from different moral priorities."
     },
     {
-      "number": 167,
+      "number": 168,
       "slug": "shelf-autobiography-of-thomas-jefferson-27f5ee49d5",
       "title": "Autobiography of Thomas Jefferson",
       "author": "Thomas Jefferson",
@@ -5555,7 +5576,7 @@
       "description": "Thomas Jefferson looks back on his education and public life, including the drafting of the Declaration of Independence and his diplomatic service in France, from his own distinctly partial perspective."
     },
     {
-      "number": 168,
+      "number": 169,
       "slug": "shelf-the-choice-embrace-the-possible-e3750dff0b",
       "title": "The Choice: Embrace the Possible",
       "author": "Edith Eger",
@@ -5576,7 +5597,7 @@
       "description": "Auschwitz survivor and psychologist Edith Eger combines memoir with stories from her practice. She reflects on what it can mean to regain a sense of choice after profound trauma."
     },
     {
-      "number": 169,
+      "number": 170,
       "slug": "shelf-how-to-hide-an-empire-a-history-of-the-greater-united-stat-4633ac7ce6",
       "title": "How to Hide an Empire: A History of the Greater United States",
       "author": "Daniel Immerwahr",
@@ -5597,7 +5618,7 @@
       "description": "Daniel Immerwahr puts U.S. territories and overseas bases back into the national story, asking what changes when American history is told beyond the borders of the fifty states."
     },
     {
-      "number": 170,
+      "number": 171,
       "slug": "shelf-the-hero-with-a-thousand-faces-5627a0bbd3",
       "title": "The Hero with a Thousand Faces",
       "author": "Joseph Campbell",
@@ -5618,7 +5639,7 @@
       "description": "Joseph Campbell compares myths from different traditions to identify a recurring journey of departure, ordeal, and return. He reads these stories as symbolic accounts of personal transformation."
     },
     {
-      "number": 171,
+      "number": 172,
       "slug": "shelf-the-7-habits-of-highly-effective-people-powerful-lessons-i-e5ab21d0ae",
       "title": "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change",
       "author": "Stephen R. Covey",
@@ -5639,7 +5660,7 @@
       "description": "Stephen Covey proposes a progression from taking responsibility and setting priorities to listening closely, collaborating, and renewing one’s capacity for work and relationships. The habits build on one another."
     },
     {
-      "number": 172,
+      "number": 173,
       "slug": "shelf-educated-c78dd1df6d",
       "title": "Educated",
       "author": "Tara Westover",
@@ -5660,7 +5681,7 @@
       "description": "Tara Westover recounts growing up outside formal schooling in rural Idaho and pursuing an education that changed how she understood her family, her memories, and herself."
     },
     {
-      "number": 173,
+      "number": 174,
       "slug": "shelf-effective-modern-coaching-e2ac2dfb23",
       "title": "Effective Modern Coaching",
       "author": "Myles Downey",
@@ -5681,7 +5702,7 @@
       "description": "Myles Downey shows how workplace coaches can listen, ask questions, and help people find their own next steps rather than treating each conversation as a chance to give advice."
     },
     {
-      "number": 174,
+      "number": 175,
       "slug": "shelf-animal-farm-3302e34bf7",
       "title": "Animal Farm",
       "author": "George Orwell",
@@ -5702,7 +5723,7 @@
       "description": "The animals overthrow their farmer in pursuit of equality, only to watch a new hierarchy take shape. Orwell’s fable traces how propaganda and selective memory help power protect itself."
     },
     {
-      "number": 175,
+      "number": 176,
       "slug": "shelf-grit-the-power-of-passion-and-perseverance-d5b20417f5",
       "title": "Grit: The Power of Passion and Perseverance",
       "author": "Angela Duckworth",
@@ -5723,7 +5744,7 @@
       "description": "Psychologist Angela Duckworth argues that sustained interest and effort matter alongside talent. She draws on research and interviews to consider how practice, purpose, and persistence develop."
     },
     {
-      "number": 176,
+      "number": 177,
       "slug": "shelf-captivate-the-science-of-succeeding-with-people-31711fca6f",
       "title": "Captivate: The Science of Succeeding with People",
       "author": "Vanessa Van Edwards",
@@ -5744,7 +5765,7 @@
       "description": "Vanessa Van Edwards offers practical ways to start conversations, read social cues, and build rapport. The book treats social confidence as a set of behaviors people can practice."
     },
     {
-      "number": 177,
+      "number": 178,
       "slug": "shelf-made-to-stick-why-some-ideas-survive-and-others-die-ecd5b458d1",
       "title": "Made to Stick: Why Some Ideas Survive and Others Die",
       "author": "Chip Heath",
@@ -5765,7 +5786,7 @@
       "description": "Chip and Dan Heath examine why some messages are remembered while others disappear. They show how specificity, surprise, credibility, emotion, and storytelling can make an idea easier to pass on."
     },
     {
-      "number": 178,
+      "number": 179,
       "slug": "shelf-behave-the-biology-of-humans-at-our-best-and-worst-b908f09785",
       "title": "Behave: The Biology of Humans at Our Best and Worst",
       "author": "Robert M. Sapolsky",
@@ -5786,7 +5807,7 @@
       "description": "Robert Sapolsky works backward from a single human action through immediate brain activity, hormones, development, culture, and evolution to show why behavior rarely has a single cause."
     },
     {
-      "number": 179,
+      "number": 180,
       "slug": "shelf-trump-vs-china-facing-america-s-greatest-threat-b07ae3bd71",
       "title": "Trump vs. China: Facing America's Greatest Threat",
       "author": "Newt Gingrich",
@@ -5807,7 +5828,7 @@
       "description": "Newt Gingrich presents a hawkish account of U.S.–China relations, arguing that technology, trade, and military competition should be understood as parts of a wider geopolitical rivalry."
     },
     {
-      "number": 180,
+      "number": 181,
       "slug": "shelf-contagious-why-things-catch-on-ed0d6c302a",
       "title": "Contagious: Why Things Catch On",
       "author": "Jonah Berger",
@@ -5828,7 +5849,7 @@
       "description": "Jonah Berger asks why people pass along certain stories, products, and ideas. He identifies features that encourage sharing, including everyday reminders, practical usefulness, and the social value of telling others."
     },
     {
-      "number": 181,
+      "number": 182,
       "slug": "shelf-the-anti-capitalistic-mentality-4d79cd662c",
       "title": "The Anti-capitalistic Mentality",
       "author": "Ludwig von Mises",
@@ -5849,7 +5870,7 @@
       "description": "Ludwig von Mises offers a defense of market capitalism and argues that resentment over status and success helps explain some of its critics. It is a polemic, not a neutral survey."
     },
     {
-      "number": 182,
+      "number": 183,
       "slug": "shelf-planned-chaos-6b7f7069ee",
       "title": "Planned Chaos",
       "author": "Ludwig von Mises",
@@ -5870,7 +5891,7 @@
       "description": "Mises argues that economic interventions create problems that prompt further controls, nudging governments toward central planning. The essay presents the Austrian economist’s case against that progression."
     },
     {
-      "number": 183,
+      "number": 184,
       "slug": "shelf-explosive-growth-a-few-things-i-learned-while-growing-to-1-9e00c6a6ec",
       "title": "Explosive Growth: A Few Things I Learned While Growing To 100 Million Users - And Losing $78 Million",
       "author": "Cliff Lerner",
@@ -5891,7 +5912,7 @@
       "description": "Startup founder Cliff Lerner recounts scaling a dating app through Facebook and facing major financial losses. He uses the experience to discuss product experiments, viral growth, and the limits of rapid expansion."
     },
     {
-      "number": 184,
+      "number": 185,
       "slug": "shelf-the-fifth-risk-1cafee6eb6",
       "title": "The Fifth Risk",
       "author": "Michael Lewis",
@@ -5912,7 +5933,7 @@
       "description": "Michael Lewis follows the often invisible work of U.S. federal agencies, using the 2016 presidential transition to examine what happens when expertise and long-term risk management are taken for granted."
     },
     {
-      "number": 185,
+      "number": 186,
       "slug": "shelf-bad-blood-secrets-and-lies-in-a-silicon-valley-startup-d354f12d15",
       "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
       "author": "John Carreyrou",
@@ -5933,7 +5954,7 @@
       "description": "Reporter John Carreyrou reconstructs how Theranos sold a vision of simplified blood testing, why its claims escaped scrutiny for so long, and how employees helped expose what was happening."
     },
     {
-      "number": 186,
+      "number": 187,
       "slug": "shelf-21-lessons-for-the-21st-century-e6f954c6a4",
       "title": "21 Lessons for the 21st Century",
       "author": "Yuval Noah Harari",
@@ -5954,7 +5975,7 @@
       "description": "Yuval Noah Harari turns from the distant past and future to present-day dilemmas, including automation, nationalism, misinformation, and education. The essays ask what people should learn to navigate uncertainty."
     },
     {
-      "number": 187,
+      "number": 188,
       "slug": "shelf-the-lean-startup-db0d338ff2",
       "title": "The Lean Startup",
       "author": "Eric Ries",
@@ -5975,7 +5996,7 @@
       "description": "Eric Ries recommends testing business assumptions early with a minimal product, studying how real customers respond, and deciding whether to change direction before investing more time and money."
     },
     {
-      "number": 188,
+      "number": 189,
       "slug": "shelf-the-little-book-of-value-investing-little-books-big-profit-a8120080ff",
       "title": "The Little Book of Value Investing (Little Books. Big Profits)",
       "author": "Christopher H. Browne",
@@ -5996,7 +6017,7 @@
       "description": "Christopher Browne explains how value investors look for companies trading below their underlying worth. He emphasizes a margin of safety, careful comparisons, and the patience to wait for better prices."
     },
     {
-      "number": 189,
+      "number": 190,
       "slug": "shelf-the-80-20-principle-the-secret-of-achieving-more-with-less-82b5797be3",
       "title": "The 80/20 Principle: The Secret of Achieving More with Less",
       "author": "Richard Koch",
@@ -6017,7 +6038,7 @@
       "description": "Richard Koch applies the Pareto principle to work and everyday life. He asks readers to identify which small share of their efforts produces the most valuable results."
     },
     {
-      "number": 190,
+      "number": 191,
       "slug": "shelf-ego-is-the-enemy-the-fight-to-master-our-greatest-opponent-dbc0253892",
       "title": "Ego is the Enemy: The Fight to Master Our Greatest Opponent",
       "author": "Ryan Holiday",
@@ -6038,7 +6059,7 @@
       "description": "Through historical examples, Ryan Holiday considers how self-importance can derail ambition, success, and recovery from setbacks. He makes the case for learning, restraint, and doing the work without demanding recognition."
     },
     {
-      "number": 191,
+      "number": 192,
       "slug": "shelf-how-will-you-measure-your-life-0778ee0c4a",
       "title": "How Will You Measure Your Life?",
       "author": "Clayton M. Christensen",
@@ -6059,7 +6080,7 @@
       "description": "Clayton Christensen and his coauthors apply business frameworks to personal choices, asking how people allocate time and attention among careers, relationships, and the values they hope to live by."
     },
     {
-      "number": 192,
+      "number": 193,
       "slug": "shelf-the-innovator-s-dilemma-when-new-technologies-cause-great-aee10c28d2",
       "title": "The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail (Management of Innovation and Change)",
       "author": "Clayton M. Christensen",
@@ -6080,7 +6101,7 @@
       "description": "Clayton Christensen explains why well-run companies can lose to entrants that serve overlooked markets. Established customers and sensible investment priorities, he argues, can make new opportunities hard to justify at first."
     },
     {
-      "number": 193,
+      "number": 194,
       "slug": "shelf-set-free-to-choose-right-equipping-today-s-kids-to-make-ri-79f1265b93",
       "title": "Set Free to Choose Right: Equipping Today's Kids to Make Right Moral Choices for Life",
       "author": "Josh McDowell",
@@ -6101,7 +6122,7 @@
       "description": "Josh McDowell offers a Christian framework for helping young people think through ethical choices. Aimed at parents and mentors, the book connects everyday decisions to beliefs about God’s character."
     },
     {
-      "number": 194,
+      "number": 195,
       "slug": "shelf-the-hundred-year-marathon-china-s-secret-strategy-to-repla-54ec081367",
       "title": "The Hundred-Year Marathon: China's Secret Strategy to Replace America as the Global Superpower",
       "author": "Michael Pillsbury",
@@ -6122,7 +6143,7 @@
       "description": "Former U.S. defense official Michael Pillsbury argues that Chinese leaders have pursued a long-term strategy to surpass American power. The book presents his interpretation of Chinese policy and U.S. responses."
     },
     {
-      "number": 195,
+      "number": 196,
       "slug": "shelf-shoe-dog-a-memoir-by-the-creator-of-nike-55e7cce302",
       "title": "Shoe Dog: A Memoir by the Creator of Nike",
       "author": "Phil Knight",
@@ -6143,7 +6164,7 @@
       "description": "Phil Knight recalls Nike’s early years, from importing Japanese running shoes to building a company of his own. The memoir follows the partnerships, cash shortages, and setbacks behind its growth."
     },
     {
-      "number": 196,
+      "number": 197,
       "slug": "shelf-the-power-of-now-20th-anniversary-edition-9213b88270",
       "title": "The Power of Now: (20th Anniversary Edition)",
       "author": "Eckhart Tolle",
@@ -6164,7 +6185,7 @@
       "description": "Eckhart Tolle invites readers to observe their thoughts rather than identify with them. Through questions and answers, he presents attention to the present as a spiritual practice."
     },
     {
-      "number": 197,
+      "number": 198,
       "slug": "shelf-a-man-for-all-markets-from-las-vegas-to-wall-street-how-i-3adb8af04a",
       "title": "A Man for All Markets: From Las Vegas to Wall Street, How I Beat the Dealer and the Market",
       "author": "Edward O. Thorp",
@@ -6185,7 +6206,7 @@
       "description": "Mathematician Edward Thorp recounts testing ideas about probability at blackjack tables and later applying quantitative thinking to investing. The memoir connects both worlds through disciplined attention to risk."
     },
     {
-      "number": 198,
+      "number": 199,
       "slug": "shelf-us-constitution-and-declaration-of-independence-af71d85c4d",
       "title": "US Constitution: and Declaration of Independence",
       "author": "Founding Fathers",
@@ -6206,7 +6227,7 @@
       "description": "This edition brings together two founding U.S. documents: the Declaration’s case for independence and the Constitution’s framework for federal government. Read together, they separate revolutionary claims from institutional design."
     },
     {
-      "number": 199,
+      "number": 200,
       "slug": "shelf-why-we-sleep-unlocking-the-power-of-sleep-and-dreams-19e932bced",
       "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
       "author": "Matthew Walker",
@@ -6227,7 +6248,7 @@
       "description": "Sleep researcher Matthew Walker explains what happens during sleep and why it matters for memory, mood, and health. He also examines why modern habits often work against it."
     },
     {
-      "number": 200,
+      "number": 201,
       "slug": "shelf-daring-greatly-how-the-courage-to-be-vulnerable-transforms-2e16312640",
       "title": "Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",
       "author": "Brené Brown",
@@ -6248,7 +6269,7 @@
       "description": "Drawing on her research on shame and connection, Brené Brown argues that admitting uncertainty and risking rejection can make us more effective as parents, partners, and leaders."
     },
     {
-      "number": 201,
+      "number": 202,
       "slug": "shelf-essentialism-the-disciplined-pursuit-of-less-dbdaceb017",
       "title": "Essentialism: The Disciplined Pursuit of Less",
       "author": "Greg McKeown",
@@ -6269,7 +6290,7 @@
       "description": "Greg McKeown makes a case for choosing fewer commitments more deliberately. He offers ways to identify what matters, protect time for it, and turn down work that doesn't fit."
     },
     {
-      "number": 202,
+      "number": 203,
       "slug": "shelf-peak-secrets-from-the-new-science-of-expertise-62447ca0ed",
       "title": "Peak: Secrets from the New Science of Expertise",
       "author": "K. Anders Ericsson",
@@ -6290,7 +6311,7 @@
       "description": "Anders Ericsson and Robert Pool explain why highly skilled performers practice differently. They emphasize working on specific weaknesses, getting useful feedback, and building mental models that guide improvement."
     },
     {
-      "number": 203,
+      "number": 204,
       "slug": "shelf-my-life-work-an-autobiography-of-henry-ford-67e5f6fefd",
       "title": "My Life & Work - An Autobiography of Henry Ford",
       "author": "Henry Ford",
@@ -6311,7 +6332,7 @@
       "description": "In this autobiography written with Samuel Crowther, Henry Ford describes building his car company and explains his views on mass production, wages, and making cars affordable."
     },
     {
-      "number": 204,
+      "number": 205,
       "slug": "shelf-carnage-and-culture-landmark-battles-in-the-rise-of-wester-832046873c",
       "title": "Carnage and Culture: Landmark Battles in the Rise of Western Power",
       "author": "Victor Davis Hanson",
@@ -6332,7 +6353,7 @@
       "description": "Victor Davis Hanson uses battles from several eras to argue that institutions and cultural practices helped shape Western military power. His interpretation links military history to political and social history."
     },
     {
-      "number": 205,
+      "number": 206,
       "slug": "shelf-einstein-6d02a01a35",
       "title": "Einstein",
       "author": "Walter Isaacson",
@@ -6353,7 +6374,7 @@
       "description": "Walter Isaacson traces Albert Einstein's life from his early work on relativity to his years as a public figure, connecting his scientific imagination with his personal and political commitments."
     },
     {
-      "number": 206,
+      "number": 207,
       "slug": "shelf-man-s-search-for-meaning-be938a44c9",
       "title": "Man's Search for Meaning",
       "author": "Viktor E. Frankl",
@@ -6374,7 +6395,7 @@
       "description": "Psychiatrist Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, an approach centered on the human search for meaning even when circumstances cannot be changed."
     },
     {
-      "number": 207,
+      "number": 208,
       "slug": "shelf-the-emperor-of-all-maladies-a-biography-of-cancer-f1390b91cd",
       "title": "The Emperor of All Maladies: A Biography of Cancer",
       "author": "Siddhartha Mukherjee",
@@ -6395,7 +6416,7 @@
       "description": "Oncologist Siddhartha Mukherjee traces how doctors and patients have understood and confronted cancer, from early surgery and chemotherapy to the molecular discoveries that reshaped treatment."
     },
     {
-      "number": 208,
+      "number": 209,
       "slug": "shelf-enlightenment-now-the-case-for-reason-science-humanism-and-e9e36e53de",
       "title": "Enlightenment Now: The Case for Reason, Science, Humanism, and Progress",
       "author": "Steven Pinker",
@@ -6416,7 +6437,7 @@
       "description": "Steven Pinker draws on long-run data on health, prosperity, and other measures to argue that reason, science, and humanism have helped improve many aspects of life."
     },
     {
-      "number": 209,
+      "number": 210,
       "slug": "shelf-the-black-swan-the-impact-of-the-highly-improbable-d8287143ff",
       "title": "The Black Swan: The Impact of the Highly Improbable",
       "author": "Nassim Nicholas Taleb",
@@ -6437,7 +6458,7 @@
       "description": "Nassim Nicholas Taleb examines rare events with outsized consequences and our tendency to explain them after the fact. He argues that conventional forecasts often underestimate uncertainty."
     },
     {
-      "number": 210,
+      "number": 211,
       "slug": "shelf-factfulness-ten-reasons-we-re-wrong-about-the-world-and-wh-2052ed3aea",
       "title": "Factfulness: Ten Reasons We're Wrong About the World – and Why Things Are Better Than You Think",
       "author": "Hans Rosling",
@@ -6458,7 +6479,7 @@
       "description": "Hans Rosling, with Ola Rosling and Anna Rosling Rönnlund, uses global data to explain why our impressions of poverty, health, and development often lag behind reality."
     },
     {
-      "number": 211,
+      "number": 212,
       "slug": "shelf-principles-life-and-work-cbf17ae6ca",
       "title": "Principles: Life and Work",
       "author": "Ray Dalio",
@@ -6479,7 +6500,7 @@
       "description": "Ray Dalio recounts his career and sets out the rules he used at Bridgewater, including recording decisions, inviting candid criticism, and weighing opinions according to relevant experience."
     },
     {
-      "number": 212,
+      "number": 213,
       "slug": "shelf-freakonomics-a-rogue-economist-explores-the-hidden-side-of-d9ba84b504",
       "title": "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything",
       "author": "Steven D. Levitt",
@@ -6500,7 +6521,7 @@
       "description": "Economist Steven Levitt and writer Stephen Dubner use unexpected case studies to show how incentives shape behavior and how data can challenge explanations that sound convincing at first."
     },
     {
-      "number": 213,
+      "number": 214,
       "slug": "shelf-1984-4c44950284",
       "title": "1984",
       "author": "George Orwell",
@@ -6521,7 +6542,7 @@
       "description": "In George Orwell's dystopian novel, Winston Smith works rewriting records for a regime that controls information and language. His attempt to preserve a private life tests the reach of its power."
     },
     {
-      "number": 214,
+      "number": 215,
       "slug": "shelf-the-new-education-how-to-revolutionize-the-university-to-p-98b8dfb6e8",
       "title": "The New Education: How to Revolutionize the University to Prepare Students for a World In Flux",
       "author": "Cathy N. Davidson",
@@ -6542,7 +6563,7 @@
       "description": "Cathy Davidson argues that universities still reflect assumptions from the industrial era. She profiles educators who are rethinking teaching, assessment, and institutional structures to better serve today's students."
     },
     {
-      "number": 215,
+      "number": 216,
       "slug": "shelf-life-3-0-being-human-in-the-age-of-artificial-intelligence-2a9b09aa64",
       "title": "Life 3.0: Being Human in the Age of Artificial Intelligence",
       "author": "Max Tegmark",
@@ -6563,7 +6584,7 @@
       "description": "Physicist Max Tegmark considers how increasingly capable AI could change work, society, and humanity's future. He asks who should decide what powerful systems are built to achieve."
     },
     {
-      "number": 216,
+      "number": 217,
       "slug": "shelf-the-manual-of-ideas-the-proven-framework-for-finding-the-b-c9da7541be",
       "title": "The Manual of Ideas: The Proven Framework for Finding the Best Value Investments",
       "author": "John Mihaljevic",
@@ -6584,7 +6605,7 @@
       "description": "John Mihaljevic surveys how value investors find promising companies, including in overlooked corners of the market. He explains what different approaches look for and how they can go wrong."
     },
     {
-      "number": 217,
+      "number": 218,
       "slug": "shelf-strong-fathers-strong-daughters-10-secrets-every-father-sh-5f2d842d34",
       "title": "Strong Fathers, Strong Daughters: 10 Secrets Every Father Should Know",
       "author": "Meg Meeker",
@@ -6605,7 +6626,7 @@
       "description": "Pediatrician Meg Meeker offers advice for fathers raising daughters. From her clinical experience and personal perspective, she emphasizes staying involved and helping daughters build confidence and judgment."
     },
     {
-      "number": 218,
+      "number": 219,
       "slug": "shelf-why-aren-t-they-shouting-a-banker-s-tale-of-change-compute-7677fcdcce",
       "title": "Why Aren't They Shouting?: A Banker's Tale of Change, Computers and Perpetual Crisis",
       "author": "Kevin Rodgers",
@@ -6626,7 +6647,7 @@
       "description": "Former foreign-exchange trader Kevin Rodgers recalls how computers reshaped bank trading desks. His account connects changes in day-to-day work with the bigger shifts that made finance faster and more complex."
     },
     {
-      "number": 219,
+      "number": 220,
       "slug": "shelf-destined-for-war-can-america-and-china-escape-thucydidess-f795af632c",
       "title": "Destined for War: Can America and China Escape Thucydides’s Trap?",
       "author": "Graham Allison",
@@ -6645,27 +6666,6 @@
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1488552414i/31125556.jpg",
       "pageCount": 364,
       "description": "Graham Allison uses historical cases of rising and established powers to examine tensions between China and the United States. He argues that rivalry creates danger without making war inevitable."
-    },
-    {
-      "number": 220,
-      "slug": "shelf-world-order-95572b7d34",
-      "title": "World Order",
-      "author": "Henry Kissinger",
-      "dateRead": "2018-04-15",
-      "categories": [
-        "history"
-      ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
-      "video": {
-        "status": "coming-soon"
-      },
-      "mapStatus": "coming-soon",
-      "datePublished": "2014",
-      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742138380i/20821140.jpg",
-      "pageCount": 420,
-      "description": "Henry Kissinger compares how different regions have understood political order, from European balances of power to Chinese and American traditions. He asks whether these visions can coexist."
     },
     {
       "number": 221,
