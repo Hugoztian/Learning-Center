@@ -59,7 +59,7 @@
         <span class="pill"><b>4 episodes</b> · <b>57:02</b></span>
       </div>
       <div class="hero-actions">
-        <a class="btn primary" href="#knowledge-map">🗺 Open Knowledge Map</a>
+        <a class="btn primary" href="#knowledge-map">Open Knowledge Map</a>
         <a class="btn secondary" href="#video">▶ Watch the 4-Episode Series</a>
         <a class="btn secondary" href="#four-orders">⚖ Four Concepts of Order</a>
         <a class="btn secondary" href="#learning-guide">Read the Learning Guide</a>
@@ -74,8 +74,8 @@
   <ol>
     <li><a href="#overview">Overview</a></li>
     <li><a href="#video">Video Series</a></li>
-    <li><a href="#knowledge-map">Knowledge Map</a></li>
     <li><a href="#concept-map">Concept Map</a></li>
+    <li><a href="#knowledge-map">Knowledge Map</a></li>
     <li><a href="#four-orders">Four Concepts of Order</a></li>
     <li><a href="#memory-hooks">34 Memory Hooks</a></li>
     <li><a href="#learning-guide">Learning Guide</a></li>
@@ -101,7 +101,7 @@
   </div>
   <p class="ex-note">Kissinger wrote this at 91, as both historian and former policymaker. The book is his interpretation; other historians dispute parts of it, and his record in office remains controversial. The guide flags these debates where they matter.</p>
   <div class="two-ways">
-    <a href="#knowledge-map"><b>🗺 Explore the map first</b><span>Four regions and 12 places where systems of order took shape or came apart.</span></a>
+    <a href="#concept-map"><b>🗺 Explore the map first</b><span>Four regions and 12 places where systems of order took shape or came apart.</span></a>
     <a href="#four-orders"><b>⚖ Compare the four orders</b><span>European, Islamic, Chinese and American ideas of order side by side.</span></a>
   </div>
 </section>
@@ -113,8 +113,8 @@
   <div class="card viz-card" id="episodesHost" data-viz="episodes" data-src="video/status.json"><noscript><ol><li><a href="video/episode-1.mp4">Westphalia</a> (14:34)</li><li><a href="video/episode-2.mp4">A World in Disorder</a> (14:09)</li><li><a href="video/episode-3.mp4">Asia’s Many Orders</a> (13:58)</li><li><a href="video/episode-4.mp4">Acting for All Mankind</a> (14:21)</li></ol></noscript></div>
 </section>
 
-<section id="knowledge-map">
-  <h2 class="sec">Knowledge Map: Four Ideas of Order</h2>
+<section id="concept-map">
+  <h2 class="sec">Concept Map: Four Ideas of Order</h2>
   
   <div class="card viz-card om-card">
     <div class="om-legend"><button type="button" class="om-chip" data-key="europe" style="--rc:#2f7f78">Ep 1 · Europe</button><button type="button" class="om-chip" data-key="mideast" style="--rc:#a5812c">Ep 2 · The Middle East</button><button type="button" class="om-chip" data-key="asia" style="--rc:#b0562a">Ep 3 · Asia</button><button type="button" class="om-chip" data-key="america" style="--rc:#26405e">Ep 4 · America</button></div>
@@ -124,7 +124,7 @@
 </section>
 <script>(function(){
   var D={"regions": {"europe": {"name": "Europe: the Westphalian order", "ep": 1, "body": "Sovereign states treat one another as equals, stay out of each other’s domestic affairs and keep a balance of power. Born of the Thirty Years’ War (1648); at its best at Vienna (1815); broken by rigid alliances in 1914.", "color": "#2f7f78"}, "mideast": {"name": "The Middle East: a world in disorder", "ep": 2, "body": "Classical Islamic thought divided the world into the realm of Islam and the realm of war; modern Islamist movements reject the state system itself; after 2011 several states fractured. Iran must choose between being a country and a cause.", "color": "#a5812c"}, "asia": {"name": "Asia: many orders", "ep": 3, "body": "Many civilizations, now acting as sovereign states but without shared legitimacy. China’s tradition of “All Under Heaven”, Japan’s reinventions, India’s realism. The key question: can the U.S. and China combine balance with partnership?", "color": "#b0562a"}, "america": {"name": "America: acting for all mankind", "ep": 4, "body": "The only great power founded on the belief that its principles are universal: generous, energetic, and prone to swing between crusade and withdrawal. Kissinger asks it to match purpose with capacity.", "color": "#26405e"}}, "pins": [{"title": "Münster & Osnabrück, 1648", "ep": 1, "body": "The treaties that ended the Thirty Years’ War, in which about a quarter of Central Europe’s people died. In Kissinger’s reading, the start of the Westphalian system."}, {"title": "Vienna, 1815", "ep": 1, "body": "The Congress of Vienna combined a balance of power with shared legitimacy. Wars continued, but none involved all the great powers until 1914."}, {"title": "Sarajevo, 1914", "ep": 1, "body": "The assassination that turned rigid alliances into a world war."}, {"title": "Istanbul, 1453–1924", "ep": 2, "body": "Capital of the Ottoman Empire, which joined the Westphalian system late and reluctantly. The new Turkish republic abolished the caliphate in 1924."}, {"title": "Iraq–Syria border, 2014", "ep": 2, "body": "The Islamic State filmed itself bulldozing the border, claiming the colonial-era map was finished."}, {"title": "Tehran, 1979", "ep": 2, "body": "The revolution that made the state an instrument of a wider cause: Iran must decide whether it is a country or a cause."}, {"title": "Beijing, 1793", "ep": 3, "body": "The Qianlong Emperor told Britain’s envoy, Lord Macartney, that China needed nothing from the outside world. The Opium Wars followed within fifty years."}, {"title": "Tokyo, 1868", "ep": 3, "body": "The Meiji Restoration: Japan reinvents itself to meet the West on its own terms."}, {"title": "New Delhi, 1947", "ep": 3, "body": "Independent India: Kautilya’s ancient realism and Nehru’s nonalignment."}, {"title": "Korean peninsula", "ep": 3, "body": "North Korea’s nuclear programme: a test of whether the U.S. and China can act as partners."}, {"title": "Portsmouth, 1905", "ep": 4, "body": "Theodore Roosevelt mediated the end of the Russo-Japanese War here and won the Nobel Peace Prize."}, {"title": "Washington", "ep": 4, "body": "Wilson’s League, containment, the opening to China: America’s swings between idealism and balance."}]};
-  var wrap=document.querySelector('#knowledge-map .om-wrap'), tip=wrap.querySelector('.om-tip'), svg=wrap.querySelector('svg');
+  var wrap=document.querySelector('#concept-map .om-wrap'), tip=wrap.querySelector('.om-tip'), svg=wrap.querySelector('svg');
   function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
   function show(html, ev, el){
     tip.innerHTML=html; tip.hidden=false;
@@ -153,7 +153,7 @@
     p.addEventListener('focus',function(){ p.classList.add('on'); show(pinHtml(i),null,p); }); p.addEventListener('blur',hide);
     p.addEventListener('click',function(e){ e.stopPropagation(); show(pinHtml(i),e,p); });
   });
-  [].forEach.call(document.querySelectorAll('#knowledge-map .om-chip'),function(b){
+  [].forEach.call(document.querySelectorAll('#concept-map .om-chip'),function(b){
     var k=b.dataset.key, g=svg.querySelector('.om-reg[data-key="'+k+'"]');
     b.addEventListener('mouseenter',function(){ g.classList.add('on'); show(regHtml(k),null,g); });
     b.addEventListener('mouseleave',hide);
@@ -162,8 +162,8 @@
 })();</script>
 
 
-<section id="concept-map">
-  <h2 class="sec">Concept Map</h2>
+<section id="knowledge-map">
+  <h2 class="sec">Knowledge Map</h2>
   <p class="sec-sub">The two pillars of order and how ideas of order differ across regions.</p>
   <div class="card viz-card">
     <div class="mm-host" id="mindmap" data-viz="map" data-src="map.json"><noscript>The interactive map needs JavaScript. Use the learning guide below instead.</noscript></div>
