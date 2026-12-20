@@ -2238,6 +2238,5514 @@
           "anchor": "#ch10"
         }
       ]
+    },
+    {
+      "number": 11,
+      "slug": "shelf-the-algorithm-the-hypergrowth-formula-that-transformed-tes-950df8ea65",
+      "title": "The Algorithm: The Hypergrowth Formula that Transformed Tesla, Lululemon, General Motors and SpaceX",
+      "author": "Jonathan McNeill",
+      "dateRead": "2026-11-18",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2026"
+    },
+    {
+      "number": 12,
+      "slug": "shelf-the-managerial-revolution-what-is-happening-in-the-world-2af4eab95b",
+      "title": "The Managerial Revolution: What is Happening in the World",
+      "author": "James Burnham",
+      "dateRead": "2026-11-02",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1941"
+    },
+    {
+      "number": 13,
+      "slug": "shelf-the-winner-s-curse-paradoxes-and-anomalies-of-economic-lif-71602822d5",
+      "title": "The Winner's Curse: Paradoxes and Anomalies of Economic Life",
+      "author": "Richard H. Thaler",
+      "dateRead": "2026-09-13",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1991"
+    },
+    {
+      "number": 14,
+      "slug": "shelf-how-to-retire-20-lessons-for-a-happy-successful-and-wealth-6bdc647569",
+      "title": "How to Retire: 20 Lessons For a Happy, Successful, and Wealthy Retirement",
+      "author": "Christine Benz",
+      "dateRead": "2026-09-01",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2024"
+    },
+    {
+      "number": 15,
+      "slug": "shelf-stop-overthinking-23-techniques-to-relieve-stress-stop-neg-13a9eca8e7",
+      "title": "Stop Overthinking: 23 Techniques to Relieve Stress, Stop Negative Spirals, Declutter Your Mind, and Focus on the Present (The Path to Calm Book 1)",
+      "author": "Nick Trenton",
+      "dateRead": "2026-08-17",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 16,
+      "slug": "shelf-the-eye-of-the-master-a-social-history-of-artificial-intel-71f7b09ce1",
+      "title": "The Eye of the Master: A Social History of Artificial Intelligence",
+      "author": "Matteo Pasquinelli",
+      "dateRead": "2026-07-25",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 17,
+      "slug": "shelf-runnin-down-a-dream-how-to-thrive-in-a-career-you-actually-58a8737ba8",
+      "title": "Runnin' Down a Dream: How to Thrive in a Career You Actually Love",
+      "author": "Bill Gurley",
+      "dateRead": "2026-07-05",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2026"
+    },
+    {
+      "number": 18,
+      "slug": "shelf-apple-in-china-the-capture-of-the-world-s-greatest-company-dced5c3359",
+      "title": "Apple in China: The Capture of the World's Greatest Company",
+      "author": "Patrick McGee",
+      "dateRead": "2026-06-20",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 19,
+      "slug": "shelf-surrounded-by-narcissists-how-to-effectively-recognize-avo-b54c5ad71f",
+      "title": "Surrounded by Narcissists: How to Effectively Recognize, Avoid, and Defend Yourself Against Toxic People (and Not Lose Your Mind)",
+      "author": "Thomas Erikson",
+      "dateRead": "2026-06-02",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 20,
+      "slug": "shelf-the-worlds-i-see-curiosity-exploration-and-discovery-at-th-ea7457e65f",
+      "title": "The Worlds I See: Curiosity, Exploration, and Discovery at the Dawn of AI",
+      "author": "Fei-Fei Li",
+      "dateRead": "2026-05-24",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 21,
+      "slug": "shelf-psych-the-story-of-the-human-mind-e36be7bc71",
+      "title": "Psych: The Story of the Human Mind",
+      "author": "Paul Bloom",
+      "dateRead": "2026-05-19",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 22,
+      "slug": "shelf-the-nature-of-the-judicial-process-11d8c92a93",
+      "title": "The Nature of the Judicial Process",
+      "author": "Benjamin N. Cardozo",
+      "dateRead": "2026-05-06",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1921"
+    },
+    {
+      "number": 23,
+      "slug": "shelf-introductory-human-physiology-af2329ba51",
+      "title": "Introductory Human Physiology",
+      "author": "Emma Jakoi",
+      "dateRead": "2026-04-17",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 24,
+      "slug": "shelf-dr-fei-fei-li-how-imagenet-transformed-ai-the-story-and-vi-766ef6dffd",
+      "title": "Dr Fei-Fei Li: How ImageNet Transformed AI: The Story and Vision of Fei-Fei Li",
+      "author": "Shaelin Vordale",
+      "dateRead": "2026-03-11",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 25,
+      "slug": "shelf-the-body-keeps-the-score-brain-mind-and-body-in-the-healin-84fb54b46b",
+      "title": "The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma",
+      "author": "Bessel van der Kolk",
+      "dateRead": "2026-02-18",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 26,
+      "slug": "shelf-breakneck-china-s-quest-to-engineer-the-future-b5b66e272a",
+      "title": "Breakneck: China's Quest to Engineer the Future",
+      "author": "Dan Wang",
+      "dateRead": "2026-01-25",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 27,
+      "slug": "shelf-contracts-law-essentials-governing-law-for-law-school-and-eff7b93d89",
+      "title": "Contracts, Law Essentials: Governing Law for Law School and Bar Exam Prep",
+      "author": "Sterling Test Prep",
+      "dateRead": "2026-01-03",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 28,
+      "slug": "shelf-everything-is-tuberculosis-the-history-and-persistence-of-903676c6f6",
+      "title": "Everything Is Tuberculosis: The History and Persistence of Our Deadliest Infection",
+      "author": "John Green",
+      "dateRead": "2026-01-03",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 29,
+      "slug": "shelf-technological-revolutions-and-financial-capital-the-dynami-67e561364f",
+      "title": "Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages",
+      "author": "Carlota Pérez",
+      "dateRead": "2025-12-25",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2002"
+    },
+    {
+      "number": 30,
+      "slug": "shelf-immune-a-journey-into-the-mysterious-system-that-keeps-you-b523799add",
+      "title": "Immune: A Journey Into the Mysterious System That Keeps You Alive",
+      "author": "Philipp Dettmer",
+      "dateRead": "2025-12-14",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 31,
+      "slug": "shelf-the-law-book-big-ideas-simply-explained-c76d2bb368",
+      "title": "The Law Book: Big Ideas Simply Explained",
+      "author": "D.K. Publishing",
+      "dateRead": "2025-12-08",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 32,
+      "slug": "shelf-1929-inside-the-greatest-crash-in-history-and-how-it-shatt-546cf9e3bb",
+      "title": "1929: Inside the Greatest Crash in History – and How It Shattered a Nation",
+      "author": "Andrew Ross Sorkin",
+      "dateRead": "2025-12-06",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 33,
+      "slug": "shelf-the-power-of-regret-how-looking-backward-moves-us-forward-d476b05c70",
+      "title": "The Power of Regret: How Looking Backward Moves Us Forward",
+      "author": "Daniel H. Pink",
+      "dateRead": "2025-11-22",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 34,
+      "slug": "shelf-book-c3af00fcd5",
+      "title": "大道：段永平投资问答录",
+      "author": "赵理亚",
+      "dateRead": "2025-11-06",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 35,
+      "slug": "shelf-the-code-of-capital-how-the-law-creates-wealth-and-inequal-522dd9b8c7",
+      "title": "The Code of Capital: How the Law Creates Wealth and Inequality",
+      "author": "Katharina Pistor",
+      "dateRead": "2025-10-26",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 36,
+      "slug": "shelf-why-machines-learn-the-elegant-maths-behind-modern-ai-787e872f0a",
+      "title": "Why Machines Learn: The Elegant Maths Behind Modern AI",
+      "author": "Anil Ananthaswamy",
+      "dateRead": "2025-10-04",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2024"
+    },
+    {
+      "number": 37,
+      "slug": "shelf-federal-rules-of-evidence-2025-edition-with-internal-cross-d035da0b53",
+      "title": "Federal Rules of Evidence; 2025 Edition: With Internal Cross-References",
+      "author": "Michigan Legal Publishing Ltd",
+      "dateRead": "2025-09-23",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2024"
+    },
+    {
+      "number": 38,
+      "slug": "shelf-the-wright-brothers-e30167fb36",
+      "title": "The Wright Brothers",
+      "author": "David McCullough",
+      "dateRead": "2025-09-21",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 39,
+      "slug": "shelf-the-optimist-sam-altman-openai-and-the-race-to-invent-the-f850090729",
+      "title": "The Optimist: Sam Altman, OpenAI, and the Race to Invent the Future",
+      "author": "Keach Hagey",
+      "dateRead": "2025-08-31",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 40,
+      "slug": "shelf-the-little-book-of-bitcoin-what-you-need-to-know-that-wall-8a42526f14",
+      "title": "The Little Book of Bitcoin: What You Need to Know that Wall Street Has Already Figured Out",
+      "author": "Anthony Scaramucci",
+      "dateRead": "2025-08-16",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 41,
+      "slug": "shelf-the-thinking-machine-jensen-huang-nvidia-and-the-world-s-m-c5df773320",
+      "title": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
+      "author": "Stephen Witt",
+      "dateRead": "2025-08-02",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 42,
+      "slug": "shelf-the-technological-republic-hard-power-soft-belief-and-the-2f409de9de",
+      "title": "The Technological Republic: Hard Power, Soft Belief, and the Future of the West",
+      "author": "Alexander C. Karp",
+      "dateRead": "2025-07-12",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2025"
+    },
+    {
+      "number": 43,
+      "slug": "shelf-surrounded-by-idiots-8f49360a1d",
+      "title": "Surrounded by Idiots",
+      "author": "Thomas Erikson",
+      "dateRead": "2025-06-17",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 44,
+      "slug": "shelf-trump-the-art-of-the-deal-70c99f393a",
+      "title": "Trump: The Art of the Deal",
+      "author": "Donald J. Trump",
+      "dateRead": "2025-05-30",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1987"
+    },
+    {
+      "number": 45,
+      "slug": "shelf-business-law-contracts-6946ad76d0",
+      "title": "Business Law: Contracts",
+      "author": "Frank B. Cross",
+      "dateRead": "2025-04-30",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1994"
+    },
+    {
+      "number": 46,
+      "slug": "shelf-federal-rules-of-civil-procedure-2026-edition-including-ta-71d787fa4e",
+      "title": "Federal Rules of Civil Procedure: 2026 Edition. Including table of contents with hyperlinks",
+      "author": "Legisfor Publishing",
+      "dateRead": "2025-04-21",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 47,
+      "slug": "shelf-legal-principles-of-contracts-and-commercial-law-b14f3797cd",
+      "title": "Legal Principles of Contracts and Commercial Law",
+      "author": "M.A. Fouché",
+      "dateRead": "2025-04-13",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2004"
+    },
+    {
+      "number": 48,
+      "slug": "shelf-the-third-door-the-wild-quest-to-uncover-how-the-world-s-m-0230d90130",
+      "title": "The Third Door: The Wild Quest to Uncover How the World's Most Successful People Launched Their Careers",
+      "author": "Alex Banayan",
+      "dateRead": "2025-03-22",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 49,
+      "slug": "shelf-stress-test-reflections-on-financial-crises-21236cee7c",
+      "title": "Stress Test: Reflections on Financial Crises",
+      "author": "Timothy F. Geithner",
+      "dateRead": "2025-02-28",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 50,
+      "slug": "shelf-good-energy-the-surprising-connection-between-metabolism-a-09747ce49e",
+      "title": "Good Energy: The Surprising Connection Between Metabolism and Limitless Health",
+      "author": "Casey Means",
+      "dateRead": "2025-02-15",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2024"
+    },
+    {
+      "number": 51,
+      "slug": "shelf-unreasonable-hospitality-the-remarkable-power-of-giving-pe-03d809e243",
+      "title": "Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect",
+      "author": "Will Guidara",
+      "dateRead": "2025-01-31",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 52,
+      "slug": "shelf-the-nvidia-way-jensen-huang-and-the-making-of-a-tech-giant-a0d0ce8241",
+      "title": "The Nvidia Way: Jensen Huang and the Making of a Tech Giant",
+      "author": "Tae Kim",
+      "dateRead": "2025-01-19",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2024"
+    },
+    {
+      "number": 53,
+      "slug": "shelf-scarcity-brain-fix-your-craving-mindset-and-rewire-your-ha-5d1bc44abb",
+      "title": "Scarcity Brain: Fix Your Craving Mindset and Rewire Your Habits to Thrive with Enough",
+      "author": "Michael Easter",
+      "dateRead": "2024-12-26",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 54,
+      "slug": "shelf-grinding-it-out-the-making-of-mcdonald-s-e36b96da55",
+      "title": "Grinding It Out: The Making of McDonald's",
+      "author": "Ray Kroc",
+      "dateRead": "2024-12-21",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1977"
+    },
+    {
+      "number": 55,
+      "slug": "shelf-speed-reading-learn-to-read-a-200-page-book-in-1-hour-ment-9d83b5fa7e",
+      "title": "Speed Reading: Learn to Read a 200+ Page Book in 1 Hour (Mental Performance)",
+      "author": "Kam Knight",
+      "dateRead": "2024-12-18",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 56,
+      "slug": "shelf-the-intelligence-trap-why-smart-people-make-dumb-mistakes-c9a478ca9c",
+      "title": "The Intelligence Trap: Why Smart People Make Dumb Mistakes",
+      "author": "David Robson",
+      "dateRead": "2024-11-30",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 57,
+      "slug": "shelf-the-fearless-organization-creating-psychological-safety-in-bc06bc22ad",
+      "title": "The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth",
+      "author": "Amy C. Edmondson",
+      "dateRead": "2024-11-05",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 58,
+      "slug": "shelf-the-sovereign-individual-mastering-the-transition-to-the-i-35b6a5dad0",
+      "title": "The Sovereign Individual: Mastering the Transition to the Information Age",
+      "author": "James Dale Davidson",
+      "dateRead": "2024-10-20",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1997"
+    },
+    {
+      "number": 59,
+      "slug": "shelf-sell-with-a-story-how-to-capture-attention-build-trust-and-60ce8bead4",
+      "title": "Sell with a Story: How to Capture Attention, Build Trust, and Close the Sale",
+      "author": "Paul Smith",
+      "dateRead": "2024-09-30",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 60,
+      "slug": "shelf-a-brief-history-of-intelligence-evolution-ai-and-the-five-0c23eb6937",
+      "title": "A Brief History of Intelligence: Evolution, AI, and the Five Breakthroughs That Made Our Brains",
+      "author": "Max Solomon Bennett",
+      "dateRead": "2024-09-07",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 61,
+      "slug": "shelf-the-body-a-guide-for-occupants-70b67e3078",
+      "title": "The Body: A Guide for Occupants",
+      "author": "Bill Bryson",
+      "dateRead": "2024-08-11",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 62,
+      "slug": "shelf-the-beginning-of-infinity-explanations-that-transform-the-b3166987e4",
+      "title": "The Beginning of Infinity: Explanations That Transform the World",
+      "author": "David Deutsch",
+      "dateRead": "2024-07-17",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 63,
+      "slug": "shelf-company-of-one-why-staying-small-is-the-next-big-thing-for-f743580dfc",
+      "title": "Company Of One: Why Staying Small Is the Next Big Thing for Business",
+      "author": "Paul Jarvis",
+      "dateRead": "2024-06-22",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 64,
+      "slug": "shelf-the-happiness-trap-how-to-stop-struggling-and-start-living-f75f969bed",
+      "title": "The Happiness Trap: How to Stop Struggling and Start Living (Second Edition)",
+      "author": "Russ Harris",
+      "dateRead": "2024-05-25",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 65,
+      "slug": "shelf-the-fund-ray-dalio-bridgewater-associates-and-the-unraveli-110adee4ca",
+      "title": "The Fund: Ray Dalio, Bridgewater Associates and The Unraveling of a Wall Street Legend",
+      "author": "Rob Copeland",
+      "dateRead": "2024-05-04",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 66,
+      "slug": "shelf-how-the-mighty-fall-and-why-some-companies-never-give-in-g-31225ee4ad",
+      "title": "How The Mighty Fall: And Why Some Companies Never Give In (Good to Great, 4)",
+      "author": "Jim Collins",
+      "dateRead": "2024-04-21",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2009"
+    },
+    {
+      "number": 67,
+      "slug": "shelf-can-we-talk-about-israel-a-guide-for-the-curious-confused-14e84eddf4",
+      "title": "Can We Talk About Israel?: A Guide for the Curious, Confused, and Conflicted",
+      "author": "Daniel Sokatch",
+      "dateRead": "2024-04-14",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 68,
+      "slug": "shelf-calling-bullshit-the-art-of-skepticism-in-a-data-driven-wo-864b20741a",
+      "title": "Calling Bullshit: The Art of Skepticism in a Data-Driven World",
+      "author": "Carl T. Bergstrom",
+      "dateRead": "2024-04-06",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 69,
+      "slug": "shelf-the-things-you-can-see-only-when-you-slow-down-fd7b5df392",
+      "title": "The Things You Can See Only When You Slow Down",
+      "author": "Haemin Sunim",
+      "dateRead": "2024-03-30",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 70,
+      "slug": "shelf-clear-thinking-turning-ordinary-moments-into-extraordinary-6866a19d3f",
+      "title": "Clear Thinking: Turning Ordinary Moments into Extraordinary Results",
+      "author": "Shane Parrish",
+      "dateRead": "2024-03-24",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 71,
+      "slug": "shelf-the-coming-wave-technology-power-and-the-twenty-first-cent-efcc4d7f8f",
+      "title": "The Coming Wave: Technology, Power, and the Twenty-first Century's Greatest Dilemma",
+      "author": "Mustafa Suleyman",
+      "dateRead": "2024-03-10",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 72,
+      "slug": "shelf-building-a-second-brain-a-proven-method-to-organize-your-d-6a86ed8d74",
+      "title": "Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential",
+      "author": "Tiago Forte",
+      "dateRead": "2024-03-01",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 73,
+      "slug": "shelf-the-cold-start-problem-how-to-start-and-scale-network-effe-f628e844d1",
+      "title": "The Cold Start Problem: How to Start and Scale Network Effects ― A Venture Capitalist on Building Startups",
+      "author": "Andrew Chen",
+      "dateRead": "2024-02-25",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 74,
+      "slug": "shelf-same-as-ever-a-guide-to-what-never-changes-efea93eaaa",
+      "title": "Same as Ever: A Guide to What Never Changes",
+      "author": "Morgan Housel",
+      "dateRead": "2024-02-05",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 75,
+      "slug": "shelf-on-china-601d0d33c0",
+      "title": "On China",
+      "author": "Henry Kissinger",
+      "dateRead": "2024-01-25",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 76,
+      "slug": "shelf-good-economics-for-hard-times-better-answers-to-our-bigges-f2ae25195b",
+      "title": "Good Economics for Hard Times: Better Answers to Our Biggest Problems",
+      "author": "Abhijit V. Banerjee",
+      "dateRead": "2024-01-07",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 77,
+      "slug": "shelf-the-cold-war-a-world-history-148f9bd15d",
+      "title": "The Cold War: A World History",
+      "author": "Odd Arne Westad",
+      "dateRead": "2023-12-25",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 78,
+      "slug": "shelf-six-easy-pieces-essentials-of-physics-explained-by-its-mos-861f52f204",
+      "title": "Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher",
+      "author": "Richard P. Feynman",
+      "dateRead": "2023-12-13",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1994"
+    },
+    {
+      "number": 79,
+      "slug": "shelf-the-almanack-of-naval-ravikant-a-guide-to-wealth-and-happi-15e81402a7",
+      "title": "The Almanack of Naval Ravikant: A Guide to Wealth and Happiness",
+      "author": "Eric Jorgenson",
+      "dateRead": "2023-12-01",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 80,
+      "slug": "shelf-skin-in-the-game-the-hidden-asymmetries-in-daily-life-384d404f85",
+      "title": "Skin in the Game: The Hidden Asymmetries in Daily Life",
+      "author": "Nassim Nicholas Taleb",
+      "dateRead": "2023-11-26",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 81,
+      "slug": "shelf-the-coddling-of-the-american-mind-how-good-intentions-and-416ab5a453",
+      "title": "The Coddling of the American Mind: How Good Intentions and Bad Ideas Are Setting up a Generation for Failure",
+      "author": "Jonathan Haidt",
+      "dateRead": "2023-11-12",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 82,
+      "slug": "shelf-how-innovation-works-serendipity-energy-and-the-saving-of-d3717dd374",
+      "title": "How Innovation Works: Serendipity, Energy and the Saving of Time",
+      "author": "Matt Ridley",
+      "dateRead": "2023-10-27",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 83,
+      "slug": "shelf-the-power-of-geography-ten-maps-that-reveal-the-future-of-34da97a046",
+      "title": "The Power of Geography: Ten Maps That Reveal the Future of Our World",
+      "author": "Tim Marshall",
+      "dateRead": "2023-10-19",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 84,
+      "slug": "shelf-elon-musk-abeb88d46c",
+      "title": "Elon Musk",
+      "author": "Walter Isaacson",
+      "dateRead": "2023-10-17",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2023"
+    },
+    {
+      "number": 85,
+      "slug": "shelf-the-rational-optimist-how-prosperity-evolves-2d5c845fc0",
+      "title": "The Rational Optimist: How Prosperity Evolves",
+      "author": "Matt Ridley",
+      "dateRead": "2023-10-01",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 86,
+      "slug": "shelf-7-powers-the-foundations-of-business-strategy-970e7a9cd3",
+      "title": "7 Powers: The Foundations of Business Strategy",
+      "author": "Hamilton Wright Helmer",
+      "dateRead": "2023-09-25",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 87,
+      "slug": "shelf-on-death-and-dying-what-the-dying-have-to-teach-doctors-nu-8b67eebdfd",
+      "title": "On Death and Dying: What the Dying Have to Teach Doctors, Nurses, Clergy and Their Own Families",
+      "author": "Elisabeth Kübler-Ross",
+      "dateRead": "2023-08-16",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1969"
+    },
+    {
+      "number": 88,
+      "slug": "shelf-you-look-like-a-thing-and-i-love-you-how-artificial-intell-d6ca9ea9cf",
+      "title": "You Look Like a Thing and I Love You: How Artificial Intelligence Works and Why It's Making the World a Weirder Place",
+      "author": "Janelle Shane",
+      "dateRead": "2023-07-15",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 89,
+      "slug": "shelf-a-little-history-of-the-world-bcf8e4aa85",
+      "title": "A Little History of the World",
+      "author": "E.H. Gombrich",
+      "dateRead": "2023-07-13",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1936"
+    },
+    {
+      "number": 90,
+      "slug": "shelf-fashionopolis-the-price-of-fast-fashion-and-the-future-of-d7e537095a",
+      "title": "Fashionopolis: The Price of Fast Fashion and the Future of Clothes",
+      "author": "Dana Thomas",
+      "dateRead": "2023-05-28",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 91,
+      "slug": "shelf-an-ugly-truth-inside-facebook-s-battle-for-domination-812f658114",
+      "title": "An Ugly Truth: Inside Facebook's Battle for Domination",
+      "author": "Sheera Frenkel",
+      "dateRead": "2023-05-20",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 92,
+      "slug": "shelf-when-we-cease-to-understand-the-world-e043cc9450",
+      "title": "When We Cease to Understand the World",
+      "author": "Benjamín Labatut",
+      "dateRead": "2023-05-01",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 93,
+      "slug": "shelf-chip-war-the-fight-for-the-world-s-most-critical-technolog-73ed747bcf",
+      "title": "Chip War: The Fight for the World's Most Critical Technology",
+      "author": "Chris Miller",
+      "dateRead": "2023-04-29",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 94,
+      "slug": "shelf-the-psychology-of-money-timeless-lessons-on-wealth-greed-a-90a84ef73d",
+      "title": "The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness",
+      "author": "Morgan Housel",
+      "dateRead": "2023-04-15",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 95,
+      "slug": "shelf-delivering-happiness-a-path-to-profits-passion-and-purpose-16272987e4",
+      "title": "Delivering Happiness: A Path to Profits, Passion, and Purpose",
+      "author": "Tony Hsieh",
+      "dateRead": "2023-04-08",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2000"
+    },
+    {
+      "number": 96,
+      "slug": "shelf-power-play-tesla-elon-musk-and-the-bet-of-the-century-1ce9f6ce70",
+      "title": "Power Play: Tesla, Elon Musk, and the Bet of the Century",
+      "author": "Tim Higgins",
+      "dateRead": "2023-03-12",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 97,
+      "slug": "shelf-humankind-a-hopeful-history-f44d627431",
+      "title": "Humankind: A Hopeful History",
+      "author": "Rutger Bregman",
+      "dateRead": "2023-02-26",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 98,
+      "slug": "shelf-the-diet-myth-the-real-science-behind-what-we-eat-5bb0be6ad1",
+      "title": "The Diet Myth: The Real Science Behind What We Eat",
+      "author": "Tim Spector",
+      "dateRead": "2023-02-11",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 99,
+      "slug": "shelf-how-the-world-really-works-a-scientist-s-guide-to-our-past-39731093dc",
+      "title": "How the World Really Works: A Scientist's Guide to Our Past, Present and Future",
+      "author": "Vaclav Smil",
+      "dateRead": "2023-02-04",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 100,
+      "slug": "shelf-sid-meier-s-memoir-a-life-in-computer-games-940df722d1",
+      "title": "Sid Meier's Memoir!: A Life in Computer Games",
+      "author": "Sid Meier",
+      "dateRead": "2023-02-02",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 101,
+      "slug": "shelf-burn-rate-launching-a-startup-and-losing-my-mind-e7cecbef03",
+      "title": "Burn Rate: Launching a Startup and Losing My Mind",
+      "author": "Andy Dunn",
+      "dateRead": "2023-01-23",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 102,
+      "slug": "shelf-noise-a-flaw-in-human-judgment-44eaf99cac",
+      "title": "Noise: A Flaw in Human Judgment",
+      "author": "Daniel Kahneman",
+      "dateRead": "2023-01-10",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 103,
+      "slug": "shelf-so-good-they-can-t-ignore-you-why-skills-trump-passion-in-516f72d898",
+      "title": "So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love",
+      "author": "Cal Newport",
+      "dateRead": "2022-12-25",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 104,
+      "slug": "shelf-destiny-disrupted-a-history-of-the-world-through-islamic-e-961fc946d1",
+      "title": "Destiny Disrupted: A History of the World Through Islamic Eyes",
+      "author": "Tamim Ansary",
+      "dateRead": "2022-12-15",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2009"
+    },
+    {
+      "number": 105,
+      "slug": "shelf-billion-dollar-loser-the-epic-rise-and-spectacular-fall-of-3ab693f978",
+      "title": "Billion Dollar Loser: The Epic Rise and Spectacular Fall of Adam Neumann and WeWork",
+      "author": "Reeves Wiedeman",
+      "dateRead": "2022-11-16",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 106,
+      "slug": "shelf-games-people-play-bc35303c1f",
+      "title": "Games People Play",
+      "author": "Eric Berne",
+      "dateRead": "2022-11-05",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1964"
+    },
+    {
+      "number": 107,
+      "slug": "shelf-the-war-on-the-west-9dbfb424c5",
+      "title": "The War on the West",
+      "author": "Douglas Murray",
+      "dateRead": "2022-10-30",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 108,
+      "slug": "shelf-moonshot-inside-pfizer-s-nine-month-race-to-make-the-impos-5dbe7f28d1",
+      "title": "Moonshot: Inside Pfizer's Nine-Month Race to Make the Impossible Possible – A WSJ Bestseller on Crisis Leadership and Vaccine Innovation",
+      "author": "Albert Bourla",
+      "dateRead": "2022-10-08",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 109,
+      "slug": "shelf-the-culture-map-decoding-how-people-think-lead-and-get-thi-36a67ca091",
+      "title": "The Culture Map: Decoding How People Think, Lead, and Get Things Done Across Cultures",
+      "author": "Erin Meyer",
+      "dateRead": "2022-09-25",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 110,
+      "slug": "shelf-the-quest-energy-security-and-the-remaking-of-the-modern-w-24e4830324",
+      "title": "The Quest: Energy, Security, and the Remaking of the Modern World",
+      "author": "Daniel Yergin",
+      "dateRead": "2022-09-25",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 111,
+      "slug": "shelf-pour-your-heart-into-it-how-starbucks-built-a-company-one-7e000ffb8d",
+      "title": "Pour Your Heart Into It: How Starbucks Built a Company One Cup at a Time",
+      "author": "Howard Schultz",
+      "dateRead": "2022-09-11",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1999"
+    },
+    {
+      "number": 112,
+      "slug": "shelf-think-and-grow-rich-c22375438b",
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "dateRead": "2022-08-27",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1937"
+    },
+    {
+      "number": 113,
+      "slug": "shelf-numbers-don-t-lie-71-things-you-need-to-know-about-the-wor-7c54f9fe2b",
+      "title": "Numbers Don't Lie: 71 Things You Need to Know About the World",
+      "author": "Vaclav Smil",
+      "dateRead": "2022-08-08",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 114,
+      "slug": "shelf-flow-the-psychology-of-optimal-experience-fa2ed93c3a",
+      "title": "Flow: The Psychology of Optimal Experience",
+      "author": "Mihály Csíkszentmihályi",
+      "dateRead": "2022-07-12",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1990"
+    },
+    {
+      "number": 115,
+      "slug": "shelf-why-nations-fail-the-origins-of-power-prosperity-and-pover-0cd64a2b08",
+      "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
+      "author": "Daron Acemoğlu",
+      "dateRead": "2022-06-26",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 116,
+      "slug": "shelf-trillion-dollar-triage-how-jay-powell-and-the-fed-battled-5215603d58",
+      "title": "Trillion Dollar Triage: How Jay Powell and the Fed Battled a President and a Pandemic---and Prevented Economic Disaster",
+      "author": "Nick Timiraos",
+      "dateRead": "2022-06-15",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2022"
+    },
+    {
+      "number": 117,
+      "slug": "shelf-benjamin-franklin-an-american-life-a5b79dfc0c",
+      "title": "Benjamin Franklin: An American Life",
+      "author": "Walter Isaacson",
+      "dateRead": "2022-06-01",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2003"
+    },
+    {
+      "number": 118,
+      "slug": "shelf-empire-of-pain-the-secret-history-of-the-sackler-dynasty-36a6b663a0",
+      "title": "Empire of Pain: The Secret History of the Sackler Dynasty",
+      "author": "Patrick Radden Keefe",
+      "dateRead": "2022-05-08",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 119,
+      "slug": "shelf-think-like-a-rocket-scientist-simple-strategies-you-can-us-d19599617d",
+      "title": "Think Like a Rocket Scientist: Simple Strategies You Can Use to Make Giant Leaps in Work and Life",
+      "author": "Ozan Varol",
+      "dateRead": "2022-04-18",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 120,
+      "slug": "shelf-principles-for-dealing-with-the-changing-world-order-why-n-4477c1447f",
+      "title": "Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail",
+      "author": "Ray Dalio",
+      "dateRead": "2022-04-05",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 121,
+      "slug": "shelf-atomic-habits-an-easy-proven-way-to-build-good-habits-brea-40617827f8",
+      "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+      "author": "James Clear",
+      "dateRead": "2022-03-27",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 122,
+      "slug": "shelf-genghis-birth-of-an-empire-conqueror-1-b50da4a90f",
+      "title": "Genghis: Birth of an Empire (Conqueror, #1)",
+      "author": "Conn Iggulden",
+      "dateRead": "2022-03-13",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 123,
+      "slug": "shelf-angel-how-to-invest-in-technology-startupstimeless-advice-595c16fe17",
+      "title": "Angel: How to Invest in Technology Startups—Timeless Advice from an Angel Investor Who Turned $100,000 into $100,000,000",
+      "author": "Jason Calacanis",
+      "dateRead": "2022-02-14",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 124,
+      "slug": "shelf-the-tipping-point-how-little-things-can-make-a-big-differe-a2affc2012",
+      "title": "The Tipping Point: How Little Things Can Make a Big Difference",
+      "author": "Malcolm Gladwell",
+      "dateRead": "2022-01-30",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2000"
+    },
+    {
+      "number": 125,
+      "slug": "shelf-the-molecule-of-more-how-a-single-chemical-in-your-brain-d-5cc2ce3cbf",
+      "title": "The Molecule of More: How a Single Chemical in Your Brain Drives Love, Sex, and Creativity—and Will Determine the Fate of the Human Race",
+      "author": "Daniel Z. Lieberman",
+      "dateRead": "2022-01-20",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 126,
+      "slug": "shelf-difficult-conversations-how-to-discuss-what-matters-most-d0002a901d",
+      "title": "Difficult Conversations: How to Discuss What Matters Most",
+      "author": "Douglas Stone",
+      "dateRead": "2022-01-15",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1999"
+    },
+    {
+      "number": 127,
+      "slug": "shelf-richer-wiser-happier-how-the-world-s-greatest-investors-wi-1181186932",
+      "title": "Richer, Wiser, Happier: How the World's Greatest Investors Win in Markets and Life",
+      "author": "William Green",
+      "dateRead": "2021-12-05",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 128,
+      "slug": "shelf-adult-children-of-emotionally-immature-parents-how-to-heal-a1bfdaae59",
+      "title": "Adult Children of Emotionally Immature Parents: How to Heal from Distant, Rejecting, or Self-Involved Parents",
+      "author": "Lindsay C. Gibson",
+      "dateRead": "2021-11-25",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 129,
+      "slug": "shelf-think-again-the-power-of-knowing-what-you-don-t-know-2e28b18260",
+      "title": "Think Again: The Power of Knowing What You Don't Know",
+      "author": "Adam Grant",
+      "dateRead": "2021-11-14",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 130,
+      "slug": "shelf-the-subtle-art-of-not-giving-a-f-ck-a-counterintuitive-app-af7fae3b58",
+      "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
+      "author": "Mark Manson",
+      "dateRead": "2021-10-24",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 131,
+      "slug": "shelf-poor-charlie-s-almanack-the-wit-and-wisdom-of-charles-t-mu-c279925c64",
+      "title": "Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger",
+      "author": "Charles T. Munger",
+      "dateRead": "2021-10-14",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2005"
+    },
+    {
+      "number": 132,
+      "slug": "shelf-unbroken-a-world-war-ii-story-of-survival-resilience-and-r-654f64c9f8",
+      "title": "Unbroken: A World War II Story of Survival, Resilience and Redemption",
+      "author": "Laura Hillenbrand",
+      "dateRead": "2021-10-09",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 133,
+      "slug": "shelf-ali-a-life-de0ab347e1",
+      "title": "Ali: A Life",
+      "author": "Jonathan Eig",
+      "dateRead": "2021-10-03",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 134,
+      "slug": "shelf-on-certainty-b7450ad3a4",
+      "title": "On Certainty",
+      "author": "Ludwig Wittgenstein",
+      "dateRead": "2021-09-23",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1969"
+    },
+    {
+      "number": 135,
+      "slug": "shelf-genius-makers-the-mavericks-who-brought-ai-to-google-faceb-054428b581",
+      "title": "Genius Makers: The Mavericks Who Brought AI to Google, Facebook, and the World",
+      "author": "Cade Metz",
+      "dateRead": "2021-09-19",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 136,
+      "slug": "shelf-the-world-for-sale-money-power-and-the-traders-who-barter-bf660674f8",
+      "title": "The World for Sale: Money, Power and the Traders Who Barter the Earth’s Resources",
+      "author": "Javier Blas",
+      "dateRead": "2021-09-11",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 137,
+      "slug": "shelf-the-code-breaker-jennifer-doudna-gene-editing-and-the-futu-86bb3b6554",
+      "title": "The Code Breaker: Jennifer Doudna, Gene Editing, and the Future of the Human Race",
+      "author": "Walter Isaacson",
+      "dateRead": "2021-08-30",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 138,
+      "slug": "shelf-lifespan-why-we-ageand-why-we-don-t-have-to-4914b841ff",
+      "title": "Lifespan: Why We Age―and Why We Don't Have To",
+      "author": "David A. Sinclair",
+      "dateRead": "2021-08-22",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 139,
+      "slug": "shelf-the-years-that-matter-most-how-college-makes-or-breaks-us-4e9de2d177",
+      "title": "The Years That Matter Most: How College Makes or Breaks Us",
+      "author": "Paul Tough",
+      "dateRead": "2021-07-14",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 140,
+      "slug": "shelf-liftoff-elon-musk-and-the-desperate-early-days-that-launch-1093eb0f76",
+      "title": "Liftoff: Elon Musk and the Desperate Early Days That Launched SpaceX",
+      "author": "Eric Berger",
+      "dateRead": "2021-06-06",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 141,
+      "slug": "shelf-the-mythical-man-month-essays-on-software-engineering-25c2d2f29d",
+      "title": "The Mythical Man-Month: Essays on Software Engineering",
+      "author": "Frederick P. Brooks Jr.",
+      "dateRead": "2021-05-10",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1975"
+    },
+    {
+      "number": 142,
+      "slug": "shelf-how-to-avoid-a-climate-disaster-the-solutions-we-have-and-7e8bf56cf6",
+      "title": "How to Avoid a Climate Disaster: The Solutions We Have and the Breakthroughs We Need",
+      "author": "Bill Gates",
+      "dateRead": "2021-04-07",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2021"
+    },
+    {
+      "number": 143,
+      "slug": "shelf-the-future-is-faster-than-you-think-how-converging-technol-19cf5cb8f0",
+      "title": "The Future Is Faster Than You Think: How Converging Technologies Are Transforming Business, Industries, and Our Lives",
+      "author": "Peter H. Diamandis",
+      "dateRead": "2021-04-03",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 144,
+      "slug": "shelf-no-rules-rules-netflix-and-the-culture-of-reinvention-3e65b1818e",
+      "title": "No Rules Rules: Netflix and the Culture of Reinvention",
+      "author": "Reed Hastings",
+      "dateRead": "2021-03-26",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 145,
+      "slug": "shelf-geopolitical-alpha-an-investment-framework-for-predicting-d6c76d5445",
+      "title": "Geopolitical Alpha: An Investment Framework for Predicting the Future",
+      "author": "Marko Papić",
+      "dateRead": "2021-03-14",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 146,
+      "slug": "shelf-the-ride-of-a-lifetime-lessons-learned-from-15-years-as-ce-a20d13acd7",
+      "title": "The Ride of a Lifetime: Lessons Learned from 15 Years as CEO of the Walt Disney Company",
+      "author": "Robert Iger",
+      "dateRead": "2021-03-07",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 147,
+      "slug": "shelf-hamilton-the-revolution-592a18c819",
+      "title": "Hamilton: The Revolution",
+      "author": "Lin-Manuel Miranda",
+      "dateRead": "2021-02-25",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 148,
+      "slug": "shelf-the-little-book-that-builds-wealth-the-knockout-formula-fo-7b2cac8709",
+      "title": "The Little Book That Builds Wealth: The Knockout Formula for Finding Great Investments (Little Books. Big Profits)",
+      "author": "Pat Dorsey",
+      "dateRead": "2021-02-10",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2008"
+    },
+    {
+      "number": 149,
+      "slug": "shelf-dark-towers-deutsche-bank-donald-trump-and-an-epic-trail-o-e6cf388e14",
+      "title": "Dark Towers: Deutsche Bank, Donald Trump, and an Epic Trail of Destruction",
+      "author": "David Enrich",
+      "dateRead": "2021-01-31",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 150,
+      "slug": "shelf-the-code-silicon-valley-and-the-remaking-of-america-646c09300d",
+      "title": "The Code: Silicon Valley and the Remaking of America",
+      "author": "Margaret O'Mara",
+      "dateRead": "2021-01-18",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 151,
+      "slug": "shelf-the-book-you-wish-your-parents-had-read-and-your-children-aebd299733",
+      "title": "The Book You Wish Your Parents Had Read [and Your Children Will Be Glad That You Did]",
+      "author": "Philippa Perry",
+      "dateRead": "2020-12-30",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 152,
+      "slug": "shelf-what-is-life-canto-classics-1d6d525c4c",
+      "title": "What is Life? (Canto Classics)",
+      "author": "Erwin Schrödinger",
+      "dateRead": "2020-12-26",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1944"
+    },
+    {
+      "number": 153,
+      "slug": "shelf-guns-germs-and-steel-the-fates-of-human-societies-75d0b67f13",
+      "title": "Guns, Germs, and Steel: The Fates of Human Societies",
+      "author": "Jared Diamond",
+      "dateRead": "2020-12-22",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1997"
+    },
+    {
+      "number": 154,
+      "slug": "shelf-the-secret-life-of-groceries-the-dark-miracle-of-the-ameri-f34dfe35a0",
+      "title": "The Secret Life of Groceries: The Dark Miracle of the American Supermarket",
+      "author": "Benjamin Lorr",
+      "dateRead": "2020-12-06",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 155,
+      "slug": "shelf-the-case-for-trump-8f7804d67c",
+      "title": "The Case for Trump",
+      "author": "Victor Davis Hanson",
+      "dateRead": "2020-11-10",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 156,
+      "slug": "shelf-deep-work-rules-for-focused-success-in-a-distracted-world-7aa5a1e6e6",
+      "title": "Deep Work: Rules for Focused Success in a Distracted World",
+      "author": "Cal Newport",
+      "dateRead": "2020-10-27",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 157,
+      "slug": "shelf-the-cult-of-trump-a-leading-cult-expert-explains-how-the-p-6a707216c5",
+      "title": "The Cult of Trump: A Leading Cult Expert Explains How the President Uses Mind Control",
+      "author": "Steven Hassan",
+      "dateRead": "2020-10-22",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 158,
+      "slug": "shelf-the-future-home-in-the-5g-era-next-generation-strategies-f-8e0a6cffbd",
+      "title": "The Future Home in the 5G Era: Next Generation Strategies for Hyper-connected Living",
+      "author": "Jefferson Wang",
+      "dateRead": "2020-10-17",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2020"
+    },
+    {
+      "number": 159,
+      "slug": "shelf-blindspot-hidden-biases-of-good-people-8e72cac2f1",
+      "title": "Blindspot: Hidden Biases of Good People",
+      "author": "Mahzarin R. Banaji",
+      "dateRead": "2020-10-14",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 160,
+      "slug": "shelf-this-is-water-some-thoughts-delivered-on-a-significant-occ-6309ff89f7",
+      "title": "This Is Water: Some Thoughts, Delivered on a Significant Occasion, about Living a Compassionate Life",
+      "author": "David Foster Wallace",
+      "dateRead": "2020-10-14",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2009"
+    },
+    {
+      "number": 161,
+      "slug": "shelf-the-gates-of-rome-emperor-1-21264132a8",
+      "title": "The Gates of Rome (Emperor, #1)",
+      "author": "Conn Iggulden",
+      "dateRead": "2020-10-07",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2003"
+    },
+    {
+      "number": 162,
+      "slug": "shelf-the-new-new-thing-a-silicon-valley-story-4e2779dc7f",
+      "title": "The New New Thing: A Silicon Valley Story",
+      "author": "Michael Lewis",
+      "dateRead": "2020-09-23",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1999"
+    },
+    {
+      "number": 163,
+      "slug": "shelf-switch-how-to-change-things-when-change-is-hard-52adf4c1ca",
+      "title": "Switch: How to Change Things When Change is Hard",
+      "author": "Chip Heath",
+      "dateRead": "2020-09-04",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 164,
+      "slug": "shelf-a-brief-history-of-time-fe1be12f2a",
+      "title": "A Brief History of Time",
+      "author": "Stephen W. Hawking",
+      "dateRead": "2020-08-14",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1988"
+    },
+    {
+      "number": 165,
+      "slug": "shelf-the-imitation-of-christ-5eae2e6cf5",
+      "title": "The Imitation of Christ",
+      "author": "Thomas à Kempis",
+      "dateRead": "2020-07-18",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1475"
+    },
+    {
+      "number": 166,
+      "slug": "shelf-the-righteous-mind-why-good-people-are-divided-by-politics-a73ccc9303",
+      "title": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
+      "author": "Jonathan Haidt",
+      "dateRead": "2020-07-15",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 167,
+      "slug": "shelf-autobiography-of-thomas-jefferson-27f5ee49d5",
+      "title": "Autobiography of Thomas Jefferson",
+      "author": "Thomas Jefferson",
+      "dateRead": "2020-06-14",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1821"
+    },
+    {
+      "number": 168,
+      "slug": "shelf-the-choice-embrace-the-possible-e3750dff0b",
+      "title": "The Choice: Embrace the Possible",
+      "author": "Edith Eger",
+      "dateRead": "2020-06-12",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 169,
+      "slug": "shelf-how-to-hide-an-empire-a-history-of-the-greater-united-stat-4633ac7ce6",
+      "title": "How to Hide an Empire: A History of the Greater United States",
+      "author": "Daniel Immerwahr",
+      "dateRead": "2020-06-02",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 170,
+      "slug": "shelf-the-hero-with-a-thousand-faces-5627a0bbd3",
+      "title": "The Hero with a Thousand Faces",
+      "author": "Joseph Campbell",
+      "dateRead": "2020-05-17",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1949"
+    },
+    {
+      "number": 171,
+      "slug": "shelf-the-7-habits-of-highly-effective-people-powerful-lessons-i-e5ab21d0ae",
+      "title": "The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change",
+      "author": "Stephen R. Covey",
+      "dateRead": "2020-05-03",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1989"
+    },
+    {
+      "number": 172,
+      "slug": "shelf-educated-c78dd1df6d",
+      "title": "Educated",
+      "author": "Tara Westover",
+      "dateRead": "2020-03-13",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 173,
+      "slug": "shelf-effective-modern-coaching-e2ac2dfb23",
+      "title": "Effective Modern Coaching",
+      "author": "Myles Downey",
+      "dateRead": "2020-02-14",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 174,
+      "slug": "shelf-animal-farm-3302e34bf7",
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "dateRead": "2020-01-15",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1945"
+    },
+    {
+      "number": 175,
+      "slug": "shelf-grit-the-power-of-passion-and-perseverance-d5b20417f5",
+      "title": "Grit: The Power of Passion and Perseverance",
+      "author": "Angela Duckworth",
+      "dateRead": "2019-12-29",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 176,
+      "slug": "shelf-captivate-the-science-of-succeeding-with-people-31711fca6f",
+      "title": "Captivate: The Science of Succeeding with People",
+      "author": "Vanessa Van Edwards",
+      "dateRead": "2019-12-22",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 177,
+      "slug": "shelf-made-to-stick-why-some-ideas-survive-and-others-die-ecd5b458d1",
+      "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+      "author": "Chip Heath",
+      "dateRead": "2019-12-14",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2006"
+    },
+    {
+      "number": 178,
+      "slug": "shelf-behave-the-biology-of-humans-at-our-best-and-worst-b908f09785",
+      "title": "Behave: The Biology of Humans at Our Best and Worst",
+      "author": "Robert M. Sapolsky",
+      "dateRead": "2019-11-30",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 179,
+      "slug": "shelf-trump-vs-china-facing-america-s-greatest-threat-b07ae3bd71",
+      "title": "Trump vs. China: Facing America's Greatest Threat",
+      "author": "Newt Gingrich",
+      "dateRead": "2019-11-23",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2019"
+    },
+    {
+      "number": 180,
+      "slug": "shelf-contagious-why-things-catch-on-ed0d6c302a",
+      "title": "Contagious: Why Things Catch On",
+      "author": "Jonah Berger",
+      "dateRead": "2019-11-18",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 181,
+      "slug": "shelf-the-anti-capitalistic-mentality-4d79cd662c",
+      "title": "The Anti-capitalistic Mentality",
+      "author": "Ludwig von Mises",
+      "dateRead": "2019-10-08",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1956"
+    },
+    {
+      "number": 182,
+      "slug": "shelf-planned-chaos-6b7f7069ee",
+      "title": "Planned Chaos",
+      "author": "Ludwig von Mises",
+      "dateRead": "2019-09-22",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1947"
+    },
+    {
+      "number": 183,
+      "slug": "shelf-explosive-growth-a-few-things-i-learned-while-growing-to-1-9e00c6a6ec",
+      "title": "Explosive Growth: A Few Things I Learned While Growing To 100 Million Users - And Losing $78 Million",
+      "author": "Cliff Lerner",
+      "dateRead": "2019-08-30",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 184,
+      "slug": "shelf-the-fifth-risk-1cafee6eb6",
+      "title": "The Fifth Risk",
+      "author": "Michael Lewis",
+      "dateRead": "2019-08-12",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 185,
+      "slug": "shelf-bad-blood-secrets-and-lies-in-a-silicon-valley-startup-d354f12d15",
+      "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+      "author": "John Carreyrou",
+      "dateRead": "2019-07-21",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 186,
+      "slug": "shelf-21-lessons-for-the-21st-century-e6f954c6a4",
+      "title": "21 Lessons for the 21st Century",
+      "author": "Yuval Noah Harari",
+      "dateRead": "2019-07-03",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 187,
+      "slug": "shelf-the-lean-startup-db0d338ff2",
+      "title": "The Lean Startup",
+      "author": "Eric Ries",
+      "dateRead": "2019-06-09",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 188,
+      "slug": "shelf-the-little-book-of-value-investing-little-books-big-profit-a8120080ff",
+      "title": "The Little Book of Value Investing (Little Books. Big Profits)",
+      "author": "Christopher H. Browne",
+      "dateRead": "2019-05-26",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2006"
+    },
+    {
+      "number": 189,
+      "slug": "shelf-the-80-20-principle-the-secret-of-achieving-more-with-less-82b5797be3",
+      "title": "The 80/20 Principle: The Secret of Achieving More with Less",
+      "author": "Richard Koch",
+      "dateRead": "2019-05-19",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1997"
+    },
+    {
+      "number": 190,
+      "slug": "shelf-ego-is-the-enemy-the-fight-to-master-our-greatest-opponent-dbc0253892",
+      "title": "Ego is the Enemy: The Fight to Master Our Greatest Opponent",
+      "author": "Ryan Holiday",
+      "dateRead": "2019-05-12",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 191,
+      "slug": "shelf-how-will-you-measure-your-life-0778ee0c4a",
+      "title": "How Will You Measure Your Life?",
+      "author": "Clayton M. Christensen",
+      "dateRead": "2019-05-02",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 192,
+      "slug": "shelf-the-innovator-s-dilemma-when-new-technologies-cause-great-aee10c28d2",
+      "title": "The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail (Management of Innovation and Change)",
+      "author": "Clayton M. Christensen",
+      "dateRead": "2019-04-19",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1997"
+    },
+    {
+      "number": 193,
+      "slug": "shelf-set-free-to-choose-right-equipping-today-s-kids-to-make-ri-79f1265b93",
+      "title": "Set Free to Choose Right: Equipping Today's Kids to Make Right Moral Choices for Life",
+      "author": "Josh McDowell",
+      "dateRead": "2019-03-31",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 194,
+      "slug": "shelf-the-hundred-year-marathon-china-s-secret-strategy-to-repla-54ec081367",
+      "title": "The Hundred-Year Marathon: China's Secret Strategy to Replace America as the Global Superpower",
+      "author": "Michael Pillsbury",
+      "dateRead": "2019-03-23",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 195,
+      "slug": "shelf-shoe-dog-a-memoir-by-the-creator-of-nike-55e7cce302",
+      "title": "Shoe Dog: A Memoir by the Creator of Nike",
+      "author": "Phil Knight",
+      "dateRead": "2019-02-24",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 196,
+      "slug": "shelf-the-power-of-now-20th-anniversary-edition-9213b88270",
+      "title": "The Power of Now: (20th Anniversary Edition)",
+      "author": "Eckhart Tolle",
+      "dateRead": "2019-01-27",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2001"
+    },
+    {
+      "number": 197,
+      "slug": "shelf-a-man-for-all-markets-from-las-vegas-to-wall-street-how-i-3adb8af04a",
+      "title": "A Man for All Markets: From Las Vegas to Wall Street, How I Beat the Dealer and the Market",
+      "author": "Edward O. Thorp",
+      "dateRead": "2019-01-19",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 198,
+      "slug": "shelf-us-constitution-and-declaration-of-independence-af71d85c4d",
+      "title": "US Constitution: and Declaration of Independence",
+      "author": "Founding Fathers",
+      "dateRead": "2019-01-13",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1776"
+    },
+    {
+      "number": 199,
+      "slug": "shelf-why-we-sleep-unlocking-the-power-of-sleep-and-dreams-19e932bced",
+      "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+      "author": "Matthew Walker",
+      "dateRead": "2018-12-25",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 200,
+      "slug": "shelf-daring-greatly-how-the-courage-to-be-vulnerable-transforms-2e16312640",
+      "title": "Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",
+      "author": "Brené Brown",
+      "dateRead": "2018-12-06",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 201,
+      "slug": "shelf-essentialism-the-disciplined-pursuit-of-less-dbdaceb017",
+      "title": "Essentialism: The Disciplined Pursuit of Less",
+      "author": "Greg McKeown",
+      "dateRead": "2018-11-25",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 202,
+      "slug": "shelf-peak-secrets-from-the-new-science-of-expertise-62447ca0ed",
+      "title": "Peak: Secrets from the New Science of Expertise",
+      "author": "K. Anders Ericsson",
+      "dateRead": "2018-11-17",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 203,
+      "slug": "shelf-my-life-work-an-autobiography-of-henry-ford-67e5f6fefd",
+      "title": "My Life & Work - An Autobiography of Henry Ford",
+      "author": "Henry Ford",
+      "dateRead": "2018-11-04",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1922"
+    },
+    {
+      "number": 204,
+      "slug": "shelf-carnage-and-culture-landmark-battles-in-the-rise-of-wester-832046873c",
+      "title": "Carnage and Culture: Landmark Battles in the Rise of Western Power",
+      "author": "Victor Davis Hanson",
+      "dateRead": "2018-10-23",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2001"
+    },
+    {
+      "number": 205,
+      "slug": "shelf-einstein-6d02a01a35",
+      "title": "Einstein",
+      "author": "Walter Isaacson",
+      "dateRead": "2018-10-01",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 206,
+      "slug": "shelf-man-s-search-for-meaning-be938a44c9",
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "dateRead": "2018-09-10",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1946"
+    },
+    {
+      "number": 207,
+      "slug": "shelf-the-emperor-of-all-maladies-a-biography-of-cancer-f1390b91cd",
+      "title": "The Emperor of All Maladies: A Biography of Cancer",
+      "author": "Siddhartha Mukherjee",
+      "dateRead": "2018-08-28",
+      "categories": [
+        "science"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 208,
+      "slug": "shelf-enlightenment-now-the-case-for-reason-science-humanism-and-e9e36e53de",
+      "title": "Enlightenment Now: The Case for Reason, Science, Humanism, and Progress",
+      "author": "Steven Pinker",
+      "dateRead": "2018-08-20",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 209,
+      "slug": "shelf-the-black-swan-the-impact-of-the-highly-improbable-d8287143ff",
+      "title": "The Black Swan: The Impact of the Highly Improbable",
+      "author": "Nassim Nicholas Taleb",
+      "dateRead": "2018-08-08",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 210,
+      "slug": "shelf-factfulness-ten-reasons-we-re-wrong-about-the-world-and-wh-2052ed3aea",
+      "title": "Factfulness: Ten Reasons We're Wrong About the World – and Why Things Are Better Than You Think",
+      "author": "Hans Rosling",
+      "dateRead": "2018-08-03",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2018"
+    },
+    {
+      "number": 211,
+      "slug": "shelf-principles-life-and-work-cbf17ae6ca",
+      "title": "Principles: Life and Work",
+      "author": "Ray Dalio",
+      "dateRead": "2018-08-02",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 212,
+      "slug": "shelf-freakonomics-a-rogue-economist-explores-the-hidden-side-of-d9ba84b504",
+      "title": "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything",
+      "author": "Steven D. Levitt",
+      "dateRead": "2018-07-31",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2005"
+    },
+    {
+      "number": 213,
+      "slug": "shelf-1984-4c44950284",
+      "title": "1984",
+      "author": "George Orwell",
+      "dateRead": "2018-07-29",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1949"
+    },
+    {
+      "number": 214,
+      "slug": "shelf-the-new-education-how-to-revolutionize-the-university-to-p-98b8dfb6e8",
+      "title": "The New Education: How to Revolutionize the University to Prepare Students for a World In Flux",
+      "author": "Cathy N. Davidson",
+      "dateRead": "2018-06-10",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 215,
+      "slug": "shelf-life-3-0-being-human-in-the-age-of-artificial-intelligence-2a9b09aa64",
+      "title": "Life 3.0: Being Human in the Age of Artificial Intelligence",
+      "author": "Max Tegmark",
+      "dateRead": "2018-06-04",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 216,
+      "slug": "shelf-the-manual-of-ideas-the-proven-framework-for-finding-the-b-c9da7541be",
+      "title": "The Manual of Ideas: The Proven Framework for Finding the Best Value Investments",
+      "author": "John Mihaljevic",
+      "dateRead": "2018-05-26",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 217,
+      "slug": "shelf-strong-fathers-strong-daughters-10-secrets-every-father-sh-5f2d842d34",
+      "title": "Strong Fathers, Strong Daughters: 10 Secrets Every Father Should Know",
+      "author": "Meg Meeker",
+      "dateRead": "2018-05-18",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2006"
+    },
+    {
+      "number": 218,
+      "slug": "shelf-why-aren-t-they-shouting-a-banker-s-tale-of-change-compute-7677fcdcce",
+      "title": "Why Aren't They Shouting?: A Banker's Tale of Change, Computers and Perpetual Crisis",
+      "author": "Kevin Rodgers",
+      "dateRead": "2018-05-09",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 219,
+      "slug": "shelf-destined-for-war-can-america-and-china-escape-thucydidess-f795af632c",
+      "title": "Destined for War: Can America and China Escape Thucydides’s Trap?",
+      "author": "Graham Allison",
+      "dateRead": "2018-04-29",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 220,
+      "slug": "shelf-world-order-95572b7d34",
+      "title": "World Order",
+      "author": "Henry Kissinger",
+      "dateRead": "2018-04-15",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 221,
+      "slug": "shelf-colusion-collusion-encuentros-secretos-dinero-sucio-y-como-7970e20412",
+      "title": "Colusión / Collusion: Encuentros secretos, dinero sucio y cómo Rusia ayudó a Trump a ganar las elecciones (Spanish Edition)",
+      "author": "Luke Harding",
+      "dateRead": "2018-03-25",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 222,
+      "slug": "shelf-when-genius-failed-the-rise-and-fall-of-long-term-capital-ac4ae57503",
+      "title": "When Genius Failed: The Rise and Fall of Long-Term Capital Management",
+      "author": "Roger Lowenstein",
+      "dateRead": "2018-03-11",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2000"
+    },
+    {
+      "number": 223,
+      "slug": "shelf-nudge-improving-decisions-about-health-wealth-and-happines-27fa174191",
+      "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+      "author": "Richard H. Thaler",
+      "dateRead": "2018-03-03",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2008"
+    },
+    {
+      "number": 224,
+      "slug": "shelf-your-complete-guide-to-factor-based-investing-the-way-smar-742875df4d",
+      "title": "Your Complete Guide to Factor-Based Investing: The Way Smart Money Invests Today",
+      "author": "Andrew L. Berkin",
+      "dateRead": "2018-02-20",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 225,
+      "slug": "shelf-the-most-important-thing-fb7469c355",
+      "title": "The Most Important Thing",
+      "author": "Howard Marks",
+      "dateRead": "2018-02-14",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 226,
+      "slug": "shelf-antifragile-things-that-gain-from-disorder-incerto-4-ea84821a29",
+      "title": "Antifragile: Things That Gain From Disorder (Incerto, #4)",
+      "author": "Nassim Nicholas Taleb",
+      "dateRead": "2018-01-28",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 227,
+      "slug": "shelf-doughnut-economics-seven-ways-to-think-like-a-21st-century-b3df856df5",
+      "title": "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist",
+      "author": "Kate Raworth",
+      "dateRead": "2018-01-12",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 228,
+      "slug": "shelf-the-compound-effect-jumpstart-your-income-your-life-your-s-135d9e23cf",
+      "title": "The Compound Effect: Jumpstart Your Income, Your Life, Your Success",
+      "author": "Darren Hardy",
+      "dateRead": "2018-01-07",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 229,
+      "slug": "shelf-machine-platform-crowd-harnessing-our-digital-future-d060f8aff4",
+      "title": "Machine, Platform, Crowd: Harnessing Our Digital Future",
+      "author": "Andrew McAfee",
+      "dateRead": "2017-12-26",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 230,
+      "slug": "shelf-the-best-we-could-do-10c88d1329",
+      "title": "The Best We Could Do",
+      "author": "Thi Bui",
+      "dateRead": "2017-12-11",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 231,
+      "slug": "shelf-never-split-the-difference-negotiating-as-if-your-life-dep-fa0dcb975b",
+      "title": "Never Split the Difference: Negotiating As If Your Life Depended On It",
+      "author": "Chris Voss",
+      "dateRead": "2017-12-06",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 232,
+      "slug": "shelf-extreme-ownership-how-u-s-navy-seals-lead-and-win-e4944d3f32",
+      "title": "Extreme Ownership: How U.S. Navy SEALs Lead and Win",
+      "author": "Jocko Willink",
+      "dateRead": "2017-11-17",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 233,
+      "slug": "shelf-the-hard-thing-about-hard-things-building-a-business-when-acc0880147",
+      "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers―Straight Talk on the Challenges of Entrepreneurship",
+      "author": "Ben Horowitz",
+      "dateRead": "2017-11-05",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 234,
+      "slug": "shelf-black-edge-inside-information-dirty-money-and-the-quest-to-1516492eb3",
+      "title": "Black Edge: Inside Information, Dirty Money, and the Quest to Bring Down the Most Wanted Man on Wall Street",
+      "author": "Sheelah Kolhatkar",
+      "dateRead": "2017-10-16",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2017"
+    },
+    {
+      "number": 235,
+      "slug": "shelf-the-secret-life-of-the-mind-how-your-brain-thinks-feels-an-f60549b292",
+      "title": "The Secret Life of the Mind: How Your Brain Thinks, Feels, and Decides",
+      "author": "Mariano Sigman",
+      "dateRead": "2017-10-10",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 236,
+      "slug": "shelf-courage-to-act-a-memoir-of-a-crisis-and-its-aftermath-c9cbe59aec",
+      "title": "Courage to Act: A Memoir of a Crisis and Its Aftermath",
+      "author": "Ben S. Bernanke",
+      "dateRead": "2017-09-27",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 237,
+      "slug": "shelf-free-to-choose-a-personal-statement-ca45c0bac4",
+      "title": "Free to Choose: A Personal Statement",
+      "author": "Milton Friedman",
+      "dateRead": "2017-08-27",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1979"
+    },
+    {
+      "number": 238,
+      "slug": "shelf-manufacturing-consent-the-political-economy-of-the-mass-me-83d9f23831",
+      "title": "Manufacturing Consent: The Political Economy of the Mass Media",
+      "author": "Edward S. Herman",
+      "dateRead": "2017-08-13",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1988"
+    },
+    {
+      "number": 239,
+      "slug": "shelf-the-21-irrefutable-laws-of-leadership-follow-them-and-peop-bcb7b0c6cb",
+      "title": "The 21 Irrefutable Laws of Leadership: Follow Them and People Will Follow You (10th Anniversary Edition)",
+      "author": "John C. Maxwell",
+      "dateRead": "2017-08-09",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1998"
+    },
+    {
+      "number": 240,
+      "slug": "shelf-the-fault-in-our-stars-cc711b6ed5",
+      "title": "The Fault in Our Stars",
+      "author": "John Green",
+      "dateRead": "2017-07-23",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 241,
+      "slug": "shelf-the-success-equation-f4d9d82423",
+      "title": "The Success Equation",
+      "author": "Michael J. Mauboussin",
+      "dateRead": "2017-07-17",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 242,
+      "slug": "shelf-homo-deus-a-brief-history-of-tomorrow-52e8c820e2",
+      "title": "Homo Deus: A Brief History of Tomorrow",
+      "author": "Yuval Noah Harari",
+      "dateRead": "2017-07-05",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 243,
+      "slug": "shelf-reminiscences-of-a-stock-operator-e3384f3534",
+      "title": "Reminiscences of a Stock Operator",
+      "author": "Edwin Lefèvre",
+      "dateRead": "2017-06-19",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1923"
+    },
+    {
+      "number": 244,
+      "slug": "shelf-thunder-boy-jr-874e3e7f32",
+      "title": "Thunder Boy Jr.",
+      "author": "Sherman Alexie",
+      "dateRead": "2017-06-16",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 245,
+      "slug": "shelf-when-breath-becomes-air-08ae7c7880",
+      "title": "When Breath Becomes Air",
+      "author": "Paul Kalanithi",
+      "dateRead": "2017-06-11",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 246,
+      "slug": "shelf-different-escaping-the-competitive-herd-35b0e62a5e",
+      "title": "Different: Escaping the Competitive Herd",
+      "author": "Youngme Moon",
+      "dateRead": "2017-06-07",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 247,
+      "slug": "shelf-the-design-of-everyday-things-e71cd8c101",
+      "title": "The Design of Everyday Things",
+      "author": "Donald A. Norman",
+      "dateRead": "2017-06-04",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1988"
+    },
+    {
+      "number": 248,
+      "slug": "shelf-how-to-win-friends-influence-people-ab7c4651b5",
+      "title": "How to Win Friends & Influence People",
+      "author": "Dale Carnegie",
+      "dateRead": "2017-05-23",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1936"
+    },
+    {
+      "number": 249,
+      "slug": "shelf-the-measure-of-civilization-how-social-development-decides-6505f26c73",
+      "title": "The Measure of Civilization: How Social Development Decides the Fate of Nations",
+      "author": "Ian Morris",
+      "dateRead": "2017-05-20",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 250,
+      "slug": "shelf-smile-smile-1-e27ec0c0d6",
+      "title": "Smile (Smile, #1)",
+      "author": "Raina Telgemeier",
+      "dateRead": "2017-05-17",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2009"
+    },
+    {
+      "number": 251,
+      "slug": "shelf-ida-always-444039cc48",
+      "title": "Ida, Always",
+      "author": "Caron Levis",
+      "dateRead": "2017-05-15",
+      "categories": [
+        "fiction"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 252,
+      "slug": "shelf-end-the-fed-319f07d131",
+      "title": "End the Fed",
+      "author": "Ron Paul",
+      "dateRead": "2017-05-12",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2009"
+    },
+    {
+      "number": 253,
+      "slug": "shelf-born-a-crime-stories-from-a-south-african-childhood-5df3b10598",
+      "title": "Born a Crime: Stories from a South African Childhood",
+      "author": "Trevor Noah",
+      "dateRead": "2017-05-05",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 254,
+      "slug": "shelf-pitch-anything-an-innovative-method-for-presenting-persuad-c86c993e89",
+      "title": "Pitch Anything: An Innovative Method for Presenting, Persuading, and Winning the Deal",
+      "author": "Oren Klaff",
+      "dateRead": "2017-04-23",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 255,
+      "slug": "shelf-moneyball-a8778f95f4",
+      "title": "Moneyball",
+      "author": "Michael Lewis",
+      "dateRead": "2017-04-15",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2003"
+    },
+    {
+      "number": 256,
+      "slug": "shelf-the-perfect-bet-how-science-and-math-are-taking-the-luck-o-a4191cdccf",
+      "title": "The Perfect Bet: How Science and Math Are Taking the Luck Out of Gambling",
+      "author": "Adam Kucharski",
+      "dateRead": "2017-04-05",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 257,
+      "slug": "shelf-the-undoing-project-a-friendship-that-changed-our-minds-a0dfff1d93",
+      "title": "The Undoing Project: A Friendship That Changed Our Minds",
+      "author": "Michael Lewis",
+      "dateRead": "2017-03-30",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 258,
+      "slug": "shelf-bargaining-for-advantage-negotiation-strategies-for-reason-33bc3a34ef",
+      "title": "Bargaining for Advantage: Negotiation Strategies for Reasonable People",
+      "author": "G. Richard Shell",
+      "dateRead": "2017-03-21",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1999"
+    },
+    {
+      "number": 259,
+      "slug": "shelf-killing-lincoln-the-shocking-assassination-that-changed-am-4b4d2362e1",
+      "title": "Killing Lincoln: The Shocking Assassination that Changed America Forever",
+      "author": "Bill O'Reilly",
+      "dateRead": "2017-02-20",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 260,
+      "slug": "shelf-the-outsiders-eight-unconventional-ceos-and-their-radicall-033369ea8c",
+      "title": "The Outsiders: Eight Unconventional CEOs and Their Radically Rational Blueprint for Success",
+      "author": "William N. Thorndike Jr.",
+      "dateRead": "2017-01-30",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 261,
+      "slug": "shelf-the-girl-who-escaped-isis-this-is-my-story-13854667c6",
+      "title": "The Girl Who Escaped ISIS: This Is My Story",
+      "author": "Farida Khalaf",
+      "dateRead": "2017-01-28",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 262,
+      "slug": "shelf-anatomy-of-the-bear-lessons-from-wall-street-s-four-great-dc26d860d5",
+      "title": "Anatomy of the Bear: Lessons from Wall Street's Four Great Bottoms",
+      "author": "Napier Russell",
+      "dateRead": "2016-12-30",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 263,
+      "slug": "shelf-how-to-talk-so-kids-will-listen-listen-so-kids-will-talk-6f772ca784",
+      "title": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber",
+      "dateRead": "2016-12-13",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1980"
+    },
+    {
+      "number": 264,
+      "slug": "shelf-prisoners-of-geography-ten-maps-that-explain-everything-ab-59e460c29e",
+      "title": "Prisoners of Geography: Ten Maps That Explain Everything About the World (Politics of Place, #1)",
+      "author": "Tim Marshall",
+      "dateRead": "2016-12-06",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 265,
+      "slug": "shelf-the-power-of-habit-why-we-do-what-we-do-in-life-and-busine-88e86e0770",
+      "title": "The Power of Habit: Why We Do What We Do in Life and Business",
+      "author": "Charles Duhigg",
+      "dateRead": "2016-11-28",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 266,
+      "slug": "shelf-a-random-walk-down-wall-street-a5154cfb03",
+      "title": "A Random Walk Down Wall Street",
+      "author": "Burton G. Malkiel",
+      "dateRead": "2016-11-08",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1973"
+    },
+    {
+      "number": 267,
+      "slug": "shelf-mindset-the-new-psychology-of-success-54fa3054c6",
+      "title": "Mindset: The New Psychology of Success",
+      "author": "Carol S. Dweck",
+      "dateRead": "2016-10-25",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2006"
+    },
+    {
+      "number": 268,
+      "slug": "shelf-a-concise-guide-to-macroeconomics-23425f3c88",
+      "title": "A Concise Guide to Macroeconomics",
+      "author": "David A. Moss",
+      "dateRead": "2016-10-19",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 269,
+      "slug": "shelf-boundaries-when-to-say-yes-how-to-say-no-to-take-control-o-9bf34ab0ab",
+      "title": "Boundaries: When to Say Yes, How to Say No to Take Control of Your Life",
+      "author": "Henry Cloud",
+      "dateRead": "2016-10-15",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1992"
+    },
+    {
+      "number": 270,
+      "slug": "shelf-just-mercy-7077642718",
+      "title": "Just Mercy",
+      "author": "Bryan Stevenson",
+      "dateRead": "2016-09-22",
+      "categories": [
+        "law"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 271,
+      "slug": "shelf-good-to-great-why-some-companies-make-the-leap-and-others-72f7cc8683",
+      "title": "Good to Great: Why Some Companies Make the Leap... and Others Don't",
+      "author": "Jim Collins",
+      "dateRead": "2016-09-16",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2001"
+    },
+    {
+      "number": 272,
+      "slug": "shelf-into-thin-air-a-personal-account-of-the-mt-everest-disaste-bd844817df",
+      "title": "Into Thin Air: A Personal Account of the Mt. Everest Disaster",
+      "author": "Jon Krakauer",
+      "dateRead": "2016-09-07",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1997"
+    },
+    {
+      "number": 273,
+      "slug": "shelf-how-google-works-31f922be08",
+      "title": "How Google Works",
+      "author": "Eric Schmidt",
+      "dateRead": "2016-08-31",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 274,
+      "slug": "shelf-common-sense-2fce56816a",
+      "title": "Common Sense",
+      "author": "Thomas Paine",
+      "dateRead": "2016-08-29",
+      "categories": [
+        "history"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1776"
+    },
+    {
+      "number": 275,
+      "slug": "shelf-beyond-the-tiger-mom-east-west-parenting-for-the-global-ag-90df43c1f5",
+      "title": "Beyond the Tiger Mom: East-West Parenting for the Global Age",
+      "author": "Maya Thiagarajan",
+      "dateRead": "2016-08-19",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2016"
+    },
+    {
+      "number": 276,
+      "slug": "shelf-the-autobiography-of-benjamin-franklin-781ba42edc",
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "dateRead": "2016-08-15",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1791"
+    },
+    {
+      "number": 277,
+      "slug": "shelf-siblings-without-rivalry-how-to-help-your-children-live-to-171af9e32c",
+      "title": "Siblings Without Rivalry: How to Help Your Children Live Together So You Can Live Too",
+      "author": "Adele Faber",
+      "dateRead": "2016-07-25",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1972"
+    },
+    {
+      "number": 278,
+      "slug": "shelf-how-to-practice-the-way-to-a-meaningful-life-beb25e6ef9",
+      "title": "How to Practice: The Way to a Meaningful Life",
+      "author": "Dalai Lama XIV",
+      "dateRead": "2016-07-17",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2002"
+    },
+    {
+      "number": 279,
+      "slug": "shelf-the-22-immutable-laws-of-marketing-afd856a093",
+      "title": "The 22 Immutable Laws of Marketing",
+      "author": "Al Ries",
+      "dateRead": "2016-07-08",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1993"
+    },
+    {
+      "number": 280,
+      "slug": "shelf-the-everything-store-jeff-bezos-and-the-age-of-amazon-d5290a889f",
+      "title": "The Everything Store: Jeff Bezos and the Age of Amazon",
+      "author": "Brad Stone",
+      "dateRead": "2016-07-03",
+      "categories": [
+        "ai"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 281,
+      "slug": "shelf-the-great-crash-1929-6d73790a52",
+      "title": "The Great Crash 1929",
+      "author": "John Kenneth Galbraith",
+      "dateRead": "2016-06-08",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1955"
+    },
+    {
+      "number": 282,
+      "slug": "shelf-the-worth-of-the-university-b7cae8b5d8",
+      "title": "The Worth of the University",
+      "author": "Richard C. Levin",
+      "dateRead": "2016-05-31",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 283,
+      "slug": "shelf-a-few-lessons-for-investors-and-managers-from-warren-buffe-a196d006dc",
+      "title": "A Few Lessons for Investors and Managers From Warren Buffett",
+      "author": "Peter Bevelin",
+      "dateRead": "2016-05-26",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 284,
+      "slug": "shelf-elon-musk-tesla-spacex-and-the-quest-for-a-fantastic-futur-b8208eaa3a",
+      "title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
+      "author": "Ashlee Vance",
+      "dateRead": "2016-04-21",
+      "categories": [
+        "biography"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 285,
+      "slug": "shelf-buffett-s-bites-the-essential-investor-s-guide-to-warren-b-e7bf6b89ce",
+      "title": "Buffett's Bites: The Essential Investor's Guide to Warren Buffett's Shareholder Letters",
+      "author": "L.J. Rittenhouse",
+      "dateRead": "2016-04-16",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2000"
+    },
+    {
+      "number": 286,
+      "slug": "shelf-superforecasting-the-art-and-science-of-prediction-9d2864d05f",
+      "title": "Superforecasting: The Art and Science of Prediction",
+      "author": "Philip E. Tetlock",
+      "dateRead": "2016-04-07",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 287,
+      "slug": "shelf-soros-on-soros-staying-ahead-of-the-curve-c520b356d3",
+      "title": "Soros on Soros: Staying Ahead of the Curve",
+      "author": "George Soros",
+      "dateRead": "2016-03-30",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1994"
+    },
+    {
+      "number": 288,
+      "slug": "shelf-the-whole-brain-child-revolutionary-strategies-to-nurture-4e44bae8be",
+      "title": "The Whole-Brain Child: Revolutionary Strategies to Nurture Your Child's Developing Mind",
+      "author": "Daniel J. Siegel",
+      "dateRead": "2016-03-19",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 289,
+      "slug": "shelf-influence-the-psychology-of-persuasion-9849ea7e5d",
+      "title": "Influence: The Psychology of Persuasion",
+      "author": "Robert B. Cialdini",
+      "dateRead": "2016-02-26",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1984"
+    },
+    {
+      "number": 290,
+      "slug": "shelf-the-investment-checklist-the-art-of-in-depth-research-4f99be09a0",
+      "title": "The Investment Checklist: The Art of In-Depth Research",
+      "author": "Michael Shearn",
+      "dateRead": "2016-02-08",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 291,
+      "slug": "shelf-deep-simplicity-bringing-order-to-chaos-and-complexity-218349af14",
+      "title": "Deep Simplicity: Bringing Order to Chaos and Complexity",
+      "author": "John Gribbin",
+      "dateRead": "2016-01-23",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2004"
+    },
+    {
+      "number": 292,
+      "slug": "shelf-zero-to-one-notes-on-startups-or-how-to-build-the-future-4d8196b1a3",
+      "title": "Zero to One: Notes on Startups, or How to Build the Future",
+      "author": "Peter Thiel",
+      "dateRead": "2016-01-07",
+      "categories": [
+        "strategy"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 293,
+      "slug": "shelf-seeking-wisdom-from-darwin-to-munger-643b03d89a",
+      "title": "Seeking Wisdom: From Darwin To Munger",
+      "author": "Peter Bevelin",
+      "dateRead": "2015-12-27",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2003"
+    },
+    {
+      "number": 294,
+      "slug": "shelf-the-checklist-manifesto-how-to-get-things-right-6e0093502c",
+      "title": "The Checklist Manifesto: How to Get Things Right",
+      "author": "Atul Gawande",
+      "dateRead": "2015-12-06",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2009"
+    },
+    {
+      "number": 295,
+      "slug": "shelf-deep-value-how-shareholder-activist-hedge-funds-battle-for-4c2bcd9a4e",
+      "title": "Deep Value: How Shareholder Activist Hedge Funds Battle for Control of the World's Leading Corporations",
+      "author": "Tobias E. Carlisle",
+      "dateRead": "2015-11-08",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2014"
+    },
+    {
+      "number": 296,
+      "slug": "shelf-the-art-of-living-vipassana-meditation-dc8216b084",
+      "title": "The Art of Living: Vipassana Meditation",
+      "author": "William Hart",
+      "dateRead": "2015-10-22",
+      "categories": [
+        "life"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1987"
+    },
+    {
+      "number": 297,
+      "slug": "shelf-beating-the-street-3ea7b7ea92",
+      "title": "Beating the Street",
+      "author": "Peter Lynch",
+      "dateRead": "2015-10-05",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1992"
+    },
+    {
+      "number": 298,
+      "slug": "shelf-where-are-the-customers-yachts-or-a-good-hard-look-at-wall-5005271cff",
+      "title": "Where Are the Customers' Yachts?: or A Good Hard Look at Wall Street (Wiley Investment Classics)",
+      "author": "Fred Schwed Jr.",
+      "dateRead": "2015-09-19",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1940"
+    },
+    {
+      "number": 299,
+      "slug": "shelf-fooled-by-randomness-the-hidden-role-of-chance-in-life-and-391e759376",
+      "title": "Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets (Incerto)",
+      "author": "Nassim Nicholas Taleb",
+      "dateRead": "2015-09-07",
+      "categories": [
+        "systems"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2001"
+    },
+    {
+      "number": 300,
+      "slug": "shelf-the-small-cap-advantage-how-top-endowments-and-foundations-d65fd35f2c",
+      "title": "The Small-Cap Advantage: How Top Endowments and Foundations Turn Small Stocks into Big Returns (Wiley Finance)",
+      "author": "Brian Bares",
+      "dateRead": "2015-08-27",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 301,
+      "slug": "shelf-irrational-exuberance-ef0a82bda7",
+      "title": "Irrational Exuberance",
+      "author": "Robert J. Shiller",
+      "dateRead": "2015-08-17",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2000"
+    },
+    {
+      "number": 302,
+      "slug": "shelf-liespotting-proven-techniques-to-detect-deception-caf39f8bea",
+      "title": "Liespotting: Proven Techniques to Detect Deception",
+      "author": "Pamela Meyer",
+      "dateRead": "2015-08-10",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 303,
+      "slug": "shelf-common-stocks-and-uncommon-profits-and-other-writings-wile-328129ca46",
+      "title": "Common Stocks and Uncommon Profits and Other Writings (Wiley Investment Classics)",
+      "author": "Philip A. Fisher",
+      "dateRead": "2015-07-29",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1957"
+    },
+    {
+      "number": 304,
+      "slug": "shelf-you-can-be-a-stock-market-genius-uncover-the-secret-hiding-613b5109bc",
+      "title": "You Can Be a Stock Market Genius: Uncover the Secret Hiding Places of Stock Market Profits",
+      "author": "Joel Greenblatt",
+      "dateRead": "2015-07-07",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1997"
+    },
+    {
+      "number": 305,
+      "slug": "shelf-the-little-book-that-still-beats-the-market-little-books-b-ab453ee28d",
+      "title": "The Little Book That Still Beats the Market (Little Books. Big Profits)",
+      "author": "Joel Greenblatt",
+      "dateRead": "2015-06-26",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2007"
+    },
+    {
+      "number": 306,
+      "slug": "shelf-one-up-on-wall-street-how-to-use-what-you-already-know-to-f07e64a0f7",
+      "title": "One Up On Wall Street: How to Use What You Already Know to Make Money in the Market",
+      "author": "Peter Lynch",
+      "dateRead": "2015-06-07",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1988"
+    },
+    {
+      "number": 307,
+      "slug": "shelf-value-investing-from-graham-to-buffett-and-beyond-f66c8eabb2",
+      "title": "Value Investing: From Graham to Buffett and Beyond",
+      "author": "Bruce C. Greenwald",
+      "dateRead": "2015-05-24",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2001"
+    },
+    {
+      "number": 308,
+      "slug": "shelf-strategic-value-investing-practical-techniques-of-leading-edc8eedde8",
+      "title": "Strategic Value Investing: Practical Techniques of Leading Value Investors",
+      "author": "Stephen M. Horan",
+      "dateRead": "2015-05-17",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2013"
+    },
+    {
+      "number": 309,
+      "slug": "shelf-the-big-short-inside-the-doomsday-machine-1f50078f9f",
+      "title": "The Big Short: Inside the Doomsday Machine",
+      "author": "Michael Lewis",
+      "dateRead": "2015-05-03",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2010"
+    },
+    {
+      "number": 310,
+      "slug": "shelf-predictably-irrational-the-hidden-forces-that-shape-our-de-51c55df1d0",
+      "title": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+      "author": "Dan Ariely",
+      "dateRead": "2015-04-22",
+      "categories": [
+        "psychology"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2008"
+    },
+    {
+      "number": 311,
+      "slug": "shelf-the-education-of-a-value-investor-my-transformative-quest-b7d5bb6f0c",
+      "title": "The Education of a Value Investor: My Transformative Quest for Wealth, Wisdom, and Enlightenment",
+      "author": "Guy Spier",
+      "dateRead": "2015-03-28",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2015"
+    },
+    {
+      "number": 312,
+      "slug": "shelf-the-little-book-of-valuation-how-to-value-a-company-pick-a-f8ae7ab9e2",
+      "title": "The Little Book of Valuation: How to Value a Company, Pick a Stock and Profit",
+      "author": "Aswath Damodaran",
+      "dateRead": "2015-03-20",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2011"
+    },
+    {
+      "number": 313,
+      "slug": "shelf-the-clash-of-the-cultures-investment-vs-speculation-cc2e53c010",
+      "title": "The Clash of the Cultures: Investment vs. Speculation",
+      "author": "John C. Bogle",
+      "dateRead": "2015-02-28",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "2012"
+    },
+    {
+      "number": 314,
+      "slug": "shelf-the-warren-buffett-portfolio-mastering-the-power-of-the-fo-6a71381179",
+      "title": "The Warren Buffett Portfolio: Mastering the Power of the Focus Investment Strategy",
+      "author": "Robert G. Hagstrom",
+      "dateRead": "2015-02-14",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1999"
+    },
+    {
+      "number": 315,
+      "slug": "shelf-the-intelligent-investor-13f6da052b",
+      "title": "The Intelligent Investor",
+      "author": "Benjamin Graham",
+      "dateRead": "2015-01-28",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1949"
+    },
+    {
+      "number": 316,
+      "slug": "shelf-security-analysis-3e566926ad",
+      "title": "Security Analysis",
+      "author": "Benjamin Graham",
+      "dateRead": "2015-01-19",
+      "categories": [
+        "investing"
+      ],
+      "status": "read",
+      "shelfOnly": true,
+      "guideStatus": "coming-soon",
+      "video": {
+        "status": "coming-soon"
+      },
+      "mapStatus": "coming-soon",
+      "datePublished": "1934"
     }
   ]
 }
