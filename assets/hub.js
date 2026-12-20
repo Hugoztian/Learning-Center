@@ -38,14 +38,10 @@
       var m=s.match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/);
       return m ? (m[1]+'-'+(m[2]||'00')+'-'+(m[3]||'00')) : '0000-00-00';
     }
-    // Sort: 'number' (Book #1 -> #N, default) or 'recent' (dateRead newest first, book number as tie-break). Choice is remembered in localStorage.
-    var SORT_KEY='lc-hub-sort';
-    function byNumber(a,b){ return ((a.number||0)-(b.number||0)); }
-    function byRecent(a,b){ var k=dateSortKey(b).localeCompare(dateSortKey(a)); return k!==0 ? k : (b.number||0)-(a.number||0); }
-    var sortMode='number';
-    try { var savedSort=localStorage.getItem(SORT_KEY); if(savedSort==='recent'||savedSort==='number') sortMode=savedSort; } catch(e){}
-    function applySort(){ books.sort(sortMode==='recent' ? byRecent : byNumber); }
-    applySort();
+    // Keep catalog numbers stable; display the most recently finished books first.
+    books.sort(function(a,b){
+      return dateSortKey(b).localeCompare(dateSortKey(a)) || (a.number||0)-(b.number||0);
+    });
 
     // Live video status: a book's video/status.json overrides the JSON flag once the MP4 is dropped in.
     var statusChecks = books.map(function(b){
@@ -73,7 +69,7 @@
         }).join('');
       }
 
-      var state={ cat:'all', q:'', video:'all', hcat:'all', hq:'' };
+      var state={ cat:'all', q:'', resource:'all', guideOnly:false, hcat:'all', hq:'' };
       var renderBooksPopList=function(){};
 
       function bookText(b){
@@ -81,7 +77,8 @@
       }
       function matches(b){
         if(state.cat!=='all' && (b.categories||[]).indexOf(state.cat)<0) return false;
-        if(state.video==='ready' && !videoReady(b)) return false;
+        if(state.resource==='video' && !videoReady(b)) return false;
+        if(state.guideOnly && (b.guideStatus!=='ready' || !b.href || b.shelfOnly)) return false;
         var terms=norm(state.q).split(/\s+/).filter(Boolean), t=bookText(b);
         return terms.every(function(w){ return t.indexOf(w)>=0; });
       }
@@ -146,10 +143,11 @@
         $('catpills').innerHTML = pillHtml(state.cat, true);
         var list=books.filter(matches);
         $('grid').innerHTML = list.length ? list.map(card).join('')
-          : '<div class="empty">'+(state.video==='ready' && !books.some(videoReady) && !state.q && state.cat==='all' ? 'No videos are ready yet — the first learning video is in production.' : 'No books match these filters.')+'</div>';
-        var filtered = state.cat!=='all' || state.q || state.video!=='all';
+          : '<div class="empty">'+(state.resource==='video' && !books.some(videoReady) && !state.q && state.cat==='all' ? 'No videos are ready yet — the first learning video is in production.' : 'No books match these filters.')+'</div>';
+        var filtered = state.cat!=='all' || state.q || state.resource!=='all' || state.guideOnly;
         $('resultsCount').textContent = 'Showing '+list.length+' of '+books.length+' book'+(books.length===1?'':'s');
         $('clearFilters').hidden = !filtered;
+        var guide=$('guideReadyFilter'); if(guide) guide.setAttribute('aria-pressed', String(state.guideOnly));
         // subtle hint only while the library is small and unfiltered
         $('addHint').hidden = !(books.length<4 && !filtered);
         [].forEach.call(document.querySelectorAll('img.cover-img[data-fallback]'),function(im){ im.addEventListener('error',function(){ var t=document.createElement('div'); t.innerHTML=im.getAttribute('data-fallback'); im.replaceWith(t.firstChild); },{once:true}); });
@@ -173,49 +171,19 @@
         $('hookReview').innerHTML = html || '<div class="empty">No memory hooks match.</div>';
       }
 
-      // ---- sort toggle in the results line (in normal flow, so it never covers cards or pop-outs)
-      (function(){
-        var line=document.querySelector('#view-library .results-line');
-        if(!line) return;
-        if(!document.getElementById('hubSortStyle')){
-          var st=document.createElement('style'); st.id='hubSortStyle';
-          st.textContent='.results-tools{display:inline-flex;align-items:center;gap:12px;margin-left:auto;flex-wrap:wrap}'
-            +'.sort-ctl{display:inline-flex;align-items:center;gap:7px}'
-            +'.sort-ctl .sort-lbl{font-size:.82rem;color:var(--mut)}'
-            +'.sort-seg{border-radius:9px}.sort-seg button{font-size:.8rem;padding:4px 10px;white-space:nowrap}'
-            +'.sort-seg button:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}'
-            +'@media (max-width:620px){.results-tools{margin-left:0;width:100%;justify-content:space-between}}';
-          document.head.appendChild(st);
-        }
-        var tools=document.createElement('div'); tools.className='results-tools';
-        var ctl=document.createElement('div'); ctl.className='sort-ctl';
-        ctl.innerHTML='<span class="sort-lbl" id="sortLbl">Sort</span><div class="seg sort-seg" id="sortSeg" role="group" aria-labelledby="sortLbl">'
-          +'<button type="button" data-sort="number">Book #</button>'
-          +'<button type="button" data-sort="recent">Recently read</button></div>';
-        var clear=$('clearFilters');
-        line.insertBefore(tools, clear);
-        tools.appendChild(ctl); tools.appendChild(clear);
-        function syncSortButtons(){ ctl.querySelectorAll('[data-sort]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.sort===sortMode)); }); }
-        syncSortButtons();
-        ctl.addEventListener('click', function(e){
-          var b=e.target.closest('[data-sort]'); if(!b || b.dataset.sort===sortMode) return;
-          sortMode=b.dataset.sort;
-          try { localStorage.setItem(SORT_KEY, sortMode); } catch(err){}
-          applySort(); syncSortButtons(); renderLibrary(); renderBooksPopList();
-        });
-      })();
-
       // ---- events
       $('catpills').addEventListener('click', function(e){ var b=e.target.closest('[data-cat]'); if(b){ state.cat=b.dataset.cat; renderLibrary(); } });
       $('hookCatpills').addEventListener('click', function(e){ var b=e.target.closest('[data-cat]'); if(b){ state.hcat=b.dataset.cat; renderHooks(); } });
       $('search').addEventListener('input', function(){ state.q=this.value; renderLibrary(); });
       $('hookSearch').addEventListener('input', function(){ state.hq=this.value; renderHooks(); });
-      document.querySelectorAll('.seg [data-video]').forEach(function(btn){
-        btn.addEventListener('click', function(){ state.video=btn.dataset.video; document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x===btn)); }); renderLibrary(); });
+      document.querySelectorAll('.seg [data-resource]').forEach(function(btn){
+        btn.addEventListener('click', function(){ state.resource=btn.dataset.resource; document.querySelectorAll('.seg [data-resource]').forEach(function(x){ x.setAttribute('aria-pressed', String(x===btn)); }); renderLibrary(); });
       });
+      var guideBtn=$('guideReadyFilter');
+      if(guideBtn) guideBtn.addEventListener('click',function(){ state.guideOnly=!state.guideOnly; renderLibrary(); });
       $('clearFilters').addEventListener('click', function(){
-        state.cat='all'; state.q=''; state.video='all'; $('search').value='';
-        document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
+        state.cat='all'; state.q=''; state.resource='all'; state.guideOnly=false; $('search').value='';
+        document.querySelectorAll('.seg [data-resource]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.resource==='all')); });
         renderLibrary();
       });
 
@@ -284,8 +252,8 @@
           var card=document.querySelector(sel);
           if(!card){
             // a category/search/video filter is hiding it: reset to All so the card is in the DOM
-            state.cat='all'; state.q=''; state.video='all'; $('search').value='';
-            document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
+            state.cat='all'; state.q=''; state.resource='all'; state.guideOnly=false; $('search').value='';
+            document.querySelectorAll('.seg [data-resource]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.resource==='all')); });
             renderLibrary();
             card=document.querySelector(sel);
           }
@@ -364,8 +332,8 @@
           close();
           if($('view-library').hidden) setView('library', true);
           // activate this category filter (clear search/video filters so the category shows fully), syncing the pills below
-          state.cat=id; state.q=''; state.video='all'; $('search').value='';
-          document.querySelectorAll('.seg [data-video]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.video==='all')); });
+          state.cat=id; state.q=''; state.resource='all'; state.guideOnly=false; $('search').value='';
+          document.querySelectorAll('.seg [data-resource]').forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.resource==='all')); });
           renderLibrary();
           var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
           var target=$('grid') || document.querySelector('.filters');
