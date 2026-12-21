@@ -116,7 +116,16 @@ var Pop=(function(){
     var host=hostOf(el,rect?{x:ax,y:ay}:pt);
     /* Chip War on narrow screens: the stacked mobile map and the ladder fill the whole width, so no floating spot
        is free of nodes or bars. Show the explanation as a docked card directly below the chart instead. */
-    if(vw<=640 && /\/books\/chip-war\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
+    /* Chip War on desktop: with 31 concept nodes the map fills the card, and the default search (limited to a
+       window around the hovered node) sometimes settles on a spot over other nodes. Scan the whole viewport for a
+       spot that touches no node (as the spider-web maps do); if none exists, dock the card below the map.
+       Scoped to the Chip War knowledge map so every other book keeps its current tooltip placement. */
+    if(vw>640 && /\/books\/chip-war\//.test(location.pathname) && host && host.id==='mindmap'){
+      if(dockHost && dockHost!==host) undock();
+      if(placeWeb(rect,pt,el,host)){ if(dockHost) undock(); return; }
+      dock(host,cur.pinned); return;
+    }
+    if(vw<=640 && /\/books\/(chip-war|immune)\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
       dock(host,cur.pinned); return;
     }
     if(isWeb(host)){
@@ -443,7 +452,7 @@ function MindMap(host,data){
     /* Long pillar labels (e.g. Chip War) can be wider than the fixed 112px pillar pill and spill over the child
        pills beside them. When that happens, stack each pillar above its children instead of beside them.
        Scoped to the Chip War page so every other book's mobile map renders exactly as before. */
-    var widePillar=/\/books\/chip-war\//.test(location.pathname) && data.pillars.some(function(p){ var ls=Array.isArray(p.label)?p.label:[p.label]; return ls.some(function(t){ return measure(t,true)+20>pw; }); });
+    var widePillar=/\/books\/(chip-war|immune)\//.test(location.pathname) && data.pillars.some(function(p){ var ls=Array.isArray(p.label)?p.label:[p.label]; return ls.some(function(t){ return measure(t,true)+20>pw; }); });
     if(widePillar){ treeStacked(edgeLayer,W); return; }
     var y=pad, cwid=W-pad-cxx;
     var rg=S('g',{class:'node node-tree-root c0',tabindex:0,role:'button','aria-label':title('root')},nodeLayer);

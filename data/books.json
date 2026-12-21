@@ -4259,8 +4259,39 @@
       "guideStatus": "ready",
       "video": {
         "status": "ready",
+        "length": "4 eps · 51:24",
         "episodes": 4
       },
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Cold War Chips",
+          "parts": "Introduction, Parts I–II",
+          "ready": true,
+          "duration": "13:31"
+        },
+        {
+          "num": 2,
+          "title": "Japan’s Challenge and America’s Comeback",
+          "parts": "Parts III–IV",
+          "ready": true,
+          "duration": "12:48"
+        },
+        {
+          "num": 3,
+          "title": "Taiwan, Lithography and the Fabless World",
+          "parts": "Parts V–VI",
+          "ready": true,
+          "duration": "12:55"
+        },
+        {
+          "num": 4,
+          "title": "China’s Challenge and the Chip Choke",
+          "parts": "Parts VII–VIII, Conclusion",
+          "ready": true,
+          "duration": "12:10"
+        }
+      ],
       "dateRead": "2023-04-29",
       "datePublished": "2022",
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1662566820i/60321447.jpg",
@@ -9132,7 +9163,7 @@
           "anchor": "#ep8"
         }
       ]
-    },
+    },
     {
       "number": 318,
       "slug": "great-mental-models",

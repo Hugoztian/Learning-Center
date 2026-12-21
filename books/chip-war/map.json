@@ -1,6 +1,6 @@
 {
  "schema": "learning-center-map/1",
- "note": "Chip War knowledge map for assets/viz.js. Four pillars = four episodes; each node jumps to its part.",
+ "note": "Chip War knowledge map for assets/viz.js. Six thematic pillars follow the book's arc; each concept node jumps to its part in the guide.",
  "root": {
   "id": "root",
   "label": [
@@ -11,160 +11,381 @@
   "chip": "Book overview",
   "anchor": "#overview",
   "explain": "Chips are the new oil, with one big difference: oil can be pumped in many countries, but the most advanced chips depend on a handful of companies in a handful of places, above all one company on one island.",
-  "example": "The USS Mustin in the Taiwan Strait, August 2020."
+  "example": "The USS Mustin in the Taiwan Strait, August 2020, a hundred miles from the fabs that make most leading-edge processors."
  },
  "pillars": [
   {
-   "id": "ep1",
+   "id": "origins",
    "label": [
     "Cold War",
-    "Chips"
+    "Origins"
    ],
-   "title": "Episode 1: Cold War Chips",
-   "chip": "Introduction, Parts I–II",
-   "anchor": "#episode-1",
+   "title": "Cold War Origins",
+   "chip": "Introduction · Part I",
+   "anchor": "#p1",
    "side": "left",
-   "explain": "Chips are everywhere, but the most advanced ones are made in very few places, and that concentration is a source of power and risk.",
-   "example": "Watch Episode 1 (~16 min).",
-   "link": "Introduction, Parts I–II",
+   "explain": "The chip was born from Cold War demand and Silicon Valley ambition: government bought the first chips, and the mass market made them cheap.",
+   "example": "The Minuteman II missile and the Apollo guidance computer bought a large share of early chips.",
+   "link": "Introduction and Part I.",
    "children": [
     {
-     "id": "intro",
-     "label": "Introduction",
-     "title": "Introduction: Chips Are the New Oil",
-     "explain": "Chips are everywhere, but the most advanced ones are made in very few places, and that concentration is a source of power and risk.",
-     "example": "Miller opens with the USS Mustin sailing through the Taiwan Strait in August 2020 while China held live-fire drills. The point is not the ship. It is what sits a hundred miles…",
-     "link": "Episode 1",
-     "anchor": "#intro"
+     "id": "newoil",
+     "label": "Chips: The New Oil",
+     "title": "Chips Are the New Oil",
+     "anchor": "#intro",
+     "explain": "Miller argues that computing power now shapes economic and military strength the way oil did in the twentieth century, and AI runs on the most advanced chips.",
+     "example": "In the Cold War, the side with better electronics built better guided weapons.",
+     "link": "Introduction."
     },
     {
-     "id": "p1",
-     "label": "Cold War Chips",
-     "title": "Part I: Cold War Chips",
-     "explain": "The chip was born from Cold War demand and Silicon Valley ambition: government bought the first chips, the market made them cheap.",
-     "example": "In 1958, the same year as Jack Kilby, a young engineer born in mainland China joined Texas Instruments. Morris Chang became an expert in yield, the share of chips on a wafer that…",
-     "link": "Episode 1",
-     "anchor": "#p1"
+     "id": "transistor",
+     "label": "Bell Labs Transistor",
+     "title": "The Transistor (Bell Labs, 1947)",
+     "anchor": "#p1",
+     "explain": "In December 1947 Bardeen and Brattain demonstrated the transistor at Bell Labs; Shockley conceived the junction transistor in 1948. It is a semiconductor switch with nothing to burn out.",
+     "example": "Shockley’s difficult management drove the “traitorous eight”, including Noyce and Moore, to found Fairchild in 1957.",
+     "link": "Part I."
     },
     {
-     "id": "p2",
-     "label": "American World",
-     "title": "Part II: The Circuitry of the American World",
-     "explain": "America won the first round by innovating, not copying, and by weaving Asian allies into its chip network.",
-     "example": "American pilots attacked Vietnam’s Thanh Hoa Bridge for years and lost aircraft without bringing it down. In 1972, laser-guided bombs did it. Electronics had turned bombs from…",
-     "link": "Episode 1",
-     "anchor": "#p2"
+     "id": "ic",
+     "label": "Integrated Circuit",
+     "title": "The Integrated Circuit: Kilby and Noyce",
+     "anchor": "#p1",
+     "explain": "Wiring thousands of parts by hand was unreliable, the “tyranny of numbers”. Kilby at Texas Instruments (1958) and Noyce at Fairchild (1959) put many components on one piece of semiconductor.",
+     "example": "Jay Lathrop turned a microscope upside down to print circuit patterns with light: photolithography.",
+     "link": "Part I."
+    },
+    {
+     "id": "gov",
+     "label": "Minuteman & Apollo",
+     "title": "Government as First Customer",
+     "anchor": "#p1",
+     "explain": "After Sputnik (1957), NASA and the Pentagon needed small, reliable computers at almost any price, and their orders let Fairchild and TI scale up and cut costs.",
+     "example": "Today governments again subsidise fabs, from the US CHIPS Act to programmes in Europe and Asia.",
+     "link": "Part I."
+    },
+    {
+     "id": "moore",
+     "label": "Moore’s Law",
+     "title": "Moore’s Law and the Market",
+     "anchor": "#p1",
+     "explain": "Noyce cut prices to win civilian customers. In 1965 Gordon Moore predicted that components per chip would keep doubling, and the prediction became the industry’s target.",
+     "example": "Noyce and Moore left Fairchild to found Intel in 1968.",
+     "link": "Part I."
     }
    ]
   },
   {
-   "id": "ep2",
+   "id": "american",
    "label": [
-    "Japan’s Challenge and",
-    "America’s Comeback"
+    "American",
+    "Chip World"
    ],
-   "title": "Episode 2: Japan’s Challenge and America’s Comeback",
-   "chip": "Parts III–IV",
-   "anchor": "#episode-2",
+   "title": "The Circuitry of the American World",
+   "chip": "Part II",
+   "anchor": "#p2",
    "side": "left",
-   "explain": "Japan nearly took the lead by out-manufacturing America in memory chips, and Washington began treating chips as a security issue.",
-   "example": "Watch Episode 2 (~15 min).",
-   "link": "Parts III–IV",
+   "explain": "America won the first round by innovating rather than copying, and by weaving Asian allies into its chip network.",
+   "example": "Fairchild opened an assembly plant in Hong Kong in 1963, the first step of chip assembly into Asia.",
+   "link": "Part II.",
    "children": [
     {
-     "id": "p3",
-     "label": "Leadership Lost?",
-     "title": "Part III: Leadership Lost?",
-     "explain": "Japan nearly took the lead by out-manufacturing America in memory chips, and Washington began treating chips as a security issue.",
-     "example": "In 1980 Richard Anderson of Hewlett-Packard told an industry conference that Japanese memory chips were far more reliable than American ones. Silicon Valley had been beaten at its…",
-     "link": "Episode 2",
-     "anchor": "#p3"
+     "id": "soviet",
+     "label": "Soviet Copy Machine",
+     "title": "The Soviet Copy Machine",
+     "anchor": "#p2",
+     "explain": "The USSR built Zelenograd, a science city near Moscow, but minister Shokin’s order was “copy it”. Copying always leaves you behind, and with Moore’s Law the gap grows every year.",
+     "example": "Joel Barr and Alfred Sarant, Americans from a Soviet spy ring, helped shape Soviet microelectronics.",
+     "link": "Part II."
     },
     {
-     "id": "p4",
-     "label": "America Resurgent",
-     "title": "Part IV: America Resurgent",
-     "explain": "America came back by switching to microprocessors and finding new partners, while the Soviet Union lost the technology race.",
-     "example": "Grove asked Moore: if the board threw us out and brought in a new CEO, what would he do? “Get us out of memories.” Then, said Grove, why don’t we walk out the door, come back in…",
-     "link": "Episode 2",
-     "anchor": "#p4"
+     "id": "asia",
+     "label": "Assembly Moves to Asia",
+     "title": "Assembly Moves to Asia",
+     "anchor": "#p2",
+     "explain": "Chip assembly was delicate handwork, so firms moved it to low-wage Asia: Hong Kong, then Taiwan, South Korea, Singapore, Malaysia and the Philippines.",
+     "example": "Texas Instruments opened a plant in Taiwan after talks with minister K.T. Li.",
+     "link": "Part II."
+    },
+    {
+     "id": "japanally",
+     "label": "Japan as US Ally",
+     "title": "Japan as Ally",
+     "anchor": "#p2",
+     "explain": "US firms licensed the transistor to Japan, and Washington saw electronics trade as a way to tie Asian allies to America.",
+     "example": "Sony’s Akio Morita built cheap transistor radios that made Japanese electronics famous.",
+     "link": "Part II."
+    },
+    {
+     "id": "offset",
+     "label": "Precision Strike",
+     "title": "Precision Strike and the Offset",
+     "anchor": "#p2",
+     "explain": "In 1972 laser-guided bombs developed at Texas Instruments brought down Vietnam’s Thanh Hoa Bridge after years of failed raids. The Pentagon chose to offset Soviet numbers with technology.",
+     "example": "William Perry championed the offset strategy in the 1970s.",
+     "link": "Part II."
     }
    ]
   },
   {
-   "id": "ep3",
+   "id": "japan",
    "label": [
-    "Taiwan, Lithography and",
-    "the Fabless World"
+    "Japan vs.",
+    "Intel"
    ],
-   "title": "Episode 3: Taiwan, Lithography and the Fabless World",
-   "chip": "Parts V–VI",
-   "anchor": "#episode-3",
-   "side": "right",
-   "explain": "The industry split into designers and manufacturers, and Taiwan’s foundry and a Dutch lithography firm became indispensable.",
-   "example": "Watch Episode 3 (~15 min).",
-   "link": "Parts V–VI",
+   "title": "Japan’s Challenge and America’s Comeback",
+   "chip": "Parts III–IV · Episode 2",
+   "anchor": "#p3",
+   "side": "left",
+   "explain": "Japan nearly took the lead by out-manufacturing America in memory chips; America came back by switching to microprocessors and finding new partners, while the Soviet Union lost the race.",
+   "example": "In 1980 HP’s Richard Anderson showed that Japanese memory chips failed far less often than American ones.",
+   "link": "Parts III–IV.",
    "children": [
     {
-     "id": "p5",
-     "label": "Integrated World?",
-     "title": "Part V: Integrated Circuits, Integrated World?",
-     "explain": "The industry split into designers and manufacturers, and Taiwan’s foundry and a Dutch lithography firm became indispensable.",
-     "example": "Morris Chang hoped to run Texas Instruments and was passed over. He left, moved to Taiwan in 1985, and built the company that would make chips for Apple, Nvidia and almost…",
-     "link": "Episode 3",
-     "anchor": "#p5"
+     "id": "dram",
+     "label": "Japan’s DRAM Surge",
+     "title": "Japan’s Advantages in DRAM",
+     "anchor": "#p3",
+     "explain": "Toshiba, NEC, Hitachi and Fujitsu combined quality, cheap patient capital and a huge consumer electronics market. By the mid-1980s Japan made most of the world’s DRAM.",
+     "example": "The 1979 Sony Walkman showed the consumer market that fed Japan’s chip makers.",
+     "link": "Part III."
     },
     {
-     "id": "p6",
-     "label": "Offshoring Innovation?",
-     "title": "Part VI: Offshoring Innovation?",
-     "explain": "America kept design but offshored manufacturing, and with it much of the innovation in making chips.",
-     "example": "When Apple came looking for a chip for the first iPhone, Intel judged the price too low and the volume too small. Otellini later called it a mistake. The smartphone era went to…",
-     "link": "Episode 3",
-     "anchor": "#p6"
+     "id": "fear",
+     "label": "Washington’s Fear",
+     "title": "Washington’s Fear",
+     "anchor": "#p3",
+     "explain": "If Japan made the best chips, would US weapons depend on a foreign supplier? The 1986 US–Japan chip agreement and SEMATECH (1987) were the response.",
+     "example": "The Japan That Can Say No (1989), by Morita and Ishihara, suggested chips gave Japan leverage.",
+     "link": "Part III."
+    },
+    {
+     "id": "gca",
+     "label": "Losing Lithography",
+     "title": "Losing Lithography: GCA",
+     "anchor": "#p3",
+     "explain": "The US lithography firm GCA lost its market to Nikon and Canon and never recovered. Once a supply-chain step leaves, it is hard to bring back.",
+     "example": "The lithography crown later passed to the Dutch firm ASML.",
+     "link": "Part III."
+    },
+    {
+     "id": "intel",
+     "label": "Intel’s Pivot",
+     "title": "Intel’s Big Switch",
+     "anchor": "#p4",
+     "explain": "In 1985, losing money on memory, Andy Grove and Gordon Moore asked what a new CEO would do, and decided to leave DRAM and bet on microprocessors.",
+     "example": "IBM had chosen an Intel processor for its 1981 PC, and Intel’s x86 chips dominated the PC era.",
+     "link": "Part IV."
+    },
+    {
+     "id": "korea",
+     "label": "Micron & Samsung",
+     "title": "Micron Survives, Korea Arrives",
+     "anchor": "#p4",
+     "explain": "Micron survived by cutting costs relentlessly with backing from potato billionaire Jack Simplot. In 1983 Samsung bet on memory with state support, as US firms turned to Korea against Japan.",
+     "example": "Samsung became the world’s biggest memory maker as Japan’s bubble burst in the early 1990s.",
+     "link": "Part IV."
+    },
+    {
+     "id": "gulf",
+     "label": "Gulf War & USSR",
+     "title": "Chips End the Cold War",
+     "anchor": "#p4",
+     "explain": "The KGB’s Directorate T stole Western technology until the “Farewell” leak exposed it. In the 1991 Gulf War, guided weapons proved the offset worked.",
+     "example": "Marshal Ogarkov warned of a coming “military-technical revolution”; the Soviet Union collapsed in December 1991.",
+     "link": "Part IV."
     }
    ]
   },
   {
-   "id": "ep4",
+   "id": "foundry",
    "label": [
-    "China’s Challenge and",
-    "the Chip Choke"
+    "TSMC &",
+    "Fabless"
    ],
-   "title": "Episode 4: China’s Challenge and the Chip Choke",
-   "chip": "Parts VII–VIII, Conclusion",
-   "anchor": "#episode-4",
+   "title": "TSMC and the Fabless World",
+   "chip": "Parts V–VI · Episode 3",
+   "anchor": "#p5",
    "side": "right",
-   "explain": "China poured money into chips to escape its dependence, and Huawei showed how far it had come, and what it still lacked.",
-   "example": "Watch Episode 4 (~15 min).",
-   "link": "Parts VII–VIII, Conclusion",
+   "explain": "The industry split into companies that design chips and companies that manufacture them, and Taiwan’s TSMC became the indispensable factory for everyone.",
+   "example": "Morris Chang, passed over at Texas Instruments, moved to Taiwan in 1985 and founded TSMC in 1987.",
+   "link": "Parts V–VI.",
    "children": [
     {
-     "id": "p7",
-     "label": "China’s Challenge",
-     "title": "Part VII: China’s Challenge",
-     "explain": "China poured money into chips to escape its dependence, and Huawei showed how far it had come, and what it still lacked.",
-     "example": "In April 2018 a US ban on selling parts to ZTE brought the Chinese telecom firm to a halt within weeks. The ban was lifted after a settlement, but the lesson stuck: without…",
-     "link": "Episode 4",
-     "anchor": "#p7"
+     "id": "tsmc",
+     "label": "TSMC Foundry Model",
+     "title": "The Foundry Model",
+     "anchor": "#p5",
+     "explain": "Invited by K.T. Li, Morris Chang founded TSMC as a pure foundry: it only makes chips designed by others, so customers never fear it will compete with them.",
+     "example": "Taiwan’s government and Philips invested, and returning engineers brought Silicon Valley know-how to Hsinchu.",
+     "link": "Part V."
     },
     {
-     "id": "p8",
-     "label": "The Chip Choke",
-     "title": "Part VIII: The Chip Choke",
-     "explain": "America turned the chip supply chain’s choke points into a weapon, and Taiwan sits at the centre of the risk.",
-     "example": "TSMC is a Taiwanese company, so how could Washington stop it making Huawei’s chips? Because nearly every fab uses American software and tools. A US licence rule, not a warship,…",
-     "link": "Episode 4",
-     "anchor": "#p8"
+     "id": "mead",
+     "label": "Design Splits Off",
+     "title": "Design Splits from Manufacturing",
+     "anchor": "#p5",
+     "explain": "Carver Mead and Lynn Conway showed that chip design could follow standard rules and software, separate from the fab, like an author sending a book to a printer.",
+     "example": "This opened the door to fabless firms that own no factory.",
+     "link": "Part V."
     },
     {
-     "id": "concl",
-     "label": "Conclusion",
-     "title": "Conclusion",
-     "explain": "Chips are the world’s most critical technology, and the fight over them is far from over.",
-     "example": "Chip War was published on 4 October 2022. On 7 October 2022 the US Commerce Department announced sweeping export controls on advanced chips and chipmaking tools for China. They…",
-     "link": "Episode 4",
-     "anchor": "#concl"
+     "id": "fabless",
+     "label": "Fabless Giants",
+     "title": "Fabless Giants",
+     "anchor": "#p6",
+     "explain": "Qualcomm, Nvidia and later Apple design chips and leave manufacturing to TSMC. More volume made TSMC better, and better attracted more volume.",
+     "example": "Jerry Sanders said “real men have fabs”; in 2009 AMD spun off its factories as GlobalFoundries.",
+     "link": "Part VI."
+    },
+    {
+     "id": "iphone",
+     "label": "Intel Misses iPhone",
+     "title": "Intel Misses the Phone",
+     "anchor": "#p6",
+     "explain": "Intel declined to make the original iPhone’s chip. Phones went to power-efficient Arm designs, made largely by TSMC and Samsung.",
+     "example": "CEO Paul Otellini later called it a mistake, a case of the innovator’s dilemma.",
+     "link": "Part VI."
+    },
+    {
+     "id": "edge",
+     "label": "Leading Edge Narrows",
+     "title": "The Leading Edge Narrows",
+     "anchor": "#p6",
+     "explain": "Each new generation costs more. In 2018 GlobalFoundries quit 7 nm, leaving TSMC, Samsung and Intel; then Intel’s manufacturing slipped and TSMC took the lead.",
+     "example": "Leading-edge manufacturing is now concentrated in Taiwan and South Korea.",
+     "link": "Part VI."
+    }
+   ]
+  },
+  {
+   "id": "litho",
+   "label": [
+    "ASML &",
+    "EUV"
+   ],
+   "title": "Lithography, ASML and EUV",
+   "chip": "Parts I, III, V · Choke points",
+   "anchor": "#p5",
+   "side": "right",
+   "explain": "Printing ever-smaller patterns with light is the hardest step in chipmaking, and one Dutch company became the only maker of the machines that print the most advanced chips.",
+   "example": "No leading-edge chip can be made without an ASML EUV tool.",
+   "link": "Parts I, III and V.",
+   "children": [
+    {
+     "id": "lathrop",
+     "label": "Printing with Light",
+     "title": "Photolithography: Lathrop’s Microscope",
+     "anchor": "#p1",
+     "explain": "Jay Lathrop turned a microscope upside down to print tiny patterns onto silicon with light. Printing with light is still how every advanced chip is made.",
+     "example": "Today’s machines do the same job with far more precise optics and shorter wavelengths.",
+     "link": "Part I."
+    },
+    {
+     "id": "nikon",
+     "label": "Nikon & Canon Lead",
+     "title": "Japan Takes Lithography",
+     "anchor": "#p3",
+     "explain": "In the 1980s Nikon and Canon overtook America’s GCA in lithography, moving a critical supply-chain step out of the United States.",
+     "example": "Once lost, America’s lead in lithography tools never came back.",
+     "link": "Part III."
+    },
+    {
+     "id": "asml",
+     "label": "ASML’s Rise",
+     "title": "The Lithography Wars: ASML",
+     "anchor": "#p5",
+     "explain": "ASML, founded in 1984 as a Philips joint venture, won the lithography wars by assembling the best parts from partners rather than making everything itself.",
+     "example": "ASML relies on Zeiss optics and, for EUV, the light source maker Cymer.",
+     "link": "Part V."
+    },
+    {
+     "id": "euv",
+     "label": "EUV Monopoly",
+     "title": "EUV: One Machine, One Maker",
+     "anchor": "#p5",
+     "explain": "EUV uses 13.5-nanometre light, made by lasers hitting tin droplets. ASML became the only maker of EUV machines, the key to 7 nm and below.",
+     "example": "ASML’s EUV tools helped TSMC race ahead of Intel.",
+     "link": "Part V."
+    },
+    {
+     "id": "euvban",
+     "label": "EUV Denied to China",
+     "title": "EUV Denied to China",
+     "anchor": "#p8",
+     "explain": "Because the most advanced chips need EUV, blocking the sale of EUV machines became one of the strongest choke points on China’s chip ambitions.",
+     "example": "The Dutch government did not license EUV sales to China.",
+     "link": "Part VIII."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "label": [
+    "China &",
+    "Chokepoints"
+   ],
+   "title": "China’s Challenge and the Chip Choke",
+   "chip": "Parts VII–VIII, Conclusion · Episode 4",
+   "anchor": "#p7",
+   "side": "right",
+   "explain": "China poured money into chips to escape its dependence, and America turned the supply chain’s choke points into a weapon, while Taiwan sits at the centre of the risk.",
+   "example": "The 2018 US ban on selling parts to ZTE brought the Chinese telecom firm to a halt within weeks.",
+   "link": "Parts VII–VIII and the Conclusion.",
+   "children": [
+    {
+     "id": "depend",
+     "label": "China’s Dependence",
+     "title": "China’s Chip Dependence",
+     "anchor": "#p7",
+     "explain": "China spends more importing chips each year than importing oil. Most advanced chips it uses are designed in the US and made in Taiwan or South Korea.",
+     "example": "The ZTE shock of 2018 showed Beijing how exposed Chinese firms were.",
+     "link": "Part VII."
+    },
+    {
+     "id": "bigfund",
+     "label": "Big Fund & SMIC",
+     "title": "The State Push: Big Fund, SMIC",
+     "anchor": "#p5",
+     "explain": "After Mao-era campaigns failed, Richard Chang founded SMIC in Shanghai in 2000 on TSMC’s model. Under Xi Jinping, the Big Fund (2014) and Made in China 2025 (2015) poured tens of billions into chips.",
+     "example": "SMIC grew but stayed years behind the leading edge.",
+     "link": "Parts V and VII."
+    },
+    {
+     "id": "huawei",
+     "label": "Huawei & HiSilicon",
+     "title": "Huawei",
+     "anchor": "#p7",
+     "explain": "Huawei became the world’s largest telecom equipment maker, and its HiSilicon arm designed Kirin phone chips, but TSMC made them. 5G made Huawei a security concern for Washington.",
+     "example": "Huawei shows both China’s design strength and its manufacturing gap.",
+     "link": "Part VII."
+    },
+    {
+     "id": "controls",
+     "label": "US Export Controls",
+     "title": "Choke Points and Export Controls",
+     "anchor": "#p8",
+     "explain": "Nearly every fab uses American software and tools, so US licence rules can reach foreign companies. America used Entity List bans and the 2020 foreign-made chip rule to cut Huawei off.",
+     "example": "A US licence rule, not a warship, stopped TSMC from making Huawei’s chips; SMIC joined the Entity List in December 2020.",
+     "link": "Part VIII."
+    },
+    {
+     "id": "taiwan",
+     "label": "Taiwan Strait Risk",
+     "title": "Taiwan in the Middle",
+     "anchor": "#p8",
+     "explain": "Some call TSMC Taiwan’s “silicon shield”. Miller doubts it is a guarantee: a blockade or conflict could halt leading-edge supply, with damage he suggests could run to trillions.",
+     "example": "Leading-edge fabs cannot be rebuilt quickly elsewhere.",
+     "link": "Part VIII."
+    },
+    {
+     "id": "chips",
+     "label": "Shortages & CHIPS Act",
+     "title": "Shortages, Subsidies and Three Lessons",
+     "anchor": "#p8",
+     "explain": "Pandemic demand swings jammed supply in 2020–21 and car plants stood idle, prompting subsidies such as the US CHIPS and Science Act (August 2022). Miller’s lessons: state and market together, specialisation creates choke points, and no lead is permanent.",
+     "example": "TSMC and Samsung announced US fabs; three days after the book came out, sweeping US export controls followed on 7 October 2022.",
+     "link": "Part VIII and Conclusion."
     }
    ]
   }
