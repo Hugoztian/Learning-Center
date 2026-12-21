@@ -1,0 +1,124 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Model-picker ladder for The Great Mental Models, Vol. 1 (data-viz=ladder).",
+ "ladder": {
+  "title": "Which model first? Everyday payoff ladder",
+  "anchor": "#learning-guide",
+  "hint": "Hover (or tap) a bar for what it means and an example. Longer bar = more everyday payoff.",
+  "groups": [
+   {
+    "id": "see",
+    "label": "See reality clearly",
+    "color": 0
+   },
+   {
+    "id": "ahead",
+    "label": "Look ahead",
+    "color": 3
+   },
+   {
+    "id": "cut",
+    "label": "Cut through confusion",
+    "color": 1
+   }
+  ],
+  "items": [
+   {
+    "label": "Ask “and then what?”",
+    "score": 95,
+    "group": "ahead",
+    "anchor": "#ch5",
+    "explain": "Second-order thinking catches the side effects that make good-looking decisions go wrong.",
+    "example": "A per-sale bonus → pushy selling → returns and lost trust."
+   },
+   {
+    "label": "Invert: what guarantees failure?",
+    "score": 93,
+    "group": "cut",
+    "anchor": "#ch7",
+    "explain": "Avoiding big mistakes is easier than finding brilliance.",
+    "example": "Before a launch: list the reasons it could fail, and fix them."
+   },
+   {
+    "label": "Is this inside my circle?",
+    "score": 90,
+    "group": "see",
+    "anchor": "#ch2",
+    "explain": "Confidence feels the same outside your circle. Check before deciding.",
+    "example": "A tip on a biotech stock from a friend in tech."
+   },
+   {
+    "label": "Assume a mistake, not malice",
+    "score": 88,
+    "group": "cut",
+    "anchor": "#ch9",
+    "explain": "Hanlon’s razor keeps relationships intact and points to the real (fixable) cause.",
+    "example": "An unanswered email usually means overload."
+   },
+   {
+    "label": "Start from the base rate",
+    "score": 86,
+    "group": "ahead",
+    "anchor": "#ch6",
+    "explain": "Bayesian thinking: begin with how things usually turn out, then update.",
+    "example": "Most new restaurants close within a few years."
+   },
+   {
+    "label": "What does this map leave out?",
+    "score": 84,
+    "group": "see",
+    "anchor": "#ch1",
+    "explain": "Every model, metric and report is a reduction of reality.",
+    "example": "An all-green dashboard while customers complain."
+   },
+   {
+    "label": "Avoid bets that could wipe you out",
+    "score": 82,
+    "group": "ahead",
+    "anchor": "#ch6",
+    "explain": "Fat tails: rare extremes come eventually. Survive them.",
+    "example": "No leverage that only works if markets never fall."
+   },
+   {
+    "label": "Simplest explanation first",
+    "score": 78,
+    "group": "cut",
+    "anchor": "#ch8",
+    "explain": "Occam’s razor saves time: test the cheap, common cause first.",
+    "example": "Check the charging cable before replacing the battery."
+   },
+   {
+    "label": "Ask five whys",
+    "score": 75,
+    "group": "see",
+    "anchor": "#ch3",
+    "explain": "Reach a root cause you can act on, not a symptom.",
+    "example": "Late report → late export → old schedule. Move the export."
+   },
+   {
+    "label": "What would prove me wrong?",
+    "score": 72,
+    "group": "see",
+    "anchor": "#ch2",
+    "explain": "Falsifiability keeps beliefs and trends honest.",
+    "example": "“Prices always recover” — what would make me doubt it?"
+   },
+   {
+    "label": "Run it in your head first",
+    "score": 68,
+    "group": "ahead",
+    "anchor": "#ch4",
+    "explain": "Thought experiments test choices cheaply.",
+    "example": "Imagine a rainy Monday commute before taking the flat."
+   },
+   {
+    "label": "Necessary or sufficient?",
+    "score": 64,
+    "group": "ahead",
+    "anchor": "#ch4",
+    "explain": "Don’t copy winners’ habits and expect their results.",
+    "example": "Waking at 5 am won’t make you a founder."
+   }
+  ]
+ }
+}

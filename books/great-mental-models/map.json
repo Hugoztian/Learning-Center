@@ -1,0 +1,217 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "The Great Mental Models, Vol. 1 knowledge map for assets/viz.js. Four pillars = introduction + three jobs of thinking; each concept node jumps to its own chapter.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Great Mental",
+   "Models"
+  ],
+  "title": "The Great Mental Models, Volume 1",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "Nine general thinking tools and three supporting ideas, collected so you can see reality clearly, look ahead and cut through confusion.",
+  "example": "“All models are wrong, but some are useful.” — George Box"
+ },
+ "pillars": [
+  {
+   "id": "p1",
+   "label": [
+    "Acquiring",
+    "Wisdom"
+   ],
+   "title": "Acquiring Wisdom",
+   "chip": "Introduction",
+   "anchor": "#intro",
+   "side": "left",
+   "explain": "A mental model is a simplified picture of how something works. A latticework of many models beats one hammer.",
+   "example": "Supply and demand, natural selection, “a chain is only as strong as its weakest link.”",
+   "link": "Why models matter.",
+   "children": [
+    {
+     "id": "latt",
+     "label": "Latticework",
+     "title": "Latticework",
+     "explain": "Models from many disciplines hung together, so facts make sense and you can see a problem from several angles.",
+     "example": "An engineer, a salesperson and an accountant each see a different part of a product failure.",
+     "link": "Munger’s big idea.",
+     "anchor": "#intro"
+    },
+    {
+     "id": "blind",
+     "label": "Blind Spots",
+     "title": "Blind Spots",
+     "explain": "Specialty lenses, ego and distance from consequences stop us seeing reality.",
+     "example": "A manager who moves on before a policy’s effects arrive never learns from it.",
+     "link": "What gets in the way.",
+     "anchor": "#intro"
+    },
+    {
+     "id": "usetools",
+     "label": "Use the Tools",
+     "title": "Use the Tools",
+     "explain": "Models only help if practised until reaching for them becomes a habit.",
+     "example": "Pick one model a week and apply it to a daily choice.",
+     "link": "Practise, don’t collect.",
+     "anchor": "#intro"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "label": [
+    "See Reality",
+    "Clearly"
+   ],
+   "title": "See Reality Clearly",
+   "chip": "Models 1–3",
+   "anchor": "#ch1",
+   "side": "left",
+   "explain": "Understand the world as it is: check your maps, know your limits and dig down to what’s actually true.",
+   "example": "A subway map, a small-town lifer and the ulcer bacterium.",
+   "link": "Seeing clearly.",
+   "children": [
+    {
+     "id": "map",
+     "label": "Map ≠ Territory",
+     "title": "Map ≠ Territory",
+     "explain": "Models are reductions of reality; trust the ground when they disagree, and consider who drew the map.",
+     "example": "Your GPS says turn into a road that is closed. Believe the road.",
+     "link": "Model 1.",
+     "anchor": "#ch1"
+    },
+    {
+     "id": "circle",
+     "label": "Circle of Competence",
+     "title": "Circle of Competence",
+     "explain": "Know what you know and where your knowledge ends; confidence feels the same either side of the edge.",
+     "example": "Buffett only invests in businesses he can understand.",
+     "link": "Model 2.",
+     "anchor": "#ch2"
+    },
+    {
+     "id": "falsi",
+     "label": "Falsifiability",
+     "title": "Falsifiability",
+     "explain": "Popper: a claim is only scientific if something could prove it false. Trends aren’t laws.",
+     "example": "One black swan disproves “all swans are white”.",
+     "link": "Supporting idea.",
+     "anchor": "#ch2"
+    },
+    {
+     "id": "first",
+     "label": "First Principles",
+     "title": "First Principles",
+     "explain": "Break problems down to known truths and rebuild; use Socratic questioning and the Five Whys.",
+     "example": "Marshall and Warren traced ulcers to a bacterium, not stress.",
+     "link": "Model 3.",
+     "anchor": "#ch3"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "label": [
+    "Look",
+    "Ahead"
+   ],
+   "title": "Look Ahead",
+   "chip": "Models 4–6",
+   "anchor": "#ch4",
+   "side": "right",
+   "explain": "Explore the future before it arrives: test ideas in your head, trace consequences and think in odds.",
+   "example": "Einstein’s light beam, antibiotics on farms, fat-tailed crashes.",
+   "link": "Looking ahead.",
+   "children": [
+    {
+     "id": "thought",
+     "label": "Thought Experiment",
+     "title": "Thought Experiment",
+     "explain": "A laboratory in the imagination for what you can’t test for real.",
+     "example": "Rawls’s veil of ignorance: design rules without knowing who you’ll be.",
+     "link": "Model 4.",
+     "anchor": "#ch4"
+    },
+    {
+     "id": "necsuf",
+     "label": "Necessary vs. Sufficient",
+     "title": "Necessary vs. Sufficient",
+     "explain": "What’s required isn’t always enough; copying winners copies necessary conditions.",
+     "example": "Oxygen is necessary for fire but not sufficient.",
+     "link": "Supporting idea.",
+     "anchor": "#ch4"
+    },
+    {
+     "id": "second",
+     "label": "Second-Order",
+     "title": "Second-Order",
+     "explain": "Ask “and then what?” You can never do merely one thing.",
+     "example": "A rat bounty that leads people to breed rats.",
+     "link": "Model 5.",
+     "anchor": "#ch5"
+    },
+    {
+     "id": "prob",
+     "label": "Probabilistic",
+     "title": "Probabilistic",
+     "explain": "Think in odds; update Bayesian-style; respect fat tails and asymmetries.",
+     "example": "Keep an emergency fund even when nothing seems wrong.",
+     "link": "Model 6.",
+     "anchor": "#ch6"
+    },
+    {
+     "id": "corr",
+     "label": "Causation ≠ Correlation",
+     "title": "Causation ≠ Correlation",
+     "explain": "Things moving together may share a third cause, or regress to the mean.",
+     "example": "Ice cream and drownings both rise in summer.",
+     "link": "Supporting idea.",
+     "anchor": "#ch6"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "label": [
+    "Cut Through",
+    "Confusion"
+   ],
+   "title": "Cut Through Confusion",
+   "chip": "Models 7–9",
+   "anchor": "#ch7",
+   "side": "right",
+   "explain": "Simplify hard problems: flip them, start with the simplest explanation and don’t assume malice.",
+   "example": "Jacobi’s “invert, always invert” and Arkhipov in 1962.",
+   "link": "Cutting through.",
+   "children": [
+    {
+     "id": "invert",
+     "label": "Inversion",
+     "title": "Inversion",
+     "explain": "Ask what would guarantee failure and avoid it; remove restraining forces (Lewin).",
+     "example": "“What ruins holidays?” before “How do I have a great one?”",
+     "link": "Model 7.",
+     "anchor": "#ch7"
+    },
+    {
+     "id": "occam",
+     "label": "Occam’s Razor",
+     "title": "Occam’s Razor",
+     "explain": "Prefer the explanation with the fewest assumptions — as a starting point.",
+     "example": "Hoofbeats? Think horses, not zebras.",
+     "link": "Model 8.",
+     "anchor": "#ch8"
+    },
+    {
+     "id": "hanlon",
+     "label": "Hanlon’s Razor",
+     "title": "Hanlon’s Razor",
+     "explain": "Don’t attribute to malice what a mistake explains.",
+     "example": "A colleague missed your email because they’re overloaded.",
+     "link": "Model 9.",
+     "anchor": "#ch9"
+    }
+   ]
+  }
+ ]
+}
