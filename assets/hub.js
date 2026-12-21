@@ -67,7 +67,7 @@
     // Live video status: a book's video/status.json overrides the JSON flag once the MP4 is dropped in.
     var statusChecks = books.map(function(b){
       if(!b.href || !b.video) return Promise.resolve(); /* guide-only books have no video/status.json */
-      return fetch(b.href+'video/status.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(s){
+      return fetch(b.href+(b.videoStatus||'video/status.json'),{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(s){
         if(s && typeof s.ready==='boolean'){ b.video=b.video||{}; b.video.status = s.ready ? 'ready' : (b.video.status||'production'); }
       }).catch(function(){});
     });

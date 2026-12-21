@@ -9164,24 +9164,92 @@
     },
     {
       "number": 315,
-      "slug": "shelf-the-intelligent-investor-13f6da052b",
+      "slug": "intelligent-investor",
       "title": "The Intelligent Investor",
       "author": "Benjamin Graham",
       "dateRead": "2015-01-28",
       "categories": [
         "investing"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "status": "available",
+      "shelfOnly": false,
+      "guideStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "length": "4 eps · 37:21",
+        "episodes": 4
       },
-      "mapStatus": "coming-soon",
+      "mapStatus": "ready",
       "datePublished": "1949",
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1409602421i/106835.jpg",
       "pageCount": 623,
-      "description": "Benjamin Graham distinguishes investment from speculation and explains why price discipline, a margin of safety, and control of one's own reactions matter when markets rise or fall."
+      "description": "Benjamin Graham distinguishes investment from speculation and explains why price discipline, a margin of safety, and control of one's own reactions matter when markets rise or fall.",
+      "subtitle": "The Definitive Book on Value Investing",
+      "href": "books/intelligent-investor/",
+      "cover": "books/intelligent-investor/cover.jpg",
+      "coverStyle": "teal",
+      "map": "books/intelligent-investor/#knowledge-map",
+      "mapLabel": "Knowledge Map",
+      "chapters": 20,
+      "chaptersLabel": "20 chapters · 4 parts",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Investor, Speculator and Mr. Market",
+          "parts": "Buffett’s Preface, Introduction, Chapters 1–3, Chapter 8",
+          "ready": true,
+          "duration": "9:58"
+        },
+        {
+          "num": 2,
+          "title": "The Defensive Investor",
+          "parts": "Chapters 4, 5, 9, 10, 14",
+          "ready": true,
+          "duration": "9:40"
+        },
+        {
+          "num": 3,
+          "title": "The Enterprising Investor",
+          "parts": "Chapters 6, 7, 11, 12, 13, 15, 16",
+          "ready": true,
+          "duration": "8:45"
+        },
+        {
+          "num": 4,
+          "title": "Case Histories and the Margin of Safety",
+          "parts": "Chapters 17–20, Postscript, Buffett’s appendix",
+          "ready": true,
+          "duration": "8:58"
+        }
+      ],
+      "episodeCount": 4,
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Episode 1 · Investor, Speculator and Mr. Market",
+          "hook": "He sets the price; you decide whether to deal.",
+          "anchor": "#part1"
+        },
+        {
+          "n": 2,
+          "label": "Episode 2 · The Defensive Investor",
+          "hook": "Never below a quarter, never above three quarters.",
+          "anchor": "#part2"
+        },
+        {
+          "n": 3,
+          "label": "Episode 3 · The Enterprising Investor",
+          "hook": "More work, not more risk.",
+          "anchor": "#part3"
+        },
+        {
+          "n": 4,
+          "label": "Episode 4 · Case Histories and the Margin of Safety",
+          "hook": "Pay a dollar’s worth for sixty cents, not a dollar.",
+          "anchor": "#part4"
+        }
+      ],
+      "videoStatus": "videos/status.json"
     },
     {
       "number": 316,
