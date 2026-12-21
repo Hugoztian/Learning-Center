@@ -1,0 +1,766 @@
+WEBVTT
+
+00:00.083 --> 00:05.309
+In 1931, an engineering draughtsman named Harry Beck had a problem.
+
+00:05.309 --> 00:07.833
+The map of the London Underground was a mess.
+
+00:07.833 --> 00:12.250
+Central stations were crushed together, outer lines trailed off the page,
+
+00:12.250 --> 00:15.630
+and passengers struggled to see where to change trains.
+
+00:15.630 --> 00:18.261
+Beck's fix sounded almost reckless.
+
+00:18.261 --> 00:20.404
+He threw away real geography.
+
+00:20.404 --> 00:25.285
+He drew every line straight, turned every bend into a neat angle,
+
+00:25.285 --> 00:30.096
+and spaced the stations evenly, as if London were laid out on graph paper.
+
+00:30.529 --> 00:32.041
+London looks nothing like that.
+
+00:32.041 --> 00:36.065
+Some stations that look far apart on Beck's map are a short walk from each other.
+
+00:36.065 --> 00:41.886
+Yet when it was printed in 1933, passengers loved it, and versions of it are still used today.
+
+00:41.886 --> 00:45.017
+Beck's map worked because it was wrong in the right ways.
+
+00:45.017 --> 00:49.957
+It left out almost everything about London and kept the one thing a passenger needs:
+
+00:49.957 --> 00:52.549
+the order of the stops and where the lines connect.
+
+00:52.995 --> 00:57.257
+That idea, a useful picture that is not reality itself,
+
+00:57.257 --> 01:00.745
+sits at the heart of today's book: The Great Mental Models,
+
+01:00.745 --> 01:06.352
+Volume 1: General Thinking Concepts, by Shane Parrish and Rhiannon Beaubien.
+
+01:06.352 --> 01:12.340
+Parrish founded Farnam Street, a website and newsletter about clear thinking and better decisions.
+
+01:12.340 --> 01:18.685
+This first volume, published in 2019, collects nine general thinking tools that work almost anywhere,
+
+01:18.685 --> 01:23.284
+at work, at home, with money, in science and in politics.
+
+01:23.729 --> 01:27.705
+In this one episode we'll cover the whole book in four steps.
+
+01:27.705 --> 01:31.193
+First, what a mental model is and why it matters.
+
+01:31.193 --> 01:37.062
+Second, three tools for seeing reality clearly: the map is not the territory,
+
+01:37.062 --> 01:39.979
+the circle of competence, and first principles.
+
+01:39.979 --> 01:43.598
+Third, three tools for looking ahead: thought experiments,
+
+01:43.598 --> 01:46.431
+second-order thinking and probabilistic thinking.
+
+01:46.431 --> 01:49.895
+And fourth, three tools for cutting through confusion:
+
+01:49.895 --> 01:53.384
+inversion, Occam's razor and Hanlon's razor.
+
+01:53.384 --> 01:57.618
+Along the way, we'll pick up the book's three short "supporting ideas".
+
+01:58.063 --> 01:59.372
+So what is a mental model?
+
+01:59.372 --> 02:03.777
+The book's answer is simple: a representation of how something works.
+
+02:03.777 --> 02:08.884
+We can't hold every detail of the world in our heads, so we use simplified pictures.
+
+02:08.884 --> 02:11.527
+Supply and demand is a mental model.
+
+02:11.527 --> 02:17.765
+So is natural selection, or the idea that a chain is only as strong as its weakest link.
+
+02:17.765 --> 02:23.552
+Each one squeezes a lot of reality into something you can carry around and use.
+
+02:23.997 --> 02:30.092
+The inspiration for the project is Charlie Munger, Warren Buffett's long-time partner at Berkshire Hathaway.
+
+02:30.092 --> 02:34.211
+Munger argued that isolated facts don't add up to understanding.
+
+02:34.211 --> 02:37.794
+You need a "latticework" of models from many disciplines,
+
+02:37.794 --> 02:39.568
+so the facts hang together.
+
+02:39.568 --> 02:43.663
+With only one or two models, you'll bend reality until it fits them.
+
+02:43.663 --> 02:48.406
+As the old saying goes, to a man with a hammer, everything looks like a nail.
+
+02:48.851 --> 02:50.684
+The authors make a sharp point here.
+
+02:50.684 --> 02:53.625
+Better thinking isn't mainly about being clever.
+
+02:53.625 --> 02:58.482
+It's about seeing reality accurately, and the main obstacles are blind spots.
+
+02:58.482 --> 03:02.482
+We see the world through the narrow lens of our own job or training.
+
+03:02.482 --> 03:06.720
+We protect our ego, so we defend our views instead of testing them.
+
+03:06.720 --> 03:09.970
+And we are often far from the consequences of our decisions,
+
+03:09.970 --> 03:12.875
+so we never get the feedback that would show us we were wrong.
+
+03:12.875 --> 03:15.386
+Mental models are tools for fixing that.
+
+03:15.386 --> 03:19.125
+And like any tools, they're useless if they stay in the box.
+
+03:19.125 --> 03:21.172
+The goal isn't to memorise a list.
+
+03:21.172 --> 03:25.020
+It's to practise until reaching for the right model becomes a habit.
+
+03:25.465 --> 03:30.310
+The phrase "the map is not the territory" comes from Alfred Korzybski,
+
+03:30.310 --> 03:34.358
+a Polish-American scholar, who used it in a paper in 1931,
+
+03:34.358 --> 03:36.715
+the same year Beck drew his map.
+
+03:36.715 --> 03:40.822
+His point: our words, theories and models are not reality.
+
+03:40.822 --> 03:41.917
+They are maps of it.
+
+03:41.917 --> 03:43.870
+A map is always a reduction.
+
+03:43.870 --> 03:49.154
+If it included every detail, it would be as big as the territory and no use at all.
+
+03:49.599 --> 03:54.265
+That reduction is what makes maps useful, and also what makes them dangerous,
+
+03:54.265 --> 03:56.873
+because the things a map leaves out can matter.
+
+03:56.873 --> 03:59.075
+The book draws out three lessons.
+
+03:59.075 --> 04:04.194
+First, reality is the ultimate update: when the map and the ground disagree,
+
+04:04.194 --> 04:05.432
+trust the ground.
+
+04:05.432 --> 04:09.587
+Second, consider the cartographer: every map was made by someone,
+
+04:09.587 --> 04:11.563
+at some time, for some purpose.
+
+04:11.563 --> 04:14.206
+Third, maps can change territories.
+
+04:14.206 --> 04:17.777
+Once people act on a map, the world can start bending to match it,
+
+04:17.777 --> 04:19.264
+sometimes for the worse.
+
+04:19.697 --> 04:21.852
+Even our best maps have edges.
+
+04:21.852 --> 04:28.471
+For more than two centuries, Newton's laws described motion so well that they seemed to be the territory.
+
+04:28.471 --> 04:33.923
+Then, at very high speeds and in very strong gravity, the predictions drifted,
+
+04:33.923 --> 04:36.828
+and Einstein's relativity gave a better map.
+
+04:36.828 --> 04:39.697
+Newton's map still works within its range.
+
+04:39.697 --> 04:41.768
+Engineers use it every day.
+
+04:41.768 --> 04:45.935
+But it has limits, and we only found them when reality pushed back.
+
+04:45.935 --> 04:49.042
+As the statistician George Box put it, all models are wrong,
+
+04:49.042 --> 04:50.310
+but some are useful.
+
+04:50.755 --> 04:53.767
+The second model also comes from Berkshire Hathaway.
+
+04:53.767 --> 04:58.790
+Warren Buffett has long told investors that you don't need to understand every company,
+
+04:58.790 --> 05:01.731
+only the ones inside your circle of competence.
+
+05:01.731 --> 05:06.236
+The size of the circle matters far less than knowing where its edge is.
+
+05:06.669 --> 05:11.014
+Picture two people in a small town: a newcomer who arrived last week,
+
+05:11.014 --> 05:13.383
+and someone who has lived there for decades.
+
+05:13.383 --> 05:18.264
+The newcomer can learn the main streets in a few days and may even feel confident.
+
+05:18.264 --> 05:22.086
+But the long-time resident knows which road floods in spring,
+
+05:22.086 --> 05:26.943
+which neighbours have feuded for years, and why every café on the corner closes.
+
+05:26.943 --> 05:30.716
+That knowledge came slowly, from years of feedback.
+
+05:30.716 --> 05:32.865
+That's a real circle of competence.
+
+05:33.311 --> 05:37.918
+The danger is that confidence feels the same on both sides of the edge.
+
+05:37.918 --> 05:45.025
+The book takes us to Mount Everest, where climbers with money and enthusiasm but limited high-altitude experience
+
+05:45.025 --> 05:50.299
+can overestimate what they know about weather, their bodies and the logistics of the climb.
+
+05:50.299 --> 05:53.040
+The mountain doesn't care how confident you feel.
+
+05:53.485 --> 05:57.485
+To build and keep a circle, the book suggests three habits:
+
+05:57.485 --> 06:03.592
+keep learning, because circles shrink if you stop; keep an honest record of your decisions and their results,
+
+06:03.592 --> 06:08.699
+so memory can't rewrite history; and ask for feedback from people who will tell you the truth.
+
+06:08.699 --> 06:12.211
+And when you must step outside your circle, learn the basics,
+
+06:12.211 --> 06:17.053
+talk to people who are inside it, and lean on general models like the ones in this book.
+
+06:17.499 --> 06:21.332
+The first supporting idea comes from the philosopher Karl Popper.
+
+06:21.332 --> 06:26.487
+A claim is scientific only if it could, in principle, be proven false.
+
+06:26.487 --> 06:30.142
+"All swans are white" can never be proven by counting white swans,
+
+06:30.142 --> 06:34.784
+but one black swan proves it wrong, and that's what makes it a real claim.
+
+06:34.784 --> 06:38.606
+A theory that explains every possible outcome tells you nothing.
+
+06:38.606 --> 06:43.999
+The book applies this to trends: a pattern in the past is not a law of nature.
+
+06:43.999 --> 06:48.058
+To use it well, ask what observation would show that the trend has broken.
+
+06:48.058 --> 06:51.291
+If you can't name one, you have a story, not a theory.
+
+06:51.725 --> 06:56.582
+A first principle is a basic truth that can't be deduced from anything simpler.
+
+06:56.582 --> 07:00.653
+Aristotle described it as the first basis from which a thing is known.
+
+07:00.653 --> 07:06.046
+First principles thinking means breaking a problem down until you reach what you know is true,
+
+07:06.046 --> 07:11.201
+then building back up from there, instead of reasoning from habit or by copying what others do.
+
+07:11.682 --> 07:16.825
+For decades, doctors were sure that stomach ulcers came from stress and too much acid.
+
+07:16.825 --> 07:22.028
+In Perth, Australia, Barry Marshall and Robin Warren went back to what they could actually observe,
+
+07:22.028 --> 07:26.337
+and kept finding the same bacterium, now called Helicobacter pylori,
+
+07:26.337 --> 07:27.718
+in patients' stomachs.
+
+07:27.718 --> 07:35.087
+Struggling to convince anyone, Marshall drank a culture of it in 1984 and soon fell ill with stomach inflammation.
+
+07:35.087 --> 07:41.504
+In 2005 the pair won the Nobel Prize, and many ulcers are now cured with antibiotics.
+
+07:41.504 --> 07:47.264
+A belief everyone shares is still an assumption until someone checks it against the bedrock.
+
+07:47.709 --> 07:49.733
+The book gives two ways to dig.
+
+07:49.733 --> 07:52.780
+Socratic questioning: why do I think this?
+
+07:52.780 --> 07:54.006
+How do I know it's true?
+
+07:54.006 --> 07:55.899
+What would someone who disagrees say?
+
+07:55.899 --> 07:56.923
+What if I'm wrong?
+
+07:56.923 --> 08:01.780
+And the Five Whys, associated with Toyota: ask why something happened,
+
+08:01.780 --> 08:06.602
+then why that happened, about five times, until you reach a cause you can act on.
+
+08:06.602 --> 08:09.526
+Both separate what you know from what you've merely assumed.
+
+08:09.971 --> 08:14.971
+A thought experiment is a device of the imagination for investigating how things work.
+
+08:14.971 --> 08:19.149
+You set up a situation in your head, run it, and see what follows.
+
+08:19.149 --> 08:25.185
+It lets you explore things that are too expensive, too dangerous or simply impossible to test for real.
+
+08:25.185 --> 08:31.566
+As a teenager, Albert Einstein imagined chasing a beam of light and riding alongside it.
+
+08:31.566 --> 08:35.820
+That question fed into his work on relativity, with no laboratory needed.
+
+08:36.265 --> 08:38.372
+You can use the same trick every day.
+
+08:38.372 --> 08:41.146
+Ask what would have happened if a key event had gone differently,
+
+08:41.146 --> 08:43.300
+to see which causes really mattered.
+
+08:43.300 --> 08:47.193
+Ask what you'd do if money were no object, to see what you actually value.
+
+08:47.193 --> 08:53.622
+Or, like the philosopher John Rawls, design the rules of a society from behind a "veil of ignorance",
+
+08:53.622 --> 08:56.574
+not knowing whether you'll be born rich or poor.
+
+08:56.574 --> 09:00.626
+Because you can't rig the game for yourself, you're pushed towards fairness.
+
+09:01.071 --> 09:05.702
+The second supporting idea is the gap between necessary and sufficient.
+
+09:05.702 --> 09:09.606
+A necessary condition must be present for something to happen.
+
+09:09.606 --> 09:11.714
+A sufficient condition guarantees it.
+
+09:11.714 --> 09:17.261
+Oxygen is necessary for fire, but not sufficient: you also need fuel and heat.
+
+09:17.261 --> 09:20.666
+When we study winners and copy their hard work and talent,
+
+09:20.666 --> 09:24.880
+we're often copying necessary conditions and assuming they're sufficient.
+
+09:24.880 --> 09:27.976
+Many people do everything right and still don't get the result,
+
+09:27.976 --> 09:30.321
+because luck and timing matter too.
+
+09:30.321 --> 09:34.384
+The gap between "required" and "enough" is where risk lives.
+
+09:34.829 --> 09:38.769
+Almost anyone can see the immediate result of a decision.
+
+09:38.769 --> 09:40.245
+That's first-order thinking.
+
+09:40.245 --> 09:44.412
+Second-order thinking asks what happens next, and after that.
+
+09:44.412 --> 09:47.650
+The ecologist Garrett Hardin summed it up in one question:
+
+09:47.650 --> 09:52.950
+"And then what?" And he liked a rule from ecology: you can never do merely one thing.
+
+09:53.395 --> 09:55.311
+Take antibiotics on farms.
+
+09:55.311 --> 09:59.561
+Giving them to livestock keeps animals healthy and helps them grow faster.
+
+09:59.561 --> 10:01.335
+That's the first-order effect.
+
+10:01.335 --> 10:06.728
+The second-order effect is that bacteria exposed again and again evolve resistance,
+
+10:06.728 --> 10:11.561
+and some of those resistant bacteria reach people, making infections harder to treat.
+
+10:11.561 --> 10:15.524
+A choice that looked efficient now creates a bigger problem later.
+
+10:15.969 --> 10:19.064
+Second-order thinking also wins arguments.
+
+10:19.064 --> 10:24.124
+When Mary Wollstonecraft argued in the eighteenth century that women should be educated,
+
+10:24.124 --> 10:25.981
+she didn't stop at fairness.
+
+10:25.981 --> 10:29.540
+She showed the knock-on effects for families and society as a whole.
+
+10:29.540 --> 10:31.612
+The caution is not to freeze.
+
+10:31.612 --> 10:34.243
+You can't trace every consequence forever.
+
+10:34.243 --> 10:39.266
+Think a step or two beyond the obvious, especially for decisions that are hard to undo,
+
+10:39.266 --> 10:40.186
+then act.
+
+10:40.631 --> 10:46.274
+The future is uncertain, so the book asks us to think in odds rather than certainties.
+
+10:46.274 --> 10:50.571
+Probabilistic thinking means estimating how likely different outcomes are,
+
+10:50.571 --> 10:52.762
+then deciding with those odds in mind.
+
+10:52.762 --> 10:54.720
+It has three key pieces.
+
+10:55.189 --> 10:58.974
+First, Bayesian thinking, named after Thomas Bayes.
+
+10:58.974 --> 11:02.617
+When new information arrives, don't throw away what you already knew.
+
+11:02.617 --> 11:08.212
+Start from the base rate, the prior, and update it in proportion to how strong the new evidence is.
+
+11:08.212 --> 11:13.790
+A scary headline about rising crime matters less once you know crime has fallen for decades.
+
+11:14.235 --> 11:16.092
+Second, fat tails.
+
+11:16.092 --> 11:19.937
+In some areas, like human height, extremes are rare and mild.
+
+11:19.937 --> 11:26.449
+In others, like wealth, wars or market crashes, extreme events are far more common than a normal bell curve
+
+11:26.449 --> 11:27.520
+suggests.
+
+11:27.520 --> 11:33.092
+You can't predict them, but you can prepare, by building in slack and avoiding bets that could wipe you out.
+
+11:33.092 --> 11:39.699
+Third, asymmetries: we tend to be overconfident, so our estimates are wrong more often in one direction than the
+
+11:39.699 --> 11:40.461
+other.
+
+11:40.461 --> 11:42.028
+Leave a margin of safety.
+
+11:42.461 --> 11:46.639
+And here sits the third supporting idea: causation versus correlation.
+
+11:46.639 --> 11:50.401
+Two things moving together doesn't mean one causes the other.
+
+11:50.401 --> 11:53.735
+A third factor may drive both, or it may be chance.
+
+11:53.735 --> 11:55.675
+Watch for regression to the mean, too.
+
+11:55.675 --> 11:59.199
+An extreme result is often followed by a more ordinary one,
+
+11:59.199 --> 12:04.580
+whatever you do in between, so a "cure" tried at someone's worst moment can look like it worked when they would have
+
+12:04.580 --> 12:05.946
+improved anyway.
+
+12:06.391 --> 12:09.796
+The nineteenth-century mathematician Carl Jacobi had a motto:
+
+12:09.796 --> 12:14.593
+"Invert, always invert." Many hard problems get easier if you flip them.
+
+12:14.593 --> 12:18.581
+Instead of asking how to succeed, ask what would guarantee failure,
+
+12:18.581 --> 12:19.676
+and avoid that.
+
+12:19.676 --> 12:24.141
+Charlie Munger liked to joke that all he wanted to know was where he was going to die,
+
+12:24.141 --> 12:25.592
+so he'd never go there.
+
+12:26.037 --> 12:31.013
+The book also uses the psychologist Kurt Lewin's force field analysis.
+
+12:31.013 --> 12:35.834
+For any goal, list the forces pushing you towards it and the forces holding you back.
+
+12:35.834 --> 12:37.453
+Most people only push harder.
+
+12:37.453 --> 12:40.656
+Inversion says: remove the obstacles instead.
+
+12:40.656 --> 12:44.251
+If you want a team to share ideas, don't just reward ideas.
+
+12:44.251 --> 12:47.025
+Ask what makes speaking up risky, and fix that.
+
+12:47.025 --> 12:51.287
+Avoiding stupidity is often easier, and more reliable,
+
+12:51.287 --> 12:52.942
+than seeking brilliance.
+
+12:53.387 --> 12:56.411
+Named after the fourteenth-century friar William of Ockham,
+
+12:56.411 --> 13:00.149
+Occam's razor says that when you have competing explanations,
+
+13:00.149 --> 13:04.399
+prefer the simpler one, the one that needs the fewest assumptions.
+
+13:04.399 --> 13:06.994
+Doctors learn a version of it: when you hear hoofbeats,
+
+13:06.994 --> 13:09.553
+think horses, not zebras.
+
+13:09.553 --> 13:16.077
+Simple explanations are more likely to be true, because every extra assumption is another chance to be wrong,
+
+13:16.077 --> 13:17.604
+and they're easier to test.
+
+13:18.049 --> 13:19.715
+But simpler isn't always right.
+
+13:19.715 --> 13:24.477
+Sometimes reality really is complicated, and the razor is a starting point,
+
+13:24.477 --> 13:25.573
+not a verdict.
+
+13:25.573 --> 13:29.522
+Use it to decide where to look first, then let the evidence decide.
+
+13:29.979 --> 13:35.788
+The last tool says: never attribute to malice what can be adequately explained by stupidity,
+
+13:35.788 --> 13:39.919
+or more kindly, by mistakes, misunderstandings and chance.
+
+13:39.919 --> 13:45.145
+When a colleague misses your email, it's far more likely they're overloaded than plotting against you.
+
+13:45.145 --> 13:51.616
+Assuming malice makes us defensive, paranoid and slow, and it makes us miss the real cause.
+
+13:52.061 --> 13:54.346
+The book gives a dramatic example.
+
+13:54.346 --> 13:58.406
+In October 1962, at the height of the Cuban Missile Crisis,
+
+13:58.406 --> 14:03.216
+American ships dropped practice depth charges to force a Soviet submarine,
+
+14:03.216 --> 14:05.549
+B-59, to surface.
+
+14:05.549 --> 14:11.799
+The submarine had lost contact with Moscow, and some officers believed war had begun and wanted to launch a nuclear
+
+14:11.799 --> 14:12.835
+torpedo.
+
+14:12.835 --> 14:16.192
+But a launch needed the agreement of three senior officers,
+
+14:16.192 --> 14:19.668
+and one of them, Vasili Arkhipov, refused.
+
+14:19.668 --> 14:22.227
+The Americans were signalling, not attacking.
+
+14:22.227 --> 14:26.814
+By not assuming the worst, Arkhipov may have helped keep the world out of nuclear war.
+
+14:27.259 --> 14:28.259
+Quick question.
+
+14:28.259 --> 14:34.140
+A city pays a reward for every dead rat handed in, and at first the number handed in soars.
+
+14:34.140 --> 14:37.199
+Which question should the city ask before celebrating?
+
+14:37.199 --> 14:39.783
+A: How can we pay the rewards faster?
+
+14:39.783 --> 14:41.283
+B: And then what?
+
+14:41.283 --> 14:43.342
+How will people respond to this reward?
+
+14:43.342 --> 14:45.188
+C: Who should get the credit?
+
+14:45.633 --> 14:46.883
+The answer is B.
+
+14:46.883 --> 14:50.026
+If rats pay well, some people may start breeding them.
+
+14:50.026 --> 14:53.602
+That's second-order thinking: you can never do merely one thing.
+
+14:54.047 --> 14:56.440
+Let's put the nine tools in one line each.
+
+14:56.440 --> 15:02.904
+The map is not the territory: models leave things out, so keep checking them against reality.
+
+15:02.904 --> 15:06.202
+Circle of competence: know where your knowledge ends.
+
+15:06.202 --> 15:09.392
+First principles: dig down to what you know is true.
+
+15:09.392 --> 15:13.773
+Thought experiments: test ideas safely in your head.
+
+15:13.773 --> 15:18.392
+Second-order thinking: ask "and then what?" Probabilistic thinking:
+
+15:18.392 --> 15:21.094
+think in odds, and prepare for the tails.
+
+15:21.094 --> 15:23.916
+Inversion: avoid what would guarantee failure.
+
+15:23.916 --> 15:27.475
+Occam's razor: start with the simplest explanation.
+
+15:27.475 --> 15:31.128
+And Hanlon's razor: assume a mistake before malice.
+
+15:31.585 --> 15:36.061
+One line to remember: a good thinker isn't someone who's never wrong,
+
+15:36.061 --> 15:39.470
+but someone with many maps who keeps checking them against the ground.
+
+15:39.927 --> 15:42.927
+That's The Great Mental Models, Volume 1.
+
+15:42.927 --> 15:44.927
+The book's challenge is simple.
+
+15:44.927 --> 15:46.629
+Don't just collect these tools.
+
+15:46.629 --> 15:50.403
+Pick one this week, maybe inversion before your next big decision,
+
+15:50.403 --> 15:55.570
+or Hanlon's razor the next time someone annoys you, and use it on purpose until it becomes a habit.
+
+15:55.570 --> 15:56.956
+Thanks for learning with us.
