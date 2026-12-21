@@ -314,3 +314,8 @@ body[data-page=hub] .statstrip{margin-top:20px}
 .cat-science{--c:#17688d} :root[data-theme=dark] .cat-science{--c:#82caee}
 .cat-law{--c:#505f79} :root[data-theme=dark] .cat-law{--c:#b0c1e2}
 .cat-fiction{--c:#a34157} :root[data-theme=dark] .cat-fiction{--c:#f6a1b4}
+
+.btn.btn-interactive{border-color:color-mix(in srgb,var(--c,#17688d) 42%,var(--line));color:#17688d;background:color-mix(in srgb,#17688d 7%,transparent)}
+.btn.btn-interactive:hover{background:color-mix(in srgb,#17688d 15%,transparent);border-color:#17688d}
+:root[data-theme=dark] .btn.btn-interactive{color:#82caee;border-color:color-mix(in srgb,#82caee 42%,var(--line));background:color-mix(in srgb,#82caee 10%,transparent)}
+:root[data-theme=dark] .btn.btn-interactive:hover{background:color-mix(in srgb,#82caee 18%,transparent);border-color:#82caee}

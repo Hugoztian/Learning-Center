@@ -1,0 +1,73 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "4 episodes · 48:59",
+  "poster": "poster.jpg",
+  "posterAlt": "Immune learning series title card with the published book cover",
+  "note": "Four narrated Immune learning videos with English captions.",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "ep1",
+      "title": "The Cut: Your First Responders",
+      "chapters": "Introduction, Part 1, Part 2 (Ch. 5–13)",
+      "anchor": "#cut",
+      "file": "immune-ep01.mp4",
+      "captions": "immune-ep01.vtt",
+      "length": "12:14",
+      "duration": "12:14",
+      "ready": true,
+      "status": "ready",
+      "summary": "How skin, macrophages, neutrophils, inflammation, complement proteins, and dendritic cells hold the line after a cut.",
+      "hook": "How skin, macrophages, neutrophils, inflammation, complement proteins, and dendritic cells hold the line after a cut."
+    },
+    {
+      "n": 2,
+      "id": "ep2",
+      "title": "The Superweapons: T Cells, B Cells and Antibodies",
+      "chapters": "Part 2 (Ch. 14–23)",
+      "anchor": "#library",
+      "file": "immune-ep02.mp4",
+      "captions": "immune-ep02.vtt",
+      "length": "12:02",
+      "duration": "12:02",
+      "ready": true,
+      "status": "ready",
+      "summary": "How lymph nodes, random gene shuffling, thymus selection (~98% eliminated), MHC platters, T cells, and B-cell antibody factories work.",
+      "hook": "How lymph nodes, random gene shuffling, thymus selection (~98% eliminated), MHC platters, T cells, and B-cell antibody factories work."
+    },
+    {
+      "n": 3,
+      "id": "ep3",
+      "title": "Hostile Takeover: Viruses, Flu and Memory",
+      "chapters": "Part 3 (Ch. 24–36)",
+      "anchor": "#virus",
+      "file": "immune-ep03.mp4",
+      "captions": "immune-ep03.vtt",
+      "length": "12:15",
+      "duration": "12:15",
+      "ready": true,
+      "status": "ready",
+      "summary": "How mucosal surfaces, interferons, killer T cells, NK cells, immune memory, and vaccines defeat viruses like influenza.",
+      "hook": "How mucosal surfaces, interferons, killer T cells, NK cells, immune memory, and vaccines defeat viruses like influenza."
+    },
+    {
+      "n": 4,
+      "id": "ep4",
+      "title": "Rebellion and Civil War: When Defence Goes Wrong",
+      "chapters": "Part 4 (Ch. 37–45)",
+      "anchor": "#hiv",
+      "file": "immune-ep04.mp4",
+      "captions": "immune-ep04.vtt",
+      "length": "12:29",
+      "duration": "12:29",
+      "ready": true,
+      "status": "ready",
+      "summary": "When defence is too weak or too strong: HIV, IgE allergies, autoimmunity, cancer escape, and COVID-19.",
+      "hook": "When defence is too weak or too strong: HIV, IgE allergies, autoimmunity, cancer escape, and COVID-19."
+    }
+  ],
+  "totalLength": "48:59"
+}

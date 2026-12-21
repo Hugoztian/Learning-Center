@@ -2918,24 +2918,189 @@
     },
     {
       "number": 31,
-      "slug": "shelf-immune-a-journey-into-the-mysterious-system-that-keeps-you-b523799add",
-      "title": "Immune: A Journey Into the Mysterious System That Keeps You Alive",
+      "slug": "immune",
+      "title": "Immune",
+      "subtitle": "A Journey into the Mysterious System That Keeps You Alive",
       "author": "Philipp Dettmer",
-      "dateRead": "2025-12-14",
+      "description": "Philipp Dettmer, founder of Kurzgesagt, takes you inside your own defences: a cut that lets bacteria in, the macrophages, neutrophils and complement proteins that rush to meet them, the dendritic cells that carry the news to the lymph nodes, and the T cells, B cells and antibodies that learn, kill and remember. Then viruses, vaccines, allergies, autoimmunity, cancer and COVID-19.",
       "categories": [
         "science"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "href": "books/immune/",
+      "cover": "books/immune/cover.jpg",
+      "coverStyle": "teal",
+      "map": "books/immune/#knowledge-map",
+      "flows": "books/immune/#interactive-flows",
+      "illustrationsHref": "books/immune/#illustrations",
+      "interactiveIllustrations": 7,
+      "status": "available",
+      "shelfOnly": false,
+      "chapters": 45,
+      "chaptersLabel": "4 parts · 45 chapters",
+      "guideStatus": "ready",
+      "mapStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "length": "4 eps · 48:59",
+        "episodes": 4
       },
-      "mapStatus": "coming-soon",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "The Cut: Your First Responders",
+          "ready": true,
+          "duration": "12:14"
+        },
+        {
+          "num": 2,
+          "title": "The Superweapons: T Cells, B Cells and Antibodies",
+          "ready": true,
+          "duration": "12:02"
+        },
+        {
+          "num": 3,
+          "title": "Hostile Takeover: Viruses, Flu and Memory",
+          "ready": true,
+          "duration": "12:15"
+        },
+        {
+          "num": 4,
+          "title": "Rebellion and Civil War: When Defence Goes Wrong",
+          "ready": true,
+          "duration": "12:29"
+        }
+      ],
+      "dateRead": "2025-12-14",
       "datePublished": "2021",
-      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1616610743i/57517317.jpg",
       "pageCount": 368,
-      "description": "Dettmer follows the immune response from everyday barriers to specialized cells and antibodies, using illustrations and concrete examples to explain how the body recognizes threats and remembers them."
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Meet Your Immune System",
+          "hook": "Defence starts with knowing what is you.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "Skin and the Cut",
+          "hook": "The skin is a desert wall; a cut is a breach.",
+          "anchor": "#cut"
+        },
+        {
+          "n": 3,
+          "label": "Macrophages, Neutrophils and Inflammation",
+          "hook": "Big eaters first, berserkers next, fire last.",
+          "anchor": "#innate"
+        },
+        {
+          "n": 4,
+          "label": "Neutrophils",
+          "hook": "Berserkers: fast, brutal, short-lived.",
+          "anchor": "#innate"
+        },
+        {
+          "n": 5,
+          "label": "Complement and Dendritic Cells",
+          "hook": "A protein cloud tags them; a spy carries the news.",
+          "anchor": "#complement"
+        },
+        {
+          "n": 6,
+          "label": "Lymph Nodes, Receptors and the Thymus",
+          "hook": "Make every key at random; destroy the ones that open you.",
+          "anchor": "#library"
+        },
+        {
+          "n": 7,
+          "label": "The thymus",
+          "hook": "Ninety-eight fail so you stay safe.",
+          "anchor": "#library"
+        },
+        {
+          "n": 8,
+          "label": "Antigen Presentation and T Cells",
+          "hook": "No platter, no picture; no picture, no T cell.",
+          "anchor": "#tcells"
+        },
+        {
+          "n": 9,
+          "label": "B Cells and Antibodies",
+          "hook": "Helpers say yes; B cells fire antibodies by the thousand.",
+          "anchor": "#bcells"
+        },
+        {
+          "n": 10,
+          "label": "Antibodies",
+          "hook": "Block, tag, clump, switch on.",
+          "anchor": "#bcells"
+        },
+        {
+          "n": 11,
+          "label": "Mucosa and the Gut",
+          "hook": "Wet walls need sticky mucus and quiet guards.",
+          "anchor": "#mucosa"
+        },
+        {
+          "n": 12,
+          "label": "Viruses and Influenza",
+          "hook": "A virus is a set of instructions that hijacks your cells.",
+          "anchor": "#virus"
+        },
+        {
+          "n": 13,
+          "label": "Interferons and Killer Cells",
+          "hook": "Infected cells raise the alarm; killers check the window.",
+          "anchor": "#killers"
+        },
+        {
+          "n": 14,
+          "label": "Natural killers",
+          "hook": "No window? No mercy.",
+          "anchor": "#killers"
+        },
+        {
+          "n": 15,
+          "label": "Memory and Vaccines",
+          "hook": "Win, stand down, remember.",
+          "anchor": "#memory"
+        },
+        {
+          "n": 16,
+          "label": "mRNA vaccines",
+          "hook": "A recipe for one harmless protein.",
+          "anchor": "#memory"
+        },
+        {
+          "n": 17,
+          "label": "HIV and AIDS",
+          "hook": "Hit the commanders and the whole army fails.",
+          "anchor": "#hiv"
+        },
+        {
+          "n": 18,
+          "label": "Allergies and Parasites",
+          "hook": "A weapon for worms, aimed at pollen.",
+          "anchor": "#allergy"
+        },
+        {
+          "n": 19,
+          "label": "Autoimmunity and Hygiene",
+          "hook": "Tolerance can fail; old friends help keep it.",
+          "anchor": "#auto"
+        },
+        {
+          "n": 20,
+          "label": "Boosting, Stress and Cancer",
+          "hook": "You can’t boost it, only stop weakening it.",
+          "anchor": "#boost"
+        },
+        {
+          "n": 21,
+          "label": "COVID-19",
+          "hook": "Delay the alarm and the fire spreads.",
+          "anchor": "#covid"
+        }
+      ]
     },
     {
       "number": 32,

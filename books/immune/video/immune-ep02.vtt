@@ -1,0 +1,902 @@
+WEBVTT
+
+1
+00:00:00.347 --> 00:00:02.253
+Here's a strange fact about your body.
+
+2
+00:00:02.514 --> 00:00:06.670
+Right now, somewhere inside you, there are cells carrying receptors that fit
+
+3
+00:00:06.680 --> 00:00:08.574
+viruses that don't exist yet.
+
+4
+00:00:08.835 --> 00:00:12.324
+Not viruses you've met, not viruses anyone has met:
+
+5
+00:00:12.716 --> 00:00:15.122
+germs that may evolve in a hundred years.
+
+6
+00:00:15.371 --> 00:00:18.455
+Your body didn't design those receptors for those germs.
+
+7
+00:00:18.716 --> 00:00:22.360
+It made billions of random ones in advance and kept them,
+
+8
+00:00:22.657 --> 00:00:23.622
+just in case.
+
+9
+00:00:23.945 --> 00:00:25.541
+Last time, we followed a cut.
+
+10
+00:00:25.802 --> 00:00:29.446
+Bacteria got in, macrophages and neutrophils fought them,
+
+11
+00:00:29.719 --> 00:00:34.351
+inflammation brought help, complement proteins tagged and punched holes,
+
+12
+00:00:34.636 --> 00:00:38.220
+and a dendritic cell left the battlefield carrying samples of the enemy.
+
+13
+00:00:38.481 --> 00:00:41.387
+Today we follow that messenger into a lymph node,
+
+14
+00:00:41.695 --> 00:00:45.625
+and we watch the slow, precise half of your immune system wake up.
+
+15
+00:00:45.983 --> 00:00:48.484
+We're still in Part 2 of Immune by Philipp Dettmer.
+
+16
+00:00:48.745 --> 00:00:51.782
+This is where the book introduces what it calls the superweapons:
+
+17
+00:00:52.043 --> 00:00:54.591
+T cells, B cells and antibodies.
+
+18
+00:00:54.876 --> 00:00:57.258
+They're the most complicated part of the immune system,
+
+19
+00:00:57.614 --> 00:00:59.556
+and Dettmer's metaphors help a lot here:
+
+20
+00:00:59.960 --> 00:01:03.068
+a library, a university and a dance.
+
+21
+00:01:03.401 --> 00:01:04.747
+We'll take it in four steps.
+
+22
+00:01:05.056 --> 00:01:08.355
+First, the highways and megacities where these cells meet.
+
+23
+00:01:08.616 --> 00:01:12.439
+Second, the library of random receptors and the thymus,
+
+24
+00:01:12.449 --> 00:01:14.247
+where dangerous ones are destroyed.
+
+25
+00:01:14.568 --> 00:01:16.628
+Third, how T cells are woken up.
+
+26
+00:01:16.889 --> 00:01:20.247
+And fourth, B cells and the antibodies they fire.
+
+27
+00:01:20.999 --> 00:01:22.857
+Your blood vessels are a closed loop.
+
+28
+00:01:23.118 --> 00:01:26.429
+But fluid constantly leaks out of them into your tissues,
+
+29
+00:01:26.499 --> 00:01:27.631
+and it has to get back.
+
+30
+00:01:27.892 --> 00:01:30.405
+It drains through a second network of vessels,
+
+31
+00:01:30.630 --> 00:01:34.882
+the lymphatic system, and on its way it passes through hundreds of small organs
+
+32
+00:01:34.892 --> 00:01:36.179
+called lymph nodes.
+
+33
+00:01:36.428 --> 00:01:40.334
+Dettmer calls the vessels highways and the nodes megacities.
+
+34
+00:01:40.697 --> 00:01:45.341
+Inside each lymph node, huge numbers of T cells and B cells wait.
+
+35
+00:01:45.614 --> 00:01:48.091
+Each one is looking for one particular enemy,
+
+36
+00:01:48.352 --> 00:01:49.555
+and most will never find it.
+
+37
+00:01:49.840 --> 00:01:52.067
+The lymph node is where they get their chance:
+
+38
+00:01:52.304 --> 00:01:54.555
+it's a meeting place, a kind of dating site,
+
+39
+00:01:54.662 --> 00:01:58.008
+where cells carrying samples meet cells that might recognise them.
+
+40
+00:01:58.269 --> 00:02:00.103
+When you're ill and your glands swell,
+
+41
+00:02:00.388 --> 00:02:03.901
+those are lymph nodes, packed with immune cells that have found work.
+
+42
+00:02:04.247 --> 00:02:07.201
+T and B cells don't sit in one node forever.
+
+43
+00:02:07.462 --> 00:02:10.903
+They leave, travel through the blood and enter another node,
+
+44
+00:02:11.188 --> 00:02:15.011
+again and again, checking node after node in case their enemy has turned up
+
+45
+00:02:15.021 --> 00:02:15.451
+there.
+
+46
+00:02:15.712 --> 00:02:20.546
+Inside each node, T cells gather in one area and B cells in another,
+
+47
+00:02:20.807 --> 00:02:24.701
+so when a sample arrives, the right cells can find it and each other.
+
+48
+00:02:25.469 --> 00:02:26.530
+Now, the library.
+
+49
+00:02:26.791 --> 00:02:30.815
+Each T cell and each B cell carries one kind of receptor on its surface,
+
+50
+00:02:31.065 --> 00:02:31.958
+and only one.
+
+51
+00:02:32.231 --> 00:02:35.923
+How can your body make a receptor for every possible enemy?
+
+52
+00:02:36.196 --> 00:02:37.887
+It doesn't have a gene for each.
+
+53
+00:02:38.148 --> 00:02:40.780
+Instead, it has a set of gene pieces,
+
+54
+00:02:40.886 --> 00:02:44.637
+and each young cell picks pieces at random and joins them together,
+
+55
+00:02:44.910 --> 00:02:46.899
+with some extra randomness at the joints.
+
+56
+00:02:47.255 --> 00:02:50.125
+The result is billions of different receptors,
+
+57
+00:02:50.458 --> 00:02:52.363
+each on a different family of cells.
+
+58
+00:02:52.636 --> 00:02:55.828
+Dettmer calls it the largest library in the universe,
+
+59
+00:02:55.886 --> 00:03:00.828
+a library that holds a receptor for almost any shape that could ever exist.
+
+60
+00:03:01.100 --> 00:03:03.994
+The scientist who worked out how these genes are shuffled,
+
+61
+00:03:04.231 --> 00:03:08.113
+Susumu Tonegawa, won the Nobel Prize in 1987.
+
+62
+00:03:08.453 --> 00:03:10.252
+But think about what randomness means.
+
+63
+00:03:10.525 --> 00:03:14.109
+If receptors are made at random, some of them will fit your own cells.
+
+64
+00:03:14.370 --> 00:03:16.502
+A T cell with that receptor would attack you.
+
+65
+00:03:16.775 --> 00:03:20.645
+So the body needs a way to destroy the dangerous ones before they're released.
+
+66
+00:03:20.999 --> 00:03:22.453
+There's a second consequence.
+
+67
+00:03:22.737 --> 00:03:27.787
+Because every receptor is different, the cells that fit any one particular enemy are
+
+68
+00:03:27.797 --> 00:03:31.131
+extremely rare, a tiny fraction of the total.
+
+69
+00:03:31.416 --> 00:03:34.536
+That's the real reason the adaptive system is slow:
+
+70
+00:03:34.845 --> 00:03:38.226
+before it can fight, it has to find those few cells,
+
+71
+00:03:38.464 --> 00:03:40.024
+and then build an army out of them.
+
+72
+00:03:40.385 --> 00:03:43.862
+That's the job of the thymus, a small organ behind your breastbone.
+
+73
+00:03:44.135 --> 00:03:47.577
+Dettmer calls it the killer university, or the murder university.
+
+74
+00:03:47.838 --> 00:03:50.446
+Young T cells have to pass two exams.
+
+75
+00:03:50.754 --> 00:03:55.267
+First, can your receptor recognise the body's own presenting molecules,
+
+76
+00:03:55.504 --> 00:03:57.481
+the platters we'll meet in a moment?
+
+77
+00:03:57.742 --> 00:03:59.958
+If not, you're useless, and you die.
+
+78
+00:04:00.230 --> 00:04:03.696
+Second, do you react strongly to the body's own proteins?
+
+79
+00:04:03.945 --> 00:04:06.565
+If you do, you're dangerous, and you die.
+
+80
+00:04:06.911 --> 00:04:08.424
+The result is brutal.
+
+81
+00:04:08.673 --> 00:04:12.555
+About ninety-eight percent of young T cells fail and die.
+
+82
+00:04:12.828 --> 00:04:14.722
+Only about two in a hundred graduate.
+
+83
+00:04:14.983 --> 00:04:18.948
+It looks wasteful, but it's the price of a random library that's also safe.
+
+84
+00:04:19.209 --> 00:04:21.686
+And the thymus shrinks as we get older,
+
+85
+00:04:21.935 --> 00:04:25.055
+which is one reason older people make fewer new T cells.
+
+86
+00:04:25.409 --> 00:04:28.779
+B cells face a similar test while they're being made in the bone marrow:
+
+87
+00:04:29.183 --> 00:04:33.886
+those that bind strongly to the body's own molecules are removed or retrained.
+
+88
+00:04:34.159 --> 00:04:39.066
+No test is perfect, and in Episode 4 we'll see what happens when a dangerous cell
+
+89
+00:04:39.076 --> 00:04:40.029
+slips through.
+
+90
+00:04:40.302 --> 00:04:44.827
+But together, these checks let a random library work without turning on its owner.
+
+91
+00:04:45.611 --> 00:04:48.850
+Here's something surprising: T cells can't see a whole germ.
+
+92
+00:04:49.111 --> 00:04:52.053
+They only see short pieces of proteins,
+
+93
+00:04:52.266 --> 00:04:55.124
+presented on special molecules called MHC.
+
+94
+00:04:55.385 --> 00:04:58.243
+Dettmer calls these molecules silver platters.
+
+95
+00:04:58.516 --> 00:04:59.660
+There are two kinds.
+
+96
+00:05:00.005 --> 00:05:03.185
+MHC class one is on almost all your cells.
+
+97
+00:05:03.458 --> 00:05:06.804
+It shows pieces of whatever the cell is making inside,
+
+98
+00:05:07.041 --> 00:05:08.721
+so it's like a window into the cell.
+
+99
+00:05:08.982 --> 00:05:12.792
+MHC class two is found on special presenting cells,
+
+100
+00:05:13.017 --> 00:05:14.459
+such as dendritic cells.
+
+101
+00:05:14.720 --> 00:05:17.114
+It shows pieces of what those cells have eaten.
+
+102
+00:05:17.363 --> 00:05:20.161
+So class one says, "here's what's going on inside me",
+
+103
+00:05:20.386 --> 00:05:23.114
+and class two says, "here's what I found out there".
+
+104
+00:05:23.471 --> 00:05:24.472
+Back to the lymph node.
+
+105
+00:05:24.745 --> 00:05:29.377
+Our dendritic cell arrives with pieces of bacteria on its class two platters.
+
+106
+00:05:29.650 --> 00:05:32.270
+Helper T cells drift past and touch it,
+
+107
+00:05:32.412 --> 00:05:33.436
+one after another.
+
+108
+00:05:33.709 --> 00:05:34.901
+Almost none fits.
+
+109
+00:05:35.150 --> 00:05:39.186
+After hours of searching, one helper T cell's receptor matches.
+
+110
+00:05:39.533 --> 00:05:40.630
+Even that isn't enough.
+
+111
+00:05:40.914 --> 00:05:43.558
+The dendritic cell also has to give a second,
+
+112
+00:05:43.664 --> 00:05:47.713
+confirming signal, which says: this came from a real infection.
+
+113
+00:05:47.974 --> 00:05:51.284
+Only a fit plus confirmation wakes a T cell up.
+
+114
+00:05:51.545 --> 00:05:55.333
+It's a double check against mistakes, because waking the adaptive system
+
+115
+00:05:55.343 --> 00:05:58.118
+against the wrong target can be catastrophic.
+
+116
+00:05:58.463 --> 00:06:01.690
+Once woken, the helper T cell starts to divide,
+
+117
+00:06:01.928 --> 00:06:05.369
+again and again, into thousands of identical copies,
+
+118
+00:06:05.618 --> 00:06:06.976
+all with the same receptor.
+
+119
+00:06:07.249 --> 00:06:10.405
+Some stay in the node; others travel to the battlefield.
+
+120
+00:06:10.678 --> 00:06:12.786
+Helper T cells are the commanders.
+
+121
+00:06:13.058 --> 00:06:16.559
+They release cytokines that tell macrophages to fight harder,
+
+122
+00:06:16.939 --> 00:06:21.381
+and, as we'll see, they give B cells permission to build the big weapons.
+
+123
+00:06:21.737 --> 00:06:26.512
+Activated helper T cells that travel to the cut make a real difference there.
+
+124
+00:06:26.773 --> 00:06:31.823
+Their cytokines turn tired macrophages into much more aggressive killers and
+
+125
+00:06:31.833 --> 00:06:33.476
+keep fresh neutrophils coming.
+
+126
+00:06:33.737 --> 00:06:36.476
+The commanders don't only give orders in the lymph node;
+
+127
+00:06:36.725 --> 00:06:38.333
+they also lead from the front.
+
+128
+00:06:38.675 --> 00:06:41.819
+Dettmer introduces two more kinds of T cell here.
+
+129
+00:06:42.068 --> 00:06:45.795
+Killer T cells read class one, the window into a cell,
+
+130
+00:06:46.068 --> 00:06:50.426
+and destroy cells infected by viruses; they star in Episode 3.
+
+131
+00:06:50.687 --> 00:06:54.701
+And regulatory T cells calm the immune system down and help stop it from
+
+132
+00:06:54.711 --> 00:06:55.474
+attacking you.
+
+133
+00:06:55.747 --> 00:06:58.200
+Commanders, killers and calmers.
+
+134
+00:06:58.973 --> 00:07:00.057
+Now, B cells.
+
+135
+00:07:00.318 --> 00:07:04.843
+A B cell's receptor is actually an antibody fixed to its own surface.
+
+136
+00:07:05.092 --> 00:07:07.546
+When a B cell finds its matching enemy,
+
+137
+00:07:07.652 --> 00:07:12.569
+it grabs it, pulls it inside and shows pieces of it on its own class two platters.
+
+138
+00:07:12.842 --> 00:07:16.796
+Then it waits for a helper T cell that recognises the same enemy.
+
+139
+00:07:17.147 --> 00:07:19.839
+Dettmer calls this the dance of T and B.
+
+140
+00:07:20.100 --> 00:07:22.910
+Two cells, found by chance among billions,
+
+141
+00:07:23.004 --> 00:07:24.791
+both recognise the same enemy.
+
+142
+00:07:25.052 --> 00:07:27.982
+Only when they meet does the helper T cell say yes.
+
+143
+00:07:28.242 --> 00:07:30.851
+That double agreement is another safety check,
+
+144
+00:07:30.957 --> 00:07:33.184
+and it's why helper T cells are so important.
+
+145
+00:07:33.545 --> 00:07:35.903
+Then the B cell starts to multiply,
+
+146
+00:07:36.212 --> 00:07:38.130
+and something remarkable happens.
+
+147
+00:07:38.379 --> 00:07:43.034
+In the lymph node, its copies deliberately mutate their antibody genes,
+
+148
+00:07:43.140 --> 00:07:44.772
+and then they're tested against the enemy.
+
+149
+00:07:45.045 --> 00:07:48.570
+Those whose antibodies bind better survive; the rest die.
+
+150
+00:07:48.819 --> 00:07:51.415
+Round after round, the antibodies get better.
+
+151
+00:07:51.688 --> 00:07:56.059
+This is called somatic hypermutation, a kind of boot camp that improves the
+
+152
+00:07:56.069 --> 00:07:57.737
+weapon while the war is still on.
+
+153
+00:07:58.079 --> 00:08:02.997
+The winners become plasma cells, which Dettmer calls weapon factories.
+
+154
+00:08:03.270 --> 00:08:07.902
+A plasma cell can release up to thousands of antibodies every second.
+
+155
+00:08:08.151 --> 00:08:09.735
+By around a week after the cut,
+
+156
+00:08:09.972 --> 00:08:13.604
+the blood and tissues are filling with antibodies against our bacteria.
+
+157
+00:08:13.961 --> 00:08:16.391
+An antibody is a Y-shaped protein.
+
+158
+00:08:16.664 --> 00:08:20.307
+The two tips of the Y grab one particular shape on the enemy.
+
+159
+00:08:20.580 --> 00:08:23.867
+The stem of the Y is what other parts of the immune system grab.
+
+160
+00:08:24.128 --> 00:08:28.581
+Dettmer calls antibodies snipers, but they rarely kill by themselves.
+
+161
+00:08:28.854 --> 00:08:30.581
+Instead, they do four jobs.
+
+162
+00:08:30.923 --> 00:08:35.603
+They neutralise: they cover the parts germs use to attack or to enter cells.
+
+163
+00:08:35.876 --> 00:08:40.317
+They tag: their stems are handles that macrophages and neutrophils grab,
+
+164
+00:08:40.566 --> 00:08:42.424
+so eating becomes much faster.
+
+165
+00:08:42.685 --> 00:08:45.650
+They clump: each antibody has two arms,
+
+166
+00:08:45.876 --> 00:08:48.198
+so they can glue germs together into lumps.
+
+167
+00:08:48.459 --> 00:08:52.138
+And they switch on complement, the protein army from Episode 1.
+
+168
+00:08:52.469 --> 00:08:54.363
+There are several classes of antibody.
+
+169
+00:08:54.636 --> 00:08:58.006
+IgM comes first, in big five-armed clusters.
+
+170
+00:08:58.279 --> 00:09:00.637
+IgG is the most common in your blood.
+
+171
+00:09:00.898 --> 00:09:04.685
+IgA guards your wet surfaces, like the gut and airways.
+
+172
+00:09:04.957 --> 00:09:09.173
+And IgE fights parasites and, as we'll see in Episode 4,
+
+173
+00:09:09.267 --> 00:09:10.446
+causes allergies.
+
+174
+00:09:10.787 --> 00:09:14.919
+During a response, B cells can also switch the class of antibody they make,
+
+175
+00:09:14.978 --> 00:09:17.657
+for example from the early IgM to IgG,
+
+176
+00:09:18.025 --> 00:09:20.253
+while keeping exactly the same tips.
+
+177
+00:09:20.525 --> 00:09:22.943
+Same target, different stem, a different job.
+
+178
+00:09:23.204 --> 00:09:26.574
+And some of the best-trained B cells don't become factories at all.
+
+179
+00:09:26.847 --> 00:09:28.848
+They become memory B cells and wait,
+
+180
+00:09:29.180 --> 00:09:30.538
+as we'll see next episode.
+
+181
+00:09:30.905 --> 00:09:33.227
+For our cut, this is when the tide turns.
+
+182
+00:09:33.488 --> 00:09:37.918
+The innate soldiers are tired, but now every bacterium is covered in tags,
+
+183
+00:09:38.060 --> 00:09:41.084
+eaten faster, clumped and punched full of holes.
+
+184
+00:09:41.357 --> 00:09:43.037
+Within days the infection is gone.
+
+185
+00:09:43.403 --> 00:09:45.857
+Let's put the whole response on one timeline.
+
+186
+00:09:46.106 --> 00:09:48.297
+In the first minutes: the wall breaks,
+
+187
+00:09:48.368 --> 00:09:51.214
+macrophages eat and complement attacks.
+
+188
+00:09:51.487 --> 00:09:55.642
+Within hours: neutrophils flood in and inflammation peaks.
+
+189
+00:09:55.915 --> 00:09:59.809
+Within a day or two: dendritic cells reach the lymph nodes.
+
+190
+00:10:00.070 --> 00:10:03.571
+Over the next days: helper T cells and B cells are found,
+
+191
+00:10:03.725 --> 00:10:05.440
+checked and multiplied.
+
+192
+00:10:05.725 --> 00:10:09.392
+By around a week: plasma cells fill the body with antibodies.
+
+193
+00:10:09.701 --> 00:10:13.618
+Fast and general first, slow and precise later.
+
+194
+00:10:13.985 --> 00:10:14.736
+Quick question.
+
+195
+00:10:14.997 --> 00:10:18.260
+Why does a first adaptive response usually take about a week?
+
+196
+00:10:18.521 --> 00:10:22.998
+A: Because the body has to design a brand-new antibody from scratch.
+
+197
+00:10:23.259 --> 00:10:27.677
+B: Because the rare matching T and B cells have to be found,
+
+198
+00:10:27.759 --> 00:10:30.796
+checked, and multiplied into huge numbers.
+
+199
+00:10:31.069 --> 00:10:34.605
+C: Because antibodies travel slowly through the blood.
+
+200
+00:10:34.967 --> 00:10:35.909
+The answer is B.
+
+201
+00:10:36.170 --> 00:10:39.885
+The receptor already exists, made at random long ago.
+
+202
+00:10:40.134 --> 00:10:44.147
+What takes time is finding the few matching cells in a lymph node,
+
+203
+00:10:44.265 --> 00:10:47.552
+getting both signals, and multiplying them into an army.
+
+204
+00:10:47.836 --> 00:10:51.611
+That's why the innate system has to hold the line for those first days.
+
+205
+00:10:51.965 --> 00:10:52.680
+Let's recap.
+
+206
+00:10:52.941 --> 00:10:56.454
+Lymph vessels carry samples to hundreds of lymph nodes,
+
+207
+00:10:56.596 --> 00:10:58.502
+where T and B cells wait.
+
+208
+00:10:58.751 --> 00:11:02.752
+Random gene shuffling makes billions of receptors in advance.
+
+209
+00:11:03.025 --> 00:11:07.670
+The thymus destroys about ninety-eight percent of young T cells to keep the rest
+
+210
+00:11:07.680 --> 00:11:08.311
+safe.
+
+211
+00:11:08.572 --> 00:11:12.514
+T cells only see protein pieces on MHC platters,
+
+212
+00:11:12.763 --> 00:11:15.061
+and they need a fit plus confirmation to wake.
+
+213
+00:11:15.322 --> 00:11:18.609
+B cells need their own match plus a helper T cell.
+
+214
+00:11:18.882 --> 00:11:22.288
+Then they improve their antibodies and become plasma cells,
+
+215
+00:11:22.441 --> 00:11:26.847
+which fire antibodies that block, tag, clump and switch on complement.
+
+216
+00:11:27.203 --> 00:11:30.311
+One line to remember: make every key at random,
+
+217
+00:11:30.548 --> 00:11:34.121
+destroy the ones that open you, and let the right key find its lock.
+
+218
+00:11:34.469 --> 00:11:36.173
+Next time, a different enemy.
+
+219
+00:11:36.434 --> 00:11:39.054
+A virus doesn't stay outside your cells;
+
+220
+00:11:39.326 --> 00:11:41.970
+it gets in and turns them into factories.
+
+221
+00:11:42.231 --> 00:11:44.506
+We'll follow the flu through your airways,
+
+222
+00:11:44.588 --> 00:11:48.815
+meet the killer T cells and natural killers that destroy infected cells,
+
+223
+00:11:48.993 --> 00:11:52.875
+and see how your body remembers, and how vaccines use that memory.
+
+224
+00:11:53.148 --> 00:11:55.792
+That's Episode 3: Hostile Takeover.
+
+225
+00:11:56.076 --> 00:11:57.256
+Thanks for learning with us.
+

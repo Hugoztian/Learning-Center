@@ -1,0 +1,383 @@
+{
+  "schema": "learning-center-map/1",
+  "note": "Immune knowledge map for assets/viz.js. Six pillars and 30 immune-system concepts. Click any node to jump to its section.",
+  "root": {
+    "id": "root",
+    "label": [
+      "Immune"
+    ],
+    "title": "Immune: Self vs. Non-Self",
+    "chip": "4 parts · 45 chapters",
+    "anchor": "#overview",
+    "explain": "Your immune system is a layered, self-organising defence that tells self from non-self, escalates in proportion to danger, remembers past enemies, and shuts itself off before hurting you.",
+    "example": "A fast, general innate army holds the walls while calling in slow, ultra-precise adaptive superweapons."
+  },
+  "pillars": [
+    {
+      "id": "barriers",
+      "label": [
+        "Barriers &",
+        "First Alarm"
+      ],
+      "title": "Barriers & First Alarm",
+      "chip": "Episode 1",
+      "anchor": "#cut",
+      "side": "left",
+      "explain": "Physical walls keep almost every microbe out; once a cut breaches the wall, resident sentinels eat invaders and trigger inflammation.",
+      "example": "Skin is a dry, salty, acidic desert kingdom guarded by friendly bacteria.",
+      "link": "Episode 1 · Ch. 1–10",
+      "children": [
+        {
+          "id": "skin",
+          "label": "Skin & Acid Mantle",
+          "title": "Skin & Acid Mantle",
+          "anchor": "#cut",
+          "explain": "Layers of dead, dry, salty, acidic skin cells plus antimicrobial oils stop most germs before they ever reach living tissue.",
+          "example": "Friendly microbes on the surface crowd out harmful intruders.",
+          "link": "Episode 1 · Ch. 6"
+        },
+        {
+          "id": "mucosa_c",
+          "label": "Mucosa & Gut IgA",
+          "title": "Mucosa & Gut IgA",
+          "anchor": "#mucosa",
+          "explain": "Wet living surfaces in the gut and airways use sticky mucus and peaceful IgA antibodies to keep trillions of microbes at arm's length.",
+          "example": "Your gut negotiates peace with trillions of bacteria instead of fighting constant war.",
+          "link": "Episode 3 · Ch. 24–25"
+        },
+        {
+          "id": "cut_c",
+          "label": "The Cut & Clotting",
+          "title": "The Cut & Clotting",
+          "anchor": "#cut",
+          "explain": "A breach lets bacteria enter warm, nutrient-rich tissue where some species can double every 20–30 minutes.",
+          "example": "Damaged cells spill alarm molecules while platelets begin sealing the wound.",
+          "link": "Episode 1 · Ch. 7"
+        },
+        {
+          "id": "macrophages",
+          "label": "Macrophages",
+          "title": "Macrophages",
+          "anchor": "#innate",
+          "explain": "Large tissue-resident eaters that swallow intruders, clean up dead cells, and release cytokines to summon reinforcements.",
+          "example": "Already stationed inside your tissues before a cut even happens.",
+          "link": "Episode 1 · Ch. 8"
+        },
+        {
+          "id": "inflammation",
+          "label": "Inflammation",
+          "title": "Inflammation",
+          "anchor": "#innate",
+          "explain": "Redness, heat, swelling, and pain are blood vessels opening up so fluid, complement proteins, and neutrophils can flood the battlefield.",
+          "example": "Acute inflammation saves you; chronic inflammation slowly damages your own organs.",
+          "link": "Episode 1 · Ch. 10–11"
+        }
+      ]
+    },
+    {
+      "id": "innate_killers",
+      "label": [
+        "Innate",
+        "Killers"
+      ],
+      "title": "Innate Killers & Intelligence",
+      "chip": "Episode 1",
+      "anchor": "#innate",
+      "side": "left",
+      "explain": "Fast, brutal first responders and free-floating blood proteins contain the breach while intelligence cells carry samples to lymph nodes.",
+      "example": "Neutrophils flood out of blood vessels, fight ferociously, and die on purpose to limit collateral damage.",
+      "link": "Episode 1 · Ch. 8–13",
+      "children": [
+        {
+          "id": "neutrophils",
+          "label": "Neutrophils",
+          "title": "Neutrophils (Berserkers)",
+          "anchor": "#innate",
+          "explain": "Short-lived frontline soldiers that swallow bacteria, spray toxic chemicals, and cast DNA nets—then self-destruct so they don't wreck tissue.",
+          "example": "Pus in a healing wound is largely dead neutrophils that did their job.",
+          "link": "Episode 1 · Ch. 8–9"
+        },
+        {
+          "id": "comp_c3",
+          "label": "Complement (C3a/C3b)",
+          "title": "Complement Cascade (C3a & C3b)",
+          "anchor": "#complement",
+          "explain": "About 30 dissolved blood proteins trigger a chain reaction: C3b tags bacteria like handles for macrophages; C3a sounds the alarm.",
+          "example": "Works automatically in minutes without any prior memory of the microbe.",
+          "link": "Episode 1 · Ch. 12"
+        },
+        {
+          "id": "mac_pore",
+          "label": "Attack Complex (MAC)",
+          "title": "Membrane Attack Complex (MAC)",
+          "anchor": "#complement",
+          "explain": "The end of the complement cascade assembles a ring-shaped spear that punches literal holes in a bacterium's membrane.",
+          "example": "Fluid rushes in and the bacterium bursts from the inside.",
+          "link": "Episode 1 · Ch. 12"
+        },
+        {
+          "id": "dendritic",
+          "label": "Dendritic Cells",
+          "title": "Dendritic Cells (Intelligence)",
+          "anchor": "#complement",
+          "explain": "Tentacled scouts sample battlefield debris, load protein pieces onto MHC II platters, and travel to lymph nodes to wake T cells.",
+          "example": "The essential bridge between the innate and adaptive immune systems.",
+          "link": "Episode 1 · Ch. 13"
+        },
+        {
+          "id": "lymph_nodes",
+          "label": "Lymph Nodes & Vessels",
+          "title": "Lymph Highways & Nodes",
+          "anchor": "#library",
+          "explain": "A parallel drainage network carries fluid and dendritic cells into hundreds of lymph nodes where T and B cells wait.",
+          "example": "Swollen neck glands during a sore throat are lymph nodes multiplying T and B cells.",
+          "link": "Episode 2 · Ch. 14"
+        }
+      ]
+    },
+    {
+      "id": "thymus_lib",
+      "label": [
+        "Receptors &",
+        "Thymus"
+      ],
+      "title": "The Receptor Library & Thymus",
+      "chip": "Episode 2",
+      "anchor": "#library",
+      "side": "left",
+      "explain": "Your body builds billions of random T-cell receptors in advance, then ruthlessly eliminates ~98% in the thymus so only safe, useful cells graduate.",
+      "example": "Ninety-eight fail the thymus exam so the remaining two never attack your own heart or brain.",
+      "link": "Episode 2 · Ch. 15–20",
+      "children": [
+        {
+          "id": "gene_shuffle",
+          "label": "Random Gene Shuffling",
+          "title": "Random Gene Shuffling",
+          "anchor": "#library",
+          "explain": "Young T and B cells cut and paste gene segments at random to invent billions of unique receptors—covering germs that do not even exist yet.",
+          "example": "Like mixing a few dozen recipe cards into billions of distinct lock-and-key shapes.",
+          "link": "Episode 2 · Ch. 16–17"
+        },
+        {
+          "id": "thymus_sel",
+          "label": "Thymus Selection (98%)",
+          "title": "Thymus Selection (~98% Eliminated)",
+          "anchor": "#library",
+          "explain": "Positive selection kills T cells that cannot read MHC platters; negative selection kills T cells that bind your own self proteins too strongly.",
+          "example": "Only about 2 in 100 young T cells survive the thymus's killer university.",
+          "link": "Episode 2 · Ch. 18"
+        },
+        {
+          "id": "mhc_platters",
+          "label": "MHC I vs. MHC II",
+          "title": "MHC Class I vs. Class II Platters",
+          "anchor": "#tcells",
+          "explain": "MHC I on almost every body cell displays what that cell is making inside; MHC II on immune scouts displays what they ate outside.",
+          "example": "MHC I is a shop window for killer T cells; MHC II is a scouting report for helper T cells.",
+          "link": "Episode 2 · Ch. 19"
+        },
+        {
+          "id": "helper_t",
+          "label": "Helper T Cells (CD4+)",
+          "title": "Helper T Cells (CD4+ Generals)",
+          "anchor": "#tcells",
+          "explain": "Once activated by a matching dendritic cell, helper T cells multiply and coordinate macrophages, killer T cells, and B cells.",
+          "example": "They supercharge tired macrophages and authorise B cells to open antibody factories.",
+          "link": "Episode 2 · Ch. 20"
+        },
+        {
+          "id": "double_confirm",
+          "label": "Double Confirmation",
+          "title": "Double Confirmation Safety Lock",
+          "anchor": "#tcells",
+          "explain": "Adaptive superweapons never fire on one signal alone: T and B cells require both a receptor match and a danger confirmation.",
+          "example": "Prevents catastrophic false alarms against harmless food or your own tissue.",
+          "link": "Episode 2 · Ch. 20–21"
+        }
+      ]
+    },
+    {
+      "id": "antibodies_p",
+      "label": [
+        "B Cells &",
+        "Antibodies"
+      ],
+      "title": "B Cells & Antibodies",
+      "chip": "Episode 2",
+      "anchor": "#bcells",
+      "side": "right",
+      "explain": "Activated B cells refine their aim through hypermutation, turn into plasma-cell factories, and flood the body with Y-shaped antibody snipers.",
+      "example": "A single plasma cell can release up to thousands of antibodies every second.",
+      "link": "Episode 2 · Ch. 21–23",
+      "children": [
+        {
+          "id": "tb_dance",
+          "label": "The T–B Cell Dance",
+          "title": "The Dance of T and B Cells",
+          "anchor": "#bcells",
+          "explain": "A B cell that grabs its matching antigen must find a helper T cell recognising the exact same enemy before it is allowed to multiply.",
+          "example": "Two independent keys turning together to unlock full antibody production.",
+          "link": "Episode 2 · Ch. 21"
+        },
+        {
+          "id": "hypermut",
+          "label": "Somatic Hypermutation",
+          "title": "Somatic Hypermutation",
+          "anchor": "#bcells",
+          "explain": "Dividing B cells intentionally tweak their antibody genes and keep only the versions that grip the enemy tighter.",
+          "example": "Darwinian evolution running at warp speed inside your lymph nodes over days.",
+          "link": "Episode 2 · Ch. 22"
+        },
+        {
+          "id": "plasma_cells",
+          "label": "Plasma Cell Factories",
+          "title": "Plasma Cell Weapon Factories",
+          "anchor": "#bcells",
+          "explain": "Selected B cells transform into dedicated secretory factories pumping millions of tailored antibodies into blood and tissue.",
+          "example": "Some long-lived plasma cells settle in bone marrow to guard you for years.",
+          "link": "Episode 2 · Ch. 22"
+        },
+        {
+          "id": "four_jobs",
+          "label": "4 Antibody Jobs",
+          "title": "Four Jobs of Antibodies",
+          "anchor": "#bcells",
+          "explain": "Antibodies neutralise (block spikes), tag (opsonise for macrophages), clump (agglutinate), and trigger complement.",
+          "example": "Neutralising antibodies coat flu spikes so viruses bounce off lung cells.",
+          "link": "Episode 2 · Ch. 23"
+        },
+        {
+          "id": "ig_classes",
+          "label": "IgM, IgG, IgA & IgE",
+          "title": "Antibody Classes (IgM, IgG, IgA, IgE)",
+          "anchor": "#bcells",
+          "explain": "IgM arrives first as a 5-part star; IgG is the main blood workhorse; IgA patrols mucus peacefully; IgE guards against parasites (and drives allergies).",
+          "example": "Same target-grabbing tips, swapped onto different handles for each battlefield.",
+          "link": "Episode 2 · Ch. 23"
+        }
+      ]
+    },
+    {
+      "id": "viruses_mem",
+      "label": [
+        "Viruses &",
+        "Memory"
+      ],
+      "title": "Viruses, Killers & Memory",
+      "chip": "Episode 3",
+      "anchor": "#virus",
+      "side": "right",
+      "explain": "Viruses hijack your own cells from within; interferons slow the wave, killer T and NK cells clear infected cells, and memory cells remember forever.",
+      "example": "Second exposure triggers a faster, ~5× higher antibody wave—often stopping illness before symptoms start.",
+      "link": "Episode 3 · Ch. 26–36",
+      "children": [
+        {
+          "id": "flu_lungs",
+          "label": "Flu in the Lungs",
+          "title": "Influenza in the Airways",
+          "anchor": "#virus",
+          "explain": "Lungs are vast, paper-thin, and must stay open, so inflammation is restrained while flu spreads explosively (one cell can infect ~22 others).",
+          "example": "Viruses cannot be eaten like bacteria once they are replicating inside your own cells.",
+          "link": "Episode 3 · Ch. 26–28"
+        },
+        {
+          "id": "interferons",
+          "label": "Interferon Warning",
+          "title": "Interferon Antiviral Alarm",
+          "anchor": "#killers",
+          "explain": "Infected cells broadcast interferons that tell neighbours to throttle protein production and display more MHC I windows.",
+          "example": "Fever, chills, and body aches are largely the immune alarm itself—not just the virus.",
+          "link": "Episode 3 · Ch. 29"
+        },
+        {
+          "id": "killer_t",
+          "label": "Killer T Cells (CD8+)",
+          "title": "Killer T Cells Reading MHC I",
+          "anchor": "#killers",
+          "explain": "Killer T cells inspect MHC I windows on your cells; if they spot viral proteins, they order that cell to self-destruct cleanly (apoptosis).",
+          "example": "Essential for ending a viral infection once cells are already hijacked.",
+          "link": "Episode 3 · Ch. 30–31"
+        },
+        {
+          "id": "nk_cells",
+          "label": "Natural Killer (NK) Cells",
+          "title": "Natural Killer (NK) Cells",
+          "anchor": "#killers",
+          "explain": "Some viruses hide MHC I windows to dodge killer T cells; NK cells patrol specifically for missing windows and kill those cells immediately.",
+          "example": "No window? No mercy—covering the killer T cell's blind spot.",
+          "link": "Episode 3 · Ch. 32–33"
+        },
+        {
+          "id": "mem_vax",
+          "label": "Memory & Vaccines",
+          "title": "Shutting Down, Memory & Vaccines",
+          "anchor": "#memory",
+          "explain": "After victory, regulatory T cells calm the fight and most soldiers die, leaving memory cells; vaccines train that memory safely without real disease.",
+          "example": "mRNA vaccines hand your cells a temporary recipe for one harmless viral protein.",
+          "link": "Episode 3 · Ch. 34–36"
+        }
+      ]
+    },
+    {
+      "id": "goes_wrong",
+      "label": [
+        "When Defence",
+        "Goes Wrong"
+      ],
+      "title": "When Defence Goes Wrong",
+      "chip": "Episode 4",
+      "anchor": "#hiv",
+      "side": "right",
+      "explain": "Because the immune system is a lethal weapon, too little defence (HIV, cancer escape) and too much defence (allergy, autoimmunity, severe COVID-19) can both be fatal.",
+      "example": "You don't want a 'boosted' immune system—you want a balanced, well-regulated one.",
+      "link": "Episode 4 · Ch. 37–45",
+      "children": [
+        {
+          "id": "hiv_c",
+          "label": "HIV & AIDS",
+          "title": "Too Weak: HIV & AIDS",
+          "anchor": "#hiv",
+          "explain": "HIV infects and destroys CD4+ helper T cells; untreated, the loss of generals leads to AIDS, though modern antiretroviral therapy makes it manageable.",
+          "example": "Ordinary harmless microbes become life-threatening when helper T cells vanish.",
+          "link": "Episode 4 · Ch. 37"
+        },
+        {
+          "id": "allergy_c",
+          "label": "Allergies & IgE Mast Cells",
+          "title": "Allergies, IgE & Mast Cells",
+          "anchor": "#allergy",
+          "explain": "First contact loads IgE onto mast cells; second contact lets pollen cross-link IgE, dumping histamine and making blood vessels leak.",
+          "example": "Whole-body mast-cell firing (anaphylaxis) is a medical emergency treated with adrenaline.",
+          "link": "Episode 4 · Ch. 38–39"
+        },
+        {
+          "id": "autoimm",
+          "label": "Autoimmunity",
+          "title": "Civil War: Autoimmunity & Old Friends",
+          "anchor": "#auto",
+          "explain": "Self-reactive cells that escaped thymus selection get switched on against your own tissues; early contact with harmless microbes may help train tolerance.",
+          "example": "Type 1 diabetes, rheumatoid arthritis, and multiple sclerosis are forms of immune civil war.",
+          "link": "Episode 4 · Ch. 40–41"
+        },
+        {
+          "id": "cancer_c",
+          "label": "Cancer & Immunotherapy",
+          "title": "Cancer Escape & Immunotherapy",
+          "anchor": "#boost",
+          "explain": "Cancer is self gone rogue that learns to hide or press immune brakes; modern immunotherapy releases those brakes so T cells can see and kill tumours.",
+          "example": "Sleep, exercise, vaccines, and lower chronic stress beat any 'immune-boosting' supplement.",
+          "link": "Episode 4 · Ch. 42–44"
+        },
+        {
+          "id": "covid_c",
+          "label": "COVID-19 Overreaction",
+          "title": "COVID-19: Delay Then Storm",
+          "anchor": "#covid",
+          "explain": "SARS-CoV-2 can delay early interferon alarms, letting the virus spread before triggering a late, destructive inflammatory overreaction.",
+          "example": "Illustrates Dettmer's core lesson: timing and balance matter as much as raw firepower.",
+          "link": "Episode 4 · Ch. 45"
+        }
+      ]
+    }
+  ]
+}

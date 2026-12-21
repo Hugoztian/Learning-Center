@@ -1,0 +1,100 @@
+{
+  "schema": "learning-center-flows/1",
+  "note": "Immune defence layers ladder for Immune (data-viz=ladder). Illustrative specificity and escalation scores from the book.",
+  "ladder": {
+    "title": "From instant wall to sniper precision: how your defences escalate",
+    "anchor": "#learning-guide",
+    "hint": "Illustrative specificity score based on Dettmer's framework. Longer bar = more targeted, slower to deploy, and longer-lasting memory.",
+    "groups": [
+      {
+        "id": "barrier",
+        "label": "Physical & mucosal barriers",
+        "color": 0
+      },
+      {
+        "id": "innate",
+        "label": "Innate first responders",
+        "color": 3
+      },
+      {
+        "id": "adaptive",
+        "label": "Adaptive superweapons & memory",
+        "color": 1
+      }
+    ],
+    "items": [
+      {
+        "label": "Memory T & B cells (post-infection / vaccine)",
+        "score": 98,
+        "group": "adaptive",
+        "anchor": "#memory",
+        "explain": "Surviving veteran cells that remember one exact enemy for years or decades and launch a massive, rapid counterattack on second contact.",
+        "example": "Second exposure triggers a faster, much higher antibody wave—often stopping symptoms before you even feel sick."
+      },
+      {
+        "label": "Affinity-matured antibodies (plasma cells)",
+        "score": 94,
+        "group": "adaptive",
+        "anchor": "#bcells",
+        "explain": "Y-shaped protein snipers refined by somatic hypermutation; one plasma cell releases up to thousands per second to block, tag, clump, or trigger complement.",
+        "example": "Neutralising antibodies coat viral spikes so influenza cannot dock with airway cells."
+      },
+      {
+        "label": "Killer T cells (CD8+ reading MHC I)",
+        "score": 88,
+        "group": "adaptive",
+        "anchor": "#killers",
+        "explain": "Inspect MHC Class I display windows on your own cells and order virus-hijacked or cancerous cells to self-destruct cleanly.",
+        "example": "Essential for clearing influenza once the virus is already replicating inside lung cells."
+      },
+      {
+        "label": "Helper T cells (CD4+ generals)",
+        "score": 82,
+        "group": "adaptive",
+        "anchor": "#tcells",
+        "explain": "Activated by dendritic cells presenting MHC II; they coordinate the entire adaptive response and must double-confirm B cells before weapon factories open.",
+        "example": "HIV targets CD4+ helper T cells—which is why untreated HIV collapses defence against ordinary infections."
+      },
+      {
+        "label": "Dendritic cells (intelligence bridge)",
+        "score": 68,
+        "group": "innate",
+        "anchor": "#complement",
+        "explain": "Sample battlefield debris, travel through lymph highways to lymph nodes, and wake the exact matching helper T cell.",
+        "example": "Without dendritic cells carrying samples on MHC II platters, the adaptive superweapons never know a fight has started."
+      },
+      {
+        "label": "Natural Killer (NK) cells & Interferons",
+        "score": 56,
+        "group": "innate",
+        "anchor": "#killers",
+        "explain": "Interferons warn neighbouring cells to slow protein production; NK cells destroy any cell that tries to hide its MHC I windows from killer T cells.",
+        "example": "If a virus removes MHC I to become invisible to killer T cells, NK cells catch the missing window immediately."
+      },
+      {
+        "label": "Complement cascade (C3a, C3b, MAC)",
+        "score": 44,
+        "group": "innate",
+        "anchor": "#complement",
+        "explain": "About 30 free-floating blood proteins that trigger in a chain reaction: C3b tags bacteria for eating, C3a sounds the alarm, and the attack complex punches holes.",
+        "example": "Works automatically in minutes without needing any prior memory of the microbe."
+      },
+      {
+        "label": "Macrophages & Neutrophils (inflammation)",
+        "score": 32,
+        "group": "innate",
+        "anchor": "#innate",
+        "explain": "Macrophages patrol tissues, eat intruders, and call in short-lived neutrophil berserkers from the bloodstream via inflammatory signals.",
+        "example": "Redness, heat, swelling, and pain around a cut are the physical signs of vessels opening to let reinforcements flood in."
+      },
+      {
+        "label": "Skin & Mucosa (first walls)",
+        "score": 16,
+        "group": "barrier",
+        "anchor": "#cut",
+        "explain": "Dry, salty, acidic dead skin cells and wet, IgA-guarded mucosal blankets stop almost every microbe before a battle even begins.",
+        "example": "Trillions of friendly gut bacteria live peacefully on the outer side of the mucus barrier, crowding out invaders."
+      }
+    ]
+  }
+}

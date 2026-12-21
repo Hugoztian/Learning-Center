@@ -1,0 +1,970 @@
+WEBVTT
+
+1
+00:00:00.335 --> 00:00:02.574
+You're walking barefoot, and you step on a nail.
+
+2
+00:00:02.835 --> 00:00:04.896
+It hurts for a second, you pull it out,
+
+3
+00:00:05.026 --> 00:00:06.062
+and you forget about it.
+
+4
+00:00:06.335 --> 00:00:10.027
+But for thousands of bacteria, something enormous has just happened.
+
+5
+00:00:10.240 --> 00:00:12.289
+A moment ago they were stuck on a dry,
+
+6
+00:00:12.538 --> 00:00:13.669
+hostile surface.
+
+7
+00:00:13.919 --> 00:00:17.836
+Now they're inside you, in warm, wet tissue full of food.
+
+8
+00:00:18.109 --> 00:00:21.872
+If nothing stopped them, they would start eating and multiplying right away.
+
+9
+00:00:22.229 --> 00:00:23.302
+Something does stop them.
+
+10
+00:00:23.586 --> 00:00:26.552
+Within minutes, cells you've never heard of start to fight,
+
+11
+00:00:26.872 --> 00:00:29.671
+and within hours, a whole system has joined in.
+
+12
+00:00:29.944 --> 00:00:32.802
+It happens dozens of times a week without you noticing.
+
+13
+00:00:33.063 --> 00:00:37.160
+This is your immune system, and today we follow it from the first second of that
+
+14
+00:00:37.170 --> 00:00:37.635
+cut.
+
+15
+00:00:37.991 --> 00:00:42.945
+Our guide is Immune: A Journey into the Mysterious System That Keeps You Alive,
+
+16
+00:00:43.027 --> 00:00:45.695
+by Philipp Dettmer, published in 2021.
+
+17
+00:00:45.968 --> 00:00:50.803
+Dettmer founded Kurzgesagt, the science studio known for its colourful animated
+
+18
+00:00:50.813 --> 00:00:53.778
+videos, and he writes the way those videos look:
+
+19
+00:00:53.896 --> 00:00:56.528
+clear, vivid and full of metaphors.
+
+20
+00:00:56.813 --> 00:00:58.861
+He's open that he's a science communicator,
+
+21
+00:00:59.182 --> 00:01:01.849
+not an immunologist, and that he simplifies.
+
+22
+00:01:02.098 --> 00:01:05.552
+We'll keep his metaphors, and we'll tell you when something is a metaphor.
+
+23
+00:01:05.921 --> 00:01:07.898
+This is the first of four episodes.
+
+24
+00:01:08.159 --> 00:01:10.410
+In this one, we'll cover four things.
+
+25
+00:01:10.707 --> 00:01:14.184
+First, what the immune system is and what it defends.
+
+26
+00:01:14.457 --> 00:01:18.410
+Second, the wall: your skin, and what happens when it breaks.
+
+27
+00:01:18.719 --> 00:01:23.494
+Third, the first soldiers: macrophages, neutrophils and inflammation.
+
+28
+00:01:23.766 --> 00:01:28.518
+And fourth, an invisible army of proteins and a messenger that calls in the
+
+29
+00:01:28.528 --> 00:01:29.470
+specialists.
+
+30
+00:01:30.227 --> 00:01:31.490
+Let's start with the big idea.
+
+31
+00:01:31.751 --> 00:01:35.371
+The immune system's core job is to tell self from non-self.
+
+32
+00:01:35.632 --> 00:01:37.823
+Self is everything that belongs to you.
+
+33
+00:01:38.096 --> 00:01:40.442
+Non-self is everything else that could hurt you:
+
+34
+00:01:40.799 --> 00:01:46.478
+bacteria, viruses, fungi, parasites, and even your own cells when they go wrong.
+
+35
+00:01:46.739 --> 00:01:49.669
+The trick is to destroy non-self without destroying you.
+
+36
+00:01:49.918 --> 00:01:53.347
+Almost everything in this book is a story about getting that balance right,
+
+37
+00:01:53.584 --> 00:01:54.252
+or wrong.
+
+38
+00:01:54.617 --> 00:01:55.475
+This job is old.
+
+39
+00:01:55.748 --> 00:01:59.499
+Dettmer points out that defence is far older than animals.
+
+40
+00:01:59.760 --> 00:02:04.142
+Long before anything had a body, single cells were already attacking each other,
+
+41
+00:02:04.403 --> 00:02:08.428
+and even bacteria have defences against the viruses that infect them.
+
+42
+00:02:08.689 --> 00:02:13.048
+Your immune system is the latest version of a war that has been running for
+
+43
+00:02:13.058 --> 00:02:14.261
+billions of years.
+
+44
+00:02:14.615 --> 00:02:15.997
+And there's a lot to defend.
+
+45
+00:02:16.258 --> 00:02:18.997
+You're made of tens of trillions of human cells.
+
+46
+00:02:19.270 --> 00:02:21.890
+Dettmer spends time on what a cell really is:
+
+47
+00:02:22.151 --> 00:02:24.795
+not a blob, but a tiny, busy machine,
+
+48
+00:02:24.960 --> 00:02:26.819
+run mostly by proteins.
+
+49
+00:02:27.091 --> 00:02:30.283
+Proteins are molecules whose shape decides what they do.
+
+50
+00:02:30.556 --> 00:02:34.700
+Keep that in mind, because the immune system recognises enemies mainly by
+
+51
+00:02:34.710 --> 00:02:35.330
+shape.
+
+52
+00:02:35.591 --> 00:02:38.711
+A receptor fits a shape the way a key fits a lock.
+
+53
+00:02:39.041 --> 00:02:41.971
+The book then splits the defence into two halves.
+
+54
+00:02:42.244 --> 00:02:45.542
+The innate immune system is fast and general.
+
+55
+00:02:45.791 --> 00:02:49.018
+It's ready from birth and reacts within seconds to minutes,
+
+56
+00:02:49.244 --> 00:02:51.888
+to broad patterns that many germs share.
+
+57
+00:02:52.160 --> 00:02:55.578
+The adaptive immune system is slow and precise.
+
+58
+00:02:55.839 --> 00:03:00.292
+It takes days to get going, but it targets one exact enemy and remembers it.
+
+59
+00:03:00.541 --> 00:03:05.102
+Dettmer pictures them as empires and kingdoms with their own rules.
+
+60
+00:03:05.375 --> 00:03:07.328
+The key point: they aren't separate.
+
+61
+00:03:07.577 --> 00:03:08.911
+Each needs the other to work.
+
+62
+00:03:09.251 --> 00:03:11.216
+So picture the defence as layers.
+
+63
+00:03:11.477 --> 00:03:14.621
+The outer layer is a wall that keeps almost everything out.
+
+64
+00:03:14.894 --> 00:03:18.907
+Behind it stand the innate soldiers, who fight anything that gets in.
+
+65
+00:03:19.180 --> 00:03:21.645
+And behind them, waiting in the lymph nodes,
+
+66
+00:03:21.751 --> 00:03:25.181
+are the adaptive specialists, who only join when they are called.
+
+67
+00:03:25.454 --> 00:03:27.514
+Today we'll go through the first two layers,
+
+68
+00:03:27.799 --> 00:03:29.764
+and see how the third gets its call.
+
+69
+00:03:30.569 --> 00:03:32.094
+First, know your enemy.
+
+70
+00:03:32.367 --> 00:03:37.820
+Bacteria are tiny, single cells, and most of them are harmless or even helpful.
+
+71
+00:03:38.081 --> 00:03:40.534
+But a few cause disease, and they're fast.
+
+72
+00:03:40.771 --> 00:03:44.403
+In good conditions some can divide every twenty to thirty minutes.
+
+73
+00:03:44.676 --> 00:03:50.189
+One becomes two, two become four, and in a day a handful can become millions.
+
+74
+00:03:50.555 --> 00:03:54.485
+Dettmer reminds us how dangerous that was before antibiotics.
+
+75
+00:03:54.734 --> 00:03:58.378
+In a footnote he cites a Boston hospital in 1941,
+
+76
+00:03:58.650 --> 00:04:02.510
+where eighty-two percent of patients with Staphylococcus bacteria in their blood
+
+77
+00:04:02.520 --> 00:04:03.009
+died.
+
+78
+00:04:03.270 --> 00:04:04.794
+And bacteria still kill.
+
+79
+00:04:05.067 --> 00:04:07.580
+Tuberculosis is a bacterial disease.
+
+80
+00:04:07.841 --> 00:04:12.926
+The World Health Organization's latest estimate is about 1.13 million tuberculosis
+
+81
+00:04:12.936 --> 00:04:15.580
+deaths worldwide in 2025.
+
+82
+00:04:15.865 --> 00:04:18.056
+That's an update, not a figure from the book.
+
+83
+00:04:18.401 --> 00:04:20.366
+Bacteria aren't the only enemies.
+
+84
+00:04:20.639 --> 00:04:26.116
+Dettmer introduces the whole cast: viruses, which we'll meet in Episode 3;
+
+85
+00:04:26.401 --> 00:04:30.152
+fungi, which mostly trouble people whose defences are already weak;
+
+86
+00:04:30.437 --> 00:04:33.676
+and parasites, from single-celled ones like the cause of malaria,
+
+87
+00:04:33.806 --> 00:04:38.058
+which the World Health Organization estimates killed about 634,000 people
+
+88
+00:04:38.068 --> 00:04:41.474
+in 2025, again an update rather than the book's figure,
+
+89
+00:04:41.580 --> 00:04:44.402
+to worms many times longer than any cell.
+
+90
+00:04:44.675 --> 00:04:46.140
+Each needs a different kind of answer.
+
+91
+00:04:46.401 --> 00:04:48.545
+Today our enemy is the bacterium.
+
+92
+00:04:48.887 --> 00:04:50.936
+So the first defence is to keep them out,
+
+93
+00:04:51.244 --> 00:04:52.186
+and that's the skin.
+
+94
+00:04:52.459 --> 00:04:54.364
+Dettmer calls it the desert kingdom.
+
+95
+00:04:54.649 --> 00:04:56.805
+The top of your skin is made of dead cells,
+
+96
+00:04:57.149 --> 00:04:59.900
+many layers deep, pressed together like bricks.
+
+97
+00:05:00.173 --> 00:05:02.960
+It's dry, salty and slightly acidic.
+
+98
+00:05:03.221 --> 00:05:06.662
+Your skin constantly sheds dead cells from its outer layer,
+
+99
+00:05:06.959 --> 00:05:09.674
+and any microbe that settles on them is shed too.
+
+100
+00:05:10.013 --> 00:05:12.359
+Your skin also carries friendly bacteria.
+
+101
+00:05:12.632 --> 00:05:14.871
+They're not just tolerated, they're useful.
+
+102
+00:05:15.144 --> 00:05:18.681
+They take up the space and the food that dangerous bacteria would need.
+
+103
+00:05:18.942 --> 00:05:21.836
+In the desert kingdom, the best spots are already taken.
+
+104
+00:05:22.187 --> 00:05:23.593
+Then the nail breaks the wall.
+
+105
+00:05:23.866 --> 00:05:29.141
+Damaged cells spill their insides, and those contents act as danger signals:
+
+106
+00:05:29.413 --> 00:05:31.283
+a sign that something has gone wrong here.
+
+107
+00:05:31.568 --> 00:05:34.998
+Platelets and clotting proteins start to seal the wound.
+
+108
+00:05:35.271 --> 00:05:38.498
+And the bacteria that got through start to feed and grow.
+
+109
+00:05:38.759 --> 00:05:39.760
+The clock is running.
+
+110
+00:05:40.541 --> 00:05:42.840
+The first soldiers on the scene are already there.
+
+111
+00:05:43.089 --> 00:05:46.292
+Macrophages are large cells that live in your tissues.
+
+112
+00:05:46.565 --> 00:05:48.185
+Their name means "big eater",
+
+113
+00:05:48.398 --> 00:05:50.257
+and that's what they do: they reach out,
+
+114
+00:05:50.267 --> 00:05:52.673
+wrap around a bacterium and swallow it whole,
+
+115
+00:05:52.839 --> 00:05:54.280
+then break it down inside.
+
+116
+00:05:54.529 --> 00:05:56.245
+This is called phagocytosis.
+
+117
+00:05:56.506 --> 00:05:59.947
+Dettmer describes them as huge, calm guards,
+
+118
+00:06:00.208 --> 00:06:03.447
+and a single macrophage can eat a great many bacteria.
+
+119
+00:06:03.767 --> 00:06:06.780
+Macrophages also do something just as important.
+
+120
+00:06:07.029 --> 00:06:11.066
+They release cytokines, small signal proteins that work like messages.
+
+121
+00:06:11.327 --> 00:06:14.305
+Cytokines tell other cells: there's a fight here,
+
+122
+00:06:14.315 --> 00:06:14.971
+come and help.
+
+123
+00:06:15.317 --> 00:06:17.306
+Macrophages aren't only fighters.
+
+124
+00:06:17.567 --> 00:06:21.021
+Every day, huge numbers of your own cells die on schedule,
+
+125
+00:06:21.365 --> 00:06:23.354
+and macrophages clean up the remains.
+
+126
+00:06:23.615 --> 00:06:25.675
+That's their quiet, everyday work.
+
+127
+00:06:25.913 --> 00:06:30.534
+During an infection, they become both the first line of defence and the first alarm
+
+128
+00:06:30.544 --> 00:06:31.080
+system.
+
+129
+00:06:31.451 --> 00:06:35.394
+The first to answer are neutrophils, the most common white blood cells in your
+
+130
+00:06:35.404 --> 00:06:35.857
+blood.
+
+131
+00:06:36.118 --> 00:06:40.358
+They squeeze out through the walls of nearby blood vessels and pour into the
+
+132
+00:06:40.368 --> 00:06:41.976
+wound in huge numbers.
+
+133
+00:06:42.237 --> 00:06:43.904
+Dettmer calls them berserkers.
+
+134
+00:06:44.177 --> 00:06:49.513
+They eat bacteria, spray toxic chemicals, and can even throw out their own DNA
+
+135
+00:06:49.523 --> 00:06:51.928
+as a sticky net that traps bacteria.
+
+136
+00:06:52.201 --> 00:06:53.178
+But they're reckless.
+
+137
+00:06:53.451 --> 00:06:57.012
+Their chemicals damage your own tissue, and once they're active,
+
+138
+00:06:57.118 --> 00:06:58.559
+they only live a short time.
+
+139
+00:06:58.785 --> 00:07:02.572
+Much of the pus in an infected wound is dead neutrophils.
+
+140
+00:07:02.933 --> 00:07:04.208
+Now comes inflammation.
+
+141
+00:07:04.481 --> 00:07:08.482
+Cytokines make the blood vessels in the area widen and become leaky.
+
+142
+00:07:08.743 --> 00:07:12.006
+More blood flows in, fluid seeps into the tissue,
+
+143
+00:07:12.314 --> 00:07:14.982
+and with it come more cells and more weapons.
+
+144
+00:07:15.267 --> 00:07:17.422
+That's why a cut gets red, warm,
+
+145
+00:07:17.659 --> 00:07:19.315
+swollen and painful.
+
+146
+00:07:19.576 --> 00:07:21.327
+Every one of those signs has a job.
+
+147
+00:07:21.659 --> 00:07:24.636
+But Dettmer calls inflammation "playing with fire",
+
+148
+00:07:24.778 --> 00:07:26.779
+because it also harms healthy tissue.
+
+149
+00:07:27.052 --> 00:07:30.124
+A short, local burst is how healing begins.
+
+150
+00:07:30.385 --> 00:07:33.696
+Inflammation that never switches off is a different story.
+
+151
+00:07:33.969 --> 00:07:38.315
+Diseases linked to chronic inflammation, such as heart disease and diabetes,
+
+152
+00:07:38.576 --> 00:07:41.327
+account for more than half of all deaths worldwide.
+
+153
+00:07:41.681 --> 00:07:45.730
+That's why the immune system has off-switches built into every step.
+
+154
+00:07:45.991 --> 00:07:47.563
+Neutrophils die on their own.
+
+155
+00:07:47.836 --> 00:07:50.635
+Signals fade as the bacteria disappear.
+
+156
+00:07:50.896 --> 00:07:53.135
+Other cells release calming signals.
+
+157
+00:07:53.396 --> 00:07:56.670
+A good defence isn't the biggest possible response.
+
+158
+00:07:56.931 --> 00:07:59.563
+It's a response that's big enough, and then stops.
+
+159
+00:07:59.927 --> 00:08:01.297
+How do cells find the wound?
+
+160
+00:08:01.558 --> 00:08:03.857
+Dettmer has a lovely chapter title for this:
+
+161
+00:08:04.153 --> 00:08:06.583
+cells are naked, blind and scared.
+
+162
+00:08:06.856 --> 00:08:07.726
+They can't see.
+
+163
+00:08:07.975 --> 00:08:11.095
+Instead they follow trails of signal molecules,
+
+164
+00:08:11.189 --> 00:08:13.631
+moving towards where the concentration is higher,
+
+165
+00:08:13.963 --> 00:08:16.690
+the way you might follow the smell of food to a kitchen.
+
+166
+00:08:17.045 --> 00:08:18.879
+And how do they know an enemy from a friend?
+
+167
+00:08:19.129 --> 00:08:23.046
+Innate cells carry built-in sensors, such as toll-like receptors,
+
+168
+00:08:23.188 --> 00:08:26.320
+that recognise building blocks only microbes have:
+
+169
+00:08:26.605 --> 00:08:29.844
+parts of bacterial walls, the proteins in their tails,
+
+170
+00:08:29.938 --> 00:08:32.975
+or genetic material of a kind your cells don't make.
+
+171
+00:08:33.236 --> 00:08:36.677
+Dettmer calls it sniffing out the building blocks of life.
+
+172
+00:08:36.938 --> 00:08:41.272
+It's not precise, but it's fast, and it works against whole families of germs.
+
+173
+00:08:42.047 --> 00:08:45.131
+There's another army in the wound, and you can't see it at all.
+
+174
+00:08:45.404 --> 00:08:49.966
+The complement system is about thirty kinds of proteins floating in your blood
+
+175
+00:08:49.976 --> 00:08:51.048
+and tissue fluid.
+
+176
+00:08:51.309 --> 00:08:52.917
+On their own they do nothing.
+
+177
+00:08:53.190 --> 00:08:55.322
+But when they touch the surface of a bacterium,
+
+178
+00:08:55.547 --> 00:08:57.251
+they set off a chain reaction.
+
+179
+00:08:57.512 --> 00:08:59.846
+Dettmer calls it the invisible killer army.
+
+180
+00:09:00.197 --> 00:09:02.353
+The key protein is called C3.
+
+181
+00:09:02.626 --> 00:09:04.889
+When it's activated, it splits in two.
+
+182
+00:09:05.162 --> 00:09:10.508
+One half, C3a, drifts away as an alarm that calls more immune cells.
+
+183
+00:09:10.781 --> 00:09:15.186
+The other half, C3b, sticks to the bacterium like a tag,
+
+184
+00:09:15.435 --> 00:09:18.543
+so macrophages and neutrophils can grab it much more easily.
+
+185
+00:09:18.899 --> 00:09:20.924
+And complement can kill on its own.
+
+186
+00:09:21.185 --> 00:09:25.127
+Some of these proteins assemble into a ring that punches a hole in the
+
+187
+00:09:25.137 --> 00:09:26.817
+bacterium's outer membrane.
+
+188
+00:09:27.090 --> 00:09:28.567
+It leaks, and it dies.
+
+189
+00:09:28.792 --> 00:09:33.055
+Mindless proteins, working like a swarm, doing real damage.
+
+190
+00:09:33.377 --> 00:09:35.236
+Notice how these pieces work together.
+
+191
+00:09:35.508 --> 00:09:37.414
+Complement tags the bacteria.
+
+192
+00:09:37.699 --> 00:09:39.402
+The tags make them easy to eat.
+
+193
+00:09:39.675 --> 00:09:41.414
+The fragments call more eaters.
+
+194
+00:09:41.687 --> 00:09:45.128
+And the eaters release cytokines that make vessels leak,
+
+195
+00:09:45.389 --> 00:09:47.759
+which brings in even more complement from the blood.
+
+196
+00:09:48.020 --> 00:09:49.843
+Each part makes the others stronger.
+
+197
+00:09:50.207 --> 00:09:53.280
+Meanwhile, one more kind of cell has been quietly at work.
+
+198
+00:09:53.529 --> 00:09:56.411
+Dendritic cells sit in your tissues with long,
+
+199
+00:09:56.564 --> 00:09:59.589
+branching arms, sampling everything around them.
+
+200
+00:09:59.850 --> 00:10:03.220
+During the fight they collect pieces of the bacteria.
+
+201
+00:10:03.481 --> 00:10:05.553
+Then they do something no soldier does.
+
+202
+00:10:05.826 --> 00:10:07.422
+They leave the battlefield.
+
+203
+00:10:07.781 --> 00:10:12.925
+A dendritic cell crawls into a lymph vessel and travels to the nearest lymph node.
+
+204
+00:10:13.186 --> 00:10:16.294
+Dettmer calls it the immune system's intelligence service.
+
+205
+00:10:16.555 --> 00:10:21.008
+Its job is to carry information: here is what the enemy looks like.
+
+206
+00:10:21.269 --> 00:10:23.711
+That trip is the turning point of the infection,
+
+207
+00:10:23.781 --> 00:10:28.259
+because it's how the slow, precise half of the immune system finds out there's a
+
+208
+00:10:28.269 --> 00:10:28.830
+war.
+
+209
+00:10:29.147 --> 00:10:32.541
+Until then, the innate system has to hold on alone.
+
+210
+00:10:32.826 --> 00:10:37.625
+For most small cuts, that's enough: the bacteria are cleaned up in a day or two,
+
+211
+00:10:37.957 --> 00:10:39.279
+and you never think about it again.
+
+212
+00:10:39.528 --> 00:10:43.256
+But when they aren't, the specialists the dendritic cell is about to wake up will
+
+213
+00:10:43.266 --> 00:10:44.660
+make all the difference.
+
+214
+00:10:45.017 --> 00:10:45.780
+Quick question.
+
+215
+00:10:46.041 --> 00:10:48.697
+Two days after the cut, the skin around it is red,
+
+216
+00:10:48.791 --> 00:10:50.340
+warm and swollen.
+
+217
+00:10:50.612 --> 00:10:52.304
+What's the best explanation?
+
+218
+00:10:52.565 --> 00:10:55.852
+A: The bacteria are winning and making the skin hot.
+
+219
+00:10:56.112 --> 00:11:00.900
+B: Your immune system is widening and opening blood vessels to bring in fluid
+
+220
+00:11:00.910 --> 00:11:01.828
+and cells.
+
+221
+00:11:02.101 --> 00:11:04.518
+C: The nail left rust in the wound.
+
+222
+00:11:04.847 --> 00:11:05.931
+The answer is B.
+
+223
+00:11:06.371 --> 00:11:10.706
+Redness, heat and swelling are inflammation: your body bringing in
+
+224
+00:11:10.716 --> 00:11:11.753
+reinforcements.
+
+225
+00:11:12.014 --> 00:11:14.170
+It's usually a sign the defence is working.
+
+226
+00:11:14.442 --> 00:11:17.670
+Spreading redness or a fever would be a reason to see a doctor.
+
+227
+00:11:18.029 --> 00:11:18.721
+Let's recap.
+
+228
+00:11:18.982 --> 00:11:22.209
+The immune system's job is to tell self from non-self.
+
+229
+00:11:22.482 --> 00:11:27.018
+The skin is a dead, dry, salty wall with friendly bacteria on top.
+
+230
+00:11:27.291 --> 00:11:30.530
+When it breaks, macrophages eat and sound the alarm,
+
+231
+00:11:30.672 --> 00:11:33.697
+neutrophils swarm in and fight hard but die fast,
+
+232
+00:11:34.029 --> 00:11:36.590
+and inflammation brings help but has to stop.
+
+233
+00:11:36.863 --> 00:11:39.423
+The complement proteins tag and kill.
+
+234
+00:11:39.684 --> 00:11:43.780
+And dendritic cells carry samples of the enemy to the lymph nodes.
+
+235
+00:11:44.147 --> 00:11:47.660
+One line to remember: the wall stops most invaders;
+
+236
+00:11:47.742 --> 00:11:52.053
+the first responders hold the line; a messenger calls in the specialists.
+
+237
+00:11:52.397 --> 00:11:55.505
+Next time, we follow that messenger into the lymph node,
+
+238
+00:11:55.778 --> 00:11:59.255
+where your body keeps a library of billions of random keys,
+
+239
+00:11:59.481 --> 00:12:02.886
+trains its T cells in what Dettmer calls a killer university,
+
+240
+00:12:02.957 --> 00:12:05.613
+and builds its superweapons: antibodies.
+
+241
+00:12:05.874 --> 00:12:08.434
+That's Episode 2: The Superweapons.
+
+242
+00:12:08.719 --> 00:12:09.863
+Thanks for learning with us.
+

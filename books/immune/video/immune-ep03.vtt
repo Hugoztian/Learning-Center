@@ -1,0 +1,906 @@
+WEBVTT
+
+1
+00:00:00.335 --> 00:00:03.181
+A single flu virus lands on a cell in your airway.
+
+2
+00:00:03.454 --> 00:00:07.717
+It gets inside, and within hours, that cell has stopped working for you.
+
+3
+00:00:07.990 --> 00:00:09.872
+It's making new viruses instead.
+
+4
+00:00:10.145 --> 00:00:13.967
+When it's done, the new viruses spread to the cells around it.
+
+5
+00:00:14.228 --> 00:00:17.110
+In a study that modelled flu infections in people,
+
+6
+00:00:17.478 --> 00:00:21.217
+each infected cell passed the infection on to about twenty-two more.
+
+7
+00:00:21.478 --> 00:00:25.860
+Twenty-two becomes nearly five hundred, and then more than ten thousand.
+
+8
+00:00:26.201 --> 00:00:29.524
+In the first two episodes, our enemy was a bacterium,
+
+9
+00:00:29.749 --> 00:00:32.298
+a living cell that stayed outside your cells.
+
+10
+00:00:32.570 --> 00:00:35.750
+The defence was to eat it, tag it and punch holes in it.
+
+11
+00:00:35.999 --> 00:00:37.536
+A virus is different.
+
+12
+00:00:37.797 --> 00:00:40.500
+It gets inside your own cells and uses them.
+
+13
+00:00:40.773 --> 00:00:43.059
+So how do you fight an enemy that's hiding inside you?
+
+14
+00:00:43.403 --> 00:00:45.678
+That's Part 3 of Immune by Philipp Dettmer,
+
+15
+00:00:45.915 --> 00:00:47.630
+which he calls Hostile Takeover.
+
+16
+00:00:47.903 --> 00:00:50.916
+It moves from the skin to the wet surfaces inside you,
+
+17
+00:00:51.248 --> 00:00:55.691
+introduces viruses, and follows a flu infection from the first cell to the moment
+
+18
+00:00:55.701 --> 00:00:57.178
+your body remembers it for good.
+
+19
+00:00:57.509 --> 00:00:58.689
+We'll go in four steps.
+
+20
+00:00:58.986 --> 00:01:02.475
+First, the swampy kingdom of your inner surfaces.
+
+21
+00:01:02.736 --> 00:01:06.915
+Second, what a virus is and why the flu is so dangerous.
+
+22
+00:01:07.224 --> 00:01:11.832
+Third, how the immune system finds and kills infected cells.
+
+23
+00:01:12.093 --> 00:01:14.201
+And fourth, memory and vaccines.
+
+24
+00:01:14.987 --> 00:01:17.881
+Your skin is a dry desert of dead cells.
+
+25
+00:01:18.154 --> 00:01:23.214
+But your gut, your airways and other inner surfaces can't be made of dead cells,
+
+26
+00:01:23.285 --> 00:01:26.417
+because they have to absorb food or let oxygen through.
+
+27
+00:01:26.678 --> 00:01:29.667
+They're lined with living cells, called the mucosa.
+
+28
+00:01:29.940 --> 00:01:33.143
+Dettmer calls this the kingdom of the mucosal swamps.
+
+29
+00:01:33.497 --> 00:01:38.391
+The swamp is protected by mucus, a sticky layer made by goblet cells.
+
+30
+00:01:38.640 --> 00:01:40.581
+It traps microbes and dust.
+
+31
+00:01:40.842 --> 00:01:44.689
+In your airways, tiny hairs on the cells sweep it upwards,
+
+32
+00:01:44.795 --> 00:01:47.474
+out of your lungs, to be swallowed or coughed out.
+
+33
+00:01:47.735 --> 00:01:50.379
+It's not glamorous, but it's a major barrier.
+
+34
+00:01:50.735 --> 00:01:52.427
+The gut is stranger still.
+
+35
+00:01:52.688 --> 00:01:55.022
+It holds tens of trillions of bacteria,
+
+36
+00:01:55.366 --> 00:01:59.331
+most of them friendly, plus a new meal every few hours.
+
+37
+00:01:59.604 --> 00:02:02.355
+If the immune system there attacked everything foreign,
+
+38
+00:02:02.497 --> 00:02:04.379
+you'd be inflamed all the time.
+
+39
+00:02:04.664 --> 00:02:06.558
+So gut immunity is calm by default.
+
+40
+00:02:06.830 --> 00:02:12.261
+Special cells sample what's passing through, and antibodies of the IgA class
+
+41
+00:02:12.271 --> 00:02:15.129
+clump microbes together without starting inflammation.
+
+42
+00:02:15.378 --> 00:02:17.831
+Not attacking is also an immune decision.
+
+43
+00:02:18.173 --> 00:02:20.769
+The swamp is also where most germs get in.
+
+44
+00:02:21.042 --> 00:02:25.210
+It's a huge, living border, and it has to stay open for business.
+
+45
+00:02:25.483 --> 00:02:28.258
+So the defenders there have to tell the difference between a meal,
+
+46
+00:02:28.566 --> 00:02:30.841
+a friendly bacterium and a real threat,
+
+47
+00:02:31.114 --> 00:02:34.031
+and they mostly get it right, millions of times a day.
+
+48
+00:02:34.799 --> 00:02:35.788
+So what is a virus?
+
+49
+00:02:36.037 --> 00:02:39.812
+It's a small package of genetic instructions wrapped in a protein shell,
+
+50
+00:02:40.156 --> 00:02:42.264
+often with a fatty outer envelope.
+
+51
+00:02:42.525 --> 00:02:45.443
+It has no metabolism and can't copy itself.
+
+52
+00:02:45.716 --> 00:02:49.324
+Dettmer notes that by most definitions, viruses aren't alive.
+
+53
+00:02:49.585 --> 00:02:53.217
+They just drift until they bump into a cell with the right receptor.
+
+54
+00:02:53.573 --> 00:02:57.443
+When they do, the virus gets inside and releases its instructions,
+
+55
+00:02:57.561 --> 00:03:00.074
+and the cell's own machinery starts to read them.
+
+56
+00:03:00.347 --> 00:03:05.038
+The cell builds new virus parts, assembles new viruses and releases them,
+
+57
+00:03:05.347 --> 00:03:06.705
+often until it dies.
+
+58
+00:03:06.954 --> 00:03:09.146
+A virus brings no weapons of its own.
+
+59
+00:03:09.418 --> 00:03:12.753
+Its only weapon is instructions your cells obey.
+
+60
+00:03:13.038 --> 00:03:16.122
+That's also why antibiotics don't work on viruses:
+
+61
+00:03:16.371 --> 00:03:18.503
+there's no bacterial machinery to target.
+
+62
+00:03:18.839 --> 00:03:21.197
+Many viruses also change quickly.
+
+63
+00:03:21.506 --> 00:03:24.388
+Flu keeps altering the proteins on its surface,
+
+64
+00:03:24.613 --> 00:03:28.959
+so antibodies made against last year's version may not fit this year's.
+
+65
+00:03:29.232 --> 00:03:31.959
+That's why flu vaccines are updated every year,
+
+66
+00:03:32.327 --> 00:03:36.721
+while a vaccine against a slow-changing virus like measles protects for decades.
+
+67
+00:03:37.073 --> 00:03:38.062
+Now, the lungs.
+
+68
+00:03:38.335 --> 00:03:42.479
+They have a huge, thin surface where oxygen crosses into your blood.
+
+69
+00:03:42.740 --> 00:03:45.765
+That surface has to stay open and dry on the inside.
+
+70
+00:03:46.026 --> 00:03:50.230
+Strong inflammation there could fill the air sacs with fluid and drown you from
+
+71
+00:03:50.240 --> 00:03:52.788
+within, which is what happens in severe pneumonia.
+
+72
+00:03:53.049 --> 00:03:56.241
+So the immune defenders of the lungs are deliberately calmer.
+
+73
+00:03:56.502 --> 00:03:58.622
+That makes them a weak spot, and a target.
+
+74
+00:03:58.967 --> 00:04:00.647
+The lungs do have their own guards.
+
+75
+00:04:00.920 --> 00:04:03.563
+Special macrophages live in the air sacs,
+
+76
+00:04:03.646 --> 00:04:06.671
+quietly eating dust and stray microbes.
+
+77
+00:04:06.943 --> 00:04:08.635
+But they're tuned to keep things calm,
+
+78
+00:04:08.920 --> 00:04:12.052
+and they hold back inflammation unless the threat is serious.
+
+79
+00:04:12.312 --> 00:04:14.313
+In a healthy lung that's exactly right.
+
+80
+00:04:14.551 --> 00:04:17.825
+Against a fast virus, it can give the invader a head start.
+
+81
+00:04:18.161 --> 00:04:19.246
+Enter influenza.
+
+82
+00:04:19.518 --> 00:04:23.937
+Dettmer's chapter title says we have too little respect for this supposedly
+
+83
+00:04:23.947 --> 00:04:25.150
+harmless virus.
+
+84
+00:04:25.411 --> 00:04:28.127
+The flu infects the cells that line your airways,
+
+85
+00:04:28.209 --> 00:04:30.460
+and it spreads fast, as we saw:
+
+86
+00:04:30.971 --> 00:04:33.972
+about twenty-two new infections from each infected cell.
+
+87
+00:04:34.233 --> 00:04:38.948
+Worldwide, seasonal flu kills hundreds of thousands of people every year.
+
+88
+00:04:39.209 --> 00:04:40.436
+It isn't just a bad cold.
+
+89
+00:04:41.219 --> 00:04:44.541
+The first counter-move comes from the infected cells themselves.
+
+90
+00:04:44.802 --> 00:04:47.839
+They release interferons, warning signals.
+
+91
+00:04:48.100 --> 00:04:52.614
+Neighbouring cells that receive them slow down making proteins and switch on
+
+92
+00:04:52.624 --> 00:04:54.280
+defences against viruses.
+
+93
+00:04:54.541 --> 00:04:56.792
+Dettmer calls this chemical warfare.
+
+94
+00:04:57.052 --> 00:05:00.434
+It's costly, because slowed-down cells can't do their normal jobs,
+
+95
+00:05:00.541 --> 00:05:02.672
+but it slows the virus down too.
+
+96
+00:05:02.933 --> 00:05:07.994
+Special dendritic cells also pour out interferons when they sense viral material.
+
+97
+00:05:08.357 --> 00:05:11.620
+Part of what makes flu feel so bad is your response.
+
+98
+00:05:11.881 --> 00:05:15.108
+Signals from immune cells reset your body's thermostat,
+
+99
+00:05:15.441 --> 00:05:16.394
+and you get a fever.
+
+100
+00:05:16.655 --> 00:05:20.514
+A higher temperature makes life harder for many germs and helps some
+
+101
+00:05:20.524 --> 00:05:21.703
+immune cells work.
+
+102
+00:05:21.964 --> 00:05:26.562
+Aching, tiredness and loss of appetite are partly your immune system telling you
+
+103
+00:05:26.572 --> 00:05:27.275
+to rest.
+
+104
+00:05:27.635 --> 00:05:32.494
+While the airways sound the alarm, dendritic cells carry samples of the virus to
+
+105
+00:05:32.504 --> 00:05:33.517
+the lymph nodes.
+
+106
+00:05:33.790 --> 00:05:37.755
+There, just as with the bacteria, the rare matching cells are found:
+
+107
+00:05:38.111 --> 00:05:40.386
+helper T cells, B cells, and this time,
+
+108
+00:05:40.504 --> 00:05:42.493
+crucially, killer T cells.
+
+109
+00:05:42.766 --> 00:05:44.541
+With help from the helper T cells,
+
+110
+00:05:44.707 --> 00:05:49.481
+the killer T cells multiply into an army and head for the infected lungs.
+
+111
+00:05:49.742 --> 00:05:54.303
+That takes several days, which is why flu usually gets worse before it gets better.
+
+112
+00:05:54.653 --> 00:05:59.952
+Now the adaptive system joins in, woken in the lymph node just as in Episode 2.
+
+113
+00:06:00.213 --> 00:06:04.654
+Remember MHC class one, the platter almost all your cells carry?
+
+114
+00:06:04.915 --> 00:06:09.596
+Every cell is constantly chopping up samples of the proteins it's making and
+
+115
+00:06:09.606 --> 00:06:10.952
+showing them on class one.
+
+116
+00:06:11.225 --> 00:06:14.333
+Dettmer calls it the window to the soul of your cells.
+
+117
+00:06:14.675 --> 00:06:18.402
+In an infected cell, some of those samples are viral proteins.
+
+118
+00:06:18.675 --> 00:06:21.498
+Killer T cells, trained against this virus,
+
+119
+00:06:21.568 --> 00:06:25.105
+crawl along the airway lining, checking window after window.
+
+120
+00:06:25.378 --> 00:06:30.224
+When one sees a viral piece, it docks onto the cell and orders it to self-destruct,
+
+121
+00:06:30.473 --> 00:06:33.795
+in a tidy, controlled way called apoptosis.
+
+122
+00:06:34.068 --> 00:06:36.736
+The virus factory goes down with the cell,
+
+123
+00:06:37.021 --> 00:06:39.295
+and the remains are cleaned up by macrophages.
+
+124
+00:06:39.521 --> 00:06:42.605
+Dettmer calls killer T cells murder specialists.
+
+125
+00:06:42.977 --> 00:06:44.526
+But some viruses have a trick.
+
+126
+00:06:44.763 --> 00:06:47.633
+They make the infected cell stop showing class one at all,
+
+127
+00:06:47.894 --> 00:06:49.919
+so killer T cells can't see in.
+
+128
+00:06:50.191 --> 00:06:52.133
+The immune system has an answer for that too:
+
+129
+00:06:52.537 --> 00:06:53.871
+natural killer cells.
+
+130
+00:06:54.156 --> 00:06:56.490
+They check whether a cell is showing class one.
+
+131
+00:06:56.751 --> 00:07:00.978
+A cell that has closed its window is treated as suspicious and killed.
+
+132
+00:07:01.251 --> 00:07:06.133
+This idea, called missing self, was first proposed in 1986.
+
+133
+00:07:06.455 --> 00:07:09.040
+Natural killer cells are part of the innate system,
+
+134
+00:07:09.289 --> 00:07:10.885
+so they don't need days of training.
+
+135
+00:07:11.158 --> 00:07:15.398
+They're ready early in an infection, and they also attack cells that show signs of
+
+136
+00:07:15.408 --> 00:07:18.373
+stress, or that are coated with antibodies.
+
+137
+00:07:18.634 --> 00:07:23.051
+Like killer T cells, they kill by telling the target cell to self-destruct.
+
+138
+00:07:23.369 --> 00:07:27.227
+Meanwhile, plasma cells are making antibodies against the virus.
+
+139
+00:07:27.477 --> 00:07:32.489
+Neutralising antibodies cover the virus's spikes so it can't dock onto new cells.
+
+140
+00:07:32.750 --> 00:07:38.168
+Antibodies block the spread; killer T cells and natural killers destroy the factories.
+
+141
+00:07:38.429 --> 00:07:39.335
+Together they win.
+
+142
+00:07:39.671 --> 00:07:40.982
+All of this has a price.
+
+143
+00:07:41.255 --> 00:07:44.351
+Every infected cell that is killed is one of your own.
+
+144
+00:07:44.612 --> 00:07:47.565
+The airway lining is damaged and has to regrow,
+
+145
+00:07:47.826 --> 00:07:51.839
+which is one reason a cough can linger for weeks after the flu itself has gone,
+
+146
+00:07:52.159 --> 00:07:55.279
+and why damaged airways can let bacteria in afterwards.
+
+147
+00:07:56.045 --> 00:07:59.439
+When the virus is gone, the immune system has to stand down.
+
+148
+00:07:59.724 --> 00:08:02.629
+Dettmer gives this its own chapter, because it matters.
+
+149
+00:08:02.902 --> 00:08:06.248
+Most activated cells die on schedule, signals fade,
+
+150
+00:08:06.414 --> 00:08:08.963
+and regulatory T cells calm what is left.
+
+151
+00:08:09.212 --> 00:08:12.832
+An immune response that doesn't stop becomes a disease of its own.
+
+152
+00:08:13.175 --> 00:08:14.926
+But not everything disappears.
+
+153
+00:08:15.187 --> 00:08:17.057
+A small number of memory B cells,
+
+154
+00:08:17.199 --> 00:08:20.510
+memory T cells and long-lived plasma cells remain,
+
+155
+00:08:20.770 --> 00:08:22.021
+some for decades.
+
+156
+00:08:22.282 --> 00:08:26.630
+If the same virus comes back, these cells respond far faster and far more
+
+157
+00:08:26.640 --> 00:08:27.307
+strongly.
+
+158
+00:08:27.580 --> 00:08:30.426
+Often you clear the infection before you even notice it.
+
+159
+00:08:30.687 --> 00:08:34.081
+That's why you usually get diseases like chickenpox only once.
+
+160
+00:08:34.330 --> 00:08:37.319
+Dettmer calls it eternal memory of an enemy.
+
+161
+00:08:37.661 --> 00:08:41.984
+Some memory T cells even stay in the tissues where the fight happened,
+
+162
+00:08:42.292 --> 00:08:45.126
+like the airway lining, standing guard right at the border.
+
+163
+00:08:45.376 --> 00:08:48.376
+Others keep patrolling through blood and lymph nodes.
+
+164
+00:08:48.626 --> 00:08:52.257
+Memory is placed where the enemy is most likely to come back.
+
+165
+00:08:52.583 --> 00:08:54.537
+You can picture it as two curves.
+
+166
+00:08:54.798 --> 00:09:00.799
+After a first infection, antibody levels rise slowly and peak after one to two weeks.
+
+167
+00:09:01.071 --> 00:09:05.418
+After a second encounter, they rise within days and go much higher.
+
+168
+00:09:05.667 --> 00:09:08.679
+Memory is the payoff of the whole adaptive system.
+
+169
+00:09:08.940 --> 00:09:14.014
+Dettmer also notes a frightening exception: measles can wipe out existing
+
+170
+00:09:14.024 --> 00:09:18.334
+memory cells, leaving people open to diseases they were once immune to.
+
+171
+00:09:18.689 --> 00:09:21.369
+Vaccines use memory without the disease.
+
+172
+00:09:21.630 --> 00:09:26.940
+Dettmer traces their history from variolation, practised in China centuries ago,
+
+173
+00:09:27.213 --> 00:09:31.131
+where material from smallpox scabs was used to cause a milder infection,
+
+174
+00:09:31.380 --> 00:09:33.940
+to Edward Jenner in 1796.
+
+175
+00:09:34.213 --> 00:09:39.285
+Jenner inoculated a boy, James Phipps, with material from a cowpox sore,
+
+176
+00:09:39.570 --> 00:09:41.666
+and the boy later resisted smallpox.
+
+177
+00:09:41.939 --> 00:09:45.321
+In 1980, smallpox was declared eradicated.
+
+178
+00:09:45.659 --> 00:09:49.148
+Modern vaccines show the immune system something safe.
+
+179
+00:09:49.421 --> 00:09:51.065
+Some use a weakened live virus.
+
+180
+00:09:51.338 --> 00:09:52.303
+Some use a killed one.
+
+181
+00:09:52.576 --> 00:09:55.256
+Some use just one part, plus an adjuvant,
+
+182
+00:09:55.540 --> 00:09:59.648
+an ingredient that raises the alarm so the immune system pays attention.
+
+183
+00:09:59.933 --> 00:10:04.387
+And mRNA vaccines give your cells a short-lived instruction to make one
+
+184
+00:10:04.397 --> 00:10:08.291
+harmless viral protein, which the immune system then learns.
+
+185
+00:10:08.564 --> 00:10:13.351
+The mRNA doesn't change your DNA; it's read for a short time and broken down.
+
+186
+00:10:13.709 --> 00:10:16.258
+There's also a shortcut called passive immunity:
+
+187
+00:10:16.471 --> 00:10:20.247
+giving someone ready-made antibodies instead of teaching their body to make
+
+188
+00:10:20.257 --> 00:10:20.603
+them.
+
+189
+00:10:20.864 --> 00:10:23.389
+Antivenom for snake bites works this way.
+
+190
+00:10:23.650 --> 00:10:26.234
+It helps at once but fades within weeks,
+
+191
+00:10:26.293 --> 00:10:28.151
+because no memory cells are made.
+
+192
+00:10:28.424 --> 00:10:30.317
+Vaccines are slower, but they last.
+
+193
+00:10:30.578 --> 00:10:34.424
+And a sore arm after a jab is usually the alarm doing its job:
+
+194
+00:10:34.793 --> 00:10:37.972
+a little local inflammation that gets the immune system's attention.
+
+195
+00:10:38.339 --> 00:10:39.054
+Quick question.
+
+196
+00:10:39.292 --> 00:10:42.697
+A virus-infected cell has stopped showing MHC class one,
+
+197
+00:10:42.982 --> 00:10:45.388
+so killer T cells can't see inside.
+
+198
+00:10:45.637 --> 00:10:46.435
+Is it safe?
+
+199
+00:10:46.696 --> 00:10:48.757
+A: Yes, it's invisible now.
+
+200
+00:10:49.018 --> 00:10:51.959
+B: No, antibodies will burst it open.
+
+201
+00:10:52.232 --> 00:10:56.590
+C: No, natural killer cells attack cells with missing class one.
+
+202
+00:10:56.945 --> 00:10:58.065
+The answer is C.
+
+203
+00:10:58.517 --> 00:11:00.684
+Natural killer cells check for missing self.
+
+204
+00:11:00.945 --> 00:11:03.684
+Hiding the window is itself a warning sign.
+
+205
+00:11:03.945 --> 00:11:06.720
+That's why the immune system needs both kinds of killer:
+
+206
+00:11:07.064 --> 00:11:09.910
+one reads the window, the other checks that there is one.
+
+207
+00:11:10.235 --> 00:11:10.998
+Let's recap.
+
+208
+00:11:11.259 --> 00:11:16.034
+Your inner surfaces are a living, wet swamp protected by mucus and calm,
+
+209
+00:11:16.414 --> 00:11:17.832
+IgA-based defences.
+
+210
+00:11:18.092 --> 00:11:21.284
+A virus is a set of instructions that hijacks your cells,
+
+211
+00:11:21.521 --> 00:11:25.058
+and flu spreads explosively through the airway lining.
+
+212
+00:11:25.319 --> 00:11:28.784
+Infected cells raise the alarm with interferons.
+
+213
+00:11:29.045 --> 00:11:33.712
+Killer T cells read the class one window and order infected cells to die;
+
+214
+00:11:34.104 --> 00:11:36.093
+natural killers catch cells that hide.
+
+215
+00:11:36.366 --> 00:11:38.653
+Antibodies block new infections.
+
+216
+00:11:38.914 --> 00:11:41.891
+Then the response stands down, memory cells remain,
+
+217
+00:11:42.176 --> 00:11:44.558
+and vaccines create that memory safely.
+
+218
+00:11:44.921 --> 00:11:47.434
+One line to remember: sound the alarm,
+
+219
+00:11:47.731 --> 00:11:51.136
+check every window, kill the factories, and remember.
+
+220
+00:11:51.479 --> 00:11:53.742
+In the final episode, things go wrong.
+
+221
+00:11:54.015 --> 00:11:56.087
+A virus that attacks the commanders.
+
+222
+00:11:56.348 --> 00:11:59.314
+Allergies, where the right weapon hits the wrong target.
+
+223
+00:11:59.586 --> 00:12:03.028
+Autoimmune diseases, when the immune system turns on you.
+
+224
+00:12:03.301 --> 00:12:05.826
+Stress, cancer, and COVID-19.
+
+225
+00:12:06.098 --> 00:12:08.968
+That's Episode 4: Rebellion and Civil War.
+
+226
+00:12:09.241 --> 00:12:10.385
+Thanks for learning with us.
+

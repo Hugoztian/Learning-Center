@@ -156,7 +156,8 @@
     {slug:'a-true-history-of-the-united-states', re:/^video\/a-true-history-episode-[1-8]\.mp4$/, vtt:function(s){ return s.replace(/a-true-history-episode-([1-8])\.mp4$/,'episode-$1.vtt'); }},
     {slug:'steve-jobs', re:/^video\/episode-[1-5]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
     {slug:'the-jakarta-method', re:/^video\/episode-[1-3]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
-    {slug:'chip-war', re:/^video\/chip-war-ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }}
+    {slug:'chip-war', re:/^video\/chip-war-ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
+    {slug:'immune', re:/^video\/(?:immune-ep0|episode-)[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }}
   ];
   var rule=null;
   for(var i=0;i<RULES.length;i++){ if(path.indexOf('/books/'+RULES[i].slug+'/')>=0){ rule=RULES[i]; break; } }
