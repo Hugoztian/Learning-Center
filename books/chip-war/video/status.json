@@ -1,0 +1,17 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "4 episodes · 51:24",
+  "poster": "poster.jpg",
+  "posterAlt": "Chip War learning series title card with the published book cover",
+  "note": "Four narrated Chip War learning videos with English captions.",
+  "file": "chip-war-ep01.mp4",
+  "episodes": [
+    {"n": 1, "file": "chip-war-ep01.mp4", "captions": "chip-war-ep01.vtt", "title": "Cold War Chips", "length": "13:31", "duration": "13:31", "ready": true, "status": "ready"},
+    {"n": 2, "file": "chip-war-ep02.mp4", "captions": "chip-war-ep02.vtt", "title": "Japan’s Challenge and America’s Comeback", "length": "12:48", "duration": "12:48", "ready": true, "status": "ready"},
+    {"n": 3, "file": "chip-war-ep03.mp4", "captions": "chip-war-ep03.vtt", "title": "Taiwan, Lithography and the Fabless World", "length": "12:55", "duration": "12:55", "ready": true, "status": "ready"},
+    {"n": 4, "file": "chip-war-ep04.mp4", "captions": "chip-war-ep04.vtt", "title": "China’s Challenge and the Chip Choke", "length": "12:10", "duration": "12:10", "ready": true, "status": "ready"}
+  ]
+}

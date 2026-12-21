@@ -4240,24 +4240,111 @@
     },
     {
       "number": 94,
-      "slug": "shelf-chip-war-the-fight-for-the-world-s-most-critical-technolog-73ed747bcf",
-      "title": "Chip War: The Fight for the World's Most Critical Technology",
+      "slug": "chip-war",
+      "title": "Chip War",
+      "subtitle": "The Fight for the World’s Most Critical Technology",
       "author": "Chris Miller",
-      "dateRead": "2023-04-29",
+      "description": "Chris Miller tells the story of the computer chip, from Bell Labs and the Cold War to Japan’s challenge, Taiwan’s TSMC, ASML’s lithography machines and the US–China struggle over choke points. Chips have become the new oil: the scarce resource that shapes economic and military power, made in only a few places.",
       "categories": [
         "ai"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "href": "books/chip-war/",
+      "cover": "books/chip-war/cover.jpg",
+      "coverStyle": "teal",
+      "map": "books/chip-war/#knowledge-map",
+      "flows": "books/chip-war/#interactive-flows",
+      "status": "available",
+      "chapters": 8,
+      "chaptersLabel": "Intro + 8 parts + Conclusion",
+      "guideStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "episodes": 4
       },
-      "mapStatus": "coming-soon",
+      "dateRead": "2023-04-29",
       "datePublished": "2022",
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1662566820i/60321447.jpg",
       "pageCount": 431,
-      "description": "Chris Miller traces how semiconductor production became a global industry, why its most difficult manufacturing steps are concentrated in a handful of firms, and how governments compete over access."
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Introduction",
+          "hook": "Oil is pumped everywhere; top chips come from one island.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "Cold War Chips",
+          "hook": "Smaller switches, paid for by rockets.",
+          "anchor": "#p1"
+        },
+        {
+          "n": 3,
+          "label": "Moore’s Law",
+          "hook": "Double the transistors, halve the cost.",
+          "anchor": "#p1"
+        },
+        {
+          "n": 4,
+          "label": "American World",
+          "hook": "Silicon in California, hands in Asia.",
+          "anchor": "#p2"
+        },
+        {
+          "n": 5,
+          "label": "The Soviet copy machine",
+          "hook": "Copy it, and you’ll always be late.",
+          "anchor": "#p2"
+        },
+        {
+          "n": 6,
+          "label": "Leadership Lost?",
+          "hook": "Japan won memory with quality and patience.",
+          "anchor": "#p3"
+        },
+        {
+          "n": 7,
+          "label": "America Resurgent",
+          "hook": "Walk out the door and come back in.",
+          "anchor": "#p4"
+        },
+        {
+          "n": 8,
+          "label": "Integrated World?",
+          "hook": "Make chips for everyone, compete with no one.",
+          "anchor": "#p5"
+        },
+        {
+          "n": 9,
+          "label": "Lithography",
+          "hook": "The world’s best chips need one Dutch machine.",
+          "anchor": "#p5"
+        },
+        {
+          "n": 10,
+          "label": "Offshoring Innovation?",
+          "hook": "Design here, build in Taiwan.",
+          "anchor": "#p6"
+        },
+        {
+          "n": 11,
+          "label": "China’s Challenge",
+          "hook": "China spends more on chips than on oil.",
+          "anchor": "#p7"
+        },
+        {
+          "n": 12,
+          "label": "The Chip Choke",
+          "hook": "Control the choke points, control the chips.",
+          "anchor": "#p8"
+        },
+        {
+          "n": 13,
+          "label": "Conclusion",
+          "hook": "No lead is permanent.",
+          "anchor": "#concl"
+        }
+      ]
     },
     {
       "number": 95,

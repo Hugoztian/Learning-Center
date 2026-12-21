@@ -1,0 +1,1002 @@
+WEBVTT
+
+1
+00:00:00.323 --> 00:00:05.087
+In August 2020, the American destroyer USS Mustin sailed north through the
+
+2
+00:00:05.097 --> 00:00:09.896
+Taiwan Strait, the narrow stretch of sea between Taiwan and mainland China.
+
+3
+00:00:10.169 --> 00:00:13.777
+Chinese forces answered with live-fire drills along the coast.
+
+4
+00:00:14.038 --> 00:00:17.658
+To most of the world, it looked like an old-fashioned show of naval power.
+
+5
+00:00:17.942 --> 00:00:22.062
+But Chris Miller argues that the real prize in that strait was not territory,
+
+6
+00:00:22.311 --> 00:00:23.324
+or even ships.
+
+7
+00:00:23.585 --> 00:00:27.551
+It was something much smaller, sitting inside the phone in your pocket and the
+
+8
+00:00:27.561 --> 00:00:28.729
+car in your driveway.
+
+9
+00:00:29.069 --> 00:00:30.939
+That something is the computer chip.
+
+10
+00:00:31.176 --> 00:00:34.284
+A modern chip holds billions of tiny switches,
+
+11
+00:00:34.343 --> 00:00:38.701
+called transistors, etched onto a piece of silicon smaller than a fingernail.
+
+12
+00:00:38.974 --> 00:00:43.403
+And the most advanced chips in the world are made almost entirely in one place:
+
+13
+00:00:43.712 --> 00:00:46.737
+Taiwan, by one company, TSMC.
+
+14
+00:00:46.998 --> 00:00:50.547
+If production there stopped, the world would struggle to build phones,
+
+15
+00:00:50.557 --> 00:00:52.915
+cars, data centres and weapons.
+
+16
+00:00:53.267 --> 00:00:55.149
+That is the story of today's book:
+
+17
+00:00:55.386 --> 00:00:58.721
+Chip War: The Fight for the World's Most Critical Technology,
+
+18
+00:00:58.791 --> 00:01:02.554
+by Chris Miller, a historian at the Fletcher School at Tufts University.
+
+19
+00:01:02.815 --> 00:01:07.221
+Published in 2022, it won the Financial Times Business Book of the Year.
+
+20
+00:01:07.470 --> 00:01:10.316
+Miller's big claim is that chips are the new oil:
+
+21
+00:01:10.636 --> 00:01:13.232
+the scarce resource that shapes economic power,
+
+22
+00:01:13.517 --> 00:01:15.447
+military power and world politics.
+
+23
+00:01:15.720 --> 00:01:18.387
+Except that oil can be pumped in many countries,
+
+24
+00:01:18.493 --> 00:01:22.756
+while advanced chips depend on a handful of companies in a handful of places.
+
+25
+00:01:23.105 --> 00:01:24.844
+This is episode one of four.
+
+26
+00:01:25.105 --> 00:01:29.095
+Today we cover how the chip was born and why the United States won the first
+
+27
+00:01:29.105 --> 00:01:29.618
+round.
+
+28
+00:01:29.879 --> 00:01:31.166
+We'll go in four steps.
+
+29
+00:01:31.474 --> 00:01:35.190
+First, the invention of the transistor and the integrated circuit.
+
+30
+00:01:35.462 --> 00:01:38.975
+Second, how the Pentagon and NASA paid for the first chips.
+
+31
+00:01:39.260 --> 00:01:42.975
+Third, how chips went from rocket parts to mass-market products,
+
+32
+00:01:43.141 --> 00:01:44.642
+and how Moore's Law was born.
+
+33
+00:01:44.903 --> 00:01:48.868
+And fourth, how the Soviet Union tried to copy the technology,
+
+34
+00:01:49.153 --> 00:01:52.190
+and how America wove Asia into its chip network.
+
+35
+00:01:52.955 --> 00:01:56.813
+Every computer, from the simplest calculator to the largest data centre,
+
+36
+00:01:57.146 --> 00:01:58.385
+runs on switches.
+
+37
+00:01:58.658 --> 00:02:00.992
+A switch is either on or off,
+
+38
+00:02:01.122 --> 00:02:05.111
+one or zero, and by combining millions of them you can do arithmetic,
+
+39
+00:02:05.348 --> 00:02:07.444
+store a photo or play a video.
+
+40
+00:02:07.705 --> 00:02:10.599
+In the 1940s those switches were vacuum tubes:
+
+41
+00:02:10.836 --> 00:02:13.516
+glass bulbs the size of a light bulb that glowed,
+
+42
+00:02:13.670 --> 00:02:15.278
+ran hot and burnt out.
+
+43
+00:02:15.539 --> 00:02:19.801
+Early computers needed thousands of them, filled entire rooms,
+
+44
+00:02:19.884 --> 00:02:21.182
+and attracted moths.
+
+45
+00:02:21.431 --> 00:02:24.385
+Engineers wanted a smaller, more reliable switch.
+
+46
+00:02:24.737 --> 00:02:27.572
+The breakthrough came at Bell Labs in New Jersey.
+
+47
+00:02:27.844 --> 00:02:31.310
+In December 1947, John Bardeen and Walter Brattain,
+
+48
+00:02:31.571 --> 00:02:34.012
+working in a group led by William Shockley,
+
+49
+00:02:34.130 --> 00:02:37.881
+demonstrated the first transistor, called a point-contact transistor:
+
+50
+00:02:38.261 --> 00:02:42.013
+a switch made from a semiconductor, a material that can be made to conduct
+
+51
+00:02:42.023 --> 00:02:43.810
+electricity or block it.
+
+52
+00:02:44.071 --> 00:02:46.941
+A few weeks later, in early 1948,
+
+53
+00:02:47.071 --> 00:02:50.988
+Shockley conceived a sturdier design, the junction transistor.
+
+54
+00:02:51.261 --> 00:02:55.167
+The three men shared the Nobel Prize in Physics in 1956.
+
+55
+00:02:55.428 --> 00:03:00.179
+A transistor had no glass, no glowing filament and nothing to burn out,
+
+56
+00:03:00.487 --> 00:03:01.881
+and it could be made very small.
+
+57
+00:03:02.231 --> 00:03:06.602
+Shockley was brilliant and ambitious, and he moved west to start his own
+
+58
+00:03:06.612 --> 00:03:09.839
+company near Stanford, in what would become Silicon Valley.
+
+59
+00:03:10.112 --> 00:03:12.946
+But he was a terrible manager: suspicious,
+
+60
+00:03:12.981 --> 00:03:15.435
+controlling, impossible to please.
+
+61
+00:03:15.696 --> 00:03:19.958
+In 1957 eight of his best young engineers walked out together.
+
+62
+00:03:20.219 --> 00:03:22.375
+Shockley called them the traitorous eight.
+
+63
+00:03:22.648 --> 00:03:26.732
+With money from an East Coast backer they founded Fairchild Semiconductor.
+
+64
+00:03:26.981 --> 00:03:29.589
+Among them were Robert Noyce and Gordon Moore,
+
+65
+00:03:29.886 --> 00:03:32.327
+two names that will run through this whole story.
+
+66
+00:03:33.089 --> 00:03:36.662
+Transistors solved one problem and exposed another.
+
+67
+00:03:36.934 --> 00:03:41.066
+To do anything useful you had to wire thousands of them together by hand,
+
+68
+00:03:41.315 --> 00:03:44.435
+and every hand-soldered connection was a chance for failure.
+
+69
+00:03:44.684 --> 00:03:47.007
+Engineers called it the tyranny of numbers.
+
+70
+00:03:47.292 --> 00:03:50.650
+The more powerful the circuit, the more likely it was to break.
+
+71
+00:03:50.987 --> 00:03:55.036
+In 1958, a quiet engineer named Jack Kilby,
+
+72
+00:03:55.166 --> 00:03:57.881
+at Texas Instruments in Dallas, had an idea.
+
+73
+00:03:58.142 --> 00:04:01.310
+Instead of making separate parts and wiring them together,
+
+74
+00:04:01.618 --> 00:04:05.668
+why not build several components out of a single piece of semiconductor
+
+75
+00:04:05.678 --> 00:04:06.310
+material?
+
+76
+00:04:06.559 --> 00:04:10.941
+His first integrated circuit was crude, with tiny wires sticking out of it.
+
+77
+00:04:11.214 --> 00:04:15.214
+Months later, at Fairchild, Robert Noyce found a better way:
+
+78
+00:04:15.559 --> 00:04:20.655
+a flat, or planar, chip of silicon with the connections laid down on its surface.
+
+79
+00:04:20.916 --> 00:04:25.060
+Kilby and Noyce are both credited as inventors of the integrated circuit,
+
+80
+00:04:25.285 --> 00:04:27.072
+the device we now call a chip.
+
+81
+00:04:27.413 --> 00:04:29.688
+How do you build tiny parts on a slice of silicon?
+
+82
+00:04:29.949 --> 00:04:31.890
+Part of the answer came from another engineer,
+
+83
+00:04:32.211 --> 00:04:34.819
+Jay Lathrop, working for the US Army.
+
+84
+00:04:35.068 --> 00:04:38.367
+Lathrop realised that if you turned a microscope upside down,
+
+85
+00:04:38.639 --> 00:04:41.057
+it could shrink a pattern instead of enlarging it.
+
+86
+00:04:41.330 --> 00:04:45.545
+He shone light through a pattern onto a material that hardened where light hit it,
+
+87
+00:04:45.854 --> 00:04:47.367
+then washed away the rest.
+
+88
+00:04:47.628 --> 00:04:51.045
+This was photolithography: printing circuits with light.
+
+89
+00:04:51.306 --> 00:04:56.368
+Lathrop later joined Texas Instruments, and printing with light is still how every
+
+90
+00:04:56.378 --> 00:05:00.569
+advanced chip is made today, just with far more precise machines,
+
+91
+00:05:00.675 --> 00:05:02.307
+as we'll see in episode three.
+
+92
+00:05:03.083 --> 00:05:05.560
+The first chips were extraordinarily expensive.
+
+93
+00:05:05.821 --> 00:05:08.275
+Ordinary companies couldn't justify the price.
+
+94
+00:05:08.524 --> 00:05:09.334
+So who bought them?
+
+95
+00:05:09.607 --> 00:05:12.560
+The answer, Miller shows, is the American government.
+
+96
+00:05:12.809 --> 00:05:16.477
+In October 1957, the Soviet Union launched Sputnik,
+
+97
+00:05:16.738 --> 00:05:20.477
+and the United States panicked about falling behind in rockets and space.
+
+98
+00:05:20.750 --> 00:05:23.858
+NASA and the Pentagon needed computers that were small,
+
+99
+00:05:23.988 --> 00:05:28.203
+light and reliable, and they were willing to pay almost any price.
+
+100
+00:05:28.529 --> 00:05:32.662
+NASA chose Fairchild's integrated circuits for the guidance computer of the Apollo
+
+101
+00:05:32.672 --> 00:05:36.566
+spacecraft, the machine that would help steer astronauts to the Moon.
+
+102
+00:05:36.839 --> 00:05:41.615
+Texas Instruments won the contract to supply chips for the guidance computer of
+
+103
+00:05:41.625 --> 00:05:43.673
+the Minuteman II nuclear missile.
+
+104
+00:05:43.970 --> 00:05:46.387
+For a few crucial years in the 1960s,
+
+105
+00:05:46.506 --> 00:05:50.459
+these programmes bought a large share of all the chips America produced.
+
+106
+00:05:50.732 --> 00:05:53.554
+Government money let the young companies build factories,
+
+107
+00:05:53.696 --> 00:05:55.816
+learn, and push prices down.
+
+108
+00:05:56.171 --> 00:05:58.529
+The lesson is important for the rest of the book.
+
+109
+00:05:58.790 --> 00:06:01.065
+Chips were born out of a Cold War race.
+
+110
+00:06:01.326 --> 00:06:03.077
+The state did not invent the chip,
+
+111
+00:06:03.231 --> 00:06:04.779
+and it did not run the companies,
+
+112
+00:06:04.850 --> 00:06:06.565
+but it was the first big customer.
+
+113
+00:06:06.838 --> 00:06:09.220
+And once production rose and prices fell,
+
+114
+00:06:09.481 --> 00:06:11.672
+the makers could turn to a much bigger market.
+
+115
+00:06:12.437 --> 00:06:16.581
+Robert Noyce understood that the real fortune was not in missiles.
+
+116
+00:06:16.830 --> 00:06:17.950
+It was in civilians.
+
+117
+00:06:18.235 --> 00:06:21.998
+He cut Fairchild's prices sharply, sometimes below cost,
+
+118
+00:06:22.271 --> 00:06:25.784
+betting that as volumes rose the cost of making each chip would fall.
+
+119
+00:06:26.056 --> 00:06:26.748
+He was right.
+
+120
+00:06:27.009 --> 00:06:30.081
+Chips moved into computers built for businesses,
+
+121
+00:06:30.223 --> 00:06:32.153
+and then into everyday products.
+
+122
+00:06:32.471 --> 00:06:37.032
+In 1965, Gordon Moore wrote a short article for Electronics magazine.
+
+123
+00:06:37.293 --> 00:06:40.116
+He noticed that the number of components that could be put on a chip had been
+
+124
+00:06:40.126 --> 00:06:44.437
+doubling roughly every year, and he predicted that the trend would continue.
+
+125
+00:06:44.698 --> 00:06:48.091
+A decade later he revised it to about every two years.
+
+126
+00:06:48.352 --> 00:06:49.901
+This became known as Moore's Law.
+
+127
+00:06:50.150 --> 00:06:51.401
+It's not a law of physics.
+
+128
+00:06:51.650 --> 00:06:53.377
+It's a prediction that became a target,
+
+129
+00:06:53.614 --> 00:06:56.460
+and the whole industry organised itself to hit it.
+
+130
+00:06:56.709 --> 00:07:00.532
+More transistors per chip meant more computing power for the same price,
+
+131
+00:07:00.674 --> 00:07:02.972
+again and again, for decades.
+
+132
+00:07:03.329 --> 00:07:05.402
+One more person to meet in this part:
+
+133
+00:07:05.782 --> 00:07:08.544
+a young engineer from China named Morris Chang.
+
+134
+00:07:08.758 --> 00:07:11.747
+Born in mainland China, he fled the civil war,
+
+135
+00:07:11.877 --> 00:07:16.592
+studied at Harvard and MIT, and joined Texas Instruments in 1958,
+
+136
+00:07:16.746 --> 00:07:18.925
+the same year as Jack Kilby.
+
+137
+00:07:19.186 --> 00:07:22.437
+At TI he became an expert in improving yields,
+
+138
+00:07:22.532 --> 00:07:25.330
+the share of chips on each wafer that actually work.
+
+139
+00:07:25.579 --> 00:07:26.414
+Remember his name.
+
+140
+00:07:26.674 --> 00:07:30.153
+Decades later he will found the company that sits at the centre of this whole
+
+141
+00:07:30.163 --> 00:07:30.640
+book.
+
+142
+00:07:30.983 --> 00:07:34.532
+The early chip pioneers were not only patriots and scientists.
+
+143
+00:07:34.805 --> 00:07:36.687
+They wanted to get rich, and they did.
+
+144
+00:07:36.936 --> 00:07:42.008
+Noyce and Moore left Fairchild in 1968 to found a new company called Intel.
+
+145
+00:07:42.269 --> 00:07:47.282
+A culture of start-ups, venture capital and stock options took root in California.
+
+146
+00:07:47.543 --> 00:07:51.985
+That mix of government money, brilliant engineers and private ambition is the
+
+147
+00:07:51.995 --> 00:07:55.401
+engine Miller describes: the Pentagon paid for the first chips,
+
+148
+00:07:55.507 --> 00:07:57.020
+but the market made them cheap.
+
+149
+00:07:57.785 --> 00:08:01.084
+The Soviet Union saw what was happening and decided to compete.
+
+150
+00:08:01.345 --> 00:08:05.358
+Its leaders built a science city called Zelenograd near Moscow,
+
+151
+00:08:05.666 --> 00:08:09.477
+a Soviet Silicon Valley, with research institutes and factories.
+
+152
+00:08:09.738 --> 00:08:13.334
+Two of the people behind the idea were Joel Barr and Alfred Sarant,
+
+153
+00:08:13.630 --> 00:08:18.000
+Americans who had been part of a Soviet spy ring and fled to the USSR.
+
+154
+00:08:18.359 --> 00:08:20.634
+But the Soviet strategy had a fatal flaw.
+
+155
+00:08:20.883 --> 00:08:22.896
+Under the minister in charge of the industry,
+
+156
+00:08:23.133 --> 00:08:26.741
+Alexander Shokin, the orders were simple: copy it.
+
+157
+00:08:27.014 --> 00:08:31.789
+Soviet engineers obtained American chips, often through spies and smuggling,
+
+158
+00:08:32.050 --> 00:08:33.836
+and took them apart to reproduce them.
+
+159
+00:08:34.121 --> 00:08:37.003
+The problem is that copying always leaves you behind.
+
+160
+00:08:37.276 --> 00:08:38.943
+By the time you have copied a chip,
+
+161
+00:08:39.216 --> 00:08:41.039
+the Americans have designed a better one.
+
+162
+00:08:41.312 --> 00:08:43.896
+And because Moore's Law kept doubling performance,
+
+163
+00:08:44.026 --> 00:08:47.598
+being a few years behind meant falling further behind each year.
+
+164
+00:08:47.933 --> 00:08:49.220
+There was a second weakness.
+
+165
+00:08:49.469 --> 00:08:53.125
+In the United States, chips were sold to millions of customers,
+
+166
+00:08:53.183 --> 00:08:57.291
+from companies to consumers, and those sales paid for the next generation.
+
+167
+00:08:57.564 --> 00:09:00.708
+The Soviet industry served mainly the military,
+
+168
+00:09:00.933 --> 00:09:04.446
+in a closed system with no consumer market and no competition.
+
+169
+00:09:04.707 --> 00:09:09.649
+Miller's verdict is clear: the copy-it strategy turned the Soviet chip industry into a
+
+170
+00:09:09.659 --> 00:09:12.684
+follower, and a follower can never set the pace.
+
+171
+00:09:13.463 --> 00:09:17.524
+While the Soviets tried to copy, American firms did something else:
+
+172
+00:09:17.630 --> 00:09:18.512
+they spread out.
+
+173
+00:09:18.773 --> 00:09:22.107
+Making the silicon was high-tech, but assembling a finished chip,
+
+174
+00:09:22.261 --> 00:09:25.702
+attaching hair-thin wires and sealing it in a package,
+
+175
+00:09:25.820 --> 00:09:27.928
+was slow, delicate handwork.
+
+176
+00:09:28.178 --> 00:09:32.714
+In 1963, Fairchild opened an assembly plant in Hong Kong,
+
+177
+00:09:33.011 --> 00:09:35.524
+where wages were a fraction of those in California.
+
+178
+00:09:35.785 --> 00:09:38.512
+Other firms followed to Taiwan, South Korea,
+
+179
+00:09:38.856 --> 00:09:41.369
+Singapore, Malaysia and the Philippines.
+
+180
+00:09:41.630 --> 00:09:43.167
+Most of the workers were young women,
+
+181
+00:09:43.416 --> 00:09:45.869
+praised for their careful, steady hands.
+
+182
+00:09:46.253 --> 00:09:47.742
+Japan took a different path.
+
+183
+00:09:48.003 --> 00:09:51.790
+American firms licensed the transistor to Japanese companies,
+
+184
+00:09:51.908 --> 00:09:55.742
+and an entrepreneur named Akio Morita, co-founder of Sony,
+
+185
+00:09:56.015 --> 00:10:00.480
+used it to build small, cheap transistor radios that sold all over the world.
+
+186
+00:10:00.753 --> 00:10:02.254
+Washington encouraged this.
+
+187
+00:10:02.527 --> 00:10:05.194
+It wanted Japan, its Cold War ally,
+
+188
+00:10:05.277 --> 00:10:10.600
+to grow rich and stable, and it saw trade in electronics as a way to tie Asia to the
+
+189
+00:10:10.610 --> 00:10:11.564
+American side.
+
+190
+00:10:11.836 --> 00:10:14.861
+Japan would soon become far more than a customer,
+
+191
+00:10:15.217 --> 00:10:16.802
+as we'll see in the next episode.
+
+192
+00:10:17.123 --> 00:10:21.612
+In the early 1970s, Texas Instruments decided to open a plant in Taiwan.
+
+193
+00:10:21.885 --> 00:10:26.636
+The negotiations brought together Morris Chang, now a senior TI executive,
+
+194
+00:10:26.778 --> 00:10:27.399
+and K.T.
+
+195
+00:10:27.409 --> 00:10:31.351
+Li, a Taiwanese minister who wanted to build up high-tech industry.
+
+196
+00:10:31.612 --> 00:10:34.077
+Taiwan's government understood something important.
+
+197
+00:10:34.350 --> 00:10:36.660
+If American companies built factories on the island,
+
+198
+00:10:36.802 --> 00:10:41.136
+the United States would have one more reason to care about Taiwan's security.
+
+199
+00:10:41.397 --> 00:10:44.410
+Chips were economics, and they were also strategy.
+
+200
+00:10:45.149 --> 00:10:47.483
+Chips also changed how wars were fought.
+
+201
+00:10:47.744 --> 00:10:52.175
+During the Vietnam War, American pilots attacked the Thanh Hoa Bridge in North
+
+202
+00:10:52.185 --> 00:10:56.758
+Vietnam again and again, flying hundreds of dangerous missions and dropping
+
+203
+00:10:56.768 --> 00:10:59.519
+huge numbers of bombs, without bringing it down.
+
+204
+00:10:59.780 --> 00:11:02.781
+Then, in 1972, they tried a new weapon:
+
+205
+00:11:03.090 --> 00:11:06.043
+a bomb guided by a laser and steered by electronics.
+
+206
+00:11:06.316 --> 00:11:09.031
+Within a short time, the bridge was knocked out.
+
+207
+00:11:09.292 --> 00:11:11.888
+The guided bomb had been developed at Texas Instruments,
+
+208
+00:11:11.971 --> 00:11:14.888
+by a team led by an engineer named Weldon Word,
+
+209
+00:11:15.233 --> 00:11:17.519
+using simple, cheap electronics.
+
+210
+00:11:17.792 --> 00:11:21.388
+For the first time, a bomb could reliably hit what it was aimed at.
+
+211
+00:11:21.755 --> 00:11:23.923
+The lesson was not lost on the Pentagon.
+
+212
+00:11:24.196 --> 00:11:27.697
+The Soviet Union had more tanks and more soldiers in Europe.
+
+213
+00:11:27.946 --> 00:11:31.662
+America could not match those numbers, so it would offset them with
+
+214
+00:11:31.672 --> 00:11:35.578
+technology: sensors, computers, guided weapons and networks,
+
+215
+00:11:35.672 --> 00:11:36.935
+all built on chips.
+
+216
+00:11:37.220 --> 00:11:42.232
+Defence officials such as William Perry pushed this idea in the 1970s.
+
+217
+00:11:42.481 --> 00:11:45.244
+It would pay off spectacularly two decades later,
+
+218
+00:11:45.291 --> 00:11:48.256
+in the Gulf War, which we'll come back to in the next episode.
+
+219
+00:11:49.025 --> 00:11:49.776
+Quick question.
+
+220
+00:11:50.025 --> 00:11:54.599
+In the 1960s, who bought a large share of all the integrated circuits made in
+
+221
+00:11:54.609 --> 00:11:55.276
+America?
+
+222
+00:11:55.549 --> 00:11:57.943
+A: Families buying television sets.
+
+223
+00:11:58.216 --> 00:12:02.205
+B: The US government, for missiles and the Apollo space programme.
+
+224
+00:12:02.466 --> 00:12:04.788
+C: Japanese radio makers.
+
+225
+00:12:05.147 --> 00:12:06.160
+The answer is B.
+
+226
+00:12:06.433 --> 00:12:10.112
+The Pentagon and NASA were the chip industry's first big customers.
+
+227
+00:12:10.385 --> 00:12:13.624
+Their money let companies such as Fairchild and Texas Instruments scale up,
+
+228
+00:12:13.862 --> 00:12:16.708
+cut costs and then sell to everyone else.
+
+229
+00:12:17.057 --> 00:12:17.772
+Let's recap.
+
+230
+00:12:18.033 --> 00:12:22.082
+The transistor, first demonstrated at Bell Labs in 1947,
+
+231
+00:12:22.343 --> 00:12:26.463
+replaced the vacuum tube as the switch at the heart of every computer.
+
+232
+00:12:26.724 --> 00:12:30.284
+Kilby and Noyce put many components on a single chip,
+
+233
+00:12:30.605 --> 00:12:34.749
+and Lathrop's photolithography let engineers print circuits with light.
+
+234
+00:12:35.010 --> 00:12:39.546
+Cold War programmes such as Minuteman and Apollo bought the first chips.
+
+235
+00:12:39.807 --> 00:12:43.071
+Noyce made them cheap, and Moore predicted they would keep getting more
+
+236
+00:12:43.081 --> 00:12:43.784
+powerful.
+
+237
+00:12:44.069 --> 00:12:47.046
+The Soviet Union tried to copy, and fell behind.
+
+238
+00:12:47.295 --> 00:12:52.762
+And America spread assembly across Asia, tying allies like Japan and Taiwan
+
+239
+00:12:52.772 --> 00:12:56.678
+into its chip network, while guided weapons showed what chips could do on the
+
+240
+00:12:56.688 --> 00:12:57.451
+battlefield.
+
+241
+00:12:57.791 --> 00:13:00.483
+One line to remember: switches got smaller,
+
+242
+00:13:00.589 --> 00:13:04.090
+the Pentagon paid first, and Asia did the assembly.
+
+243
+00:13:04.433 --> 00:13:08.803
+By the end of the 1970s, America led the world in chips.
+
+244
+00:13:09.076 --> 00:13:10.910
+But its lead was about to be challenged,
+
+245
+00:13:11.183 --> 00:13:13.232
+not by its enemy the Soviet Union,
+
+246
+00:13:13.326 --> 00:13:14.803
+but by its ally Japan.
+
+247
+00:13:15.052 --> 00:13:19.268
+In episode two, we'll see Japanese firms take over the memory chip market,
+
+248
+00:13:19.505 --> 00:13:24.197
+Silicon Valley fight back, and a potato farmer from Idaho help save America's
+
+249
+00:13:24.207 --> 00:13:25.125
+memory chips.
+
+250
+00:13:25.386 --> 00:13:26.494
+Thanks for learning with us.
+

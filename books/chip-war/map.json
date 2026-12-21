@@ -1,0 +1,172 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "Chip War knowledge map for assets/viz.js. Four pillars = four episodes; each node jumps to its part.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Chip",
+   "War"
+  ],
+  "title": "Chip War",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "Chips are the new oil, with one big difference: oil can be pumped in many countries, but the most advanced chips depend on a handful of companies in a handful of places, above all one company on one island.",
+  "example": "The USS Mustin in the Taiwan Strait, August 2020."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "Cold War",
+    "Chips"
+   ],
+   "title": "Episode 1: Cold War Chips",
+   "chip": "Introduction, Parts I–II",
+   "anchor": "#episode-1",
+   "side": "left",
+   "explain": "Chips are everywhere, but the most advanced ones are made in very few places, and that concentration is a source of power and risk.",
+   "example": "Watch Episode 1 (~16 min).",
+   "link": "Introduction, Parts I–II",
+   "children": [
+    {
+     "id": "intro",
+     "label": "Introduction",
+     "title": "Introduction: Chips Are the New Oil",
+     "explain": "Chips are everywhere, but the most advanced ones are made in very few places, and that concentration is a source of power and risk.",
+     "example": "Miller opens with the USS Mustin sailing through the Taiwan Strait in August 2020 while China held live-fire drills. The point is not the ship. It is what sits a hundred miles…",
+     "link": "Episode 1",
+     "anchor": "#intro"
+    },
+    {
+     "id": "p1",
+     "label": "Cold War Chips",
+     "title": "Part I: Cold War Chips",
+     "explain": "The chip was born from Cold War demand and Silicon Valley ambition: government bought the first chips, the market made them cheap.",
+     "example": "In 1958, the same year as Jack Kilby, a young engineer born in mainland China joined Texas Instruments. Morris Chang became an expert in yield, the share of chips on a wafer that…",
+     "link": "Episode 1",
+     "anchor": "#p1"
+    },
+    {
+     "id": "p2",
+     "label": "American World",
+     "title": "Part II: The Circuitry of the American World",
+     "explain": "America won the first round by innovating, not copying, and by weaving Asian allies into its chip network.",
+     "example": "American pilots attacked Vietnam’s Thanh Hoa Bridge for years and lost aircraft without bringing it down. In 1972, laser-guided bombs did it. Electronics had turned bombs from…",
+     "link": "Episode 1",
+     "anchor": "#p2"
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "Japan’s Challenge and",
+    "America’s Comeback"
+   ],
+   "title": "Episode 2: Japan’s Challenge and America’s Comeback",
+   "chip": "Parts III–IV",
+   "anchor": "#episode-2",
+   "side": "left",
+   "explain": "Japan nearly took the lead by out-manufacturing America in memory chips, and Washington began treating chips as a security issue.",
+   "example": "Watch Episode 2 (~15 min).",
+   "link": "Parts III–IV",
+   "children": [
+    {
+     "id": "p3",
+     "label": "Leadership Lost?",
+     "title": "Part III: Leadership Lost?",
+     "explain": "Japan nearly took the lead by out-manufacturing America in memory chips, and Washington began treating chips as a security issue.",
+     "example": "In 1980 Richard Anderson of Hewlett-Packard told an industry conference that Japanese memory chips were far more reliable than American ones. Silicon Valley had been beaten at its…",
+     "link": "Episode 2",
+     "anchor": "#p3"
+    },
+    {
+     "id": "p4",
+     "label": "America Resurgent",
+     "title": "Part IV: America Resurgent",
+     "explain": "America came back by switching to microprocessors and finding new partners, while the Soviet Union lost the technology race.",
+     "example": "Grove asked Moore: if the board threw us out and brought in a new CEO, what would he do? “Get us out of memories.” Then, said Grove, why don’t we walk out the door, come back in…",
+     "link": "Episode 2",
+     "anchor": "#p4"
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "label": [
+    "Taiwan, Lithography and",
+    "the Fabless World"
+   ],
+   "title": "Episode 3: Taiwan, Lithography and the Fabless World",
+   "chip": "Parts V–VI",
+   "anchor": "#episode-3",
+   "side": "right",
+   "explain": "The industry split into designers and manufacturers, and Taiwan’s foundry and a Dutch lithography firm became indispensable.",
+   "example": "Watch Episode 3 (~15 min).",
+   "link": "Parts V–VI",
+   "children": [
+    {
+     "id": "p5",
+     "label": "Integrated World?",
+     "title": "Part V: Integrated Circuits, Integrated World?",
+     "explain": "The industry split into designers and manufacturers, and Taiwan’s foundry and a Dutch lithography firm became indispensable.",
+     "example": "Morris Chang hoped to run Texas Instruments and was passed over. He left, moved to Taiwan in 1985, and built the company that would make chips for Apple, Nvidia and almost…",
+     "link": "Episode 3",
+     "anchor": "#p5"
+    },
+    {
+     "id": "p6",
+     "label": "Offshoring Innovation?",
+     "title": "Part VI: Offshoring Innovation?",
+     "explain": "America kept design but offshored manufacturing, and with it much of the innovation in making chips.",
+     "example": "When Apple came looking for a chip for the first iPhone, Intel judged the price too low and the volume too small. Otellini later called it a mistake. The smartphone era went to…",
+     "link": "Episode 3",
+     "anchor": "#p6"
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "label": [
+    "China’s Challenge and",
+    "the Chip Choke"
+   ],
+   "title": "Episode 4: China’s Challenge and the Chip Choke",
+   "chip": "Parts VII–VIII, Conclusion",
+   "anchor": "#episode-4",
+   "side": "right",
+   "explain": "China poured money into chips to escape its dependence, and Huawei showed how far it had come, and what it still lacked.",
+   "example": "Watch Episode 4 (~15 min).",
+   "link": "Parts VII–VIII, Conclusion",
+   "children": [
+    {
+     "id": "p7",
+     "label": "China’s Challenge",
+     "title": "Part VII: China’s Challenge",
+     "explain": "China poured money into chips to escape its dependence, and Huawei showed how far it had come, and what it still lacked.",
+     "example": "In April 2018 a US ban on selling parts to ZTE brought the Chinese telecom firm to a halt within weeks. The ban was lifted after a settlement, but the lesson stuck: without…",
+     "link": "Episode 4",
+     "anchor": "#p7"
+    },
+    {
+     "id": "p8",
+     "label": "The Chip Choke",
+     "title": "Part VIII: The Chip Choke",
+     "explain": "America turned the chip supply chain’s choke points into a weapon, and Taiwan sits at the centre of the risk.",
+     "example": "TSMC is a Taiwanese company, so how could Washington stop it making Huawei’s chips? Because nearly every fab uses American software and tools. A US licence rule, not a warship,…",
+     "link": "Episode 4",
+     "anchor": "#p8"
+    },
+    {
+     "id": "concl",
+     "label": "Conclusion",
+     "title": "Conclusion",
+     "explain": "Chips are the world’s most critical technology, and the fight over them is far from over.",
+     "example": "Chip War was published on 4 October 2022. On 7 October 2022 the US Commerce Department announced sweeping export controls on advanced chips and chipmaking tools for China. They…",
+     "link": "Episode 4",
+     "anchor": "#concl"
+    }
+   ]
+  }
+ ]
+}

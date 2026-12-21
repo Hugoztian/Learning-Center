@@ -1,0 +1,926 @@
+WEBVTT
+
+1
+00:00:00.323 --> 00:00:05.575
+In the early 1980s, Morris Chang was one of the most senior executives at Texas
+
+2
+00:00:05.585 --> 00:00:06.312
+Instruments.
+
+3
+00:00:06.585 --> 00:00:08.777
+He had spent a quarter of a century at the company,
+
+4
+00:00:09.073 --> 00:00:13.122
+ran its huge chip business, and hoped to become its chief executive.
+
+5
+00:00:13.407 --> 00:00:14.360
+He was passed over.
+
+6
+00:00:14.621 --> 00:00:16.396
+A few years later, he left.
+
+7
+00:00:16.645 --> 00:00:19.205
+At an age when most people think about retirement,
+
+8
+00:00:19.466 --> 00:00:22.479
+Chang accepted an invitation from the government of Taiwan.
+
+9
+00:00:22.740 --> 00:00:26.110
+What he built there would change the shape of the entire chip industry.
+
+10
+00:00:26.477 --> 00:00:31.610
+Today, Chang's company, TSMC, makes most of the world's most advanced
+
+11
+00:00:31.620 --> 00:00:36.610
+chips: the processors inside iPhones, the graphics chips that train artificial
+
+12
+00:00:36.620 --> 00:00:40.431
+intelligence, the chips inside many of the world's data centres.
+
+13
+00:00:40.703 --> 00:00:43.252
+How did a small island end up holding that position?
+
+14
+00:00:43.513 --> 00:00:45.121
+That is the story of this episode.
+
+15
+00:00:45.467 --> 00:00:48.385
+This is episode three of our series on Chip War:
+
+16
+00:00:48.682 --> 00:00:51.087
+The Fight for the World's Most Critical Technology,
+
+17
+00:00:51.158 --> 00:00:52.194
+by Chris Miller.
+
+18
+00:00:52.455 --> 00:00:56.575
+In episode two, Japan challenged America in memory chips,
+
+19
+00:00:56.670 --> 00:01:00.063
+and America fought back with Intel's microprocessors.
+
+20
+00:01:00.324 --> 00:01:02.956
+Today we cover parts five and six of the book,
+
+21
+00:01:03.122 --> 00:01:05.385
+about a world that grew more connected,
+
+22
+00:01:05.693 --> 00:01:07.528
+and more dependent on a few places.
+
+23
+00:01:07.853 --> 00:01:09.104
+We'll go in four steps.
+
+24
+00:01:09.413 --> 00:01:12.259
+First, how Morris Chang invented the foundry,
+
+25
+00:01:12.556 --> 00:01:14.985
+a factory that makes chips designed by others.
+
+26
+00:01:15.258 --> 00:01:19.295
+Second, how chip design and chip manufacturing split apart,
+
+27
+00:01:19.556 --> 00:01:23.295
+giving rise to fabless companies such as Qualcomm and Nvidia.
+
+28
+00:01:23.591 --> 00:01:26.759
+Third, the race to build lithography machines,
+
+29
+00:01:26.818 --> 00:01:29.450
+which ended with one Dutch company, ASML.
+
+30
+00:01:29.722 --> 00:01:33.319
+And fourth, how Intel, the king of the PC era,
+
+31
+00:01:33.651 --> 00:01:36.569
+missed the smartphone and fell behind in manufacturing.
+
+32
+00:01:37.343 --> 00:01:40.321
+In 1985, the Taiwanese minister K.T.
+
+33
+00:01:40.331 --> 00:01:44.070
+Li, who had helped bring Texas Instruments to the island years before,
+
+34
+00:01:44.439 --> 00:01:48.773
+asked Morris Chang to lead Taiwan's main industrial research institute.
+
+35
+00:01:49.046 --> 00:01:53.023
+The government wanted Taiwan to move beyond assembling chips for others
+
+36
+00:01:53.153 --> 00:01:54.737
+and to make the chips themselves.
+
+37
+00:01:54.974 --> 00:01:58.999
+Li gave Chang a challenge: build a world-class chip company in Taiwan.
+
+38
+00:01:59.369 --> 00:02:00.775
+Chang had a radical idea.
+
+39
+00:02:01.012 --> 00:02:04.704
+At the time, chip companies designed and built their own chips in their own
+
+40
+00:02:04.714 --> 00:02:06.334
+factories, called fabs.
+
+41
+00:02:06.607 --> 00:02:09.192
+Chang proposed a company that would design nothing.
+
+42
+00:02:09.453 --> 00:02:12.465
+It would only manufacture chips for other companies,
+
+43
+00:02:12.560 --> 00:02:13.834
+as a pure foundry.
+
+44
+00:02:14.107 --> 00:02:16.049
+It would never compete with its customers,
+
+45
+00:02:16.298 --> 00:02:18.132
+so they could trust it with their designs.
+
+46
+00:02:18.405 --> 00:02:20.644
+And by making chips for many customers,
+
+47
+00:02:20.881 --> 00:02:24.346
+it could run its factories at large volume and keep getting better.
+
+48
+00:02:24.683 --> 00:02:30.649
+In 1987, Taiwan Semiconductor Manufacturing Company, TSMC, was founded.
+
+49
+00:02:30.910 --> 00:02:33.470
+The Taiwanese government provided much of the money,
+
+50
+00:02:33.707 --> 00:02:37.851
+and the Dutch electronics giant Philips also invested and shared technology.
+
+51
+00:02:38.124 --> 00:02:40.565
+At first, few people saw its potential.
+
+52
+00:02:40.838 --> 00:02:42.970
+But Chang had spotted something others had missed.
+
+53
+00:02:43.243 --> 00:02:46.339
+Building chip factories was becoming so expensive that,
+
+54
+00:02:46.588 --> 00:02:50.387
+in time, only a few companies in the world would be able to afford them.
+
+55
+00:02:50.729 --> 00:02:53.290
+Taiwan had another hidden asset: people.
+
+56
+00:02:53.598 --> 00:02:57.529
+Thousands of Taiwanese engineers had studied in the United States and worked
+
+57
+00:02:57.539 --> 00:02:58.825
+at American chip firms.
+
+58
+00:02:59.075 --> 00:03:03.623
+Many returned home to work at TSMC and in the Hsinchu Science Park,
+
+59
+00:03:03.765 --> 00:03:06.206
+bringing Silicon Valley know-how with them.
+
+60
+00:03:06.479 --> 00:03:11.457
+Chang ran TSMC with fierce discipline, and its engineers became famous for
+
+61
+00:03:11.467 --> 00:03:14.540
+squeezing more working chips out of every wafer,
+
+62
+00:03:14.777 --> 00:03:18.505
+the same skill of improving yields that Chang had mastered at Texas Instruments
+
+63
+00:03:18.515 --> 00:03:19.647
+decades earlier.
+
+64
+00:03:20.435 --> 00:03:24.174
+The foundry also fitted a revolution in how chips were designed.
+
+65
+00:03:24.411 --> 00:03:29.723
+In the late 1970s, two researchers, Carver Mead at Caltech and Lynn Conway at
+
+66
+00:03:29.733 --> 00:03:33.508
+Xerox PARC, showed that chip design could be separated from the details of
+
+67
+00:03:33.518 --> 00:03:37.091
+manufacturing, using standard rules and software tools.
+
+68
+00:03:37.364 --> 00:03:41.199
+A small team of designers could now create a chip and send the design to
+
+69
+00:03:41.209 --> 00:03:44.912
+someone else to build, a bit like an author sending a book to a printer.
+
+70
+00:03:45.269 --> 00:03:46.889
+This created a new kind of company:
+
+71
+00:03:47.150 --> 00:03:51.151
+the fabless chip firm, which designs chips but owns no factory.
+
+72
+00:03:51.412 --> 00:03:55.890
+Qualcomm, in San Diego, designed the chips that connect phones to mobile
+
+73
+00:03:55.900 --> 00:03:56.627
+networks.
+
+74
+00:03:56.888 --> 00:04:01.699
+Nvidia, founded in 1993 by Jensen Huang and two colleagues,
+
+75
+00:04:01.793 --> 00:04:05.771
+designed graphics chips for video games, and much later these chips would turn
+
+76
+00:04:05.781 --> 00:04:08.139
+out to be ideal for artificial intelligence.
+
+77
+00:04:08.388 --> 00:04:11.163
+Neither company needed to spend billions on a fab.
+
+78
+00:04:11.436 --> 00:04:15.377
+They relied on foundries, and above all on TSMC.
+
+79
+00:04:15.719 --> 00:04:17.220
+Not everyone liked this model.
+
+80
+00:04:17.493 --> 00:04:22.196
+Jerry Sanders of AMD famously said that "real men have fabs".
+
+81
+00:04:22.469 --> 00:04:24.411
+But the economics were moving against him.
+
+82
+00:04:24.660 --> 00:04:28.542
+Each new generation of factory cost more than the last,
+
+83
+00:04:28.874 --> 00:04:31.518
+eventually reaching tens of billions of dollars.
+
+84
+00:04:31.779 --> 00:04:35.375
+In 2009, AMD gave up its own factories,
+
+85
+00:04:35.469 --> 00:04:37.339
+spinning them off into a separate company,
+
+86
+00:04:37.636 --> 00:04:39.673
+later called GlobalFoundries.
+
+87
+00:04:39.934 --> 00:04:42.042
+Even AMD became fabless.
+
+88
+00:04:42.377 --> 00:04:45.390
+The biggest fabless customer of all would become Apple.
+
+89
+00:04:45.663 --> 00:04:50.819
+After it launched the iPhone in 2007, Apple began designing its own processors,
+
+90
+00:04:50.961 --> 00:04:53.033
+and it turned to TSMC to build them.
+
+91
+00:04:53.294 --> 00:04:58.307
+By working with Apple, Qualcomm, Nvidia, AMD and hundreds of others,
+
+92
+00:04:58.413 --> 00:05:02.557
+TSMC learned faster than anyone, because it made more chips at the leading
+
+93
+00:05:02.687 --> 00:05:03.711
+edge than anyone.
+
+94
+00:05:03.961 --> 00:05:07.259
+Volume created skill, and skill attracted more volume.
+
+95
+00:05:08.039 --> 00:05:10.433
+Miller also looks at China in this period.
+
+96
+00:05:10.670 --> 00:05:14.482
+Under Mao Zedong, China had tried to build a chip industry through mass
+
+97
+00:05:14.492 --> 00:05:18.778
+campaigns, with slogans calling on everyone to make semiconductors.
+
+98
+00:05:19.039 --> 00:05:23.409
+Political chaos, including the Cultural Revolution, wrecked those efforts.
+
+99
+00:05:23.670 --> 00:05:26.052
+After China opened up in the late 1970s,
+
+100
+00:05:26.135 --> 00:05:30.374
+it lagged far behind in technology, and most chips used in China were imported.
+
+101
+00:05:30.725 --> 00:05:34.381
+In 2000, a Taiwan-born engineer named Richard Chang,
+
+102
+00:05:34.630 --> 00:05:37.036
+who had worked at Texas Instruments for many years,
+
+103
+00:05:37.142 --> 00:05:41.942
+founded SMIC, Semiconductor Manufacturing International Corporation, in
+
+104
+00:05:41.952 --> 00:05:42.726
+Shanghai.
+
+105
+00:05:43.011 --> 00:05:47.941
+He hired engineers from Taiwan and around the world and tried to copy TSMC's
+
+106
+00:05:47.963 --> 00:05:48.917
+foundry model.
+
+107
+00:05:49.178 --> 00:05:53.834
+SMIC grew into China's leading chipmaker, but it remained years behind the
+
+108
+00:05:53.844 --> 00:05:54.786
+leading edge.
+
+109
+00:05:55.047 --> 00:05:58.226
+We'll return to SMIC, and to China's efforts,
+
+110
+00:05:58.321 --> 00:05:59.441
+in the final episode.
+
+111
+00:06:00.215 --> 00:06:03.335
+Remember Jay Lathrop and his upside-down microscope?
+
+112
+00:06:03.608 --> 00:06:07.597
+To keep Moore's Law going, engineers had to print ever smaller patterns,
+
+113
+00:06:07.727 --> 00:06:10.538
+which meant using light with ever shorter wavelengths.
+
+114
+00:06:10.811 --> 00:06:13.502
+The machines that do this, lithography tools,
+
+115
+00:06:13.537 --> 00:06:16.264
+became the most complex machines ever made.
+
+116
+00:06:16.513 --> 00:06:22.229
+In the 1980s, as we saw, the American maker GCA lost out to Nikon and Canon of
+
+117
+00:06:22.239 --> 00:06:22.847
+Japan.
+
+118
+00:06:23.108 --> 00:06:25.919
+But the final winner was a newcomer from the Netherlands.
+
+119
+00:06:26.261 --> 00:06:30.167
+ASML started in 1984 as a joint venture of Philips,
+
+120
+00:06:30.416 --> 00:06:32.703
+in a few temporary buildings near Eindhoven.
+
+121
+00:06:32.964 --> 00:06:36.750
+It had a key advantage: it did not try to make everything itself.
+
+122
+00:06:37.023 --> 00:06:40.131
+It assembled machines from the best parts it could find around the world,
+
+123
+00:06:40.380 --> 00:06:43.310
+such as lenses and mirrors from the German optics firm Zeiss.
+
+124
+00:06:43.559 --> 00:06:45.548
+And it worked closely with its customers,
+
+125
+00:06:45.607 --> 00:06:49.655
+including TSMC, which had Philips as a shareholder.
+
+126
+00:06:50.015 --> 00:06:53.373
+The ultimate step was extreme ultraviolet lithography,
+
+127
+00:06:53.646 --> 00:06:54.719
+or EUV.
+
+128
+00:06:54.991 --> 00:06:59.076
+EUV light has a wavelength of just 13.5 nanometres,
+
+129
+00:06:59.325 --> 00:07:01.421
+far shorter than earlier light sources.
+
+130
+00:07:01.682 --> 00:07:06.064
+To make it, a laser fires at tiny droplets of molten tin,
+
+131
+00:07:06.360 --> 00:07:11.315
+fifty thousand times a second, turning each into a plasma hotter than the surface
+
+132
+00:07:11.325 --> 00:07:11.933
+of the sun.
+
+133
+00:07:12.194 --> 00:07:15.457
+The light is then bounced off a series of mirrors,
+
+134
+00:07:15.718 --> 00:07:18.802
+so smooth that if one were scaled up to the size of Germany,
+
+135
+00:07:19.051 --> 00:07:21.790
+its largest bump would be less than a millimetre high.
+
+136
+00:07:22.121 --> 00:07:27.325
+Research into EUV was backed in the 1990s by a consortium that included Intel
+
+137
+00:07:27.395 --> 00:07:29.348
+and US national laboratories.
+
+138
+00:07:29.598 --> 00:07:33.134
+But it took decades and billions of dollars to make it work.
+
+139
+00:07:33.395 --> 00:07:36.634
+In the end, only ASML could build the machines.
+
+140
+00:07:36.871 --> 00:07:40.671
+Each EUV tool contains hundreds of thousands of parts from suppliers in many
+
+141
+00:07:40.681 --> 00:07:45.135
+countries, ships in dozens of containers, and costs well over a hundred million
+
+142
+00:07:45.145 --> 00:07:45.825
+dollars.
+
+143
+00:07:46.109 --> 00:07:50.492
+Here is Miller's key point: the world's most advanced chips cannot be made
+
+144
+00:07:50.502 --> 00:07:54.027
+without a machine that only one company on Earth can build.
+
+145
+00:07:54.383 --> 00:07:58.349
+EUV is also a perfect picture of how global the industry became.
+
+146
+00:07:58.621 --> 00:08:00.932
+The machine is assembled in the Netherlands.
+
+147
+00:08:01.193 --> 00:08:02.575
+Its optics come from Germany.
+
+148
+00:08:02.836 --> 00:08:05.158
+Its light source was developed by Cymer,
+
+149
+00:08:05.514 --> 00:08:09.456
+a company in San Diego that ASML bought in 2013.
+
+150
+00:08:09.717 --> 00:08:13.599
+And much of the basic research was done in American laboratories.
+
+151
+00:08:13.860 --> 00:08:17.314
+That is why Washington would later have a say over where these machines could
+
+152
+00:08:17.324 --> 00:08:21.087
+be sold, a point that matters a great deal in our final episode.
+
+153
+00:08:21.857 --> 00:08:25.918
+In the PC era, Intel's x86 processors ruled.
+
+154
+00:08:26.203 --> 00:08:28.834
+But a different kind of processor architecture was spreading,
+
+155
+00:08:28.964 --> 00:08:30.824
+designed by a British company called Arm.
+
+156
+00:08:30.834 --> 00:08:34.358
+Arm did not make chips; it licensed simple,
+
+157
+00:08:34.476 --> 00:08:36.394
+power-efficient designs to others.
+
+158
+00:08:36.655 --> 00:08:40.418
+Arm designs were perfect for battery-powered devices such as phones.
+
+159
+00:08:40.787 --> 00:08:43.121
+According to Intel's chief executive at the time,
+
+160
+00:08:43.216 --> 00:08:47.895
+Paul Otellini, Apple approached Intel about making a chip for the original iPhone.
+
+161
+00:08:48.144 --> 00:08:52.098
+Intel turned it down, doubting it could make money at the price Apple wanted,
+
+162
+00:08:52.216 --> 00:08:54.955
+and underestimating how many phones Apple would sell.
+
+163
+00:08:55.216 --> 00:08:57.443
+Otellini later admitted it was a mistake.
+
+164
+00:08:57.704 --> 00:09:00.979
+The smartphone era went to Arm-based chips designed by Apple,
+
+165
+00:09:01.013 --> 00:09:05.883
+Qualcomm and others, and manufactured largely by TSMC and Samsung.
+
+166
+00:09:06.221 --> 00:09:09.187
+Miller connects this to the innovator's dilemma,
+
+167
+00:09:09.471 --> 00:09:12.460
+an idea from the Harvard professor Clayton Christensen.
+
+168
+00:09:12.733 --> 00:09:16.175
+Successful companies keep serving their most profitable customers,
+
+169
+00:09:16.424 --> 00:09:20.615
+and so they miss new markets that at first look small and unprofitable.
+
+170
+00:09:20.888 --> 00:09:24.972
+Intel was making huge profits on PC and server processors.
+
+171
+00:09:25.317 --> 00:09:28.091
+Phone chips looked like a cheap, low-margin sideline.
+
+172
+00:09:28.364 --> 00:09:30.448
+By the time Intel saw the size of the market,
+
+173
+00:09:30.590 --> 00:09:31.484
+it was too late.
+
+174
+00:09:32.243 --> 00:09:36.089
+Chipmakers describe each new generation by a number in nanometres,
+
+175
+00:09:36.148 --> 00:09:41.638
+such as 14, 10 or 7, which roughly tracks how small and densely packed the
+
+176
+00:09:41.648 --> 00:09:42.708
+transistors are.
+
+177
+00:09:42.981 --> 00:09:46.970
+With each step, the cost of a fab rose and fewer companies could keep up.
+
+178
+00:09:47.231 --> 00:09:52.043
+In 2018, GlobalFoundries announced that it was giving up on the race to 7
+
+179
+00:09:52.053 --> 00:09:52.863
+nanometres.
+
+180
+00:09:53.136 --> 00:09:57.220
+After that, only three companies were still competing at the leading edge:
+
+181
+00:09:57.588 --> 00:10:00.458
+Intel, Samsung and TSMC.
+
+182
+00:10:00.809 --> 00:10:02.013
+Then Intel stumbled.
+
+183
+00:10:02.274 --> 00:10:06.679
+Its move to its next generation of manufacturing was delayed again and again.
+
+184
+00:10:06.916 --> 00:10:12.644
+Meanwhile TSMC, with ASML's EUV machines and the enormous volume of chips it
+
+185
+00:10:12.654 --> 00:10:15.120
+made for Apple and others, raced ahead.
+
+186
+00:10:15.393 --> 00:10:20.096
+By around 2020, TSMC could make chips more advanced than Intel could.
+
+187
+00:10:20.381 --> 00:10:24.180
+The company that had once defined Moore's Law had fallen behind in
+
+188
+00:10:24.190 --> 00:10:25.096
+manufacturing.
+
+189
+00:10:25.463 --> 00:10:30.441
+Samsung, meanwhile, had grown from memory chips into a giant that also made
+
+190
+00:10:30.451 --> 00:10:34.821
+logic chips for others, competing with TSMC as a foundry.
+
+191
+00:10:35.070 --> 00:10:39.227
+South Korea now held the lead in memory and a strong second place in
+
+192
+00:10:39.237 --> 00:10:40.178
+advanced logic.
+
+193
+00:10:40.439 --> 00:10:44.787
+Between them, Taiwan and South Korea had become the factories of the digital
+
+194
+00:10:44.797 --> 00:10:47.595
+world, while America kept the lead in design,
+
+195
+00:10:47.737 --> 00:10:50.393
+software tools and many kinds of equipment.
+
+196
+00:10:50.729 --> 00:10:54.945
+The result was a supply chain that was global but dangerously concentrated.
+
+197
+00:10:55.217 --> 00:10:59.695
+Chips were designed mainly in America, using American software tools.
+
+198
+00:10:59.967 --> 00:11:01.825
+They were made with machines from the Netherlands,
+
+199
+00:11:01.920 --> 00:11:03.599
+Japan and the US.
+
+200
+00:11:03.860 --> 00:11:07.945
+But the most advanced ones were manufactured almost entirely in Taiwan,
+
+201
+00:11:08.313 --> 00:11:10.230
+and to a lesser degree in South Korea.
+
+202
+00:11:10.503 --> 00:11:15.362
+As Miller puts it, the industry had offshored not just assembly but innovation
+
+203
+00:11:15.372 --> 00:11:16.135
+itself.
+
+204
+00:11:16.907 --> 00:11:17.646
+Quick question.
+
+205
+00:11:17.907 --> 00:11:21.433
+What made TSMC different from earlier chip companies when it was founded
+
+206
+00:11:21.443 --> 00:11:22.587
+in 1987?
+
+207
+00:11:22.848 --> 00:11:25.825
+A: It only designed chips and never made them.
+
+208
+00:11:26.086 --> 00:11:29.634
+B: It only manufactured chips designed by other companies.
+
+209
+00:11:29.884 --> 00:11:33.444
+C: It sold chips only to the Taiwanese military.
+
+210
+00:11:33.773 --> 00:11:34.965
+The answer is B.
+
+211
+00:11:35.321 --> 00:11:37.667
+TSMC was a pure foundry.
+
+212
+00:11:37.940 --> 00:11:41.286
+It made chips for others and never competed with its customers,
+
+213
+00:11:41.416 --> 00:11:45.572
+which let fabless firms like Qualcomm, Nvidia and Apple flourish.
+
+214
+00:11:45.923 --> 00:11:46.638
+Let's recap.
+
+215
+00:11:46.911 --> 00:11:49.508
+Morris Chang, invited to Taiwan by K.T.
+
+216
+00:11:49.518 --> 00:11:55.079
+Li, founded TSMC in 1987 as a foundry that only manufactures.
+
+217
+00:11:55.352 --> 00:12:00.234
+Mead and Conway's design revolution let fabless firms such as Qualcomm,
+
+218
+00:12:00.542 --> 00:12:04.960
+Nvidia and later Apple design chips and leave the building to TSMC.
+
+219
+00:12:05.221 --> 00:12:08.662
+China tried again, with SMIC in 2000, but stayed behind.
+
+220
+00:12:08.923 --> 00:12:14.365
+The lithography race ended with ASML as the only maker of EUV machines.
+
+221
+00:12:14.626 --> 00:12:18.496
+And Intel missed the smartphone, fell behind in manufacturing,
+
+222
+00:12:18.602 --> 00:12:23.900
+and left TSMC, Samsung and Intel as the last three at the leading edge,
+
+223
+00:12:24.018 --> 00:12:25.543
+with TSMC in front.
+
+224
+00:12:25.901 --> 00:12:29.235
+One line to remember: design here, build in Taiwan,
+
+225
+00:12:29.354 --> 00:12:30.569
+print with Dutch light.
+
+226
+00:12:30.923 --> 00:12:35.401
+By the late 2010s, the world's most important technology depended on a few
+
+227
+00:12:35.411 --> 00:12:39.103
+companies and one island just a hundred miles from mainland China.
+
+228
+00:12:39.364 --> 00:12:40.412
+China had noticed.
+
+229
+00:12:40.673 --> 00:12:45.067
+In our final episode, we'll see Beijing's huge push to build its own chips,
+
+230
+00:12:45.304 --> 00:12:49.317
+the rise of Huawei, and America's decision to use chips as a weapon.
+
+231
+00:12:49.590 --> 00:12:50.746
+Thanks for learning with us.
+

@@ -1,0 +1,100 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Choke-point ladder for Chip War (data-viz=ladder). Illustrative scores, not market data.",
+ "ladder": {
+  "title": "How hard is each step to replace?",
+  "anchor": "#p8",
+  "hint": "Illustrative ranking from the book’s argument. Longer bar = fewer companies can do it.",
+  "groups": [
+   {
+    "id": "tools",
+    "label": "Tools & materials",
+    "color": 0
+   },
+   {
+    "id": "make",
+    "label": "Manufacturing",
+    "color": 3
+   },
+   {
+    "id": "design",
+    "label": "Design",
+    "color": 1
+   }
+  ],
+  "items": [
+   {
+    "label": "EUV lithography machines",
+    "score": 98,
+    "group": "tools",
+    "anchor": "#p5",
+    "explain": "Only ASML can build them; no leading-edge chip without one.",
+    "example": "Each tool ships in dozens of containers and costs well over $100 million."
+   },
+   {
+    "label": "Leading-edge logic fabs",
+    "score": 94,
+    "group": "make",
+    "anchor": "#p6",
+    "explain": "After 2018 only TSMC, Samsung and Intel competed; TSMC leads.",
+    "example": "Most of the world’s most advanced processors are made in Taiwan."
+   },
+   {
+    "label": "EUV optics and light source",
+    "score": 90,
+    "group": "tools",
+    "anchor": "#p5",
+    "explain": "Zeiss mirrors and Cymer light sources inside ASML’s machines.",
+    "example": "Tin droplets hit by lasers 50,000 times a second."
+   },
+   {
+    "label": "Chip design software",
+    "score": 86,
+    "group": "design",
+    "anchor": "#p8",
+    "explain": "Three US companies dominate the software used to design chips.",
+    "example": "Huawei’s HiSilicon relied on it."
+   },
+   {
+    "label": "Deposition, etch and inspection tools",
+    "score": 80,
+    "group": "tools",
+    "anchor": "#p8",
+    "explain": "A few US and Japanese firms, such as Applied Materials, Lam Research, KLA and Tokyo Electron.",
+    "example": "Fujian Jinhua stalled once cut off from US tools."
+   },
+   {
+    "label": "Memory chips (DRAM)",
+    "score": 70,
+    "group": "make",
+    "anchor": "#p4",
+    "explain": "Samsung, SK Hynix and Micron lead.",
+    "example": "Micron survived Japan’s 1980s challenge with Jack Simplot’s backing."
+   },
+   {
+    "label": "Advanced chip design (GPUs, phone chips)",
+    "score": 62,
+    "group": "design",
+    "anchor": "#p6",
+    "explain": "Many fabless firms design advanced chips, mostly in the US.",
+    "example": "Apple, Nvidia, Qualcomm and AMD all rely on TSMC."
+   },
+   {
+    "label": "Mature-node chips",
+    "score": 45,
+    "group": "make",
+    "anchor": "#p7",
+    "explain": "Older, cheaper chips made in many countries, including China.",
+    "example": "Cars stalled in 2021 for lack of chips worth under a dollar."
+   },
+   {
+    "label": "Assembly, packaging and test",
+    "score": 35,
+    "group": "make",
+    "anchor": "#p2",
+    "explain": "Spread across Asia since the 1960s.",
+    "example": "Fairchild’s Hong Kong plant, 1963."
+   }
+  ]
+ }
+}

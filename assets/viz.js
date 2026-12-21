@@ -114,6 +114,11 @@ var Pop=(function(){
     var w=n.offsetWidth, h=n.offsetHeight;
     var ax=rect?rect.left+rect.width/2:pt.x, ay=rect?rect.top+rect.height/2:pt.y;
     var host=hostOf(el,rect?{x:ax,y:ay}:pt);
+    /* Chip War on narrow screens: the stacked mobile map and the ladder fill the whole width, so no floating spot
+       is free of nodes or bars. Show the explanation as a docked card directly below the chart instead. */
+    if(vw<=640 && /\/books\/chip-war\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
+      dock(host,cur.pinned); return;
+    }
     if(isWeb(host)){
       if(dockHost && dockHost!==host) undock();
       if(placeWeb(rect,pt,el,host)){ if(dockHost) undock(); return; }
@@ -402,9 +407,44 @@ function MindMap(host,data){
     bindTip(rg,{anchor:'rect',content:function(){return nodeContent('root');},enter:function(){focus('root');},leave:blur,go:function(){jump(reg.root.anchor);},goLabel:'Jump to the introduction →'});
     data.pillars.forEach(function(p){ var a=pos[p.id]; addNode(p.id,a.x,a.y,a.w,a.h,p.label,'node-pillar',0); p.children.forEach(function(c){ var b=pos[c.id]; addNode(c.id,b.x,b.y,b.w,b.h,c.label,'node-concept',0); }); });
   }
+  function treeStacked(edgeLayer,W){
+    var pad=8, spine=22, px=38, rowH=32, pillH=28, gap=16, fs=12.5, ph=44, cxx=px+14, cwid=W-pad-cxx;
+    var rg=S('g',{class:'node node-tree-root c0',tabindex:0,role:'button','aria-label':title('root')},nodeLayer);
+    S('rect',{class:'pill',x:pad,y:pad,width:W-2*pad,height:40,rx:20},rg); lines(rg,[data.root.title||data.root.label.join(' ')],W/2,pad+20,0);
+    nodeEls.root=rg;
+    bindTip(rg,{anchor:'rect',content:function(){return nodeContent('root');},enter:function(){focus('root');},leave:blur,go:function(){jump(reg.root.anchor);},goLabel:'Jump to the introduction →'});
+    var top=pad+40, y=top+16, rows=[];
+    data.pillars.forEach(function(p){
+      var ls=Array.isArray(p.label)?p.label:[p.label], need=0;
+      ls.forEach(function(t){ need=Math.max(need,measure(t,true)); });
+      var pwid=Math.min(W-pad-px, Math.max(112, Math.ceil(need)+24)), phh=ls.length>1?ph:36;
+      var py=y+phh/2, ky0=y+phh+8;
+      rows.push({p:p,py:py,phh:phh,pwid:pwid,ky0:ky0});
+      y=ky0+p.children.length*rowH-(rowH-pillH)+gap;
+    });
+    var H=y-gap+pad; svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    rows.forEach(function(r){
+      var p=r.p;
+      addEdge(p.id,'M'+spine+' '+top+' L'+spine+' '+(r.py-10)+' Q'+spine+' '+r.py+' '+px+' '+r.py,edgeLayer);
+      p.children.forEach(function(c,j){ var cy2=r.ky0+pillH/2+j*rowH; addEdge(c.id,'M'+(px+16)+' '+(r.py+r.phh/2)+' L'+(px+16)+' '+(cy2-8)+' Q'+(px+16)+' '+cy2+' '+(px+26)+' '+cy2+' L'+cxx+' '+cy2,edgeLayer); });
+    });
+    rows.forEach(function(r){
+      var p=r.p;
+      addNode(p.id,px,r.py-r.phh/2,r.pwid,r.phh,p.label,'node-pillar',0);
+      p.children.forEach(function(c,j){
+        var tw=measure(c.label,false), size=fs; if(tw+20>cwid){ size=Math.max(10.5,fs*(cwid-20)/tw); }
+        addNode(c.id,cxx,r.ky0+j*rowH,cwid,pillH,c.label,'node-concept',size);
+      });
+    });
+  }
   function tree(edgeLayer,W){
     var pad=8, spine=22, px=38, pw=112, ph=44, cxx=px+pw+16, rowH=32, pillH=28, gap=14, fs=12.5;
     svg.setAttribute('viewBox','0 0 '+W+' 100');
+    /* Long pillar labels (e.g. Chip War) can be wider than the fixed 112px pillar pill and spill over the child
+       pills beside them. When that happens, stack each pillar above its children instead of beside them.
+       Scoped to the Chip War page so every other book's mobile map renders exactly as before. */
+    var widePillar=/\/books\/chip-war\//.test(location.pathname) && data.pillars.some(function(p){ var ls=Array.isArray(p.label)?p.label:[p.label]; return ls.some(function(t){ return measure(t,true)+20>pw; }); });
+    if(widePillar){ treeStacked(edgeLayer,W); return; }
     var y=pad, cwid=W-pad-cxx;
     var rg=S('g',{class:'node node-tree-root c0',tabindex:0,role:'button','aria-label':title('root')},nodeLayer);
     S('rect',{class:'pill',x:pad,y:y,width:W-2*pad,height:40,rx:20},rg); lines(rg,[data.root.title||data.root.label.join(' ')],W/2,y+20,0);

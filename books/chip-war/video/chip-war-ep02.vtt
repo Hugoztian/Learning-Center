@@ -1,0 +1,946 @@
+WEBVTT
+
+1
+00:00:00.323 --> 00:00:04.837
+In 1980, a manager at Hewlett-Packard named Richard Anderson stood up at an
+
+2
+00:00:04.847 --> 00:00:08.253
+industry conference and delivered some uncomfortable news.
+
+3
+00:00:08.502 --> 00:00:11.586
+HP had been testing memory chips from different suppliers.
+
+4
+00:00:11.859 --> 00:00:15.540
+The chips from Japanese companies failed far less often than the chips from
+
+5
+00:00:15.550 --> 00:00:16.622
+American companies.
+
+6
+00:00:16.883 --> 00:00:17.872
+Not a little less.
+
+7
+00:00:18.145 --> 00:00:19.420
+Several times less.
+
+8
+00:00:19.692 --> 00:00:23.277
+The country that had invented the chip was being beaten at making it.
+
+9
+00:00:23.621 --> 00:00:28.087
+Only twenty years earlier, Japan had bought transistor licences from America to
+
+10
+00:00:28.097 --> 00:00:29.146
+make radios.
+
+11
+00:00:29.419 --> 00:00:33.159
+Now its companies were taking over one of the most important markets in
+
+12
+00:00:33.169 --> 00:00:34.122
+electronics.
+
+13
+00:00:34.383 --> 00:00:36.884
+Silicon Valley began to talk about decline,
+
+14
+00:00:37.252 --> 00:00:41.409
+and Washington began to wonder whether the US military could still depend on
+
+15
+00:00:41.419 --> 00:00:42.408
+American chips.
+
+16
+00:00:42.755 --> 00:00:45.673
+This is episode two of our series on Chip War:
+
+17
+00:00:45.958 --> 00:00:48.363
+The Fight for the World's Most Critical Technology,
+
+18
+00:00:48.481 --> 00:00:49.447
+by Chris Miller.
+
+19
+00:00:49.696 --> 00:00:52.673
+In episode one we saw how the chip was born in America,
+
+20
+00:00:52.946 --> 00:00:56.244
+paid for by the Cold War, and assembled across Asia.
+
+21
+00:00:56.505 --> 00:00:58.863
+Today we cover parts three and four of the book:
+
+22
+00:00:59.124 --> 00:01:02.994
+how Japan nearly took the lead, and how America fought back.
+
+23
+00:01:03.353 --> 00:01:04.604
+We'll go in four steps.
+
+24
+00:01:04.913 --> 00:01:10.342
+First, Intel's two great inventions: the memory chip and the microprocessor.
+
+25
+00:01:10.615 --> 00:01:14.152
+Second, Japan's rise to dominate memory chips,
+
+26
+00:01:14.258 --> 00:01:16.140
+and the panic it caused in America.
+
+27
+00:01:16.460 --> 00:01:21.545
+Third, the comeback: Intel's big switch, a potato farmer's bet in Idaho,
+
+28
+00:01:21.782 --> 00:01:23.211
+and South Korea's arrival.
+
+29
+00:01:23.472 --> 00:01:26.485
+And fourth, how chips helped end the Cold War,
+
+30
+00:01:26.603 --> 00:01:28.735
+from Soviet spies to the Gulf War.
+
+31
+00:01:29.507 --> 00:01:33.532
+When Robert Noyce and Gordon Moore founded Intel in 1968,
+
+32
+00:01:33.710 --> 00:01:36.330
+they had a hire who would become just as important:
+
+33
+00:01:36.757 --> 00:01:40.984
+Andy Grove, a refugee from Hungary with a fierce focus on execution.
+
+34
+00:01:41.222 --> 00:01:44.556
+Intel's first big product was a memory chip called DRAM,
+
+35
+00:01:44.793 --> 00:01:47.008
+short for dynamic random-access memory.
+
+36
+00:01:47.257 --> 00:01:50.353
+A DRAM chip is like a huge grid of tiny boxes,
+
+37
+00:01:50.650 --> 00:01:52.949
+each storing a one or a zero.
+
+38
+00:01:53.222 --> 00:01:57.283
+Every computer needs memory, and DRAM made it cheap enough to put a lot of it
+
+39
+00:01:57.293 --> 00:01:58.341
+in every machine.
+
+40
+00:01:58.673 --> 00:02:05.388
+Then, in 1971, Intel launched the 4004, the first commercial microprocessor.
+
+41
+00:02:05.649 --> 00:02:09.687
+Engineers such as Ted Hoff and Federico Faggin put the main parts of a
+
+42
+00:02:09.697 --> 00:02:13.031
+computer's brain, the logic that follows instructions,
+
+43
+00:02:13.161 --> 00:02:14.150
+on a single chip.
+
+44
+00:02:14.399 --> 00:02:16.686
+Here's the key distinction for the rest of the book.
+
+45
+00:02:16.959 --> 00:02:18.484
+Memory chips store data.
+
+46
+00:02:18.745 --> 00:02:21.912
+Logic chips, like microprocessors, process it.
+
+47
+00:02:22.149 --> 00:02:25.198
+Memory chips are fairly standard, like a commodity,
+
+48
+00:02:25.423 --> 00:02:27.829
+so they compete mainly on price and quality.
+
+49
+00:02:28.102 --> 00:02:31.055
+Logic chips are more varied and harder to design.
+
+50
+00:02:31.379 --> 00:02:35.905
+In the 1970s, these inventions made Silicon Valley the centre of the computer
+
+51
+00:02:35.915 --> 00:02:36.392
+world.
+
+52
+00:02:36.653 --> 00:02:39.404
+But the people who ran it were engineers and salesmen,
+
+53
+00:02:39.665 --> 00:02:40.761
+not strategists.
+
+54
+00:02:41.034 --> 00:02:43.118
+They assumed the lead was theirs to keep.
+
+55
+00:02:43.391 --> 00:02:47.774
+As Miller shows, the challenge came from the country America had itself helped
+
+56
+00:02:47.784 --> 00:02:48.642
+to rebuild.
+
+57
+00:02:49.409 --> 00:02:56.078
+Japanese giants such as Toshiba, NEC, Hitachi and Fujitsu poured money into
+
+58
+00:02:56.088 --> 00:02:57.077
+memory chips.
+
+59
+00:02:57.338 --> 00:02:59.434
+They had three big advantages.
+
+60
+00:02:59.719 --> 00:03:04.684
+First, quality: obsessive attention to manufacturing and zero defects,
+
+61
+00:03:04.743 --> 00:03:05.982
+as Anderson's data showed.
+
+62
+00:03:06.254 --> 00:03:10.672
+Second, cheap money: Japanese banks, encouraged by the government,
+
+63
+00:03:11.004 --> 00:03:13.994
+lent at low rates and were patient about profits.
+
+64
+00:03:14.302 --> 00:03:19.637
+Third, long-term thinking: Japanese firms kept investing in new factories even
+
+65
+00:03:19.647 --> 00:03:23.971
+when prices crashed, while American firms had to answer to shareholders every
+
+66
+00:03:23.981 --> 00:03:24.589
+quarter.
+
+67
+00:03:24.935 --> 00:03:27.424
+Japan also had something America was losing:
+
+68
+00:03:27.733 --> 00:03:29.889
+a huge consumer electronics industry.
+
+69
+00:03:30.150 --> 00:03:34.937
+In 1979 Sony launched the Walkman, and Japanese firms sold the world
+
+70
+00:03:34.947 --> 00:03:39.115
+televisions, video recorders, calculators and stereos.
+
+71
+00:03:39.388 --> 00:03:43.520
+Each of these products needed chips, so Japanese chipmakers had big
+
+72
+00:03:43.530 --> 00:03:47.555
+customers right at home, often inside the same industrial group.
+
+73
+00:03:47.828 --> 00:03:51.234
+Silicon Valley's chips went into computers and weapons.
+
+74
+00:03:51.507 --> 00:03:54.067
+Japan's went into the living rooms of the world.
+
+75
+00:03:54.413 --> 00:03:55.712
+The result was dramatic.
+
+76
+00:03:55.973 --> 00:03:59.867
+In the late 1970s, American firms dominated DRAM.
+
+77
+00:04:00.128 --> 00:04:04.475
+By the mid-1980s, Japanese firms had overtaken them and made the majority of
+
+78
+00:04:04.485 --> 00:04:05.843
+the world's memory chips.
+
+79
+00:04:06.104 --> 00:04:11.224
+Prices fell so fast that American producers lost money on every chip.
+
+80
+00:04:11.485 --> 00:04:15.033
+Most US companies, one after another, gave up making DRAM.
+
+81
+00:04:15.383 --> 00:04:17.753
+American executives were furious.
+
+82
+00:04:18.026 --> 00:04:22.039
+Jerry Sanders, the flamboyant founder of Advanced Micro Devices,
+
+83
+00:04:22.145 --> 00:04:25.802
+complained that Japanese firms could borrow money far more cheaply than
+
+84
+00:04:25.812 --> 00:04:29.087
+American ones and could afford to sell at a loss for years.
+
+85
+00:04:29.360 --> 00:04:33.504
+Charlie Sporck of National Semiconductor warned that America was losing an
+
+86
+00:04:33.514 --> 00:04:35.944
+industry it could not afford to lose.
+
+87
+00:04:36.217 --> 00:04:40.039
+Their argument was simple: chips are not like shirts or shoes.
+
+88
+00:04:40.300 --> 00:04:44.825
+A country that loses them loses its future in computing and defence.
+
+89
+00:04:45.233 --> 00:04:47.853
+For Washington this was not just a business problem.
+
+90
+00:04:48.126 --> 00:04:52.199
+The Pentagon's offset strategy depended on having the best electronics in the
+
+91
+00:04:52.209 --> 00:04:52.734
+world.
+
+92
+00:04:52.995 --> 00:04:57.128
+If Japan made the best chips, would American weapons depend on a foreign
+
+93
+00:04:57.138 --> 00:04:57.758
+supplier?
+
+94
+00:04:58.042 --> 00:05:00.972
+Japan was an ally, but the tension was real.
+
+95
+00:05:01.233 --> 00:05:07.140
+In 1989, the Sony co-founder Akio Morita and the nationalist politician Shintaro
+
+96
+00:05:07.150 --> 00:05:10.686
+Ishihara published a book called The Japan That Can Say No.
+
+97
+00:05:10.947 --> 00:05:15.496
+Ishihara argued that Japan's chip power gave it leverage over America,
+
+98
+00:05:15.638 --> 00:05:18.662
+because US weapons relied on Japanese chips.
+
+99
+00:05:18.935 --> 00:05:21.115
+In Washington, that sounded like a threat.
+
+100
+00:05:21.467 --> 00:05:23.278
+America responded in two ways.
+
+101
+00:05:23.539 --> 00:05:29.063
+In 1986, after accusations that Japanese firms were dumping chips below cost,
+
+102
+00:05:29.217 --> 00:05:32.398
+the two governments signed a semiconductor agreement that pushed up
+
+103
+00:05:32.408 --> 00:05:36.587
+Japanese prices and opened Japan's market to American chips.
+
+104
+00:05:36.836 --> 00:05:41.778
+And in 1987, the government and fourteen US chipmakers created SEMATECH,
+
+105
+00:05:42.015 --> 00:05:46.671
+a research consortium in Texas, led for a time by Robert Noyce himself,
+
+106
+00:05:46.813 --> 00:05:50.803
+to help American firms improve manufacturing and support their equipment
+
+107
+00:05:50.813 --> 00:05:51.599
+suppliers.
+
+108
+00:05:51.965 --> 00:05:53.383
+Not everything could be saved.
+
+109
+00:05:53.632 --> 00:05:57.085
+American companies had invented the machines that print chips with light,
+
+110
+00:05:57.346 --> 00:06:00.466
+but the leading US lithography maker, GCA,
+
+111
+00:06:00.846 --> 00:06:04.073
+lost its customers to Japanese rivals Nikon and Canon,
+
+112
+00:06:04.370 --> 00:06:05.454
+and it never recovered.
+
+113
+00:06:05.703 --> 00:06:10.026
+Miller treats this as a warning: once a key piece of the supply chain leaves,
+
+114
+00:06:10.263 --> 00:06:12.061
+it is very hard to bring back.
+
+115
+00:06:12.839 --> 00:06:17.221
+Inside Intel, by 1985, the memory business was bleeding money.
+
+116
+00:06:17.482 --> 00:06:21.840
+Andy Grove later told the story of a conversation with Gordon Moore.
+
+117
+00:06:22.113 --> 00:06:25.710
+He asked: if we were thrown out and the board brought in a new CEO,
+
+118
+00:06:25.720 --> 00:06:26.483
+what would he do?
+
+119
+00:06:26.744 --> 00:06:29.185
+Moore answered: he would get us out of memories.
+
+120
+00:06:29.446 --> 00:06:31.829
+Grove replied: then why don't we walk out the door,
+
+121
+00:06:31.839 --> 00:06:33.804
+come back in, and do it ourselves?
+
+122
+00:06:34.054 --> 00:06:37.673
+Intel left the memory chip business that it had helped to create.
+
+123
+00:06:38.021 --> 00:06:40.308
+It was a huge gamble, and it paid off.
+
+124
+00:06:40.581 --> 00:06:43.594
+Intel bet everything on microprocessors.
+
+125
+00:06:43.843 --> 00:06:48.975
+In 1981, IBM had chosen an Intel processor for its new personal computer.
+
+126
+00:06:49.236 --> 00:06:52.236
+As PCs spread through offices and homes,
+
+127
+00:06:52.557 --> 00:06:56.344
+almost all of them used Intel's chips and Microsoft's software.
+
+128
+00:06:56.605 --> 00:07:00.225
+Intel became one of the most valuable companies in the world.
+
+129
+00:07:00.474 --> 00:07:04.736
+Under Grove, whose motto was "only the paranoid survive",
+
+130
+00:07:04.986 --> 00:07:08.356
+Intel became famous for relentless manufacturing discipline.
+
+131
+00:07:08.699 --> 00:07:10.819
+Memory was not entirely lost.
+
+132
+00:07:11.080 --> 00:07:15.403
+In Boise, Idaho, a small start-up called Micron Technology,
+
+133
+00:07:15.544 --> 00:07:17.926
+founded by twin brothers Ward and Joe Parkinson,
+
+134
+00:07:18.152 --> 00:07:21.129
+set out to make memory chips more cheaply than anyone.
+
+135
+00:07:21.402 --> 00:07:23.749
+It found an unlikely backer: J.R.
+
+136
+00:07:23.759 --> 00:07:27.855
+"Jack" Simplot, a billionaire who had made his fortune in potatoes,
+
+137
+00:07:27.973 --> 00:07:30.474
+including supplying McDonald's french fries.
+
+138
+00:07:30.735 --> 00:07:33.379
+Simplot liked the idea of chips as a commodity,
+
+139
+00:07:33.485 --> 00:07:34.843
+a bit like potatoes.
+
+140
+00:07:35.092 --> 00:07:38.867
+Micron cut costs relentlessly, survived the price wars,
+
+141
+00:07:38.949 --> 00:07:41.510
+and is still America's leading memory maker today.
+
+142
+00:07:42.293 --> 00:07:45.294
+The deadliest blow to Japan came from a new player.
+
+143
+00:07:45.543 --> 00:07:49.580
+In 1983, Lee Byung-chul, the founder of Samsung,
+
+144
+00:07:49.841 --> 00:07:52.366
+announced that his company would go into memory chips.
+
+145
+00:07:52.615 --> 00:07:54.020
+Many thought it was madness.
+
+146
+00:07:54.293 --> 00:07:58.139
+Samsung was best known for trading, textiles and appliances.
+
+147
+00:07:58.412 --> 00:08:01.747
+But Lee had the backing of the South Korean government and its banks,
+
+148
+00:08:01.888 --> 00:08:04.258
+and he was willing to lose money for years.
+
+149
+00:08:04.595 --> 00:08:07.191
+Samsung also had a friend in Silicon Valley.
+
+150
+00:08:07.452 --> 00:08:12.299
+American firms, angry at Japan, were happy to help a Korean competitor.
+
+151
+00:08:12.560 --> 00:08:15.918
+They licensed technology to Samsung and bought its chips.
+
+152
+00:08:16.167 --> 00:08:19.775
+In Miller's phrase, it was a case of "my enemy's enemy".
+
+153
+00:08:20.048 --> 00:08:23.633
+Within about a decade, Samsung had become one of the biggest memory chip
+
+154
+00:08:23.643 --> 00:08:26.156
+makers in the world, and in time the biggest.
+
+155
+00:08:26.501 --> 00:08:30.717
+Meanwhile Japan's economy, inflated by a huge asset bubble,
+
+156
+00:08:30.942 --> 00:08:32.955
+crashed at the start of the 1990s.
+
+157
+00:08:33.228 --> 00:08:37.134
+Japanese chip firms had built too much capacity for memory chips and had
+
+158
+00:08:37.144 --> 00:08:40.776
+mostly missed the shift to PCs and microprocessors.
+
+159
+00:08:41.061 --> 00:08:42.348
+One by one they lost ground.
+
+160
+00:08:42.597 --> 00:08:47.229
+By the end of the 1990s, the Japanese threat that had terrified Washington had
+
+161
+00:08:47.239 --> 00:08:47.955
+faded.
+
+162
+00:08:48.192 --> 00:08:52.193
+America led in logic chips, and Korea was rising in memory.
+
+163
+00:08:52.523 --> 00:08:55.250
+Step back and notice the pattern Miller draws out.
+
+164
+00:08:55.523 --> 00:09:00.228
+Japan rose because of manufacturing quality, patient capital and government
+
+165
+00:09:00.238 --> 00:09:00.810
+support.
+
+166
+00:09:01.071 --> 00:09:04.262
+It stumbled because it bet too heavily on one kind of chip,
+
+167
+00:09:04.571 --> 00:09:09.370
+and because a cheaper rival, Korea, did to Japan what Japan had done to
+
+168
+00:09:09.380 --> 00:09:10.072
+America.
+
+169
+00:09:10.333 --> 00:09:12.822
+In the chip industry, no lead is safe.
+
+170
+00:09:13.071 --> 00:09:15.953
+Each generation costs more than the last,
+
+171
+00:09:16.226 --> 00:09:19.370
+and the companies that keep investing through the bad years are the ones that
+
+172
+00:09:19.380 --> 00:09:20.155
+survive.
+
+173
+00:09:20.921 --> 00:09:21.970
+And the Soviet Union?
+
+174
+00:09:22.243 --> 00:09:23.434
+It was still trying to copy.
+
+175
+00:09:23.719 --> 00:09:26.625
+The KGB had a whole department, Directorate T,
+
+176
+00:09:26.778 --> 00:09:29.029
+devoted to stealing Western technology.
+
+177
+00:09:29.302 --> 00:09:35.506
+But in the early 1980s, a KGB officer named Vladimir Vetrov secretly passed
+
+178
+00:09:35.516 --> 00:09:38.494
+thousands of pages of documents to French intelligence.
+
+179
+00:09:38.743 --> 00:09:43.910
+Codenamed Farewell, the leak exposed the Soviet network of technology theft.
+
+180
+00:09:44.183 --> 00:09:47.017
+The West used it to shut down many channels,
+
+181
+00:09:47.136 --> 00:09:51.827
+and even, according to some accounts, to feed the Soviets faulty technology.
+
+182
+00:09:52.163 --> 00:09:55.569
+Some Soviet military leaders could see where things were going.
+
+183
+00:09:55.830 --> 00:09:59.319
+Marshal Nikolai Ogarkov, the chief of the general staff,
+
+184
+00:09:59.592 --> 00:10:03.118
+warned that American precision weapons and computers were creating a
+
+185
+00:10:03.128 --> 00:10:05.081
+"military-technical revolution".
+
+186
+00:10:05.401 --> 00:10:08.963
+The Soviet Union could build missiles, but it could not keep up with the American
+
+187
+00:10:08.973 --> 00:10:12.641
+chip industry, which was driven by huge consumer markets that the Soviet
+
+188
+00:10:12.651 --> 00:10:14.795
+economy simply did not have.
+
+189
+00:10:15.137 --> 00:10:16.912
+The proof came in 1991.
+
+190
+00:10:17.173 --> 00:10:22.138
+In the Gulf War, a US-led coalition fought Saddam Hussein's Iraqi army,
+
+191
+00:10:22.387 --> 00:10:24.055
+which used Soviet-style weapons.
+
+192
+00:10:24.316 --> 00:10:28.579
+Television showed guided bombs flying into specific buildings,
+
+193
+00:10:28.661 --> 00:10:31.210
+stealth aircraft and satellite navigation.
+
+194
+00:10:31.494 --> 00:10:32.852
+The war was over in weeks.
+
+195
+00:10:33.137 --> 00:10:35.567
+For the Soviet generals watching, it was a shock:
+
+196
+00:10:35.709 --> 00:10:37.567
+the offset strategy had worked.
+
+197
+00:10:37.828 --> 00:10:40.757
+A few months later, the Soviet Union itself collapsed.
+
+198
+00:10:41.111 --> 00:10:46.148
+William Perry, the official who had championed the offset strategy in the 1970s,
+
+199
+00:10:46.433 --> 00:10:48.993
+later became US Secretary of Defense.
+
+200
+00:10:49.290 --> 00:10:51.910
+For him, the Gulf War was the proof that small,
+
+201
+00:10:52.016 --> 00:10:55.791
+cheap, powerful chips could change the balance of military power.
+
+202
+00:10:56.075 --> 00:10:59.732
+The question for the next thirty years was no longer whether chips mattered in
+
+203
+00:10:59.742 --> 00:11:00.243
+war.
+
+204
+00:11:00.504 --> 00:11:02.434
+It was who would make them, and where.
+
+205
+00:11:03.197 --> 00:11:03.924
+Quick question.
+
+206
+00:11:04.162 --> 00:11:08.043
+In 1985, Intel was losing money on memory chips.
+
+207
+00:11:08.316 --> 00:11:10.758
+What did Andy Grove and Gordon Moore decide to do?
+
+208
+00:11:11.019 --> 00:11:13.091
+A: Buy a Japanese memory company.
+
+209
+00:11:13.376 --> 00:11:17.377
+B: Leave the memory business and focus on microprocessors.
+
+210
+00:11:17.626 --> 00:11:20.770
+C: Ask the government to ban Japanese chips.
+
+211
+00:11:21.131 --> 00:11:22.406
+The answer is B.
+
+212
+00:11:22.810 --> 00:11:26.764
+Intel walked out of the business it had created and bet on microprocessors for
+
+213
+00:11:26.774 --> 00:11:27.918
+personal computers.
+
+214
+00:11:28.191 --> 00:11:31.442
+That bet made it the dominant chip company of the PC era.
+
+215
+00:11:31.793 --> 00:11:32.485
+Let's recap.
+
+216
+00:11:32.746 --> 00:11:36.270
+Intel invented the DRAM memory chip and the microprocessor.
+
+217
+00:11:36.519 --> 00:11:41.604
+In the 1980s, Japanese firms such as Toshiba and NEC used quality,
+
+218
+00:11:41.758 --> 00:11:44.711
+cheap capital and patience to take over the memory market,
+
+219
+00:11:45.031 --> 00:11:47.258
+and Washington feared for its military edge.
+
+220
+00:11:47.519 --> 00:11:50.413
+America answered with a trade deal and SEMATECH,
+
+221
+00:11:50.662 --> 00:11:53.080
+but lost its lead in lithography machines.
+
+222
+00:11:53.341 --> 00:11:57.342
+Intel switched to microprocessors and ruled the PC era.
+
+223
+00:11:57.591 --> 00:12:00.854
+Micron survived in Idaho with a potato king's backing.
+
+224
+00:12:01.103 --> 00:12:05.175
+Samsung entered memory in 1983, with American help,
+
+225
+00:12:05.424 --> 00:12:08.270
+and Japan's position faded after its bubble burst.
+
+226
+00:12:08.567 --> 00:12:13.294
+Finally, the Soviet Union, stuck copying, lost the technology race,
+
+227
+00:12:13.508 --> 00:12:16.568
+and the Gulf War showed the power of chip-based weapons.
+
+228
+00:12:16.931 --> 00:12:19.646
+One line to remember: Japan won memory,
+
+229
+00:12:19.776 --> 00:12:22.527
+Intel switched to brains, Korea joined in,
+
+230
+00:12:22.872 --> 00:12:24.777
+and the Gulf War showed what chips could do.
+
+231
+00:12:25.133 --> 00:12:29.194
+After the Cold War, it looked as if America had won the chip war for good.
+
+232
+00:12:29.467 --> 00:12:31.968
+But the industry was about to change shape.
+
+233
+00:12:32.217 --> 00:12:35.348
+In episode three we'll meet Morris Chang again,
+
+234
+00:12:35.621 --> 00:12:37.932
+as he builds a new kind of company in Taiwan,
+
+235
+00:12:38.252 --> 00:12:41.896
+and we'll follow the race to make the most precise machines ever built.
+
+236
+00:12:42.181 --> 00:12:43.348
+Thanks for learning with us.
+

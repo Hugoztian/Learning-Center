@@ -96,6 +96,42 @@
     }).catch(function(){});
   }
 
+  /* Multi-episode card lists (e.g. Chip War: one .video-card per episode, episode 1 carries #videoSlot). Only runs on
+     pages with more than one such card, so single-video books keep the #videoSlot behaviour above unchanged.
+     Each card's .video-frame[data-src] becomes a player when video/status.json marks that episode ready
+     (episodes[i].ready:true), or when the top-level ready:true is set and no episode is individually ready.
+     While nothing is ready the static "In production" cards stay as they are, and no video file is requested. */
+  (function(){
+    var frames=[].slice.call(document.querySelectorAll('.video-card .video-frame[data-src]'));
+    if(frames.length<2) return;
+    frames=frames.filter(function(f){
+      return /^video\/[^/]+\.mp4$/.test(f.dataset.src||'');
+    });
+    if(!frames.length) return;
+    var dir=frames[0].dataset.src.replace(/[^/]*$/,'');
+    fetch(dir+'status.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(s){
+      if(!s) return;
+      var eps=Array.isArray(s.episodes)?s.episodes:[];
+      frames.forEach(function(f){
+        var file=f.dataset.src.slice(dir.length), ep=null;
+        for(var i=0;i<eps.length;i++){ if(eps[i] && eps[i].file===file){ ep=eps[i]; break; } }
+        var anyEpReady=eps.some(function(e){ return e && e.ready===true; });
+        /* episode ready -> play; top-level ready -> play every episode unless some episodes are individually ready (partial release) */
+        var ready=ep ? (ep.ready===true || (s.ready===true && !anyEpReady)) : (s.ready===true);
+        if(!ready || f.querySelector('video')) return;
+        var poster=(ep && ep.poster) || s.poster || f.dataset.poster || '';
+        f.innerHTML='<video controls preload="metadata" playsinline poster="'+esc(poster)+'"><source src="'+esc(dir+file)+'" type="video/mp4"></video>';
+        var card=f.closest('.video-card'), stt=card && card.querySelector('.status');
+        if(stt){ stt.textContent='Ready to watch'; stt.classList.add('ready'); }
+        /* drop the "It will appear here once it is added." placeholder sentence once the player is shown */
+        if(card) [].forEach.call(card.querySelectorAll('.video-info p'),function(pn){
+          var t=pn.textContent, t2=t.replace(/\s*It will appear here once it is added\.?/,'');
+          if(t2!==t) pn.textContent=t2;
+        });
+      });
+    }).catch(function(){});
+  })();
+
   // TOC highlight
   var links=[].slice.call(document.querySelectorAll('.toc a'));
   if(links.length && 'IntersectionObserver' in window){
@@ -119,7 +155,8 @@
     {slug:'world-order', re:/^video\/episode-[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
     {slug:'a-true-history-of-the-united-states', re:/^video\/a-true-history-episode-[1-8]\.mp4$/, vtt:function(s){ return s.replace(/a-true-history-episode-([1-8])\.mp4$/,'episode-$1.vtt'); }},
     {slug:'steve-jobs', re:/^video\/episode-[1-5]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
-    {slug:'the-jakarta-method', re:/^video\/episode-[1-3]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }}
+    {slug:'the-jakarta-method', re:/^video\/episode-[1-3]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
+    {slug:'chip-war', re:/^video\/chip-war-ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }}
   ];
   var rule=null;
   for(var i=0;i<RULES.length;i++){ if(path.indexOf('/books/'+RULES[i].slug+'/')>=0){ rule=RULES[i]; break; } }
@@ -218,13 +255,19 @@
     // Single-video players: reuse #gmmCC, otherwise add one after the status pill
     var slot=document.getElementById('videoSlot'), gmm=document.getElementById('gmmVideo');
     if(gmm){ var g=document.getElementById('gmmCC'); if(g) g.classList.add('lc-cc'); }
-    if(slot && slot.querySelector('video')){
-      var card=slot.closest('.video-card') || slot.parentElement, info=card.querySelector('.video-info');
+    // Card players: one CC button per .video-card that holds a player (#videoSlot, plus extra episode cards on multi-episode pages)
+    var cards=[];
+    if(slot && slot.querySelector('video')) cards.push(slot.closest('.video-card') || slot.parentElement);
+    [].forEach.call(document.querySelectorAll('.video-card .video-frame video'),function(v){
+      var c=v.closest('.video-card'); if(c && cards.indexOf(c)<0) cards.push(c);
+    });
+    cards.forEach(function(card){
+      var info=card.querySelector('.video-info');
       if(info && !card.querySelector('button.lc-cc')){
         var b2=makeButton(), stt=info.querySelector('.status');
         if(stt) stt.insertAdjacentElement('afterend',b2); else info.insertBefore(b2,info.firstChild);
       }
-    }
+    });
     paintButtons();
   }
   function scan(){

@@ -1,0 +1,902 @@
+WEBVTT
+
+1
+00:00:00.323 --> 00:00:04.801
+In April 2018, the US government banned American companies from selling parts
+
+2
+00:00:04.811 --> 00:00:08.467
+to ZTE, one of China's biggest telecom equipment makers,
+
+3
+00:00:08.597 --> 00:00:13.836
+after it broke the terms of a settlement over illegal sales to Iran and North Korea.
+
+4
+00:00:14.097 --> 00:00:17.717
+Within weeks, ZTE said its main operations had stopped.
+
+5
+00:00:17.978 --> 00:00:21.848
+A company with tens of thousands of employees was brought to a standstill,
+
+6
+00:00:22.097 --> 00:00:24.729
+because it could not buy American chips and software.
+
+7
+00:00:25.002 --> 00:00:27.408
+The ban was lifted after a new settlement,
+
+8
+00:00:27.573 --> 00:00:30.169
+but China's leaders had learned a frightening lesson.
+
+9
+00:00:30.533 --> 00:00:34.677
+For all its factories, China depended on chips it could not make itself.
+
+10
+00:00:34.950 --> 00:00:38.428
+The world's second-largest economy, which assembled most of the world's
+
+11
+00:00:38.438 --> 00:00:42.355
+phones and laptops, could be switched off by a decision in Washington.
+
+12
+00:00:42.616 --> 00:00:45.165
+This episode is about what each side did next.
+
+13
+00:00:45.515 --> 00:00:48.457
+This is the final episode of our series on Chip War:
+
+14
+00:00:48.789 --> 00:00:51.100
+The Fight for the World's Most Critical Technology,
+
+15
+00:00:51.218 --> 00:00:52.338
+by Chris Miller.
+
+16
+00:00:52.599 --> 00:00:57.028
+In episode three, the industry split into designers and manufacturers,
+
+17
+00:00:57.277 --> 00:01:00.909
+and the leading edge narrowed to TSMC in Taiwan,
+
+18
+00:01:01.241 --> 00:01:03.873
+Samsung in Korea and Intel.
+
+19
+00:01:04.146 --> 00:01:06.957
+Today we cover parts seven and eight of the book,
+
+20
+00:01:07.194 --> 00:01:08.111
+and its conclusion.
+
+21
+00:01:08.453 --> 00:01:09.752
+We'll go in four steps.
+
+22
+00:01:10.084 --> 00:01:13.597
+First, China's massive push to build its own chip industry.
+
+23
+00:01:13.870 --> 00:01:17.430
+Second, the rise of Huawei, and why it worried Washington.
+
+24
+00:01:17.751 --> 00:01:23.122
+Third, the chip choke: how America used its control of key technologies to cut off
+
+25
+00:01:23.132 --> 00:01:24.633
+Huawei and others.
+
+26
+00:01:24.906 --> 00:01:27.133
+And fourth, the question at the heart of the book:
+
+27
+00:01:27.382 --> 00:01:30.395
+Taiwan, and what a crisis there would mean for the world.
+
+28
+00:01:31.175 --> 00:01:33.700
+Miller opens this part with a striking fact.
+
+29
+00:01:33.961 --> 00:01:37.832
+China spends more money each year importing chips than it spends importing
+
+30
+00:01:37.842 --> 00:01:38.331
+oil.
+
+31
+00:01:38.604 --> 00:01:42.045
+Chips are in every phone, computer and car that China builds,
+
+32
+00:01:42.163 --> 00:01:45.844
+and most of the advanced ones are designed in America and made in Taiwan or
+
+33
+00:01:45.854 --> 00:01:46.724
+South Korea.
+
+34
+00:01:46.973 --> 00:01:51.380
+Even many of the chips made inside China come from factories owned by foreign
+
+35
+00:01:51.390 --> 00:01:52.093
+companies.
+
+36
+00:01:52.433 --> 00:01:56.363
+China's leader Xi Jinping made reducing this dependence a priority.
+
+37
+00:01:56.624 --> 00:02:00.209
+He told officials that core technologies are the "important instruments of the
+
+38
+00:02:00.219 --> 00:02:03.768
+state" and that China could not rely on others for them.
+
+39
+00:02:04.005 --> 00:02:08.340
+In 2014, the government launched a national investment fund for the chip
+
+40
+00:02:08.350 --> 00:02:12.863
+industry, often called the Big Fund, with tens of billions of dollars.
+
+41
+00:02:13.100 --> 00:02:18.888
+In 2015, its Made in China 2025 plan set targets for China to make far more of its
+
+42
+00:02:18.898 --> 00:02:19.803
+own chips.
+
+43
+00:02:20.579 --> 00:02:23.616
+One strategy was simply to buy foreign companies.
+
+44
+00:02:23.877 --> 00:02:28.271
+A state-linked group called Tsinghua Unigroup, led by Zhao Weiguo,
+
+45
+00:02:28.603 --> 00:02:31.818
+went on an acquisition spree and, in 2015,
+
+46
+00:02:32.079 --> 00:02:35.675
+explored a bid for Micron, America's memory champion.
+
+47
+00:02:35.936 --> 00:02:40.224
+Washington and other governments grew alarmed and began blocking Chinese
+
+48
+00:02:40.234 --> 00:02:43.211
+purchases of chip firms on national security grounds.
+
+49
+00:02:43.496 --> 00:02:44.854
+The buying route was closing.
+
+50
+00:02:45.209 --> 00:02:48.984
+A second strategy was to trade market access for technology.
+
+51
+00:02:49.257 --> 00:02:51.329
+Foreign chip companies wanted to sell to China,
+
+52
+00:02:51.554 --> 00:02:55.354
+the world's biggest market for chips, and some agreed to joint ventures that
+
+53
+00:02:55.364 --> 00:02:57.913
+shared know-how with Chinese partners.
+
+54
+00:02:58.150 --> 00:03:03.009
+Miller describes, for example, how AMD licensed its processor designs to a
+
+55
+00:03:03.019 --> 00:03:04.305
+Chinese joint venture.
+
+56
+00:03:04.566 --> 00:03:08.794
+Each deal looked small, but together they raised the question of how much
+
+57
+00:03:08.804 --> 00:03:10.424
+technology was leaking out.
+
+58
+00:03:10.697 --> 00:03:15.067
+And American officials increasingly accused Chinese firms of a third route:
+
+59
+00:03:15.400 --> 00:03:18.365
+taking technology through industrial espionage.
+
+60
+00:03:19.127 --> 00:03:21.890
+The company that worried Washington most was Huawei.
+
+61
+00:03:22.163 --> 00:03:25.128
+It was founded in 1987 by Ren Zhengfei,
+
+62
+00:03:25.413 --> 00:03:28.116
+a former engineer in the People's Liberation Army.
+
+63
+00:03:28.389 --> 00:03:33.034
+Starting by reselling telephone switches, Huawei grew into the world's largest
+
+64
+00:03:33.044 --> 00:03:36.616
+maker of telecom equipment, selling network gear across Asia,
+
+65
+00:03:36.901 --> 00:03:42.164
+Africa, Europe and Latin America, often more cheaply than its Western rivals.
+
+66
+00:03:42.545 --> 00:03:46.582
+Huawei also built a world-class chip design arm called HiSilicon.
+
+67
+00:03:46.843 --> 00:03:51.237
+Its Kirin processors powered Huawei's smartphones and rivalled those of Apple
+
+68
+00:03:51.247 --> 00:03:51.986
+and Qualcomm.
+
+69
+00:03:52.236 --> 00:03:53.296
+But here's the catch.
+
+70
+00:03:53.581 --> 00:03:55.737
+HiSilicon was a fabless designer.
+
+71
+00:03:56.009 --> 00:03:59.677
+Its most advanced chips were made by TSMC in Taiwan,
+
+72
+00:04:00.021 --> 00:04:03.058
+using American design software and machines from the US,
+
+73
+00:04:03.128 --> 00:04:04.760
+Japan and the Netherlands.
+
+74
+00:04:05.099 --> 00:04:09.350
+As the world prepared for 5G, the next generation of mobile networks,
+
+75
+00:04:09.468 --> 00:04:12.279
+Huawei was positioned to build a large share of it.
+
+76
+00:04:12.540 --> 00:04:16.006
+American officials feared that Chinese equipment at the heart of the world's
+
+77
+00:04:16.016 --> 00:04:20.338
+networks could be used for spying or for disruption in a crisis.
+
+78
+00:04:20.599 --> 00:04:25.041
+They also saw Huawei as proof that China was catching up in technology.
+
+79
+00:04:25.373 --> 00:04:27.612
+Huawei denied it posed any threat.
+
+80
+00:04:27.873 --> 00:04:31.803
+But in Washington the debate shifted from trade to national security.
+
+81
+00:04:32.573 --> 00:04:35.241
+Here is the key insight of the final part of the book.
+
+82
+00:04:35.514 --> 00:04:38.657
+Because chipmaking is spread across so many countries and companies,
+
+83
+00:04:38.716 --> 00:04:42.562
+it has choke points: steps where only one or two firms,
+
+84
+00:04:42.668 --> 00:04:45.407
+often American or allied, can do the job.
+
+85
+00:04:45.668 --> 00:04:49.550
+Chip design software comes mainly from three American companies.
+
+86
+00:04:49.823 --> 00:04:53.741
+Key manufacturing tools come from American firms such as Applied Materials,
+
+87
+00:04:53.978 --> 00:04:55.884
+Lam Research and KLA.
+
+88
+00:04:56.145 --> 00:04:58.895
+EUV machines come only from ASML.
+
+89
+00:04:59.156 --> 00:05:02.670
+Control those choke points, and you can stop a rival from making advanced
+
+90
+00:05:02.680 --> 00:05:03.276
+chips.
+
+91
+00:05:03.623 --> 00:05:06.898
+Washington had already tested this weapon on a smaller target.
+
+92
+00:05:07.159 --> 00:05:11.637
+In 2018, the US Justice Department charged a Chinese state-backed memory
+
+93
+00:05:11.647 --> 00:05:16.494
+start-up, Fujian Jinhua, and its Taiwanese partner UMC with stealing trade
+
+94
+00:05:16.504 --> 00:05:17.719
+secrets from Micron.
+
+95
+00:05:17.992 --> 00:05:21.065
+The US also put Jinhua on the Entity List,
+
+96
+00:05:21.171 --> 00:05:24.851
+cutting it off from American equipment, and its plans for a big memory factory
+
+97
+00:05:24.861 --> 00:05:25.410
+stalled.
+
+98
+00:05:25.659 --> 00:05:30.316
+Whatever the outcome of the charges, Jinhua could not run its factory without
+
+99
+00:05:30.326 --> 00:05:31.374
+American tools.
+
+100
+00:05:31.647 --> 00:05:32.517
+That was the lesson.
+
+101
+00:05:32.790 --> 00:05:36.255
+Control of equipment could do what lawsuits alone could not.
+
+102
+00:05:36.581 --> 00:05:41.404
+In May 2019, the US government added Huawei to the Entity List,
+
+103
+00:05:41.522 --> 00:05:44.832
+which bars American companies from selling to it without a licence.
+
+104
+00:05:45.105 --> 00:05:48.047
+But Huawei could still have its chips made by TSMC.
+
+105
+00:05:48.308 --> 00:05:51.023
+So in 2020, the US went further.
+
+106
+00:05:51.284 --> 00:05:55.060
+It expanded its rules so that any company in the world using American
+
+107
+00:05:55.070 --> 00:05:58.487
+technology, which in practice meant almost every chipmaker,
+
+108
+00:05:58.784 --> 00:06:01.297
+needed a licence to make chips for Huawei.
+
+109
+00:06:01.570 --> 00:06:04.582
+TSMC stopped production for Huawei.
+
+110
+00:06:04.855 --> 00:06:08.487
+Its smartphone business, once a rival to Apple and Samsung,
+
+111
+00:06:08.570 --> 00:06:09.309
+collapsed.
+
+112
+00:06:09.647 --> 00:06:14.066
+At the same time, Washington pressed the Dutch government not to allow ASML
+
+113
+00:06:14.076 --> 00:06:16.339
+to sell EUV machines to China.
+
+114
+00:06:16.612 --> 00:06:21.636
+No licence was granted, and SMIC, China's leading foundry,
+
+115
+00:06:21.719 --> 00:06:23.708
+could not get the most advanced tools.
+
+116
+00:06:23.981 --> 00:06:28.303
+In December 2020, SMIC was added to the US Entity List too.
+
+117
+00:06:28.552 --> 00:06:31.386
+Miller notes that this was a new kind of economic weapon:
+
+118
+00:06:31.778 --> 00:06:35.947
+not tariffs, but cutting off access to the tools needed to make the most advanced
+
+119
+00:06:35.957 --> 00:06:36.660
+chips.
+
+120
+00:06:37.013 --> 00:06:41.562
+China responded by pouring even more money into home-grown alternatives,
+
+121
+00:06:41.787 --> 00:06:44.467
+from equipment makers to chip design software.
+
+122
+00:06:44.728 --> 00:06:48.514
+It made real progress in older, less advanced chips,
+
+123
+00:06:48.632 --> 00:06:52.229
+which still go into cars, appliances and many weapons.
+
+124
+00:06:52.513 --> 00:06:57.146
+But the leading edge, Miller argues, depends on such a deep stack of specialised
+
+125
+00:06:57.156 --> 00:07:01.991
+knowledge, spread across so many countries, that no single nation can easily
+
+126
+00:07:02.001 --> 00:07:04.371
+copy it alone, not even America.
+
+127
+00:07:05.147 --> 00:07:06.577
+Then came the pandemic.
+
+128
+00:07:06.814 --> 00:07:10.660
+In 2020 and 2021, demand for laptops and electronics surged,
+
+129
+00:07:10.957 --> 00:07:14.184
+carmakers cancelled chip orders and then tried to get them back,
+
+130
+00:07:14.481 --> 00:07:15.922
+and the supply chain jammed.
+
+131
+00:07:16.231 --> 00:07:19.755
+Car factories around the world stood idle for lack of chips,
+
+132
+00:07:20.016 --> 00:07:21.958
+some of which cost less than a dollar.
+
+133
+00:07:22.231 --> 00:07:25.672
+Ordinary people suddenly discovered what Miller's book is about:
+
+134
+00:07:26.004 --> 00:07:29.339
+modern life runs on chips, and the supply is fragile.
+
+135
+00:07:29.705 --> 00:07:30.730
+Governments responded.
+
+136
+00:07:31.003 --> 00:07:35.921
+The United States, Europe, Japan and others offered billions in subsidies to build
+
+137
+00:07:35.931 --> 00:07:37.170
+chip factories at home.
+
+138
+00:07:37.420 --> 00:07:42.075
+In the US, Congress passed the CHIPS and Science Act in the summer of 2022,
+
+139
+00:07:42.360 --> 00:07:43.944
+shortly before the book came out.
+
+140
+00:07:44.193 --> 00:07:49.909
+TSMC and Samsung announced plans for new factories in Arizona and Texas.
+
+141
+00:07:50.193 --> 00:07:54.016
+But building fabs takes years, costs tens of billions,
+
+142
+00:07:54.265 --> 00:07:56.587
+and needs skilled workers that are in short supply.
+
+143
+00:07:57.335 --> 00:08:00.181
+Which brings us back to the strait where our series began.
+
+144
+00:08:00.454 --> 00:08:05.421
+TSMC's fabs in Taiwan make the vast majority of the world's most advanced
+
+145
+00:08:05.431 --> 00:08:06.324
+processors.
+
+146
+00:08:06.597 --> 00:08:09.324
+Some people call this Taiwan's silicon shield:
+
+147
+00:08:09.597 --> 00:08:13.671
+the idea that the world depends so much on Taiwan's chips that no one would
+
+148
+00:08:13.681 --> 00:08:14.681
+dare to attack it.
+
+149
+00:08:14.942 --> 00:08:16.229
+Miller is not so sure.
+
+150
+00:08:16.478 --> 00:08:20.575
+A shield that depends on others' fear of losing chips is not the same as a
+
+151
+00:08:20.585 --> 00:08:21.265
+guarantee.
+
+152
+00:08:21.617 --> 00:08:23.523
+He walks through what a crisis could look like.
+
+153
+00:08:23.784 --> 00:08:25.511
+China would not even need to invade.
+
+154
+00:08:25.772 --> 00:08:29.237
+A blockade or a short conflict could halt TSMC's production.
+
+155
+00:08:29.522 --> 00:08:32.582
+The world would lose, for months or years,
+
+156
+00:08:32.701 --> 00:08:35.286
+the chips that go into phones, computers,
+
+157
+00:08:35.296 --> 00:08:37.404
+cars, data centres and weapons.
+
+158
+00:08:37.665 --> 00:08:42.368
+The economic damage, Miller suggests, could run into trillions of dollars,
+
+159
+00:08:42.617 --> 00:08:44.404
+a shock larger than the pandemic.
+
+160
+00:08:44.665 --> 00:08:48.571
+And because the leading-edge fabs cannot be rebuilt quickly elsewhere,
+
+161
+00:08:48.808 --> 00:08:50.702
+there would be no easy fix.
+
+162
+00:08:51.455 --> 00:08:54.980
+In his conclusion, Miller returns to his central argument.
+
+163
+00:08:55.289 --> 00:08:58.671
+For seventy years, power has followed computing power.
+
+164
+00:08:58.955 --> 00:09:01.742
+The Cold War was shaped by who could build the best chips.
+
+165
+00:09:02.015 --> 00:09:05.790
+Today, artificial intelligence, the most important new technology,
+
+166
+00:09:06.039 --> 00:09:08.385
+runs on the most advanced chips of all.
+
+167
+00:09:08.646 --> 00:09:12.576
+Whoever leads in chips will have a big advantage in the economy and on the
+
+168
+00:09:12.586 --> 00:09:13.385
+battlefield.
+
+169
+00:09:13.745 --> 00:09:15.460
+He draws three lessons.
+
+170
+00:09:15.769 --> 00:09:19.068
+First, chip leadership has never come from governments alone,
+
+171
+00:09:19.424 --> 00:09:21.758
+or from markets alone, but from both,
+
+172
+00:09:21.840 --> 00:09:22.794
+working together.
+
+173
+00:09:23.055 --> 00:09:26.532
+Second, the supply chain's strength, its specialisation,
+
+174
+00:09:26.650 --> 00:09:30.389
+is also its weakness, because specialisation creates choke points.
+
+175
+00:09:30.721 --> 00:09:32.937
+Third, no lead is permanent.
+
+176
+00:09:33.210 --> 00:09:36.841
+America lost memory to Japan, Japan lost to Korea,
+
+177
+00:09:37.114 --> 00:09:40.389
+and Intel lost the leading edge to TSMC.
+
+178
+00:09:40.650 --> 00:09:42.282
+The chip war is not over.
+
+179
+00:09:42.555 --> 00:09:43.651
+It is still being fought.
+
+180
+00:09:44.423 --> 00:09:45.186
+Quick question.
+
+181
+00:09:45.435 --> 00:09:50.972
+In 2020, how did the United States stop TSMC from making chips for Huawei,
+
+182
+00:09:51.411 --> 00:09:54.210
+even though TSMC is a Taiwanese company?
+
+183
+00:09:54.471 --> 00:09:57.103
+A: It bought shares in TSMC.
+
+184
+00:09:57.364 --> 00:10:02.390
+B: It required a licence for any company using American technology to make
+
+185
+00:10:02.400 --> 00:10:03.650
+chips for Huawei.
+
+186
+00:10:03.923 --> 00:10:06.889
+C: It asked Taiwan's navy to block shipments.
+
+187
+00:10:07.241 --> 00:10:08.242
+The answer is B.
+
+188
+00:10:08.503 --> 00:10:12.897
+Because almost every chip factory relies on American software and equipment,
+
+189
+00:10:13.158 --> 00:10:15.897
+a US licence rule reached TSMC.
+
+190
+00:10:16.170 --> 00:10:17.754
+That is the power of a choke point.
+
+191
+00:10:18.119 --> 00:10:18.846
+Let's recap.
+
+192
+00:10:19.107 --> 00:10:21.608
+China spends more importing chips than oil,
+
+193
+00:10:21.905 --> 00:10:26.597
+and under Xi Jinping it launched the Big Fund and Made in China 2025 to catch
+
+194
+00:10:26.607 --> 00:10:26.942
+up.
+
+195
+00:10:27.203 --> 00:10:31.001
+It tried buying firms and trading market access for technology,
+
+196
+00:10:31.143 --> 00:10:34.406
+and Washington accused some Chinese firms of stealing it.
+
+197
+00:10:34.703 --> 00:10:38.584
+Huawei became a global telecom giant with its own chip designs,
+
+198
+00:10:38.679 --> 00:10:41.204
+but relied on TSMC to make them.
+
+199
+00:10:41.464 --> 00:10:43.930
+America used choke points, the Entity List,
+
+200
+00:10:44.012 --> 00:10:46.787
+licence rules and the block on EUV machines,
+
+201
+00:10:46.905 --> 00:10:50.668
+to cut off Fujian Jinhua, Huawei and SMIC.
+
+202
+00:10:50.929 --> 00:10:54.453
+The pandemic shortage showed how fragile supply chains are,
+
+203
+00:10:54.572 --> 00:10:57.001
+and governments rushed to subsidise fabs.
+
+204
+00:10:57.262 --> 00:11:01.549
+And Taiwan, home to most of the world's most advanced chip production,
+
+205
+00:11:01.822 --> 00:11:03.406
+sits at the centre of the rivalry.
+
+206
+00:11:03.749 --> 00:11:07.250
+One line to remember: China spends more on chips than on oil,
+
+207
+00:11:07.511 --> 00:11:10.869
+America found the choke points, and Taiwan sits in the middle.
+
+208
+00:11:11.639 --> 00:11:12.866
+One note from after the book.
+
+209
+00:11:13.127 --> 00:11:15.390
+Chip War came out on the fourth of October,
+
+210
+00:11:15.508 --> 00:11:16.474
+2022.
+
+211
+00:11:16.746 --> 00:11:19.343
+Just three days later, on the seventh of October,
+
+212
+00:11:19.473 --> 00:11:23.153
+the US Commerce Department announced sweeping new export controls on
+
+213
+00:11:23.163 --> 00:11:26.628
+advanced computing chips and chipmaking equipment for China.
+
+214
+00:11:26.901 --> 00:11:30.866
+They are not in the book, but they follow exactly the logic Miller describes:
+
+215
+00:11:31.127 --> 00:11:32.771
+using choke points as a weapon.
+
+216
+00:11:33.044 --> 00:11:38.427
+And in the Fujian Jinhua case, UMC pleaded guilty to a trade secret charge
+
+217
+00:11:38.437 --> 00:11:43.402
+in 2020, while Jinhua itself was found not guilty at trial in 2024.
+
+218
+00:11:43.769 --> 00:11:45.687
+That's Chip War, by Chris Miller.
+
+219
+00:11:45.936 --> 00:11:50.235
+Across four episodes we've followed the chip from a lab bench at Bell Labs to the
+
+220
+00:11:50.245 --> 00:11:51.782
+centre of world politics.
+
+221
+00:11:52.043 --> 00:11:53.318
+Next time you pick up your phone,
+
+222
+00:11:53.662 --> 00:11:56.818
+remember the journey inside it: designed in California,
+
+223
+00:11:56.983 --> 00:12:01.092
+built in Taiwan, printed with Dutch machines and Japanese chemicals,
+
+224
+00:12:01.150 --> 00:12:03.794
+and fought over by the world's great powers.
+
+225
+00:12:04.043 --> 00:12:05.211
+Thanks for learning with us.
+
