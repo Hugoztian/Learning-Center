@@ -106,3 +106,144 @@
     Object.keys(map).forEach(function(id){ var el=document.getElementById(id); if(el) io.observe(el); });
   }
 })();
+
+/* ---------- Safari-safe captions (WebVTT overlay, never a native <track>) ----------
+   Native <track kind="captions"> elements stall embedded playback on iPhone Safari (player stays at 00:00 / 00:00).
+   This helper fetches the episode's .vtt, parses it, and draws the active cue in a <div class="vtt-overlay">
+   inside the video frame, toggled by a "CC Off" / "CC On" button. No <track> element is ever created. */
+(function(){
+  var path=location.pathname;
+  var RULES=[
+    {slug:'great-mental-models', re:/^video\/great-mental-models\.mp4$/, vtt:function(){ return 'video/great-mental-models.vtt'; }},
+    {slug:'parkinsons-law', re:/^video\/parkinsons-law\.mp4$/, vtt:function(){ return 'video/parkinsons-law.vtt'; }},
+    {slug:'world-order', re:/^video\/episode-[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
+    {slug:'a-true-history-of-the-united-states', re:/^video\/a-true-history-episode-[1-8]\.mp4$/, vtt:function(s){ return s.replace(/a-true-history-episode-([1-8])\.mp4$/,'episode-$1.vtt'); }},
+    {slug:'steve-jobs', re:/^video\/episode-[1-5]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
+    {slug:'the-jakarta-method', re:/^video\/episode-[1-3]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }}
+  ];
+  var rule=null;
+  for(var i=0;i<RULES.length;i++){ if(path.indexOf('/books/'+RULES[i].slug+'/')>=0){ rule=RULES[i]; break; } }
+  if(!rule) return;
+
+  function parseTime(t){
+    var m=String(t).trim().match(/^(?:(\d+):)?(\d{1,2}):(\d{2})(?:[.,](\d{1,3}))?$/);
+    if(!m) return NaN;
+    return (m[1]?+m[1]:0)*3600 + (+m[2])*60 + (+m[3]) + (m[4]?+(m[4]+'00').slice(0,3)/1000:0);
+  }
+  function cleanText(s){
+    return s.replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]*>/g,'')
+      .replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&amp;/g,'&');
+  }
+  function parseVTT(text){
+    var lines=String(text).replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').split('\n'), cues=[], i=0;
+    while(i<lines.length){
+      var line=lines[i];
+      if(/^(NOTE|STYLE|REGION)\b/.test(line)){ while(i<lines.length && lines[i].trim()!=='') i++; continue; }
+      if(line.indexOf('-->')<0 && i+1<lines.length && lines[i+1].indexOf('-->')>=0){ i++; line=lines[i]; } // optional cue id
+      if(line.indexOf('-->')>=0){
+        var parts=line.split('-->'), start=parseTime(parts[0]), end=parseTime(parts[1].trim().split(/\s+/)[0]), body=[];
+        i++;
+        while(i<lines.length && lines[i].trim()!==''){ body.push(lines[i]); i++; }
+        if(!isNaN(start) && !isNaN(end)) cues.push({start:start,end:end,text:cleanText(body.join('\n')).trim()});
+        continue;
+      }
+      i++;
+    }
+    cues.sort(function(a,b){ return a.start-b.start; });
+    return cues;
+  }
+
+  var cache={}, enabled=false, pending=false, bound=typeof WeakMap==='function'?new WeakMap():null;
+  function loadCues(url){
+    if(!cache[url]) cache[url]=fetch(url).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); }).then(parseVTT)
+      .catch(function(e){ delete cache[url]; throw e; });
+    return cache[url];
+  }
+  function srcOf(v){
+    var s=v.querySelector('source[src]');
+    return (s && s.getAttribute('src')) || v.getAttribute('src') || '';
+  }
+  function frameOf(v){ return v.closest('.video-frame') || v.parentElement; }
+  function overlayFor(v){
+    if(!v.isConnected) return null;
+    var f=frameOf(v); if(!f) return null;
+    var o=f.querySelector(':scope > .vtt-overlay');
+    if(!o){ o=document.createElement('div'); o.className='vtt-overlay'; o.setAttribute('aria-live','off'); o.hidden=true; var sp=document.createElement('span'); sp.className='vtt-pill'; o.appendChild(sp); f.appendChild(o); }
+    return o;
+  }
+  function paint(v){
+    var st=bound && bound.get(v); if(!st) return;
+    var o=overlayFor(v); if(!o) return;
+    var t=v.currentTime, txt='';
+    if(enabled && st.cues){
+      for(var k=0;k<st.cues.length;k++){ var c=st.cues[k]; if(c.start>t) break; if(t>=c.start && t<c.end) txt=txt?txt+'\n'+c.text:c.text; }
+    }
+    var pill=o.firstChild;
+    if(pill.textContent!==txt) pill.textContent=txt;
+    pill.hidden=!txt;
+    var show=!!txt; if(o.hidden===show) o.hidden=!show;
+    o.classList.toggle('is-paused', v.paused);
+  }
+  function attach(v){
+    if(bound.get(v)) return;
+    var src=srcOf(v).replace(/[?#].*$/,'');
+    if(!rule.re.test(src)) return;
+    var url=rule.vtt(src), st={url:url,cues:null};
+    bound.set(v,st);
+    ['timeupdate','seeked','seeking','play','pause','loadedmetadata','ended','durationchange'].forEach(function(ev){ v.addEventListener(ev,function(){ paint(v); }); });
+    loadCues(url).then(function(cues){ st.cues=cues; paint(v); paintButtons(); }).catch(function(){ paintButtons(); });
+  }
+  function buttons(){ return [].slice.call(document.querySelectorAll('button.lc-cc')); }
+  function paintButtons(){
+    var anyVideo=!!document.querySelector('video');
+    buttons().forEach(function(b){
+      var label=enabled?'CC On':'CC Off';
+      if(b.textContent!==label) b.textContent=label;
+      b.setAttribute('aria-pressed',String(enabled));
+      b.setAttribute('aria-label','Closed captions');
+      b.disabled=!anyVideo;
+    });
+  }
+  function makeButton(){
+    var b=document.createElement('button'); b.type='button'; b.className='lc-cc'; return b;
+  }
+  function ensureButtons(){
+    // Series players: button in the episode bar (reuses an existing .wo-cc button if present)
+    [].forEach.call(document.querySelectorAll('.epl-host .epl-bar, .epl .epl-bar'),function(bar){
+      if(bar.querySelector('button.lc-cc')) return;
+      var b=bar.querySelector('button.wo-cc') || makeButton();
+      b.classList.add('lc-cc');
+      if(!b.parentNode) bar.insertBefore(b,bar.querySelector('.ep-auto'));
+    });
+    // Single-video players: reuse #gmmCC, otherwise add one after the status pill
+    var slot=document.getElementById('videoSlot'), gmm=document.getElementById('gmmVideo');
+    if(gmm){ var g=document.getElementById('gmmCC'); if(g) g.classList.add('lc-cc'); }
+    if(slot && slot.querySelector('video')){
+      var card=slot.closest('.video-card') || slot.parentElement, info=card.querySelector('.video-info');
+      if(info && !card.querySelector('button.lc-cc')){
+        var b2=makeButton(), stt=info.querySelector('.status');
+        if(stt) stt.insertAdjacentElement('afterend',b2); else info.insertBefore(b2,info.firstChild);
+      }
+    }
+    paintButtons();
+  }
+  function scan(){
+    pending=false;
+    // Safety net: strip any native track that other code might add
+    [].forEach.call(document.querySelectorAll('video track'),function(t){ t.parentNode.removeChild(t); });
+    [].forEach.call(document.querySelectorAll('video'),attach);
+    ensureButtons();
+  }
+  function queue(){ if(!pending){ pending=true; (window.requestAnimationFrame||setTimeout)(scan); } }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest && e.target.closest('button.lc-cc'); if(!b) return;
+    enabled=!enabled; paintButtons();
+    [].forEach.call(document.querySelectorAll('video'),paint);
+  });
+  function start(){
+    new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});
+    scan();
+  }
+  window.LCCaptions={parseVTT:parseVTT,isOn:function(){ return enabled; }};
+  if(document.body) start(); else document.addEventListener('DOMContentLoaded',start);
+})();

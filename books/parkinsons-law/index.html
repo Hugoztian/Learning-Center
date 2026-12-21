@@ -702,11 +702,5 @@
 </div></footer>
 <script src="../../assets/site.js"></script>
 <script src="../../assets/viz.js"></script>
-<script>
-(function(){var host=document.getElementById('videoSlot');if(!host)return;
-function addTrack(){var v=host.querySelector('video');if(!v||v.querySelector('track'))return;
-var t=document.createElement('track');t.kind='captions';t.label='English';t.srclang='en';t.src='video/parkinsons-law.vtt';v.appendChild(t);}
-new MutationObserver(addTrack).observe(host,{childList:true,subtree:true});addTrack();})();
-</script>
 </body>
 </html>

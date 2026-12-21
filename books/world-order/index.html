@@ -20,7 +20,6 @@
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
   font-weight: 500;
 }
-#episodesHost video::-webkit-media-controls-toggle-closed-captions-button { display: none; }
 #episodesHost .wo-cc {
   font: inherit; font-weight: 650; color: inherit; white-space: nowrap;
   border: 1px solid currentColor; border-radius: .45rem; padding: .32rem .58rem;
@@ -543,56 +542,6 @@
     var b=(d.books||[]).filter(function(x){return x.slug==='world-order';})[0]; if(!b) return;
     var r=document.querySelector('.pill.date-read b'); if(r&&b.dateRead) r.textContent=fmt(b.dateRead);
   }).catch(function(){});
-})();
-</script>
-<script id="world-order-caption-toggle">
-(function () {
-  var host=document.getElementById('episodesHost');
-  if(!host) return;
-  var enabled=false, active=null, toggle=null;
-  function paint(){
-    if(!toggle) return;
-    var label=enabled?'CC On':'CC Off';
-    if(toggle.textContent!==label) toggle.textContent=label;
-    toggle.setAttribute('aria-pressed', String(enabled));
-    toggle.disabled=!active;
-  }
-  function bind(){
-    var bar=host.querySelector('.epl-bar');
-    if(!bar) return;
-    if(!toggle || !bar.contains(toggle)){
-      toggle=document.createElement('button');
-      toggle.type='button'; toggle.className='wo-cc';
-      toggle.setAttribute('aria-label','Closed captions');
-      toggle.addEventListener('click',function(){
-        if(!active) return;
-        enabled=!enabled;
-        active.track.mode=enabled?'showing':'disabled';
-        paint();
-      });
-      bar.insertBefore(toggle,bar.querySelector('.ep-auto'));
-    }
-    var video=host.querySelector('.epl-frame video');
-    if(!video){ active=null; paint(); return; }
-    var existing=video.querySelector('track[data-wo-caption]');
-    if(existing){ active=existing; paint(); return; }
-    var source=video.querySelector('source[src]');
-    var path=source && source.getAttribute('src');
-    if(!path || !/^video\/episode-[1-4]\.mp4$/.test(path)){ active=null; paint(); return; }
-    var track=document.createElement('track');
-    track.kind='captions'; track.srclang='en'; track.label='Captions';
-    track.src=path.replace(/\.mp4$/,'.vtt');
-    track.setAttribute('data-wo-caption','');
-    active=track; video.appendChild(track);
-    track.track.mode=enabled?'showing':'disabled';
-    video.textTracks.addEventListener('change',function(){
-      if(active!==track) return;
-      enabled=track.track.mode==='showing'; paint();
-    });
-    paint();
-  }
-  new MutationObserver(bind).observe(host,{childList:true,subtree:true});
-  bind();
 })();
 </script>
 </body>

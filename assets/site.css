@@ -327,3 +327,16 @@ code,kbd,samp,pre{font-family:var(--font-mono)}
 
 /* header quote shimmer: drop the old hero box margins, keep a little room for descenders (g, y) */
 .header-quotes .hero-quote{display:block;margin:.02em 0 0;padding:.02em .08em .1em}
+
+/* Safari-safe captions: WebVTT drawn by the site.js caption helper (no native <track>, which stalls iPhone Safari) */
+.video-frame > .vtt-overlay{position:absolute;left:5%;right:5%;bottom:48px;z-index:3;pointer-events:none;display:flex;justify-content:center;align-items:flex-end}
+.video-frame > .vtt-overlay[hidden]{display:none}
+.vtt-overlay .vtt-pill{display:inline-block;max-width:100%;padding:.18em .55em;border-radius:.35em;background:rgba(0,0,0,.74);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;font-size:clamp(12px,1.9vw,22px);font-weight:600;line-height:1.3;text-align:center;white-space:pre-line;text-shadow:0 1px 2px rgba(0,0,0,.8)}
+.vtt-overlay .vtt-pill[hidden]{display:none}
+button.lc-cc{font:inherit;font-size:.82rem;font-weight:650;color:inherit;white-space:nowrap;border:1px solid currentColor;border-radius:.45rem;padding:.3rem .58rem;background:transparent;cursor:pointer;margin-left:6px;vertical-align:middle}
+.epl-bar button.lc-cc{margin-left:auto}
+button.lc-cc[aria-pressed="true"],button.lc-cc[aria-pressed="true"]:hover{background:var(--ink,#203330);color:var(--bg,#fff);border-color:var(--ink,#203330)}
+button.lc-cc:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+button.lc-cc:disabled{opacity:.5;cursor:default}
+.video-info button.lc-cc{margin-bottom:10px}
+@media (max-width:640px){.video-frame > .vtt-overlay{bottom:44px}.vtt-overlay .vtt-pill{font-size:13px}}

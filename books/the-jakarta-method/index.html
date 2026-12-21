@@ -63,14 +63,4 @@ var u=t.cloneNode(true);u.textContent=best[1];u.setAttribute('y',y+6);g.appendCh
 }
 function queue(){if(!pending){pending=true;requestAnimationFrame(adjust);}}
 new MutationObserver(queue).observe(host,{childList:true,subtree:true});queue();
-})();</script><script>(function(){
-var host=document.querySelector('#video [data-viz="episodes"]');if(!host)return;
-function addTrack(){
-var v=host.querySelector('video'),s=v&&v.querySelector('source');
-if(!s||v.querySelector('track'))return;
-var src=s.getAttribute('src');var m=src.match(/(?:^|\/)episode-([1-3])\.mp4$/);
-if(!m)return;
-var t=document.createElement('track');t.kind='captions';t.label='English';t.srclang='en';t.src=src.replace(/\.mp4$/,'.vtt');v.appendChild(t);
-}
-new MutationObserver(addTrack).observe(host,{childList:true,subtree:true});addTrack();
 })();</script></body></html>

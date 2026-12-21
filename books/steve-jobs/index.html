@@ -814,8 +814,5 @@
   }).catch(function(){});
 })();
 </script>
-<script>(function(){const h=document.getElementById('episodesHost');if(!h)return;function cc(){const v=h.querySelector('video'),s=v&&v.querySelector('source');if(!s||v.querySelector('track'))return;const m=s.getAttribute('src').match(/episode-(10|[1-9])\.mp4$/);if(!m)return;const t=document.createElement('track');t.kind='captions';t.label='English';t.srclang='en';t.src='video/episode-'+m[1]+'.vtt';v.appendChild(t);}new MutationObserver(cc).observe(h,{childList:true,subtree:true});cc();})();</script>
-<script>(function(){var host=document.getElementById('episodesHost');if(!host)return;
-function addTrack(){var v=host.querySelector('video'),s=v&&v.querySelector('source');if(!s||v.querySelector('track'))return;var src=s.getAttribute('src');if(!src||!/(?:^|\/)episode-[1-5]\.mp4$/.test(src))return;var t=document.createElement('track');t.kind='captions';t.label='English';t.srclang='en';t.src=src.replace(/\.mp4$/,'.vtt');v.appendChild(t);}
-new MutationObserver(addTrack).observe(host,{childList:true,subtree:true});addTrack();})();</script></body>
+</body>
 </html>

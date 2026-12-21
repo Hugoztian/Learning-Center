@@ -98,7 +98,6 @@
     <div class="video-frame">
       <video id="gmmVideo" controls preload="metadata" playsinline poster="poster.jpg">
         <source src="video/great-mental-models.mp4" type="video/mp4">
-        <track kind="captions" src="video/great-mental-models.vtt" srclang="en" label="English">
       </video>
     </div>
     <div class="video-info">
@@ -463,14 +462,5 @@
 </div></footer>
 <script src="../../assets/site.js"></script>
 <script src="../../assets/viz.js"></script>
-<script>
-(function(){
-  const video=document.getElementById('gmmVideo'), button=document.getElementById('gmmCC'), track=video.textTracks[0];
-  if(!track){button.hidden=true;return}
-  function sync(){const on=track.mode==='showing';button.textContent=on?'CC On':'CC Off';button.setAttribute('aria-pressed',String(on))}
-  button.addEventListener('click',function(){track.mode=track.mode==='showing'?'disabled':'showing';sync()});
-  video.textTracks.addEventListener('change',sync);sync();
-})();
-</script>
 </body>
 </html>

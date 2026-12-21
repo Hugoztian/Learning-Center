@@ -182,56 +182,6 @@ if(window.BooksViz){
 }
 
 
-(function () {
-  var host=document.getElementById('episodesHost');
-  if(!host) return;
-  var enabled=false, active=null, toggle=null;
-  function paint(){
-    if(!toggle) return;
-    var label=enabled?'CC On':'CC Off';
-    if(toggle.textContent!==label) toggle.textContent=label;
-    toggle.setAttribute('aria-pressed', String(enabled));
-    toggle.disabled=!active;
-  }
-  function bind(){
-    var bar=host.querySelector('.epl-bar');
-    if(!bar) return;
-    if(!toggle || !bar.contains(toggle)){
-      toggle=document.createElement('button');
-      toggle.type='button'; toggle.className='wo-cc';
-      toggle.setAttribute('aria-label','Closed captions');
-      toggle.addEventListener('click',function(){
-        if(!active) return;
-        enabled=!enabled;
-        active.track.mode=enabled?'showing':'disabled';
-        paint();
-      });
-      bar.insertBefore(toggle,bar.querySelector('.ep-auto'));
-    }
-    var video=host.querySelector('.epl-frame video');
-    if(!video){ active=null; paint(); return; }
-    var existing=video.querySelector('track[data-wo-caption]');
-    if(existing){ active=existing; paint(); return; }
-    var source=video.querySelector('source[src]');
-    var path=source && source.getAttribute('src');
-    if(!path || !/^video\/a-true-history-episode-[1-8]\.mp4$/.test(path)){ active=null; paint(); return; }
-    var track=document.createElement('track');
-    track.kind='captions'; track.srclang='en'; track.label='Captions';
-    track.src=path.replace(/a-true-history-episode-([1-8])\.mp4$/,'episode-$1.vtt');
-    track.setAttribute('data-wo-caption','');
-    active=track; video.appendChild(track);
-    track.track.mode=enabled?'showing':'disabled';
-    video.textTracks.addEventListener('change',function(){
-      if(active!==track) return;
-      enabled=track.track.mode==='showing'; paint();
-    });
-    paint();
-  }
-  new MutationObserver(bind).observe(host,{childList:true,subtree:true});
-  bind();
-})();
-
-
 (() => {
   const $ = (s, o=document)=>o.querySelector(s);
   const theme=$("#theme");
