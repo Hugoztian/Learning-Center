@@ -9045,6 +9045,114 @@
           "anchor": "#ep8"
         }
       ]
+    },
+    {
+      "number": 318,
+      "slug": "great-mental-models",
+      "title": "The Great Mental Models, Volume 1",
+      "subtitle": "General Thinking Concepts",
+      "author": "Shane Parrish and Rhiannon Beaubien",
+      "description": "Nine general thinking tools that work in almost any field, from the map is not the territory and circle of competence to inversion and Hanlon’s razor, plus three supporting ideas. Together they start a latticework of mental models that helps you see reality clearly, look ahead and make fewer avoidable mistakes.",
+      "categories": [
+        "systems"
+      ],
+      "href": "books/great-mental-models/",
+      "cover": "books/great-mental-models/cover.jpg",
+      "coverStyle": "teal",
+      "map": "books/great-mental-models/#knowledge-map",
+      "flows": "books/great-mental-models/#interactive-flows",
+      "status": "available",
+      "chapters": 10,
+      "chaptersLabel": "Intro + 9 models + 3 supporting ideas",
+      "guideStatus": "ready",
+      "video": {
+        "status": "ready",
+        "length": "16:01"
+      },
+      "dateRead": "2026-12-23",
+      "datePublished": "2019",
+      "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1553378197i/44578509.jpg",
+      "pageCount": 183,
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Introduction · Acquiring Wisdom",
+          "hook": "Many maps beat one hammer.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "The Map Is Not the Territory",
+          "hook": "Check the map against the ground.",
+          "anchor": "#ch1"
+        },
+        {
+          "n": 3,
+          "label": "Circle of Competence",
+          "hook": "Know where your knowledge ends.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 4,
+          "label": "Supporting idea · Falsifiability",
+          "hook": "Name what would prove you wrong.",
+          "anchor": "#ch2"
+        },
+        {
+          "n": 5,
+          "label": "First Principles Thinking",
+          "hook": "Dig to bedrock, then build up.",
+          "anchor": "#ch3"
+        },
+        {
+          "n": 6,
+          "label": "Thought Experiment",
+          "hook": "Test it in your head first.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 7,
+          "label": "Supporting idea · Necessity & Sufficiency",
+          "hook": "Required isn’t enough.",
+          "anchor": "#ch4"
+        },
+        {
+          "n": 8,
+          "label": "Second-Order Thinking",
+          "hook": "And then what?",
+          "anchor": "#ch5"
+        },
+        {
+          "n": 9,
+          "label": "Probabilistic Thinking",
+          "hook": "Think in odds; prepare for the tails.",
+          "anchor": "#ch6"
+        },
+        {
+          "n": 10,
+          "label": "Supporting idea · Causation vs. Correlation",
+          "hook": "Together isn’t because.",
+          "anchor": "#ch6"
+        },
+        {
+          "n": 11,
+          "label": "Inversion",
+          "hook": "Flip it: avoid what guarantees failure.",
+          "anchor": "#ch7"
+        },
+        {
+          "n": 12,
+          "label": "Occam’s Razor",
+          "hook": "Start with the simplest explanation.",
+          "anchor": "#ch8"
+        },
+        {
+          "n": 13,
+          "label": "Hanlon’s Razor",
+          "hook": "Assume a mistake before malice.",
+          "anchor": "#ch9"
+        }
+      ]
     }
   ]
 }
