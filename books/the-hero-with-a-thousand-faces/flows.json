@@ -1,0 +1,87 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Practice ladder for The Hero with a Thousand Faces (data-viz=ladder). Our own illustrative scores, not research data.",
+ "ladder": {
+  "title": "How deep can you read a story?",
+  "anchor": "#intro",
+  "hint": "Our own illustrative ranking. Longer bar = harder to do well.",
+  "groups": [
+   {
+    "id": "start",
+    "label": "Start here",
+    "color": 1
+   },
+   {
+    "id": "stretch",
+    "label": "Stretch",
+    "color": 3
+   }
+  ],
+  "items": [
+   {
+    "label": "Spot the three beats",
+    "score": 10,
+    "group": "start",
+    "anchor": "#intro",
+    "explain": "Separation, initiation, return.",
+    "example": "Try it with a children’s film."
+   },
+   {
+    "label": "Name the call",
+    "score": 18,
+    "group": "start",
+    "anchor": "#d1",
+    "explain": "Stage 1.1.",
+    "example": "Usually in the first ten minutes."
+   },
+   {
+    "label": "Find the helper and the guardian",
+    "score": 28,
+    "group": "start",
+    "anchor": "#d2",
+    "explain": "Stages 1.3 and 1.4.",
+    "example": "Sometimes it is the same person."
+   },
+   {
+    "label": "Say what the boon really is",
+    "score": 42,
+    "group": "start",
+    "anchor": "#i4",
+    "explain": "Stage 2.6.",
+    "example": "Often not what the hero went to get."
+   },
+   {
+    "label": "Compare two cultures fairly",
+    "score": 58,
+    "group": "stretch",
+    "anchor": "#r3",
+    "explain": "Stage 3.5.",
+    "example": "Name the source and the difference, not only the likeness."
+   },
+   {
+    "label": "Find what the pattern hides",
+    "score": 70,
+    "group": "stretch",
+    "anchor": "#crit",
+    "explain": "What critics say.",
+    "example": "Whose side of the story is missing?"
+   },
+   {
+    "label": "See your own refusal",
+    "score": 80,
+    "group": "stretch",
+    "anchor": "#d1",
+    "explain": "Stage 1.2.",
+    "example": "Fear is good at looking like good sense."
+   },
+   {
+    "label": "Bring the boon home",
+    "score": 92,
+    "group": "stretch",
+    "anchor": "#r2",
+    "explain": "Stages 3.3 and 3.4.",
+    "example": "Knowing is easier than living it on a Monday."
+   }
+  ]
+ }
+}

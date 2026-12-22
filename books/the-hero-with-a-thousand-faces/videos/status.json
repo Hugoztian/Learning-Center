@@ -1,0 +1,104 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "4 episodes · 67:06",
+  "poster": "videos/poster.jpg",
+  "posterAlt": "The Hero with a Thousand Faces 4-episode video series title card with the published Collected Works edition cover",
+  "note": "Four narrated learning videos with English captions, one for each part of the book.",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "ep1",
+      "title": "The Call",
+      "chapters": "Prologue and Departure · 5 stages",
+      "anchor": "#intro",
+      "file": "ep01.mp4",
+      "captions": "ep01.vtt",
+      "length": "15:42",
+      "duration": "15:42",
+      "ready": true,
+      "status": "ready",
+      "summary": "A golden ball rolls into a spring. Campbell’s monomyth in three beats, and the five stages of Departure, from the call to the belly of the whale.",
+      "covers": [
+        "A princess, a golden ball and a frog",
+        "The monomyth in three beats, and where the word comes from",
+        "Five stages of Departure, from the call to the whale",
+        "Spider Woman, Sticky-hair and Raven"
+      ],
+      "durationSeconds": 941.93,
+      "mp4": "ep01.mp4",
+      "vtt": "ep01.vtt"
+    },
+    {
+      "n": 2,
+      "id": "ep2",
+      "title": "The Ordeal",
+      "chapters": "Initiation · 6 stages",
+      "anchor": "#i1",
+      "file": "ep02.mp4",
+      "captions": "ep02.vtt",
+      "length": "15:36",
+      "duration": "15:36",
+      "ready": true,
+      "status": "ready",
+      "summary": "Inanna stands at the first of seven gates. The six stages of Initiation, from the road of trials to the ultimate boon.",
+      "covers": [
+        "Seven gates down, with Inanna",
+        "Six stages of Initiation, from the trials to the boon",
+        "Two visits to the Sun: the Twins and Phaethon",
+        "Gilgamesh and the snake, as the tablet tells it"
+      ],
+      "durationSeconds": 936.13,
+      "mp4": "ep02.mp4",
+      "vtt": "ep02.vtt"
+    },
+    {
+      "n": 3,
+      "id": "ep3",
+      "title": "The Way Home",
+      "chapters": "Return · 6 stages, and The Keys",
+      "anchor": "#r1",
+      "file": "ep03.mp4",
+      "captions": "ep03.vtt",
+      "length": "15:55",
+      "duration": "15:55",
+      "ready": true,
+      "status": "ready",
+      "summary": "The king who only wanted to sleep. The six stages of Return, from the refusal to come back to freedom to live, and The Keys: a pattern, not a recipe.",
+      "covers": [
+        "The king who only wanted to sleep",
+        "Six stages of Return, from the chase to freedom",
+        "A dance outside a dark cave",
+        "The Keys: 17 stages, not a recipe, and not the famous 12"
+      ],
+      "durationSeconds": 954.7,
+      "mp4": "ep03.mp4",
+      "vtt": "ep03.vtt"
+    },
+    {
+      "n": 4,
+      "id": "ep4",
+      "title": "The Great Circle",
+      "chapters": "Part II, the Epilogue, and the critics",
+      "anchor": "#c1",
+      "file": "ep04.mp4",
+      "captions": "ep04.vtt",
+      "length": "19:53",
+      "duration": "19:53",
+      "ready": true,
+      "status": "ready",
+      "summary": "One syllable, and the silence after it. Creation, eight masks of the hero, the end of the world, the hero today, and what critics say.",
+      "covers": [
+        "One syllable, and the silence after it",
+        "Creation, eight masks of the hero, and the end of the world",
+        "The hero today",
+        "What critics say, and how to use the map well"
+      ],
+      "durationSeconds": 1193.3,
+      "mp4": "ep04.mp4",
+      "vtt": "ep04.vtt"
+    }
+  ]
+}

@@ -160,6 +160,7 @@
     {slug:'immune', re:/^video\/(?:immune-ep0|episode-)[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
     {slug:'intelligent-investor', re:/^videos\/ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
     {slug:'how-to-win-friends', re:/^videos\/ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
+    {slug:'the-hero-with-a-thousand-faces', re:/^videos\/ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
   ];
   var rule=null;
   for(var i=0;i<RULES.length;i++){ if(path.indexOf('/books/'+RULES[i].slug+'/')>=0){ rule=RULES[i]; break; } }

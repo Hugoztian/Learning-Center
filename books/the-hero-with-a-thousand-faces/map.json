@@ -1,0 +1,381 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "The Hero with a Thousand Faces knowledge map for assets/viz.js. Six thematic pillars, five concepts each, covering the Prologue, all 17 stages of the monomyth, The Keys, the Cosmogonic Cycle, the Epilogue and the critics; each concept node jumps to its section in the guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "The",
+   "Monomyth"
+  ],
+  "title": "The Hero with a Thousand Faces",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "Campbell’s proposal: behind many different hero stories lies one pattern. Someone leaves the familiar world, is changed by an ordeal, and comes back with something the community needs. The real journey, he says, is inward.",
+  "example": "A golden ball rolls into a spring, and a whole other world looks up."
+ },
+ "pillars": [
+  {
+   "id": "departure",
+   "label": [
+    "Departure"
+   ],
+   "title": "Part I, Chapter I · Departure",
+   "chip": "Episode 1 · Prologue and Departure",
+   "anchor": "#intro",
+   "side": "left",
+   "explain": "Leaving the everyday world: the Prologue’s three-beat pattern, the call, the refusal, the helper, the guardian at the border and the whale that swallows the hero.",
+   "example": "The Frog King, Daphne, Spider Woman, Prince Five-weapons and Raven.",
+   "link": "Episode 1 · Prologue and Departure",
+   "children": [
+    {
+     "id": "monomyth",
+     "label": "The Monomyth",
+     "title": "Prologue · The Monomyth",
+     "anchor": "#intro",
+     "explain": "Separation, initiation, return: a proposed pattern, not a law that every story obeys. “Monomyth” is James Joyce’s word.",
+     "example": "Theseus got out of the labyrinth not because he was strong, but because Ariadne gave him a ball of thread.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "call",
+     "label": "1.1 · Call to Adventure",
+     "title": "1.1 · The Call to Adventure",
+     "anchor": "#d1",
+     "explain": "Something small or shocking breaks the routine and points to an unknown world. The call often looks like an accident.",
+     "example": "A princess loses her golden ball in a spring, and a frog offers to fetch it. Prince Gautama meets old age, illness, death and a monk.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "refusal",
+     "label": "1.2 · Refusal of the Call",
+     "title": "1.2 · Refusal of the Call",
+     "anchor": "#d1",
+     "explain": "Fear, duty or comfort says no. In Campbell’s reading, a refused call turns life dry and stuck.",
+     "example": "Campbell reads Daphne’s change into a laurel as a refusal. Update: in Ovid she is escaping Apollo’s unwanted pursuit, so her “no” is no failing.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "aid",
+     "label": "1.3 · Supernatural Aid",
+     "title": "1.3 · Supernatural Aid",
+     "anchor": "#d2",
+     "explain": "A protector, often an old woman or old man, gives the traveller advice or a charm. Help follows the first step.",
+     "example": "Spider Woman gives the Diné Twin Warriors protection for the journey to their father, the Sun.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "threshold",
+     "label": "1.4–5 · Threshold",
+     "title": "1.4 · The Crossing of the First Threshold; 1.5 · The Belly of the Whale",
+     "anchor": "#d3",
+     "explain": "At the border of the known world waits a guardian. Sometimes, instead of conquering it, the hero is swallowed by the unknown: an image of rebirth.",
+     "example": "Prince Five-weapons wins by the “thunderbolt” inside him; Raven goes into a whale in a tale from peoples of the Bering Strait.",
+     "link": "Episode 1 · The Call"
+    }
+   ]
+  },
+  {
+   "id": "initiation",
+   "label": [
+    "Initiation"
+   ],
+   "title": "Part I, Chapter II · Initiation",
+   "chip": "Episode 2 · Initiation",
+   "anchor": "#i1",
+   "side": "left",
+   "explain": "The road through the unknown: a series of trials, the meeting with the goddess, the temptress, atonement with the father and apotheosis.",
+   "example": "Psyche and her ants, Inanna’s seven gates, Actaeon, the Twin Warriors and Phaethon.",
+   "link": "Episode 2 · Initiation",
+   "children": [
+    {
+     "id": "trials",
+     "label": "2.1 · Road of Trials",
+     "title": "2.1 · The Road of Trials",
+     "anchor": "#i1",
+     "explain": "A series of tests, passed with the help of the advice and charms met earlier. Trials strip away what the hero thought was essential.",
+     "example": "Psyche faces four tasks, helped by ants, a reed, an eagle and a speaking tower. Inanna gives up something at each of seven gates.",
+     "link": "Episode 2 · The Ordeal"
+    },
+    {
+     "id": "goddess",
+     "label": "2.2 · The Goddess",
+     "title": "2.2 · The Meeting with the Goddess",
+     "anchor": "#i2",
+     "explain": "The hero meets the whole of life, kind and terrible, in the figure of a goddess.",
+     "example": "The Prince of the Lonesome Isle finds a sleeping queen beside a fiery well. Actaeon sees Diana by accident.",
+     "link": "Episode 2 · The Ordeal"
+    },
+    {
+     "id": "temptress",
+     "label": "2.3 · The Temptress",
+     "title": "2.3 · Woman as the Temptress",
+     "anchor": "#i2",
+     "explain": "Having seen an ideal, the hero may turn in disgust from ordinary, bodily life. In many old stories that disgust is pinned on women. These stages show how a hero sees life, not what women are.",
+     "example": "Campbell uses Hamlet, saints’ legends and Puritan writing. The title is part of what later readers criticise.",
+     "link": "Episode 2 · The Ordeal"
+    },
+    {
+     "id": "atonement",
+     "label": "2.4 · Atonement",
+     "title": "2.4 · Atonement with the Father",
+     "anchor": "#i3",
+     "explain": "The hero meets the figure who holds power over life, and finds that the terror and the mercy are one.",
+     "example": "The Sun tests the Twin Warriors, then accepts them as his sons. Phaethon takes the sun chariot too soon and is struck down.",
+     "link": "Episode 2 · The Ordeal"
+    },
+    {
+     "id": "apotheosis",
+     "label": "2.5 · Apotheosis",
+     "title": "2.5 · Apotheosis",
+     "anchor": "#i3",
+     "explain": "The hero grows past fear and past the pairs of opposites, such as self and other, male and female. Beyond the fear of power lies compassion.",
+     "example": "Campbell turns to Avalokiteshvara, known in China as Guanyin, the bodhisattva of compassion who helps sentient beings.",
+     "link": "Episode 2 · The Ordeal"
+    }
+   ]
+  },
+  {
+   "id": "return",
+   "label": [
+    "Return"
+   ],
+   "title": "Part I, Chapter III · Return",
+   "chip": "Episodes 2–3 · The Boon and the Return",
+   "anchor": "#r1",
+   "side": "left",
+   "explain": "Winning the prize is half the story. The boon, the wish to stay, the chase home, the rescue, the hard border back into ordinary life, and freedom in both worlds.",
+   "example": "Gilgamesh and the snake, Muchukunda, Gwion Bach, Amaterasu, Rip Van Winkle and Oisin.",
+   "link": "Episodes 2–3 · The Boon and the Return",
+   "children": [
+    {
+     "id": "boon",
+     "label": "2.6 · Ultimate Boon",
+     "title": "2.6 · The Ultimate Boon",
+     "anchor": "#i4",
+     "explain": "The goal of the quest: fire, healing, lasting life or insight. The best gift is the one you can carry home and share.",
+     "example": "Gilgamesh finds the plant of renewed youth and a snake takes it. Campbell has him fall asleep; Update: Tablet XI says he was bathing.",
+     "link": "Episode 2 · The Ordeal"
+    },
+    {
+     "id": "stayaway",
+     "label": "3.1–2 · Staying or Flight",
+     "title": "3.1 · Refusal of the Return; 3.2 · The Magic Flight",
+     "anchor": "#r1",
+     "explain": "After the prize, some heroes would rather stay. If the prize was taken against the guardian’s will, the way home becomes a chase.",
+     "example": "King Muchukunda asks the gods for sleep. Gwion Bach flees Caridwen as hare, fish, bird and grain, and is reborn as Taliesin.",
+     "link": "Episode 3 · The Way Home"
+    },
+    {
+     "id": "rescue",
+     "label": "3.3–4 · Rescue & Return",
+     "title": "3.3 · Rescue from Without; 3.4 · The Crossing of the Return Threshold",
+     "anchor": "#r2",
+     "explain": "Sometimes the hero can’t get back alone and the living world reaches in. Then comes the hardest border: bringing deep knowledge back into ordinary days.",
+     "example": "People open the whale for Raven; laughter and a mirror draw Amaterasu from her cave. Oisin thinks three years have passed; it was three hundred.",
+     "link": "Episode 3 · The Way Home"
+    },
+    {
+     "id": "twoworlds",
+     "label": "3.5–6 · Two Worlds",
+     "title": "3.5 · Master of the Two Worlds; 3.6 · Freedom to Live",
+     "anchor": "#r3",
+     "explain": "The freedom to pass between everyday life and the deeper view without losing either, and to act now without clinging to results.",
+     "example": "Campbell sets the Transfiguration beside Krishna’s cosmic form in the Gita: his comparison, not one shared doctrine.",
+     "link": "Episode 3 · The Way Home"
+    },
+    {
+     "id": "keys",
+     "label": "The Keys",
+     "title": "The Keys: How the Pattern Bends",
+     "anchor": "#keys",
+     "explain": "Seventeen stages, but not steps every story must follow. Tales isolate, enlarge, repeat or reorder motifs. Use them as questions, not boxes to tick.",
+     "example": "The famous 12-stage version is Christopher Vogler’s (memo 1985, book 1992), not Campbell’s.",
+     "link": "Episode 3 · The Way Home"
+    }
+   ]
+  },
+  {
+   "id": "keys-lens",
+   "label": [
+    "Keys &",
+    "Story Lens"
+   ],
+   "title": "Reading the Pattern Well",
+   "chip": "Episode 3 · The Keys, and how to read",
+   "anchor": "#keys",
+   "side": "right",
+   "explain": "How to use the monomyth as a lens: myth and dream, tragedy and comedy, the centre of the world, the three beats, and the difference between Campbell’s 17 motifs and later versions.",
+   "example": "King Minos and the thread of Ariadne; the Buddha’s tree; Star Wars as a guide on the way.",
+   "link": "Episode 3 · The Keys, and how to read",
+   "children": [
+    {
+     "id": "dream",
+     "label": "Myth and Dream",
+     "title": "Prologue · Myth and Dream",
+     "anchor": "#intro",
+     "explain": "Dreams and myths use the same picture language, Campbell says. A dream is private; a myth is shared. His dream readings follow Freud and Jung and are one way to read, not settled psychology.",
+     "example": "King Minos keeps the bull he promised to Poseidon, and the Minotaur follows. To Campbell he is the selfish king who turns a public trust into private gain.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "tragicomedy",
+     "label": "Tragedy and Comedy",
+     "title": "Prologue · Tragedy and Comedy",
+     "anchor": "#intro",
+     "explain": "Tragedy shows that everything breaks. Comedy and fairy tale show that life goes on through the breaking. Campbell wants us to hold both.",
+     "example": "He defends the happy ending of the fairy tale as deeper than it looks.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "navel",
+     "label": "The World Navel",
+     "title": "Prologue · The World Navel",
+     "anchor": "#intro",
+     "explain": "The hero’s victory opens a flow of life into the world again. Myths picture the place where it enters as the centre of the world.",
+     "example": "A tree, a mountain, a hearth: the tree under which the Buddha sat is one such centre.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "threebeats",
+     "label": "Three Beats",
+     "title": "Prologue · Separation, Initiation, Return",
+     "anchor": "#intro",
+     "explain": "Tell any story in three beats: what is left, what is faced, what is brought back. Then ask whose story it is.",
+     "example": "Update: Arnold van Gennep (1909) described rites of passage with his own three terms: separation, transition and incorporation.",
+     "link": "Episode 1 · The Call"
+    },
+    {
+     "id": "vogler",
+     "label": "17 Motifs, Not 12",
+     "title": "The Keys · Not to be confused with the 12 steps",
+     "anchor": "#keys",
+     "explain": "Many people learn a twelve-stage version with an Ordinary World, a Mentor and a Resurrection. It isn’t in this book.",
+     "example": "Update: Christopher Vogler’s adaptation for screenwriters, a seven-page memo (1985) and then The Writer’s Journey (1992).",
+     "link": "Episode 3 · The Way Home"
+    }
+   ]
+  },
+  {
+   "id": "cosmogony",
+   "label": [
+    "Cosmogonic",
+    "Cycle"
+   ],
+   "title": "Part II · The Cosmogonic Cycle",
+   "chip": "Episode 4 · Part II",
+   "anchor": "#c1",
+   "side": "right",
+   "explain": "Part II widens the view from one hero’s circle to the circle of the universe: how worlds come out of an unseen source, take form, are carried on by heroes, and end.",
+   "example": "A-U-M and the silence, Ilmatar on the sea, Sargon in the basket, and Thor at Ragnarök.",
+   "link": "Episode 4 · Part II",
+   "children": [
+    {
+     "id": "emanations",
+     "label": "4.1 · Emanations",
+     "title": "4.1 · Emanations",
+     "anchor": "#c1",
+     "explain": "The universe comes out of an unseen source, unfolds into many forms, and returns.",
+     "example": "In the Mandukya Upanishad, A, U and M stand for waking, dream and deep sleep. The silence around the sound is the fourth.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "virginbirth",
+     "label": "4.2 · Virgin Birth",
+     "title": "4.2 · The Virgin Birth",
+     "anchor": "#c1",
+     "explain": "A mother figure gives form to the world, often without a human father.",
+     "example": "In the Finnish Kalevala, Ilmatar drifts on the sea for ages before the singer Väinämöinen is born.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "masks",
+     "label": "4.3 · Eight Masks",
+     "title": "4.3 · Transformations of the Hero",
+     "anchor": "#c2",
+     "explain": "Once the world exists, the hero carries its story on, as child, warrior, lover, ruler or tyrant, redeemer and saint, until he departs.",
+     "example": "King Sargon in a basket on the river; Krishna against the tyrant Kansa; Thomas Aquinas after a mystical experience.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "tyrant",
+     "label": "Hero as Tyrant",
+     "title": "4.3 · The Hero as Emperor and as Tyrant",
+     "anchor": "#c2",
+     "explain": "The key warning of Transformations: the hero of yesterday who won’t let go. The difference between hero and tyrant is who benefits.",
+     "example": "Minos again. The book calls Sargon’s mother lowly and dates him about 2550 BCE; Update: the birth legend makes her a high priestess, and his reign is now dated about 2334–2279 BCE.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "dissolutions",
+     "label": "4.4 · Dissolutions",
+     "title": "4.4 · Dissolutions",
+     "anchor": "#c3",
+     "explain": "The single life ends, and in myth the whole world ends too, returning to where it came from. Every world ends; the source does not.",
+     "example": "At Ragnarök Thor kills the World Serpent and falls. The book gives him ten paces; Update: the poem Völuspá says nine.",
+     "link": "Episode 4 · The Great Circle"
+    }
+   ]
+  },
+  {
+   "id": "society",
+   "label": [
+    "Myth, Society",
+    "& Critics"
+   ],
+   "title": "Epilogue, Critics, and Reading It Well",
+   "chip": "Episode 4 · Epilogue and critics",
+   "anchor": "#epi",
+   "side": "right",
+   "explain": "Campbell’s conclusion about myth today, what critics say about his method, and how to use the pattern well: as questions to ask, while checking the land.",
+   "example": "“Don’t wait for the village. Begin.” Folklorists, The Heroine’s Journey, and living traditions.",
+   "link": "Episode 4 · Epilogue and critics",
+   "children": [
+    {
+     "id": "circles",
+     "label": "One Life, Many Worlds",
+     "title": "4.4 · End of the Microcosm and End of the Macrocosm",
+     "anchor": "#c3",
+     "explain": "Campbell pairs the small circle with the great one. When a person changes, one inner world ends and another begins; in these myths the universe does the same.",
+     "example": "The seer sees the earth rise again after Ragnarök, green.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "heroToday",
+     "label": "4.5 · The Hero Today",
+     "title": "Epilogue · Myth and Society",
+     "anchor": "#epi",
+     "explain": "Modern people, Campbell says, have lost the shared stories that once guided them, so each person must do the inner work, and society gains from it. It is his philosophy, not a measured fact.",
+     "example": "“Don’t wait for the village. Begin.” Choose one small, brave thing your community needs and do it first.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "selection",
+     "label": "Selection Bias",
+     "title": "What Critics Say · Did he pick the stories that fit?",
+     "anchor": "#crit",
+     "explain": "Folklorists such as Barre Toelken and Alan Dundes objected that Campbell chose the tales that suited his pattern and passed over the rest.",
+     "example": "Campbell knew he was stressing likeness, not difference. A story also means something to the people who tell it.",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "gender",
+     "label": "Whose Journey?",
+     "title": "What Critics Say · Gender",
+     "anchor": "#crit",
+     "explain": "The pattern is written around a male hero, and women appear mostly as goddess, temptress or prize. Yet some of his best examples are women.",
+     "example": "Psyche, Inanna, the princess with the golden ball. Maureen Murdock answered with The Heroine’s Journey (1990).",
+     "link": "Episode 4 · The Great Circle"
+    },
+    {
+     "id": "dated",
+     "label": "Dated Ideas",
+     "title": "What Critics Say · What has dated?",
+     "anchor": "#crit",
+     "explain": "The book was published in 1949 and leans on Freud and Jung. Some of its names for peoples are ones many now reject, and living traditions deserve to be told in their own terms.",
+     "example": "“Love the map; check the land.” Name the source and the difference, not only the likeness.",
+     "link": "Episode 4 · The Great Circle"
+    }
+   ]
+  }
+ ]
+}

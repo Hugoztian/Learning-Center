@@ -120,12 +120,12 @@ var Pop=(function(){
        window around the hovered node) sometimes settles on a spot over other nodes. Scan the whole viewport for a
        spot that touches no node (as the spider-web maps do); if none exists, dock the card below the map.
        Scoped to the Chip War knowledge map so every other book keeps its current tooltip placement. */
-    if(vw>640 && /\/books\/(chip-war|intelligent-investor|how-to-win-friends)\//.test(location.pathname) && host && host.id==='mindmap'){
+    if(vw>640 && /\/books\/(chip-war|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces)\//.test(location.pathname) && host && host.id==='mindmap'){
       if(dockHost && dockHost!==host) undock();
       if(placeWeb(rect,pt,el,host)){ if(dockHost) undock(); return; }
       dock(host,cur.pinned); return;
     }
-    if(vw<=640 && /\/books\/(chip-war|immune|intelligent-investor|how-to-win-friends)\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
+    if(vw<=640 && /\/books\/(chip-war|immune|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces)\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
       dock(host,cur.pinned); return;
     }
     if(isWeb(host)){
@@ -419,7 +419,7 @@ function MindMap(host,data){
   function treeStacked(edgeLayer,W){
     var pad=8, spine=22, px=38, rowH=32, pillH=28, gap=16, fs=12.5, ph=44, cxx=px+14, cwid=W-pad-cxx;
     var rg=S('g',{class:'node node-tree-root c0',tabindex:0,role:'button','aria-label':title('root')},nodeLayer);
-    var htwf=/\/books\/how-to-win-friends\//.test(location.pathname), rh=htwf?48:40; S('rect',{class:'pill',x:pad,y:pad,width:W-2*pad,height:rh,rx:rh>=48?16:20},rg); /* How to Win Friends: the full title is wider than the mobile root pill, so show the short two-line label there. */ if(htwf) lines(rg,data.root.label,W/2,pad+rh/2,18); else lines(rg,[data.root.title||data.root.label.join(' ')],W/2,pad+20,0);
+    var htwf=/\/books\/(how-to-win-friends|the-hero-with-a-thousand-faces)\//.test(location.pathname), rh=htwf?48:40; /* How to Win Friends / The Hero with a Thousand Faces: the full title is wider than the mobile root pill, so show the short two-line label there. */ S('rect',{class:'pill',x:pad,y:pad,width:W-2*pad,height:rh,rx:rh>=48?16:20},rg); /* How to Win Friends: the full title is wider than the mobile root pill, so show the short two-line label there. */ if(htwf) lines(rg,data.root.label,W/2,pad+rh/2,18); else lines(rg,[data.root.title||data.root.label.join(' ')],W/2,pad+20,0);
     nodeEls.root=rg;
     bindTip(rg,{anchor:'rect',content:function(){return nodeContent('root');},enter:function(){focus('root');},leave:blur,go:function(){jump(reg.root.anchor);},goLabel:'Jump to the introduction →'});
     var top=pad+(typeof rh==='number'?rh:40), y=top+16, rows=[];
@@ -452,7 +452,7 @@ function MindMap(host,data){
     /* Long pillar labels (e.g. Chip War) can be wider than the fixed 112px pillar pill and spill over the child
        pills beside them. When that happens, stack each pillar above its children instead of beside them.
        Scoped to the Chip War page so every other book's mobile map renders exactly as before. */
-    var widePillar=/\/books\/(chip-war|immune|intelligent-investor|how-to-win-friends)\//.test(location.pathname) && data.pillars.some(function(p){ var ls=Array.isArray(p.label)?p.label:[p.label]; return ls.some(function(t){ return measure(t,true)+20>pw; }); });
+    var widePillar=/\/books\/(chip-war|immune|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces)\//.test(location.pathname) && data.pillars.some(function(p){ var ls=Array.isArray(p.label)?p.label:[p.label]; return ls.some(function(t){ return measure(t,true)+20>pw; }); });
     if(widePillar){ treeStacked(edgeLayer,W); return; }
     var y=pad, cwid=W-pad-cxx;
     var rg=S('g',{class:'node node-tree-root c0',tabindex:0,role:'button','aria-label':title('root')},nodeLayer);
@@ -1109,7 +1109,7 @@ function Episodes(host,D){
   host.classList.add('epl-host');
   host.innerHTML='<div class="epl">'
     +'<div class="epl-bar"><span class="epl-pos"></span>'
-    +(readyN>1?'<label class="ep-auto" title="When an episode ends, play the next ready episode after a 3-second countdown"><input type="checkbox" class="ep-auto-cb" checked> Auto-play next</label>':'')
+    +((readyN>1||N>1)?'<label class="ep-auto" title="When an episode ends, play the next ready episode after a 3-second countdown"><input type="checkbox" class="ep-auto-cb" checked> Auto-play next</label>':'')
     +'</div>'
     +'<div class="video-frame ep-frame epl-frame"></div><div class="epl-meta" aria-live="polite"></div>'
     +'<div class="epl-side"><div class="epl-side-h"><span>Episodes</span><small>'+N+(readyN<N?' · '+readyN+' ready':'')+'</small></div><div class="epl-list" role="tablist" aria-label="Episodes" aria-orientation="vertical"></div></div>'
@@ -1121,8 +1121,8 @@ function Episodes(host,D){
     if(!ready) b.classList.add('is-soon');
     var sub=[e.part&&!e.chapters?e.part:'',e.chapters].filter(Boolean).join(' · ');
     b.innerHTML='<span class="epl-n" aria-hidden="true"><span class="epl-n-t">'+num(i)+'</span><span class="epl-eq"><i></i><i></i><i></i></span></span>'
-      +'<span class="epl-tx"><span class="epl-tt">'+esc(e.title)+'</span><span class="epl-sub">'+esc(sub)+(ready?'':'<span class="epl-soon">Coming soon</span>')+'</span></span>'
-      +'<span class="epl-dur">'+(d?esc(d):'')+'</span>';
+      +'<span class="epl-tx"><span class="epl-tt">'+esc(e.title)+'</span><span class="epl-sub">'+esc(sub)+(ready?'':'<span class="epl-soon">'+esc(e.statusLabel||D.statusLabel||'Coming soon')+'</span>')+'</span></span>'
+      +'<span class="epl-dur"'+(e.placeholderDuration?' data-placeholder-duration':'')+'>'+(d?esc(d):'')+'</span>';
     b.addEventListener('click',function(){ set(i); });
     list.appendChild(b);
   });
@@ -1140,16 +1140,16 @@ function Episodes(host,D){
     var e=eps[ei], n=num(ei), ready=isReady(e), st=ready?'Ready to watch':(e.statusLabel||D.statusLabel||'In Production (Offline Review)');
     playing=false;
     frame.innerHTML=ready ? '<video controls preload="metadata" playsinline poster="'+esc(D.poster||'')+'"><source src="'+esc(dir+e.file)+'" type="video/mp4"></video>'
-      : '<div class="ep-ph epl-ph"><img class="epl-ph-cover" src="'+esc(D.poster||'')+'" alt="'+esc((D.posterAlt||'Book cover'))+'"><div class="epl-ph-txt"><span class="epl-soon epl-soon-lg">Coming soon</span><span class="epl-ph-k">Episode '+n+'</span><span class="epl-ph-t">'+esc(e.title)+'</span><span class="ep-ph-s">'+esc([e.part,e.chapters].filter(Boolean).join(' · '))+'</span></div></div>';
+      : '<div class="ep-ph epl-ph"><img class="epl-ph-cover" src="'+esc(D.poster||'')+'" alt="'+esc((D.posterAlt||'Book cover'))+'"><div class="epl-ph-txt"><span class="epl-soon epl-soon-lg">'+esc(e.statusLabel||D.statusLabel||'Coming soon')+'</span><span class="epl-ph-k">Episode '+n+'</span><span class="epl-ph-t">'+esc(e.title)+'</span><span class="ep-ph-s">'+esc([e.part,e.chapters].filter(Boolean).join(' · '))+'</span></div></div>';
     var summary=e.summary||e.hook||'';
     meta.innerHTML='<div class="epl-kick"><span class="status'+(ready?' ready':'')+'">'+esc(st)+'</span><span class="epl-kick-ep">Episode '+n+' of '+N+'</span></div>'
       +'<h3 class="epl-title">'+esc(e.title)+'</h3>'
       +(summary?'<p class="epl-sum">“'+esc(summary)+'”</p>':'')
-      +'<div class="epl-meta-row">'+esc([e.part,e.chapters,dur(e)].filter(Boolean).join(' · '))+'</div>'
+      +'<div class="epl-meta-row">'+esc([e.part,e.chapters].filter(Boolean).join(' · '))+(dur(e)?(e.part||e.chapters?' · ':'')+(e.placeholderDuration?'<span data-placeholder-duration>'+esc(dur(e))+'</span>':esc(dur(e))):'')+'</div>'
       +(e.covers&&e.covers.length?'<ul class="epl-covers">'+e.covers.map(function(c){ return '<li>'+esc(c)+'</li>'; }).join('')+'</ul>':'')
       +(!ready&&e.note?'<p class="ep-note">'+esc(e.note)+'</p>':'')
       +(e.anchor?'<a class="btn secondary ep-go epl-go" href="'+esc(e.anchor)+'">Read '+esc(e.part||'this part')+' in the guide →</a>':'');
-    pos.innerHTML='<b>Episode '+n+'</b> of '+N+'<span class="epl-pos-sep">·</span>'+N+' episodes'+(totalRun?' · '+esc(totalRun)+' total':'')+(readyN<N?'<span class="epl-pos-sep">·</span>'+readyN+' of '+N+' ready':'');
+    pos.innerHTML='<b>Episode '+n+'</b> of '+N+'<span class="epl-pos-sep">·</span>'+N+' episodes'+(totalRun?' · '+esc(totalRun)+' total':'')+(readyN<N&&readyN>0?'<span class="epl-pos-sep">·</span>'+readyN+' of '+N+' ready':'');
     var go=meta.querySelector('.ep-go'); if(go) go.addEventListener('click',function(ev){ ev.preventDefault(); jump(e.anchor); });
     var v=frame.querySelector('video');
     if(v){

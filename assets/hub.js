@@ -106,7 +106,7 @@
       }
       function badge(b){
         if(videoReady(b)) return '<span class="badge ready">Guide Ready · Video Ready</span>';
-        if(b.video && b.video.status==='production') return '<span class="badge">Guide Ready · Video in Production</span>';
+        if(b.video && (b.video.status==='production'||b.video.status==='in-production')) return '<span class="badge">Guide Ready · Video in Production</span>';
         return '<span class="badge ready">Guide Ready</span>';
       }
       function verifiedEditionCover(b,fallback){
