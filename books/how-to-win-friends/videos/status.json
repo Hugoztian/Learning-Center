@@ -1,0 +1,104 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "4 episodes · 35:50",
+  "poster": "videos/poster.jpg",
+  "posterAlt": "How to Win Friends and Influence People 4-episode video series title card with the published Pocket Books revised-edition cover",
+  "note": "Four narrated learning videos with English captions, one for each part of the book.",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "ep1",
+      "title": "Handling People",
+      "chapters": "Part One · 3 principles",
+      "anchor": "#p1a",
+      "file": "ep01.mp4",
+      "captions": "ep01.vtt",
+      "length": "8:37",
+      "duration": "8:37",
+      "ready": true,
+      "status": "ready",
+      "summary": "Two Gun Crowley never blamed himself. Stop criticizing, give honest appreciation, and arouse an eager want in the other person.",
+      "covers": [
+        "Two Gun Crowley, who never blamed himself",
+        "Lincoln’s unsent letter and Bob Hoover’s mechanic",
+        "Charles Schwab; appreciation versus flattery",
+        "Strawberries, worms and a hotel ballroom"
+      ],
+      "durationSeconds": 516.77,
+      "mp4": "ep01.mp4",
+      "vtt": "ep01.vtt"
+    },
+    {
+      "n": 2,
+      "id": "ep2",
+      "title": "Making People Like You",
+      "chapters": "Part Two · 6 principles",
+      "anchor": "#p2a",
+      "file": "ep02.mp4",
+      "captions": "ep02.vtt",
+      "length": "8:51",
+      "duration": "8:51",
+      "ready": true,
+      "status": "ready",
+      "summary": "Be genuinely interested, smile, remember names, listen, talk about their interests, and make people feel important, sincerely.",
+      "covers": [
+        "The botanist at the dinner party",
+        "Thurston’s audience and the stockbroker’s smile",
+        "50,000 names and a box of rabbits",
+        "Roosevelt’s homework, the baker and the post-office clerk"
+      ],
+      "durationSeconds": 530.63,
+      "mp4": "ep02.mp4",
+      "vtt": "ep02.vtt"
+    },
+    {
+      "n": 3,
+      "id": "ep3",
+      "title": "Winning People to Your Way of Thinking",
+      "chapters": "Part Three · 12 principles",
+      "anchor": "#p3a",
+      "file": "ep03.mp4",
+      "captions": "ep03.vtt",
+      "length": "9:27",
+      "duration": "9:27",
+      "ready": true,
+      "status": "ready",
+      "summary": "Cool disagreements down, open people up by seeing their side, and move them to act with sympathy, nobler motives, drama and a challenge.",
+      "covers": [
+        "A kick under the banquet table",
+        "Cool it down: arguments, “you’re wrong”, admitting mistakes, a friendly start",
+        "Open it up: yes-yes, listening, their idea, their side",
+        "Move them to act: sympathy, nobler motives, drama, a challenge"
+      ],
+      "durationSeconds": 566.67,
+      "mp4": "ep03.mp4",
+      "vtt": "ep03.vtt"
+    },
+    {
+      "n": 4,
+      "id": "ep4",
+      "title": "Changing People Without Giving Offence",
+      "chapters": "Part Four · 9 principles",
+      "anchor": "#p4a",
+      "file": "ep04.mp4",
+      "captions": "ep04.vtt",
+      "length": "8:56",
+      "duration": "8:56",
+      "ready": true,
+      "status": "ready",
+      "summary": "Open gently with praise, protect people’s pride, and help them grow with improvement, reputation and encouragement.",
+      "covers": [
+        "Cigars under the No Smoking sign",
+        "Open gently: praise, “and” instead of “but”, your own mistakes",
+        "Protect pride: questions and saving face",
+        "Help them grow: improvement, reputation, encouragement"
+      ],
+      "durationSeconds": 536.1,
+      "mp4": "ep04.mp4",
+      "vtt": "ep04.vtt"
+    }
+  ]
+}

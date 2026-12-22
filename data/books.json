@@ -7757,24 +7757,255 @@
     },
     {
       "number": 248,
-      "slug": "shelf-how-to-win-friends-influence-people-ab7c4651b5",
-      "title": "How to Win Friends & Influence People",
+      "slug": "how-to-win-friends",
+      "title": "How to Win Friends and Influence People",
+      "subtitle": "The First, and Still the Best, Book of Its Kind",
       "author": "Dale Carnegie",
-      "dateRead": "2017-05-23",
+      "description": "Dale Carnegie’s classic guide to getting along with people: thirty short principles, each taught through stories. Stop criticizing and start understanding, take a genuine interest in others, avoid arguments, and help people change without hurting their pride. Sincerity is the condition that makes all of it work.",
       "categories": [
         "life"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "href": "books/how-to-win-friends/",
+      "cover": "books/how-to-win-friends/cover.jpg",
+      "coverStyle": "teal",
+      "map": "books/how-to-win-friends/#knowledge-map",
+      "flows": "books/how-to-win-friends/#interactive-flows",
+      "status": "available",
+      "chapters": 30,
+      "chaptersLabel": "4 parts · 30 principles",
+      "guideStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "length": "4 eps · 35:50",
+        "episodes": 4
       },
-      "mapStatus": "coming-soon",
+      "dateRead": "2017-05-23",
       "datePublished": "1936",
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1675416800i/875983.jpg",
       "pageCount": 276,
-      "description": "Dale Carnegie offers advice on building rapport and handling disagreement, using stories to show the value of listening, taking genuine interest in others, and avoiding needless criticism."
+      "hooks": [
+        {
+          "n": 1,
+          "label": "How the book works",
+          "hook": "One principle, one week.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "1.1 · Don’t criticize, condemn or complain",
+          "hook": "Don’t kick the beehive if you want the honey.",
+          "anchor": "#p1a"
+        },
+        {
+          "n": 3,
+          "label": "1.2 · Give honest and sincere appreciation",
+          "hook": "Say the true good thing out loud.",
+          "anchor": "#p1b"
+        },
+        {
+          "n": 4,
+          "label": "1.3 · Arouse in the other person an eager want",
+          "hook": "Bait the hook to suit the fish.",
+          "anchor": "#p1c"
+        },
+        {
+          "n": 5,
+          "label": "2.1 · Become genuinely interested in other people",
+          "hook": "Be interested, not interesting.",
+          "anchor": "#p2a"
+        },
+        {
+          "n": 6,
+          "label": "2.2 · Smile",
+          "hook": "A real smile says: I’m glad to see you.",
+          "anchor": "#p2a"
+        },
+        {
+          "n": 7,
+          "label": "2.3 · Remember that a person’s name is to that person the sweetest and most important sound in any language",
+          "hook": "Hear it, spell it, use it.",
+          "anchor": "#p2b"
+        },
+        {
+          "n": 8,
+          "label": "2.4 · Be a good listener. Encourage others to talk about themselves",
+          "hook": "Listen your way into good conversation.",
+          "anchor": "#p2b"
+        },
+        {
+          "n": 9,
+          "label": "2.5 · Talk in terms of the other person’s interests",
+          "hook": "Read up the night before.",
+          "anchor": "#p2c"
+        },
+        {
+          "n": 10,
+          "label": "2.6 · Make the other person feel important – and do it sincerely",
+          "hook": "Everyone is better than me at something.",
+          "anchor": "#p2c"
+        },
+        {
+          "n": 11,
+          "label": "3.1 · The only way to get the best of an argument is to avoid it",
+          "hook": "Win the argument, lose the friend.",
+          "anchor": "#p3a"
+        },
+        {
+          "n": 12,
+          "label": "3.2 · Show respect for the other person’s opinions. Never say, “You’re wrong”",
+          "hook": "I may be wrong. Let’s look at the facts.",
+          "anchor": "#p3a"
+        },
+        {
+          "n": 13,
+          "label": "3.3 · If you are wrong, admit it quickly and emphatically",
+          "hook": "Beat them to it.",
+          "anchor": "#p3a"
+        },
+        {
+          "n": 14,
+          "label": "3.4 · Begin in a friendly way",
+          "hook": "The sun beats the wind.",
+          "anchor": "#p3a"
+        },
+        {
+          "n": 15,
+          "label": "3.5 · Get the other person saying “yes, yes” immediately",
+          "hook": "Start where you agree.",
+          "anchor": "#p3b"
+        },
+        {
+          "n": 16,
+          "label": "3.6 · Let the other person do a great deal of the talking",
+          "hook": "Let them empty the cup.",
+          "anchor": "#p3b"
+        },
+        {
+          "n": 17,
+          "label": "3.7 · Let the other person feel that the idea is his or hers",
+          "hook": "Plant it, don’t claim it.",
+          "anchor": "#p3b"
+        },
+        {
+          "n": 18,
+          "label": "3.8 · Try honestly to see things from the other person’s point of view",
+          "hook": "Why would they want to?",
+          "anchor": "#p3b"
+        },
+        {
+          "n": 19,
+          "label": "3.9 · Be sympathetic with the other person’s ideas and desires",
+          "hook": "In your place, I’d feel the same.",
+          "anchor": "#p3c"
+        },
+        {
+          "n": 20,
+          "label": "3.10 · Appeal to the nobler motives",
+          "hook": "Speak to their better self.",
+          "anchor": "#p3c"
+        },
+        {
+          "n": 21,
+          "label": "3.11 · Dramatize your ideas",
+          "hook": "Show it; don’t just say it.",
+          "anchor": "#p3c"
+        },
+        {
+          "n": 22,
+          "label": "3.12 · Throw down a challenge",
+          "hook": "Chalk a number on the floor.",
+          "anchor": "#p3c"
+        },
+        {
+          "n": 23,
+          "label": "4.1 · Begin with praise and honest appreciation",
+          "hook": "Lather before the shave.",
+          "anchor": "#p4a"
+        },
+        {
+          "n": 24,
+          "label": "4.2 · Call attention to people’s mistakes indirectly",
+          "hook": "Swap “but” for “and”.",
+          "anchor": "#p4a"
+        },
+        {
+          "n": 25,
+          "label": "4.3 · Talk about your own mistakes before criticizing the other person",
+          "hook": "I’ve done worse myself.",
+          "anchor": "#p4a"
+        },
+        {
+          "n": 26,
+          "label": "4.4 · Ask questions instead of giving direct orders",
+          "hook": "Ask, don’t order.",
+          "anchor": "#p4b"
+        },
+        {
+          "n": 27,
+          "label": "4.5 · Let the other person save face",
+          "hook": "Leave them their pride.",
+          "anchor": "#p4b"
+        },
+        {
+          "n": 28,
+          "label": "4.6 · Praise the slightest improvement and praise every improvement. Be “hearty in your approbation and lavish in your praise”",
+          "hook": "Catch them getting better.",
+          "anchor": "#p4c"
+        },
+        {
+          "n": 29,
+          "label": "4.7 · Give the other person a fine reputation to live up to",
+          "hook": "Hand them a good name.",
+          "anchor": "#p4c"
+        },
+        {
+          "n": 30,
+          "label": "4.8 · Use encouragement. Make the fault seem easy to correct",
+          "hook": "Make it look easy.",
+          "anchor": "#p4c"
+        },
+        {
+          "n": 31,
+          "label": "4.9 · Make the other person happy about doing the thing you suggest",
+          "hook": "Give the job some shine.",
+          "anchor": "#p4c"
+        }
+      ],
+      "shelfOnly": false,
+      "mapStatus": "ready",
+      "videoStatus": "videos/status.json",
+      "episodeCount": 4,
+      "mapLabel": "Knowledge Map",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Handling People",
+          "parts": "Part One · 3 principles",
+          "ready": true,
+          "duration": "8:37"
+        },
+        {
+          "num": 2,
+          "title": "Making People Like You",
+          "parts": "Part Two · 6 principles",
+          "ready": true,
+          "duration": "8:51"
+        },
+        {
+          "num": 3,
+          "title": "Winning People to Your Way of Thinking",
+          "parts": "Part Three · 12 principles",
+          "ready": true,
+          "duration": "9:27"
+        },
+        {
+          "num": 4,
+          "title": "Changing People Without Giving Offence",
+          "parts": "Part Four · 9 principles",
+          "ready": true,
+          "duration": "8:56"
+        }
+      ]
     },
     {
       "number": 249,

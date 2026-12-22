@@ -1,0 +1,354 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "How to Win Friends knowledge map for assets/viz.js. Six thematic pillars, five principles each, covering all 30 principles; each concept node jumps to its section in the guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "How to Win",
+   "Friends"
+  ],
+  "title": "How to Win Friends and Influence People",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "People are moved less by logic than by pride and by what they want. So before you ask for anything, look at it from the other person’s side, and make sure your interest in them is real.",
+  "example": "Want fish? Bait the hook with worms, not with your own strawberries and cream."
+ },
+ "pillars": [
+  {
+   "id": "handling",
+   "label": [
+    "Handling",
+    "People"
+   ],
+   "title": "Part One · Handling People",
+   "chip": "Episode 1 · Part One",
+   "anchor": "#p1a",
+   "side": "left",
+   "explain": "Blame makes people defend themselves; understanding leaves room for change. Get what you want by talking about what the other person wants.",
+   "example": "Lincoln’s unsent letter to General Meade; Schwab’s appreciation; strawberries and worms.",
+   "link": "Episode 1.",
+   "children": [
+    {
+     "id": "p11",
+     "label": "1.1 · Don’t Criticize",
+     "title": "1.1 · Don’t Criticize, Condemn or Complain",
+     "anchor": "#p1a",
+     "explain": "Criticism makes people defend themselves. It hurts their pride, breeds resentment and rarely changes the behaviour.",
+     "example": "In July 1863 Lincoln wrote to General Meade that he was deeply disappointed, then put the letter away."
+    },
+    {
+     "id": "p12",
+     "label": "1.2 · Appreciate Sincerely",
+     "title": "1.2 · Give Honest and Sincere Appreciation",
+     "anchor": "#p1b",
+     "explain": "The wish to feel important is one of the deepest human wants and one of the least satisfied. Appreciation meets it; flattery only imitates it.",
+     "example": "Schwab said that men who worked for him knew more about steel than he did; what he knew was how to bring out their best."
+    },
+    {
+     "id": "p13",
+     "label": "1.3 · Arouse Eager Want",
+     "title": "1.3 · Arouse in the Other Person an Eager Want",
+     "anchor": "#p1c",
+     "explain": "People act for their own reasons. Talk about what they want and show them how to get it.",
+     "example": "Carnegie loved strawberries and cream, but he fished with worms, because that is what fish want."
+    },
+    {
+     "id": "p21",
+     "label": "2.1 · Genuine Interest",
+     "title": "2.1 · Become Genuinely Interested in Other People",
+     "anchor": "#p2a",
+     "explain": "You make more friends by taking an interest in others than by trying to interest them in you.",
+     "example": "Who wins friends fastest? A dog, says Carnegie: it is simply glad to see you."
+    },
+    {
+     "id": "p22",
+     "label": "2.2 · Smile",
+     "title": "2.2 · Smile",
+     "anchor": "#p2a",
+     "explain": "Expressions speak first. A sincere smile tells people they are welcome; a fake one fools nobody.",
+     "example": "A real smile says: I’m glad to see you."
+    }
+   ]
+  },
+  {
+   "id": "liked",
+   "label": [
+    "Making People",
+    "Like You"
+   ],
+   "title": "Part Two · Making People Like You",
+   "chip": "Episode 2 · Part Two",
+   "anchor": "#p2b",
+   "side": "left",
+   "explain": "People like those who are glad to see them and curious about them: who remember names, listen, talk about what others care about, and make them feel important, sincerely.",
+   "example": "Jim Farley’s 50,000 names; Lincoln as a friendly listener; Roosevelt’s homework; the post-office clerk.",
+   "link": "Episode 2.",
+   "children": [
+    {
+     "id": "p23",
+     "label": "2.3 · Remember Names",
+     "title": "2.3 · A Person’s Name Is the Sweetest Sound",
+     "anchor": "#p2b",
+     "explain": "A name marks a person out from everyone else. Remembering it is a quiet compliment; forgetting it stings.",
+     "example": "Hear it, spell it, use it."
+    },
+    {
+     "id": "p24",
+     "label": "2.4 · Be a Good Listener",
+     "title": "2.4 · Be a Good Listener",
+     "anchor": "#p2b",
+     "explain": "Full attention is a rare gift. Many complaints and worries mostly need to be heard.",
+     "example": "Lincoln invited an old friend to the White House, talked for hours, and never asked for his opinion. He wanted a listener, not advice."
+    },
+    {
+     "id": "p25",
+     "label": "2.5 · Talk Their Interests",
+     "title": "2.5 · Talk in Terms of the Other Person’s Interests",
+     "anchor": "#p2c",
+     "explain": "The road to someone’s heart is to talk about the things they treasure most.",
+     "example": "Roosevelt read up on his guests’ interests the night before, according to Carnegie."
+    },
+    {
+     "id": "p26",
+     "label": "2.6 · Feel Important",
+     "title": "2.6 · Make the Other Person Feel Important, Sincerely",
+     "anchor": "#p2c",
+     "explain": "Treat others as you would like to be treated, all the time and everywhere, with nothing to gain.",
+     "example": "Asked what he wanted from the post-office clerk he had complimented, Carnegie answered: nothing. That was the whole point."
+    },
+    {
+     "id": "p31",
+     "label": "3.1 · Avoid Arguments",
+     "title": "3.1 · The Only Way to Get the Best of an Argument Is to Avoid It",
+     "anchor": "#p3a",
+     "explain": "Lose and you lose; win and you have hurt the other person’s pride, so you still lose their goodwill.",
+     "example": "At the banquet table, proving a guest wrong would have won Carnegie nothing. “Always avoid the acute angle.”"
+    }
+   ]
+  },
+  {
+   "id": "cooldown",
+   "label": [
+    "Cooling Down",
+    "Disagreement"
+   ],
+   "title": "Part Three · Cooling Down Disagreement",
+   "chip": "Episode 3 · Part Three 3.2–3.6",
+   "anchor": "#p3a",
+   "side": "left",
+   "explain": "When people disagree, respect their opinions, admit your own mistakes, start warmly, begin with common ground, and let them talk.",
+   "example": "Franklin gave up dogmatic words; Rockefeller with a correction; the yes-yes technique.",
+   "link": "Episode 3.",
+   "children": [
+    {
+     "id": "p32",
+     "label": "3.2 · Never Say Wrong",
+     "title": "3.2 · Show Respect for Opinions. Never Say, “You’re Wrong”",
+     "anchor": "#p3a",
+     "explain": "“You’re wrong” attacks judgement and pride. Doubting yourself first invites the other person to be fair as well.",
+     "example": "Say “I may be wrong. Let’s look at the facts.”"
+    },
+    {
+     "id": "p33",
+     "label": "3.3 · Admit It Quickly",
+     "title": "3.3 · If You Are Wrong, Admit It Quickly and Emphatically",
+     "anchor": "#p3a",
+     "explain": "Say the hard thing about yourself first, and the other person is free to be generous.",
+     "example": "Beat them to it: own the mistake in the first sentence, with no “but”."
+    },
+    {
+     "id": "p34",
+     "label": "3.4 · Friendly Start",
+     "title": "3.4 · Begin in a Friendly Way",
+     "anchor": "#p3a",
+     "explain": "A hostile start closes minds. Warmth opens them.",
+     "example": "The sun, not the wind, made the traveller take off his coat."
+    },
+    {
+     "id": "p35",
+     "label": "3.5 · Get a “Yes, Yes”",
+     "title": "3.5 · Get the Other Person Saying “Yes, Yes” Immediately",
+     "anchor": "#p3b",
+     "explain": "Once people have said no, pride makes them stick to it. Begin with common ground.",
+     "example": "Open a hard talk with two things you both want."
+    },
+    {
+     "id": "p36",
+     "label": "3.6 · Let Them Talk",
+     "title": "3.6 · Let the Other Person Do a Great Deal of the Talking",
+     "anchor": "#p3b",
+     "explain": "They know more about their problem than you do, and they can’t listen until they have finished.",
+     "example": "Count to three after they stop. There is often more."
+    }
+   ]
+  },
+  {
+   "id": "theirside",
+   "label": [
+    "Seeing",
+    "Their Side"
+   ],
+   "title": "Part Three · Seeing Their Side",
+   "chip": "Episode 3 · Part Three 3.7–3.11",
+   "anchor": "#p3b",
+   "side": "right",
+   "explain": "People believe in the ideas they discover themselves. See why they think as they do, sympathize, speak to their better motives, and make the idea vivid.",
+   "example": "The boys and the fires in the park; sympathy; nobler motives; drama.",
+   "link": "Episode 3.",
+   "children": [
+    {
+     "id": "p37",
+     "label": "3.7 · Let the Idea Be Theirs",
+     "title": "3.7 · Let the Other Person Feel That the Idea Is His or Hers",
+     "anchor": "#p3b",
+     "explain": "We believe in the ideas we discover ourselves more than in the ones handed to us.",
+     "example": "Bring a draft, not a decision, and use what they add."
+    },
+    {
+     "id": "p38",
+     "label": "3.8 · Their Point of View",
+     "title": "3.8 · Try Honestly to See Things from the Other Person’s Point of View",
+     "anchor": "#p3b",
+     "explain": "There is always a reason why someone thinks as they do. Find it and you have the key to their actions.",
+     "example": "Ordered to put out their fires, the boys obeyed and resented it. Asked kindly by someone who loved fires too, they helped."
+    },
+    {
+     "id": "p39",
+     "label": "3.9 · Be Sympathetic",
+     "title": "3.9 · Be Sympathetic with the Other Person’s Ideas and Desires",
+     "anchor": "#p3c",
+     "explain": "Most people are hungry for sympathy. Give it and the anger drains away.",
+     "example": "In your place, I’d feel the same."
+    },
+    {
+     "id": "p310",
+     "label": "3.10 · Nobler Motives",
+     "title": "3.10 · Appeal to the Nobler Motives",
+     "anchor": "#p3c",
+     "explain": "People have a reason that sounds good and a real one. Speak to the one they are proud of.",
+     "example": "Say “I know you like to be fair” only if you believe it."
+    },
+    {
+     "id": "p311",
+     "label": "3.11 · Dramatize Ideas",
+     "title": "3.11 · Dramatize Your Ideas",
+     "anchor": "#p3c",
+     "explain": "A plain fact is easily ignored. Make it vivid and people will feel it.",
+     "example": "Swap one slide for an object, a photo or a demonstration."
+    }
+   ]
+  },
+  {
+   "id": "opengently",
+   "label": [
+    "Correcting",
+    "Gently"
+   ],
+   "title": "Correcting Gently",
+   "chip": "Episodes 3–4 · Part Three 3.12, Part Four 4.1–4.4",
+   "anchor": "#p4a",
+   "side": "right",
+   "explain": "Move people to act with a challenge, and correct them without hurting their pride: praise first, point out mistakes indirectly, admit your own, and ask instead of ordering.",
+   "example": "Schwab’s chalked 6; Lincoln’s letter to Hooker, 26 January 1863; “and” instead of “but”.",
+   "link": "Episodes 3 and 4.",
+   "children": [
+    {
+     "id": "p312",
+     "label": "3.12 · A Challenge",
+     "title": "3.12 · Throw Down a Challenge",
+     "anchor": "#p3c",
+     "explain": "The desire to excel, in work that is interesting, moves people more than pay alone.",
+     "example": "In Schwab’s own account, one chalk mark did what orders and threats had not."
+    },
+    {
+     "id": "p41",
+     "label": "4.1 · Begin with Praise",
+     "title": "4.1 · Begin with Praise and Honest Appreciation",
+     "anchor": "#p4a",
+     "explain": "It is easier to hear something hard after hearing something good and true.",
+     "example": "On 26 January 1863 Lincoln’s letter to General Hooker praised his courage before naming his faults."
+    },
+    {
+     "id": "p42",
+     "label": "4.2 · Indirect, Not “But”",
+     "title": "4.2 · Call Attention to People’s Mistakes Indirectly",
+     "anchor": "#p4a",
+     "explain": "Let people see the mistake for themselves. “But” after praise cancels the praise.",
+     "example": "“We’re proud of your grades, and with the same effort your algebra will catch up.”"
+    },
+    {
+     "id": "p43",
+     "label": "4.3 · Own Mistakes First",
+     "title": "4.3 · Talk About Your Own Mistakes Before Criticizing",
+     "anchor": "#p4a",
+     "explain": "Criticism is easier to take from someone who admits to being imperfect.",
+     "example": "I’ve done worse myself."
+    },
+    {
+     "id": "p44",
+     "label": "4.4 · Ask, Don’t Order",
+     "title": "4.4 · Ask Questions Instead of Giving Direct Orders",
+     "anchor": "#p4b",
+     "explain": "Questions protect pride and bring out ideas. Orders bring out resentment.",
+     "example": "“How could we get this done by Friday?”"
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "label": [
+    "Helping People",
+    "Grow"
+   ],
+   "title": "Part Four · Helping People Grow",
+   "chip": "Episode 4 · Part Four 4.5–4.9",
+   "anchor": "#p4c",
+   "side": "right",
+   "explain": "People grow towards the good things you truly see in them: let them save face, praise every improvement, give them a fine reputation, encourage them, and make the request welcome.",
+   "example": "Steinmetz’s new title; the two dance teachers.",
+   "link": "Episode 4.",
+   "children": [
+    {
+     "id": "p45",
+     "label": "4.5 · Let Them Save Face",
+     "title": "4.5 · Let the Other Person Save Face",
+     "anchor": "#p4b",
+     "explain": "Even when you are right, you gain nothing by humiliating someone.",
+     "example": "Steinmetz was a genius with electricity and a poor department head; a new title let him step aside with his pride intact."
+    },
+    {
+     "id": "p46",
+     "label": "4.6 · Praise Improvement",
+     "title": "4.6 · Praise the Slightest Improvement",
+     "anchor": "#p4c",
+     "explain": "Praise is sunlight. It works best when it is specific and sincere.",
+     "example": "Be hearty in your approbation and lavish in your praise."
+    },
+    {
+     "id": "p47",
+     "label": "4.7 · A Fine Reputation",
+     "title": "4.7 · Give the Other Person a Fine Reputation to Live Up To",
+     "anchor": "#p4c",
+     "explain": "Act as if the quality you want is already there, and people try to live up to it.",
+     "example": "“You’re the one people trust with the details.”"
+    },
+    {
+     "id": "p48",
+     "label": "4.8 · Use Encouragement",
+     "title": "4.8 · Use Encouragement. Make the Fault Seem Easy to Correct",
+     "anchor": "#p4c",
+     "explain": "Tell people they have no gift and they stop trying. Show them it is within reach and they practise.",
+     "example": "The first dance teacher said the pupil was all wrong; the second praised a natural sense of rhythm. Only one still had a pupil the next week."
+    },
+    {
+     "id": "p49",
+     "label": "4.9 · Make It Gladly Done",
+     "title": "4.9 · Make the Other Person Happy About Doing the Thing You Suggest",
+     "anchor": "#p4c",
+     "explain": "Match your request to a benefit the other person cares about, and be sincere about it.",
+     "example": "Give the job some shine, and never promise what you can’t deliver."
+    }
+   ]
+  }
+ ]
+}

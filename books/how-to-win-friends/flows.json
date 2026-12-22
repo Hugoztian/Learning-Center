@@ -1,0 +1,87 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Practice ladder for How to Win Friends (data-viz=ladder). Our own illustrative scores, not research data.",
+ "ladder": {
+  "title": "Which habits are hardest to practise?",
+  "anchor": "#intro",
+  "hint": "Our own illustrative ranking. Longer bar = harder to keep up.",
+  "groups": [
+   {
+    "id": "start",
+    "label": "Start here",
+    "color": 1
+   },
+   {
+    "id": "stretch",
+    "label": "Stretch",
+    "color": 3
+   }
+  ],
+  "items": [
+   {
+    "label": "Smile and greet people by name",
+    "score": 10,
+    "group": "start",
+    "anchor": "#p2a",
+    "explain": "Principles 2.2 and 2.3.",
+    "example": "Takes seconds, many times a day."
+   },
+   {
+    "label": "Give one specific thank-you a day",
+    "score": 18,
+    "group": "start",
+    "anchor": "#p1b",
+    "explain": "Principle 1.2.",
+    "example": "One true sentence."
+   },
+   {
+    "label": "Ask two questions first",
+    "score": 28,
+    "group": "start",
+    "anchor": "#p2b",
+    "explain": "Principle 2.4.",
+    "example": "Harder than it sounds when you have a good story."
+   },
+   {
+    "label": "Frame a request their way",
+    "score": 40,
+    "group": "start",
+    "anchor": "#p1c",
+    "explain": "Principle 1.3.",
+    "example": "Needs a minute of thought first."
+   },
+   {
+    "label": "Go a week without criticizing",
+    "score": 55,
+    "group": "stretch",
+    "anchor": "#p1a",
+    "explain": "Principle 1.1.",
+    "example": "The habit most people slip on."
+   },
+   {
+    "label": "Say “I may be wrong” and mean it",
+    "score": 65,
+    "group": "stretch",
+    "anchor": "#p3a",
+    "explain": "Principle 3.2.",
+    "example": "Hardest when you are sure you are right."
+   },
+   {
+    "label": "Admit a mistake at once",
+    "score": 76,
+    "group": "stretch",
+    "anchor": "#p3a",
+    "explain": "Principle 3.3.",
+    "example": "Your pride pays the price."
+   },
+   {
+    "label": "Correct someone kindly",
+    "score": 90,
+    "group": "stretch",
+    "anchor": "#p4b",
+    "explain": "Principles 4.1 to 4.5.",
+    "example": "Puts almost everything in the book together."
+   }
+  ]
+ }
+}
