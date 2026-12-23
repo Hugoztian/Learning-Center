@@ -1,0 +1,108 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "4 episodes · 64:01",
+  "poster": "videos/poster.jpg",
+  "posterAlt": "The Design of Everyday Things 4-episode video series poster with the published Basic Books cover",
+  "note": "Four narrated learning videos with English captions, one for each part of the book.",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "ep1",
+      "title": "Doors That Lie",
+      "chapters": "Chapters 1–2, pp. 1–73 · 9 lessons",
+      "anchor": "#intro",
+      "file": "ep01.mp4",
+      "captions": "ep01.vtt",
+      "ready": true,
+      "status": "ready",
+      "summary": "A man trapped between two rows of glass doors. Norman doors, human-centered design, affordances and signifiers, mapping and feedback, conceptual models, and seven principles.",
+      "covers": [
+        "A man trapped between glass doors",
+        "Affordance or signifier? Mapping, feedback and a lying fridge",
+        "Two gulfs and seven stages",
+        "Why nobody complained, and seven questions for any object"
+      ],
+      "mp4": "ep01.mp4",
+      "vtt": "ep01.vtt",
+      "script": true,
+      "length": "16:11",
+      "duration": "16:11",
+      "durationSeconds": 970.83
+    },
+    {
+      "n": 2,
+      "id": "ep2",
+      "title": "Knowledge in the World",
+      "chapters": "Chapters 3–4, pp. 74–161 · 10 lessons",
+      "anchor": "#m1",
+      "file": "ep02.mp4",
+      "captions": "ep02.vtt",
+      "ready": true,
+      "status": "ready",
+      "summary": "Draw a coin from memory. Rough knowledge, short and long memory, good enough models, reminders, natural mapping, constraints and forcing functions, conventions and sound.",
+      "covers": [
+        "The coin you can’t draw",
+        "Memory, reminders and a professor’s motorcycle",
+        "Four knobs, four burners; four kinds of constraints",
+        "Elevators without buttons, and cars without sound"
+      ],
+      "mp4": "ep02.mp4",
+      "vtt": "ep02.vtt",
+      "script": true,
+      "length": "15:48",
+      "duration": "15:48",
+      "durationSeconds": 947.6
+    },
+    {
+      "n": 3,
+      "id": "ep3",
+      "title": "Human Error? Bad Design",
+      "chapters": "Chapter 5, pp. 162–216 · 9 lessons",
+      "anchor": "#e1",
+      "file": "ep03.mp4",
+      "captions": "ep03.vtt",
+      "ready": true,
+      "status": "ready",
+      "summary": "A shirt in the toilet. Asking why, slips and mistakes, pressure and checklists, safe reporting, designing for error, Swiss cheese and the paradox of automation.",
+      "covers": [
+        "The shirt in the toilet",
+        "Slips, mistakes and the Gimli Glider",
+        "Checklists, honest reports, and Undo",
+        "Swiss cheese, and a ship that followed the wrong line"
+      ],
+      "mp4": "ep03.mp4",
+      "vtt": "ep03.vtt",
+      "script": true,
+      "length": "16:03",
+      "duration": "16:03",
+      "durationSeconds": 963.1
+    },
+    {
+      "n": 4,
+      "id": "ep4",
+      "title": "The Right Problem",
+      "chapters": "Chapters 6–7, pp. 217–298 · 10 lessons",
+      "anchor": "#t1",
+      "file": "ep04.mp4",
+      "captions": "ep04.vtt",
+      "ready": true,
+      "status": "ready",
+      "summary": "A woman buys a drill. The right problem and the double diamond, design for activities and for everyone, featuritis, two kinds of innovation, and a fair look at the whole book.",
+      "covers": [
+        "The drill, the hole and the books",
+        "The double diamond, and five people at a time",
+        "A peeler for everyone; hard on purpose",
+        "Featuritis, a video call of 1878, two hills, and what critics say"
+      ],
+      "mp4": "ep04.mp4",
+      "vtt": "ep04.vtt",
+      "script": true,
+      "length": "15:59",
+      "duration": "15:59",
+      "durationSeconds": 959.23
+    }
+  ]
+}

@@ -8218,24 +8218,313 @@
     },
     {
       "number": 247,
-      "slug": "shelf-the-design-of-everyday-things-e71cd8c101",
+      "slug": "the-design-of-everyday-things",
       "title": "The Design of Everyday Things",
-      "author": "Donald A. Norman",
-      "dateRead": "2017-06-04",
+      "subtitle": "Revised and Expanded Edition",
+      "author": "Don Norman",
+      "description": "Why do we push doors that say pull? Don Norman shows that when everyday things confuse us, the design is usually to blame. He explains how good design gives clues, matches controls to results, shows what happened, forgives errors, and starts by finding the right problem.",
       "categories": [
         "systems"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "href": "books/the-design-of-everyday-things/",
+      "cover": "books/the-design-of-everyday-things/cover.jpg",
+      "coverStyle": "gold",
+      "map": "books/the-design-of-everyday-things/#knowledge-map",
+      "flows": "books/the-design-of-everyday-things/#interactive-flows",
+      "status": "available",
+      "chapters": 7,
+      "chaptersLabel": "7 chapters · 38 lessons",
+      "guideStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "length": "4 eps · 64:01",
+        "episodes": 4
       },
-      "mapStatus": "coming-soon",
+      "dateRead": "2017-06-04",
       "datePublished": "1988",
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388315129i/18872940.jpg",
       "pageCount": 430,
-      "description": "Don Norman explains why everyday objects can be confusing even to careful users. Using familiar examples, he shows how design can make actions easier to discover and mistakes easier to recover from."
+      "hooks": [
+        {
+          "n": 1,
+          "label": "The coffeepot",
+          "hook": "A pot that pours on the one who holds it.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "1.1 · Norman Doors",
+          "hook": "If a door needs a manual, the door is wrong.",
+          "anchor": "#d1"
+        },
+        {
+          "n": 3,
+          "label": "1.2 · Human-Centered Design",
+          "hook": "Design for people as they are.",
+          "anchor": "#d1"
+        },
+        {
+          "n": 4,
+          "label": "1.3 · Affordances and Signifiers",
+          "hook": "Affordance: you can. Signifier: here’s how.",
+          "anchor": "#d2"
+        },
+        {
+          "n": 5,
+          "label": "1.4 · Mapping and Feedback",
+          "hook": "Match the control; answer the hand.",
+          "anchor": "#d2"
+        },
+        {
+          "n": 6,
+          "label": "1.5 · Conceptual Models",
+          "hook": "The picture in your head runs the machine.",
+          "anchor": "#d3"
+        },
+        {
+          "n": 7,
+          "label": "1.6 · Two Gulfs, Seven Stages",
+          "hook": "How do I do it? Did it work?",
+          "anchor": "#d4"
+        },
+        {
+          "n": 8,
+          "label": "1.7 · Three Levels of Mind",
+          "hook": "Gut, habit, thought.",
+          "anchor": "#d4"
+        },
+        {
+          "n": 9,
+          "label": "1.8 · Don’t Assume It’s Your Fault",
+          "hook": "Everyone failed. Nobody said so.",
+          "anchor": "#d5"
+        },
+        {
+          "n": 10,
+          "label": "1.9 · Seven Principles",
+          "hook": "Seven questions for any object.",
+          "anchor": "#d5"
+        },
+        {
+          "n": 11,
+          "label": "2.1 · Precise Behavior from Imprecise Knowledge",
+          "hook": "You know it well enough.",
+          "anchor": "#m1"
+        },
+        {
+          "n": 12,
+          "label": "2.2 · How Memory Works",
+          "hook": "Meaning is the best glue.",
+          "anchor": "#m1"
+        },
+        {
+          "n": 13,
+          "label": "2.3 · Good Enough Models",
+          "hook": "Wrong, and useful.",
+          "anchor": "#m2"
+        },
+        {
+          "n": 14,
+          "label": "2.4 · In the Head or in the World?",
+          "hook": "Put it where you’ll trip over it.",
+          "anchor": "#m2"
+        },
+        {
+          "n": 15,
+          "label": "2.5 · Natural Mapping",
+          "hook": "Let the layout do the remembering.",
+          "anchor": "#m3"
+        },
+        {
+          "n": 16,
+          "label": "2.6 · Culture Changes the Map",
+          "hook": "Which way is tomorrow?",
+          "anchor": "#m3"
+        },
+        {
+          "n": 17,
+          "label": "2.7 · Four Kinds of Constraints",
+          "hook": "Only one way to fit.",
+          "anchor": "#m4"
+        },
+        {
+          "n": 18,
+          "label": "2.8 · Forcing Functions",
+          "hook": "No step two without step one.",
+          "anchor": "#m4"
+        },
+        {
+          "n": 19,
+          "label": "2.9 · Conventions, Elevators and Taps",
+          "hook": "New isn’t wrong. It’s new.",
+          "anchor": "#m5"
+        },
+        {
+          "n": 20,
+          "label": "2.10 · Sound as a Clue",
+          "hook": "Silence can be dangerous.",
+          "anchor": "#m5"
+        },
+        {
+          "n": 21,
+          "label": "3.1 · Why Do Things Go Wrong?",
+          "hook": "Don’t stop at “human error”.",
+          "anchor": "#e1"
+        },
+        {
+          "n": 22,
+          "label": "3.2 · Slips",
+          "hook": "Right plan, wrong hand.",
+          "anchor": "#e2"
+        },
+        {
+          "n": 23,
+          "label": "3.3 · Mistakes",
+          "hook": "Wrong plan, done perfectly.",
+          "anchor": "#e2"
+        },
+        {
+          "n": 24,
+          "label": "3.4 · Pressure and Checklists",
+          "hook": "Two people, one list, out loud.",
+          "anchor": "#e3"
+        },
+        {
+          "n": 25,
+          "label": "3.5 · Make It Safe to Report",
+          "hook": "Thank the person who tells you.",
+          "anchor": "#e3"
+        },
+        {
+          "n": 26,
+          "label": "3.6 · Noticing Errors",
+          "hook": "We explain the warning away.",
+          "anchor": "#e4"
+        },
+        {
+          "n": 27,
+          "label": "3.7 · Design for Error",
+          "hook": "Undo is kindness.",
+          "anchor": "#e4"
+        },
+        {
+          "n": 28,
+          "label": "3.8 · Swiss Cheese and Resilience",
+          "hook": "Trouble needs the holes to line up.",
+          "anchor": "#e5"
+        },
+        {
+          "n": 29,
+          "label": "3.9 · The Paradox of Automation",
+          "hook": "It helps until you need it most.",
+          "anchor": "#e5"
+        },
+        {
+          "n": 30,
+          "label": "4.1 · Solve the Right Problem",
+          "hook": "Don’t answer the first question.",
+          "anchor": "#t1"
+        },
+        {
+          "n": 31,
+          "label": "4.2 · The Double Diamond",
+          "hook": "Open up, narrow down, twice.",
+          "anchor": "#t1"
+        },
+        {
+          "n": 32,
+          "label": "4.3 · Design for Activities",
+          "hook": "Design for what people do.",
+          "anchor": "#t2"
+        },
+        {
+          "n": 33,
+          "label": "4.4 · What Really Happens",
+          "hook": "Late on day one.",
+          "anchor": "#t2"
+        },
+        {
+          "n": 34,
+          "label": "4.5 · Design for Everyone",
+          "hook": "The average person doesn’t exist.",
+          "anchor": "#t3"
+        },
+        {
+          "n": 35,
+          "label": "4.6 · Complexity, Standards, and Hard on Purpose",
+          "hook": "Complex is fine. Confusing isn’t.",
+          "anchor": "#t3"
+        },
+        {
+          "n": 36,
+          "label": "4.7 · Featuritis",
+          "hook": "One more button is never the last.",
+          "anchor": "#t4"
+        },
+        {
+          "n": 37,
+          "label": "4.8 · Why New Things Take So Long",
+          "hook": "A good idea can wait a lifetime.",
+          "anchor": "#t4"
+        },
+        {
+          "n": 38,
+          "label": "4.9 · Two Kinds of Innovation",
+          "hook": "Climb the hill, or find a new one.",
+          "anchor": "#t5"
+        },
+        {
+          "n": 39,
+          "label": "4.10 · What Design Owes the World",
+          "hook": "Make things worth keeping.",
+          "anchor": "#t5"
+        },
+        {
+          "n": 40,
+          "label": "Weighing the book",
+          "hook": "Clear on use. Quieter on where new things come from.",
+          "anchor": "#crit"
+        }
+      ],
+      "shelfOnly": false,
+      "mapStatus": "ready",
+      "videoStatus": "videos/status.json",
+      "episodeCount": 4,
+      "mapLabel": "Knowledge Map",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "Doors That Lie",
+          "parts": "Chapters 1–2 · 9 lessons",
+          "ready": true,
+          "duration": "16:11"
+        },
+        {
+          "num": 2,
+          "title": "Knowledge in the World",
+          "parts": "Chapters 3–4 · 10 lessons",
+          "ready": true,
+          "duration": "15:48"
+        },
+        {
+          "num": 3,
+          "title": "Human Error? Bad Design",
+          "parts": "Chapter 5 · 9 lessons",
+          "ready": true,
+          "duration": "16:03"
+        },
+        {
+          "num": 4,
+          "title": "The Right Problem",
+          "parts": "Chapters 6–7 · 10 lessons",
+          "ready": true,
+          "duration": "15:59"
+        }
+      ],
+      "illustrations": {
+        "href": "books/the-design-of-everyday-things/#interactive-illustrations",
+        "count": 8
+      }
     },
     {
       "number": 248,

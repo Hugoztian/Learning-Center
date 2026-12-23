@@ -1,0 +1,1590 @@
+WEBVTT
+
+1
+00:00:00.335 --> 00:00:02.681
+Take a piece of paper, and draw a circle.
+
+2
+00:00:02.954 --> 00:00:04.754
+Now draw the smallest coin you use,
+
+3
+00:00:04.764 --> 00:00:05.467
+from memory.
+
+4
+00:00:05.764 --> 00:00:06.789
+Whose face is on it?
+
+5
+00:00:07.061 --> 00:00:08.550
+Does it look left or right?
+
+6
+00:00:08.823 --> 00:00:09.562
+Is there a date?
+
+7
+00:00:09.835 --> 00:00:10.253
+Where?
+
+8
+00:00:10.514 --> 00:00:11.408
+What do the words say?
+
+9
+00:00:11.741 --> 00:00:12.611
+It's hard, isn't it?
+
+10
+00:00:12.860 --> 00:00:17.981
+In the 1970s two psychologists showed American students fifteen drawings of a
+
+11
+00:00:17.991 --> 00:00:18.980
+one-cent coin.
+
+12
+00:00:19.241 --> 00:00:20.218
+Only one of them was right.
+
+13
+00:00:20.491 --> 00:00:22.826
+These students had seen pennies all their lives.
+
+14
+00:00:23.134 --> 00:00:25.183
+Fewer than half of them picked the right one.
+
+15
+00:00:25.523 --> 00:00:29.488
+And yet not one of those students had ever had any trouble paying with a penny.
+
+16
+00:00:29.738 --> 00:00:31.036
+That's the puzzle for today.
+
+17
+00:00:31.297 --> 00:00:34.643
+How can we know so little, and still manage so well?
+
+18
+00:00:35.009 --> 00:00:38.593
+This is episode two of The Design of Everyday Things,
+
+19
+00:00:38.640 --> 00:00:39.510
+by Don Norman.
+
+20
+00:00:39.771 --> 00:00:41.748
+Last time we looked at doors that lie,
+
+21
+00:00:41.807 --> 00:00:44.082
+at clues, and at the picture in your head.
+
+22
+00:00:44.343 --> 00:00:47.214
+Today: memory, and a wonderful way to help it,
+
+23
+00:00:47.224 --> 00:00:48.201
+which is not to need it.
+
+24
+00:00:48.551 --> 00:00:53.124
+We'll go from coins to motorcycles, from a stove to a box of plastic bricks,
+
+25
+00:00:53.254 --> 00:00:55.338
+and we'll end with cars that were too quiet.
+
+26
+00:00:55.611 --> 00:00:58.564
+When something isn't from the book, you'll hear the word "update".
+
+27
+00:00:59.357 --> 00:01:00.703
+Here's the answer to the puzzle.
+
+28
+00:01:00.976 --> 00:01:02.620
+You don't need to know what a penny looks like.
+
+29
+00:01:02.893 --> 00:01:05.418
+You only need to know that it isn't one of the others.
+
+30
+00:01:05.679 --> 00:01:06.882
+It's the small brown one.
+
+31
+00:01:07.155 --> 00:01:07.810
+That's enough.
+
+32
+00:01:08.060 --> 00:01:10.977
+Your memory keeps what it needs, and lets the rest go.
+
+33
+00:01:11.327 --> 00:01:14.531
+It works beautifully, until somebody changes the coins.
+
+34
+00:01:14.792 --> 00:01:19.233
+In 1979 the United States brought out a new one-dollar coin.
+
+35
+00:01:19.494 --> 00:01:22.447
+It was almost the same size and color as the quarter,
+
+36
+00:01:22.661 --> 00:01:24.304
+which is worth twenty-five cents.
+
+37
+00:01:24.577 --> 00:01:26.150
+People mixed them up all the time.
+
+38
+00:01:26.422 --> 00:01:27.840
+They hadn't become more stupid.
+
+39
+00:01:28.101 --> 00:01:30.888
+A difference that used to be big enough suddenly wasn't.
+
+40
+00:01:31.253 --> 00:01:33.968
+Norman says that something similar happened in France,
+
+41
+00:01:34.110 --> 00:01:38.136
+and in Britain, where a new one-pound coin was confused with the five-pence
+
+42
+00:01:38.146 --> 00:01:38.778
+piece.
+
+43
+00:01:39.051 --> 00:01:42.123
+Update: he gives the order of events the wrong way round.
+
+44
+00:01:42.396 --> 00:01:46.683
+He has the pound coin arriving before Britain went over to decimal money.
+
+45
+00:01:46.944 --> 00:01:52.314
+In fact decimal money came in 1971, and the pound coin twelve years later,
+
+46
+00:01:52.408 --> 00:01:53.552
+in 1983.
+
+47
+00:01:53.825 --> 00:01:55.754
+The point about the coins is still a good one.
+
+48
+00:01:56.099 --> 00:01:59.160
+So we can act precisely with very imprecise knowledge.
+
+49
+00:01:59.421 --> 00:01:59.826
+Why?
+
+50
+00:02:00.099 --> 00:02:02.255
+Because a lot of the knowledge is out in the world:
+
+51
+00:02:02.552 --> 00:02:03.422
+you can look at the coin.
+
+52
+00:02:03.694 --> 00:02:06.219
+Because great precision usually isn't needed.
+
+53
+00:02:06.480 --> 00:02:08.553
+And because the world is full of limits,
+
+54
+00:02:08.766 --> 00:02:11.053
+some natural, and some that we've learned.
+
+55
+00:02:11.325 --> 00:02:13.910
+You can't put the lid on the pot in very many ways.
+
+56
+00:02:14.273 --> 00:02:16.929
+The same thing helps us to remember long stories.
+
+57
+00:02:17.226 --> 00:02:19.715
+Think of singers who could perform for hours,
+
+58
+00:02:19.773 --> 00:02:20.560
+without a book.
+
+59
+00:02:20.821 --> 00:02:22.310
+It looks like superhuman memory.
+
+60
+00:02:22.583 --> 00:02:27.728
+But rhyme, and rhythm, and the sense of the story leave only a few words that fit in
+
+61
+00:02:27.738 --> 00:02:28.667
+each place.
+
+62
+00:02:28.940 --> 00:02:30.727
+They weren't recalling every word.
+
+63
+00:02:30.999 --> 00:02:34.869
+They were building the song again, inside a frame that kept them right.
+
+64
+00:02:35.615 --> 00:02:37.485
+Memory comes in more than one kind.
+
+65
+00:02:37.758 --> 00:02:40.831
+There's the short kind, for what you're thinking about at this moment.
+
+66
+00:02:41.092 --> 00:02:42.557
+It's like a very small table.
+
+67
+00:02:42.842 --> 00:02:45.366
+Put too much on it, and something falls off.
+
+68
+00:02:45.639 --> 00:02:48.426
+And if somebody interrupts you, the whole table gets knocked.
+
+69
+00:02:48.761 --> 00:02:50.560
+How many things fit on the table?
+
+70
+00:02:50.821 --> 00:02:53.703
+The book gives the usual answer, five to seven,
+
+71
+00:02:53.987 --> 00:02:56.238
+and then says: if you're designing something,
+
+72
+00:02:56.392 --> 00:02:58.393
+don't count on more than three to five.
+
+73
+00:02:58.666 --> 00:03:01.524
+Update: a review from 2010 agrees.
+
+74
+00:03:01.833 --> 00:03:05.369
+For most of us it's about three to five things that mean something.
+
+75
+00:03:05.711 --> 00:03:08.569
+So think of the website that shows you a code on one page,
+
+76
+00:03:08.687 --> 00:03:10.093
+and wants you to type it on the next.
+
+77
+00:03:10.330 --> 00:03:12.510
+Or the voice on the telephone: for this,
+
+78
+00:03:12.556 --> 00:03:16.904
+press one, for that, press two, and by the time it gets to seven you've forgotten what
+
+79
+00:03:16.914 --> 00:03:17.843
+two was.
+
+80
+00:03:18.092 --> 00:03:19.867
+They're putting their work on your little table.
+
+81
+00:03:20.237 --> 00:03:22.512
+The other kind is long-term memory.
+
+82
+00:03:22.785 --> 00:03:25.512
+That's not a table, it's an enormous library.
+
+83
+00:03:25.773 --> 00:03:27.250
+The trouble there isn't space.
+
+84
+00:03:27.523 --> 00:03:29.119
+The trouble is finding the book again.
+
+85
+00:03:29.380 --> 00:03:31.060
+And what helps you to find it is meaning.
+
+86
+00:03:31.356 --> 00:03:33.631
+Things that make sense, and fit with what you know already,
+
+87
+00:03:33.856 --> 00:03:34.750
+are easy.
+
+88
+00:03:35.059 --> 00:03:37.476
+Things without sense or order are hard.
+
+89
+00:03:37.835 --> 00:03:39.753
+Passwords are the perfect bad example.
+
+90
+00:03:40.014 --> 00:03:44.551
+Twelve characters, a number, a symbol, nothing that means anything,
+
+91
+00:03:44.835 --> 00:03:46.384
+and please change it every month.
+
+92
+00:03:46.657 --> 00:03:47.693
+So what do people do?
+
+93
+00:03:47.954 --> 00:03:49.098
+They write it on a yellow note,
+
+94
+00:03:49.371 --> 00:03:50.455
+and stick it to the screen.
+
+95
+00:03:50.716 --> 00:03:52.753
+The rule was meant to make things safer.
+
+96
+00:03:53.026 --> 00:03:55.931
+But it asked for something that human memory can't do,
+
+97
+00:03:56.180 --> 00:03:58.253
+so the knowledge moved out into the world,
+
+98
+00:03:58.633 --> 00:04:00.253
+right where everybody can read it.
+
+99
+00:04:01.001 --> 00:04:05.752
+Now meet Yutaka Sayeki, a professor at the University of Tokyo.
+
+100
+00:04:06.025 --> 00:04:09.824
+He rode a motorcycle, and he had a problem with the switch for the turn signal.
+
+101
+00:04:10.085 --> 00:04:11.371
+It was on the left handlebar.
+
+102
+00:04:11.608 --> 00:04:13.205
+You push it forward to signal right,
+
+103
+00:04:13.525 --> 00:04:15.050
+and backward to signal left.
+
+104
+00:04:15.382 --> 00:04:16.062
+Forward, right.
+
+105
+00:04:16.335 --> 00:04:17.252
+Backward, left.
+
+106
+00:04:17.525 --> 00:04:20.478
+There was no reason for it, and he could never remember.
+
+107
+00:04:20.831 --> 00:04:23.332
+In fact it was worse than no reason.
+
+108
+00:04:23.605 --> 00:04:24.939
+The switch was on the left side,
+
+109
+00:04:25.188 --> 00:04:28.058
+so his thumb felt that forward ought to mean left.
+
+110
+00:04:28.319 --> 00:04:30.166
+Every day he had to think about it.
+
+111
+00:04:30.415 --> 00:04:31.844
+Every day he got it wrong.
+
+112
+00:04:32.201 --> 00:04:34.166
+Then he looked at the handlebars themselves.
+
+113
+00:04:34.427 --> 00:04:37.940
+When you turn left, the left side of the handlebar comes back towards you.
+
+114
+00:04:38.189 --> 00:04:40.143
+When you turn right, it goes forward.
+
+115
+00:04:40.416 --> 00:04:41.345
+Backward, left.
+
+116
+00:04:41.654 --> 00:04:42.381
+Forward, right.
+
+117
+00:04:42.642 --> 00:04:43.726
+The same as the switch!
+
+118
+00:04:43.999 --> 00:04:45.869
+After that he never had to think again.
+
+119
+00:04:46.223 --> 00:04:49.379
+I love this, because nothing about the motorcycle had changed.
+
+120
+00:04:49.628 --> 00:04:50.641
+Only the story had.
+
+121
+00:04:50.914 --> 00:04:54.153
+He'd found a meaning, and the meaning did the remembering for him.
+
+122
+00:04:54.509 --> 00:04:55.760
+And is the story correct?
+
+123
+00:04:56.009 --> 00:04:56.677
+Not really.
+
+124
+00:04:56.938 --> 00:05:00.939
+When you ride a motorcycle fast, steering is more complicated than that.
+
+125
+00:05:01.200 --> 00:05:03.046
+You actually push the other way for a moment.
+
+126
+00:05:03.307 --> 00:05:04.427
+Sayeki knew that.
+
+127
+00:05:04.700 --> 00:05:05.439
+It didn't matter.
+
+128
+00:05:05.700 --> 00:05:07.677
+The story wasn't there to teach physics,
+
+129
+00:05:07.771 --> 00:05:09.308
+it was there to get the thumb right.
+
+130
+00:05:09.659 --> 00:05:12.291
+Norman likes models that are simple, wrong,
+
+131
+00:05:12.421 --> 00:05:13.232
+and good enough.
+
+132
+00:05:13.516 --> 00:05:14.636
+Here's one for the weather.
+
+133
+00:05:14.909 --> 00:05:18.363
+To turn Fahrenheit into Celsius, take away thirty,
+
+134
+00:05:18.612 --> 00:05:19.279
+and halve it.
+
+135
+00:05:19.612 --> 00:05:20.815
+Fifty-five degrees?
+
+136
+00:05:21.088 --> 00:05:24.220
+Twenty-five, halved, is about twelve and a half.
+
+137
+00:05:24.493 --> 00:05:26.672
+The exact answer is twelve point eight.
+
+138
+00:05:26.945 --> 00:05:27.779
+Will you need a jacket?
+
+139
+00:05:28.040 --> 00:05:28.565
+You will.
+
+140
+00:05:28.826 --> 00:05:29.803
+But know where to stop.
+
+141
+00:05:30.064 --> 00:05:33.255
+Good enough for a jacket is not good enough for medicine.
+
+142
+00:05:34.013 --> 00:05:36.217
+Suppose that you have to take a book back tomorrow.
+
+143
+00:05:36.478 --> 00:05:37.919
+You could try hard to remember it.
+
+144
+00:05:38.192 --> 00:05:40.181
+Or you could put the book on top of your car keys.
+
+145
+00:05:40.442 --> 00:05:43.074
+In the morning you can't leave without touching it.
+
+146
+00:05:43.439 --> 00:05:46.357
+That's a perfect reminder, because it has both parts.
+
+147
+00:05:46.618 --> 00:05:49.488
+A reminder needs a signal, something that says "hey,
+
+148
+00:05:49.903 --> 00:05:50.678
+there's something".
+
+149
+00:05:50.951 --> 00:05:52.940
+And it needs a message: what is it?
+
+150
+00:05:53.201 --> 00:05:55.857
+A string round your finger is only a signal.
+
+151
+00:05:56.106 --> 00:05:58.047
+All day long you know that there's something.
+
+152
+00:05:58.284 --> 00:06:00.547
+A note in a drawer is only a message.
+
+153
+00:06:00.820 --> 00:06:02.631
+The book on the keys is both.
+
+154
+00:06:02.945 --> 00:06:04.756
+So there are two places for knowledge:
+
+155
+00:06:05.017 --> 00:06:06.804
+in the head, and in the world.
+
+156
+00:06:07.064 --> 00:06:10.411
+Knowledge in the head is fast, and it's always with you,
+
+157
+00:06:10.695 --> 00:06:12.125
+and nobody else can see it.
+
+158
+00:06:12.410 --> 00:06:14.351
+But you have to learn it, and you can lose it.
+
+159
+00:06:14.600 --> 00:06:16.756
+Knowledge in the world needs no learning.
+
+160
+00:06:17.041 --> 00:06:18.970
+But you have to be there, and find it,
+
+161
+00:06:19.076 --> 00:06:21.327
+and read it, and that's slower.
+
+162
+00:06:21.671 --> 00:06:23.303
+Good design lets you have both.
+
+163
+00:06:23.552 --> 00:06:26.256
+The menus on a computer are knowledge in the world:
+
+164
+00:06:26.612 --> 00:06:28.363
+every command is written there.
+
+165
+00:06:28.636 --> 00:06:31.636
+Beside it is the shortcut, for people who want it in their head.
+
+166
+00:06:31.897 --> 00:06:32.672
+Beginners look.
+
+167
+00:06:32.933 --> 00:06:33.779
+Experts fly.
+
+168
+00:06:34.040 --> 00:06:35.303
+Nobody is punished.
+
+169
+00:06:35.621 --> 00:06:37.932
+And some of our memory is in other people.
+
+170
+00:06:38.205 --> 00:06:41.991
+One partner knows the birthdays, the other knows where the papers are.
+
+171
+00:06:42.252 --> 00:06:45.110
+Together they remember more than each of them alone.
+
+172
+00:06:45.371 --> 00:06:47.634
+Today a lot of it is in our phones.
+
+173
+00:06:47.895 --> 00:06:48.634
+Is that bad?
+
+174
+00:06:48.895 --> 00:06:50.337
+Norman isn't very worried.
+
+175
+00:06:50.598 --> 00:06:54.622
+He says that a person with a tool is cleverer than a person without one.
+
+176
+00:06:54.883 --> 00:06:56.110
+Until the battery's empty.
+
+177
+00:06:56.879 --> 00:06:58.892
+Here's the most famous example in the book,
+
+178
+00:06:59.034 --> 00:07:00.321
+and you may have it in your kitchen.
+
+179
+00:07:00.629 --> 00:07:02.333
+Four burners, in a square.
+
+180
+00:07:02.641 --> 00:07:04.368
+Four knobs, in a straight line.
+
+181
+00:07:04.629 --> 00:07:07.130
+Which knob is for the one at the back on the left?
+
+182
+00:07:07.469 --> 00:07:08.077
+Let's count.
+
+183
+00:07:08.338 --> 00:07:11.756
+There are twenty-four ways to join four knobs to four burners.
+
+184
+00:07:12.029 --> 00:07:16.065
+But surely the two knobs on the left are for the two burners on the left?
+
+185
+00:07:16.326 --> 00:07:16.792
+All right.
+
+186
+00:07:17.064 --> 00:07:18.577
+Then there are still four ways.
+
+187
+00:07:18.838 --> 00:07:20.851
+And all four of them, says Norman,
+
+188
+00:07:21.160 --> 00:07:22.744
+are used on real stoves.
+
+189
+00:07:23.017 --> 00:07:25.101
+So you may learn one stove by heart,
+
+190
+00:07:25.374 --> 00:07:28.827
+and then move house, and turn on an empty burner under your oven glove.
+
+191
+00:07:29.195 --> 00:07:30.863
+And it's so easy to put right.
+
+192
+00:07:31.160 --> 00:07:33.446
+Push the burners into a bit of a zigzag,
+
+193
+00:07:33.660 --> 00:07:35.458
+so that you can see which one comes next.
+
+194
+00:07:35.731 --> 00:07:37.160
+Or put the knobs in a square,
+
+195
+00:07:37.326 --> 00:07:39.280
+in the same pattern as the burners.
+
+196
+00:07:39.552 --> 00:07:41.458
+Now there's only one way to read it.
+
+197
+00:07:41.731 --> 00:07:44.018
+You don't need labels, you don't need memory,
+
+198
+00:07:44.112 --> 00:07:46.208
+and a visitor can cook in your kitchen.
+
+199
+00:07:46.553 --> 00:07:47.876
+That's called natural mapping.
+
+200
+00:07:48.125 --> 00:07:49.745
+Norman gives three levels.
+
+201
+00:07:50.006 --> 00:07:52.840
+Best: the control is on the thing itself.
+
+202
+00:07:53.101 --> 00:07:55.757
+Second best: it's as near as possible.
+
+203
+00:07:56.053 --> 00:08:00.816
+Third: the controls are laid out in the same pattern as the things they control.
+
+204
+00:08:01.089 --> 00:08:03.697
+If you're past the third level, you need labels.
+
+205
+00:08:03.970 --> 00:08:05.768
+And if you need labels, he says,
+
+206
+00:08:06.029 --> 00:08:07.864
+ask first whether you could move something.
+
+207
+00:08:08.219 --> 00:08:10.994
+But if it's so easy, why are there still bad stoves?
+
+208
+00:08:11.267 --> 00:08:12.815
+He gives a very human reason.
+
+209
+00:08:13.088 --> 00:08:17.053
+The person who chooses the stove often isn't the person who cooks on it.
+
+210
+00:08:17.326 --> 00:08:19.482
+A builder is fitting out a hundred flats.
+
+211
+00:08:19.755 --> 00:08:20.792
+He looks at the price.
+
+212
+00:08:21.064 --> 00:08:23.422
+And even at home we buy a stove for its looks,
+
+213
+00:08:23.445 --> 00:08:25.101
+and find out about the knobs later.
+
+214
+00:08:25.362 --> 00:08:26.815
+Norman has a confession here.
+
+215
+00:08:27.100 --> 00:08:29.173
+He and his wife bought the wrong kind as well.
+
+216
+00:08:29.525 --> 00:08:30.991
+With light switches he did better.
+
+217
+00:08:31.251 --> 00:08:33.895
+You know the row of six switches in a big room,
+
+218
+00:08:34.180 --> 00:08:36.288
+and nobody ever knows which is which.
+
+219
+00:08:36.561 --> 00:08:38.717
+He had a plan of the room fitted to the wall,
+
+220
+00:08:39.013 --> 00:08:42.550
+slightly tilted, with each switch in the place of its lamp.
+
+221
+00:08:42.823 --> 00:08:45.181
+You look at the plan, you see where you want light,
+
+222
+00:08:45.501 --> 00:08:46.550
+and you touch it there.
+
+223
+00:08:47.315 --> 00:08:48.947
+Be careful with the word "natural",
+
+224
+00:08:49.172 --> 00:08:49.590
+though.
+
+225
+00:08:49.851 --> 00:08:50.804
+Where's the future?
+
+226
+00:08:51.077 --> 00:08:52.364
+In front of you, of course.
+
+227
+00:08:52.637 --> 00:08:55.840
+We look forward to things, and we leave the past behind.
+
+228
+00:08:56.101 --> 00:08:59.554
+But among speakers of Aymara, in the Andes,
+
+229
+00:08:59.613 --> 00:09:01.721
+many people talk about it the other way round.
+
+230
+00:09:02.006 --> 00:09:03.352
+The past is in front of you,
+
+231
+00:09:03.660 --> 00:09:05.816
+because you know it, and can see it.
+
+232
+00:09:06.089 --> 00:09:08.364
+The future is behind, where you can't.
+
+233
+00:09:08.693 --> 00:09:12.539
+And in Pormpuraaw, an Aboriginal community in northern Australia,
+
+234
+00:09:12.884 --> 00:09:15.885
+researchers gave people sets of pictures to put in order:
+
+235
+00:09:16.253 --> 00:09:19.004
+a man growing old, a banana being eaten.
+
+236
+00:09:19.277 --> 00:09:21.492
+The people arranged them from east to west.
+
+237
+00:09:21.765 --> 00:09:23.385
+It didn't matter which way they were sitting.
+
+238
+00:09:23.634 --> 00:09:26.397
+If they faced south, time ran from left to right.
+
+239
+00:09:26.669 --> 00:09:29.337
+If they faced north, it ran from right to left.
+
+240
+00:09:29.598 --> 00:09:31.349
+You'd have to know where east is,
+
+241
+00:09:31.598 --> 00:09:32.468
+all day long.
+
+242
+00:09:32.729 --> 00:09:33.218
+They did.
+
+243
+00:09:33.575 --> 00:09:35.017
+Here's one from your own hand.
+
+244
+00:09:35.278 --> 00:09:37.374
+When you scroll, do you move the page,
+
+245
+00:09:37.647 --> 00:09:39.826
+or do you move a window over the page?
+
+246
+00:09:40.099 --> 00:09:43.136
+Both make sense, and they go in opposite directions.
+
+247
+00:09:43.397 --> 00:09:46.921
+When Apple changed it, millions of people were annoyed for a week.
+
+248
+00:09:47.194 --> 00:09:50.017
+Norman thought the world would soon settle on one of them.
+
+249
+00:09:50.266 --> 00:09:51.493
+Update: it hasn't.
+
+250
+00:09:51.754 --> 00:09:55.314
+Apple's computers go one way, most mice on Windows go the other,
+
+251
+00:09:55.635 --> 00:09:56.802
+and you can change both of them.
+
+252
+00:09:57.161 --> 00:09:59.662
+So when somebody says that a design is intuitive,
+
+253
+00:09:59.935 --> 00:10:01.174
+ask: to whom?
+
+254
+00:10:01.483 --> 00:10:04.174
+Quite often "intuitive" only means "I'm used to it".
+
+255
+00:10:04.955 --> 00:10:06.063
+Now a box of Lego.
+
+256
+00:10:06.324 --> 00:10:10.087
+Norman had a small police motorcycle, made of fifteen pieces.
+
+257
+00:10:10.348 --> 00:10:12.992
+He gave the pieces to people who'd never seen it,
+
+258
+00:10:13.098 --> 00:10:17.230
+without a picture and without instructions, and asked them to put it together.
+
+259
+00:10:17.491 --> 00:10:17.956
+They did it.
+
+260
+00:10:18.217 --> 00:10:20.480
+No one had told them how, so who had?
+
+261
+00:10:20.825 --> 00:10:21.814
+The pieces had.
+
+262
+00:10:22.075 --> 00:10:24.243
+He finds four kinds of constraint in them.
+
+263
+00:10:24.528 --> 00:10:25.755
+The first is physical.
+
+264
+00:10:26.004 --> 00:10:28.219
+A piece either fits there, or it doesn't.
+
+265
+00:10:28.504 --> 00:10:30.683
+The windshield fits in only one place.
+
+266
+00:10:31.067 --> 00:10:35.139
+The second is semantic, which means that it comes from the sense of the thing.
+
+267
+00:10:35.400 --> 00:10:39.699
+The rider sits facing forward, because a rider who faces backward would be silly.
+
+268
+00:10:39.972 --> 00:10:41.473
+The third is cultural.
+
+269
+00:10:41.734 --> 00:10:43.164
+The red light goes at the back,
+
+270
+00:10:43.174 --> 00:10:46.437
+because in our world a red light at the back means "I'm stopping".
+
+271
+00:10:46.865 --> 00:10:48.711
+Nothing in physics says so.
+
+272
+00:10:48.972 --> 00:10:49.818
+We agreed on it.
+
+273
+00:10:50.165 --> 00:10:52.035
+And the fourth is logical.
+
+274
+00:10:52.296 --> 00:10:53.619
+You've got one piece left.
+
+275
+00:10:53.880 --> 00:10:54.928
+You don't know what it is.
+
+276
+00:10:55.201 --> 00:10:56.726
+But there's only one place left.
+
+277
+00:10:56.963 --> 00:10:57.976
+So that's where it goes.
+
+278
+00:10:58.237 --> 00:11:00.464
+Every one of us has finished a shelf like that.
+
+279
+00:11:00.815 --> 00:11:03.304
+Now think of all the things that waste this chance.
+
+280
+00:11:03.577 --> 00:11:04.257
+A battery.
+
+281
+00:11:04.518 --> 00:11:07.292
+A round battery slides in just as well backwards.
+
+282
+00:11:07.565 --> 00:11:10.376
+So there's a tiny drawing, dark grey on black,
+
+283
+00:11:10.494 --> 00:11:13.281
+in the bottom of a hole, and your glasses are in the other room.
+
+284
+00:11:13.530 --> 00:11:14.840
+A shape could have said it for them.
+
+285
+00:11:15.101 --> 00:11:16.733
+A shape that simply says no.
+
+286
+00:11:17.069 --> 00:11:19.487
+Norman complains about computer plugs as well,
+
+287
+00:11:19.807 --> 00:11:21.582
+which look as if they'd go in either way,
+
+288
+00:11:21.736 --> 00:11:22.737
+and go in only one.
+
+289
+00:11:23.010 --> 00:11:24.702
+You try, you turn it over, you try,
+
+290
+00:11:24.712 --> 00:11:26.951
+you turn it over again, and then it fits.
+
+291
+00:11:27.212 --> 00:11:28.987
+Update: that one has been solved.
+
+292
+00:11:29.236 --> 00:11:34.094
+The USB-C plug came out in 2014, a year after this edition,
+
+293
+00:11:34.236 --> 00:11:35.642
+and it goes in both ways.
+
+294
+00:11:35.926 --> 00:11:38.749
+Sometimes the best constraint is not needing one.
+
+295
+00:11:39.515 --> 00:11:42.683
+Some constraints are so strong that you can't go on without them.
+
+296
+00:11:42.932 --> 00:11:45.719
+He calls them forcing functions, and there are three.
+
+297
+00:11:45.991 --> 00:11:47.361
+The first is an interlock.
+
+298
+00:11:47.646 --> 00:11:49.278
+Things have to happen in the right order.
+
+299
+00:11:49.527 --> 00:11:51.957
+Open the door of a microwave, and it stops.
+
+300
+00:11:52.218 --> 00:11:54.326
+You can't have the door open and the power on.
+
+301
+00:11:54.677 --> 00:11:56.166
+The second is a lock-in.
+
+302
+00:11:56.439 --> 00:11:58.809
+It keeps you in, so that you don't stop too early.
+
+303
+00:11:59.070 --> 00:12:01.559
+You close your document, and the program says:
+
+304
+00:12:01.927 --> 00:12:03.631
+wait, do you want to save this?
+
+305
+00:12:03.891 --> 00:12:07.892
+It's a little annoying, and it has saved more homework than any teacher.
+
+306
+00:12:08.255 --> 00:12:10.006
+And the third is a lockout.
+
+307
+00:12:10.279 --> 00:12:12.030
+It keeps you out of a dangerous place.
+
+308
+00:12:12.291 --> 00:12:15.506
+In many public buildings, there's a gate on the stairs at ground level.
+
+309
+00:12:15.767 --> 00:12:16.161
+Why?
+
+310
+00:12:16.434 --> 00:12:18.685
+Because in a fire people run down,
+
+311
+00:12:18.767 --> 00:12:22.030
+and down, and they'd run straight past the street door,
+
+312
+00:12:22.339 --> 00:12:23.268
+and into the basement.
+
+313
+00:12:23.541 --> 00:12:26.030
+The gate stops them just long enough to think.
+
+314
+00:12:26.381 --> 00:12:27.394
+But there's a price.
+
+315
+00:12:27.655 --> 00:12:30.311
+If you carry boxes up and down those stairs all day,
+
+316
+00:12:30.417 --> 00:12:31.513
+you hate that gate.
+
+317
+00:12:31.786 --> 00:12:32.763
+So you put a chair in it.
+
+318
+00:12:33.024 --> 00:12:34.382
+And now it protects nobody.
+
+319
+00:12:34.643 --> 00:12:36.966
+If a safety device gets in the way of normal work,
+
+320
+00:12:37.060 --> 00:12:38.037
+people will beat it.
+
+321
+00:12:38.298 --> 00:12:39.394
+That's not wickedness.
+
+322
+00:12:39.655 --> 00:12:41.882
+It's a sign that the design isn't finished.
+
+323
+00:12:42.635 --> 00:12:45.148
+There's one more kind of knowledge: conventions.
+
+324
+00:12:45.409 --> 00:12:46.755
+That's simply how we do it here.
+
+325
+00:12:47.004 --> 00:12:50.946
+In some tall buildings, you don't press your floor inside the elevator.
+
+326
+00:12:51.207 --> 00:12:54.315
+You choose it in the lobby, and a screen tells you which car to take.
+
+327
+00:12:54.576 --> 00:12:57.029
+People who are going to the same floor travel together,
+
+328
+00:12:57.254 --> 00:12:58.839
+so everyone arrives sooner.
+
+329
+00:12:59.201 --> 00:13:00.452
+The first time, it's awful.
+
+330
+00:13:00.725 --> 00:13:03.381
+You step in, the doors close, you turn to the buttons,
+
+331
+00:13:03.439 --> 00:13:04.309
+and there aren't any.
+
+332
+00:13:04.570 --> 00:13:07.393
+The design is clever, and everything's working.
+
+333
+00:13:07.665 --> 00:13:09.916
+But your habit has just stepped into empty air.
+
+334
+00:13:10.165 --> 00:13:12.571
+When you change a convention, says Norman,
+
+335
+00:13:12.868 --> 00:13:16.119
+some people will be upset, even if the new way is better.
+
+336
+00:13:16.392 --> 00:13:18.047
+So change it only when it's worth it.
+
+337
+00:13:18.308 --> 00:13:19.738
+And then help people across.
+
+338
+00:13:20.099 --> 00:13:21.029
+And look at taps.
+
+339
+00:13:21.290 --> 00:13:22.803
+All that anybody wants to know is:
+
+340
+00:13:23.064 --> 00:13:24.743
+how hot, and how much?
+
+341
+00:13:25.016 --> 00:13:27.612
+With two taps, one hot and one cold,
+
+342
+00:13:27.742 --> 00:13:29.279
+you can't set either of them directly.
+
+343
+00:13:29.540 --> 00:13:30.957
+You do sums with your hands.
+
+344
+00:13:31.230 --> 00:13:32.672
+With one handle you can have both,
+
+345
+00:13:32.802 --> 00:13:33.814
+but which way is hot?
+
+346
+00:13:34.075 --> 00:13:36.576
+Every bathroom in the world has its own opinion.
+
+347
+00:13:36.905 --> 00:13:38.132
+Last, close your eyes.
+
+348
+00:13:38.405 --> 00:13:39.835
+How much do you know about the room,
+
+349
+00:13:40.274 --> 00:13:41.240
+only by listening?
+
+350
+00:13:41.500 --> 00:13:43.513
+A click tells you that the bolt has gone home.
+
+351
+00:13:43.762 --> 00:13:45.573
+A kettle tells you when it's ready.
+
+352
+00:13:45.810 --> 00:13:48.478
+Sound is a signifier for things that you can't see.
+
+353
+00:13:48.815 --> 00:13:50.959
+We noticed how much we needed it when it was gone.
+
+354
+00:13:51.232 --> 00:13:54.828
+Electric cars, at low speed, make hardly any noise.
+
+355
+00:13:55.101 --> 00:13:58.661
+Lovely, unless you're blind, and you cross the road by listening.
+
+356
+00:13:58.934 --> 00:14:02.780
+So engineers had to do something that no engineer had been asked to do before.
+
+357
+00:14:03.053 --> 00:14:05.161
+They had to give a quiet machine a voice.
+
+358
+00:14:05.525 --> 00:14:08.943
+When Norman wrote the book, the rules were still being argued about.
+
+359
+00:14:09.192 --> 00:14:10.431
+Update: they're here.
+
+360
+00:14:10.692 --> 00:14:14.551
+In the United States, quiet cars have to make a warning sound up to about thirty
+
+361
+00:14:14.561 --> 00:14:19.253
+kilometers an hour, and since March 2021 that goes for all of the new cars the rule
+
+362
+00:14:19.263 --> 00:14:19.919
+covers.
+
+363
+00:14:20.180 --> 00:14:26.038
+In the European Union it's been true for new electric and hybrid cars since July 2021,
+
+364
+00:14:26.382 --> 00:14:28.383
+up to about twenty kilometers an hour.
+
+365
+00:14:28.656 --> 00:14:30.562
+Silence turned out to be a design problem.
+
+366
+00:14:30.899 --> 00:14:31.579
+Quiz time.
+
+367
+00:14:31.852 --> 00:14:32.674
+Pause if you like.
+
+368
+00:14:32.935 --> 00:14:34.948
+Marek keeps leaving his medicine at home.
+
+369
+00:14:35.209 --> 00:14:37.674
+Which reminder has both a signal and a message?
+
+370
+00:14:37.899 --> 00:14:39.674
+A: a rubber band round his wrist.
+
+371
+00:14:39.935 --> 00:14:42.745
+B: a list of his medicines in the kitchen drawer.
+
+372
+00:14:43.018 --> 00:14:47.150
+Or C: the medicine box, standing inside his left shoe.
+
+373
+00:14:47.513 --> 00:14:48.502
+The answer is C.
+
+374
+00:14:48.763 --> 00:14:50.895
+He can't put on the shoe without noticing it,
+
+375
+00:14:51.144 --> 00:14:52.217
+so there's the signal.
+
+376
+00:14:52.478 --> 00:14:54.633
+And the box itself is the message.
+
+377
+00:14:54.894 --> 00:14:56.919
+The rubber band says only "something".
+
+378
+00:14:57.251 --> 00:15:00.157
+The list says what, but only if he opens the drawer.
+
+379
+00:15:00.587 --> 00:15:01.945
+Five lines for this episode.
+
+380
+00:15:02.206 --> 00:15:04.397
+You know a coin only as well as you need to.
+
+381
+00:15:04.694 --> 00:15:07.457
+Put knowledge in the world, where you'll trip over it.
+
+382
+00:15:07.718 --> 00:15:09.611
+Let the layout do the remembering.
+
+383
+00:15:09.872 --> 00:15:12.480
+The best instruction is a shape that says no.
+
+384
+00:15:12.741 --> 00:15:15.885
+And "intuitive" usually means "I'm used to it".
+
+385
+00:15:16.229 --> 00:15:17.016
+Your practice.
+
+386
+00:15:17.289 --> 00:15:20.825
+Go to your stove, or to the light switches in your biggest room.
+
+387
+00:15:21.063 --> 00:15:22.016
+Cover the labels.
+
+388
+00:15:22.277 --> 00:15:23.730
+Can you still tell which is which?
+
+389
+00:15:23.979 --> 00:15:25.480
+If not, draw a better one.
+
+390
+00:15:25.741 --> 00:15:29.480
+It takes about two minutes, and you'll be doing exactly what designers do.
+
+391
+00:15:29.831 --> 00:15:33.201
+Next time: a man throws his shirt at the laundry basket,
+
+392
+00:15:33.272 --> 00:15:34.237
+and hits the toilet.
+
+393
+00:15:34.510 --> 00:15:35.261
+In another room.
+
+394
+00:15:35.510 --> 00:15:38.511
+An airplane runs out of fuel in the middle of the sky.
+
+395
+00:15:38.772 --> 00:15:40.951
+And two words that Norman would like to throw away:
+
+396
+00:15:41.355 --> 00:15:42.213
+human error.
+
+397
+00:15:42.474 --> 00:15:43.094
+See you there.
+

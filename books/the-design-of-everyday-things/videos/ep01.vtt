@@ -1,0 +1,1766 @@
+WEBVTT
+
+1
+00:00:00.311 --> 00:00:01.955
+A man walks up to a post office,
+
+2
+00:00:02.050 --> 00:00:02.896
+somewhere in Europe.
+
+3
+00:00:03.133 --> 00:00:05.431
+In front of him are six glass doors in a row,
+
+4
+00:00:05.585 --> 00:00:08.931
+and behind them, a second row, exactly the same.
+
+5
+00:00:09.192 --> 00:00:10.110
+He pushes a door.
+
+6
+00:00:10.359 --> 00:00:12.610
+It swings open, and he steps inside.
+
+7
+00:00:12.953 --> 00:00:14.740
+Then something catches his eye.
+
+8
+00:00:14.989 --> 00:00:17.514
+He turns for a moment, and without noticing it,
+
+9
+00:00:17.787 --> 00:00:19.395
+he moves a little to one side.
+
+10
+00:00:19.668 --> 00:00:21.800
+Now he pushes a door in the second row.
+
+11
+00:00:22.049 --> 00:00:22.526
+Nothing.
+
+12
+00:00:22.787 --> 00:00:23.954
+He tries the one next to it.
+
+13
+00:00:24.227 --> 00:00:24.692
+Nothing.
+
+14
+00:00:24.953 --> 00:00:26.299
+So he decides to go back out.
+
+15
+00:00:26.572 --> 00:00:27.311
+He pushes.
+
+16
+00:00:27.584 --> 00:00:28.050
+Nothing.
+
+17
+00:00:28.322 --> 00:00:29.954
+He is standing in a glass box,
+
+18
+00:00:29.977 --> 00:00:32.692
+there is no lock anywhere, and he can't get out.
+
+19
+00:00:33.023 --> 00:00:33.727
+What went wrong?
+
+20
+00:00:33.988 --> 00:00:35.179
+The doors were beautiful.
+
+21
+00:00:35.428 --> 00:00:39.334
+No pillars, no handles, and no hinges that you could see.
+
+22
+00:00:39.595 --> 00:00:42.989
+A door only opens if you push the side without the hinge.
+
+23
+00:00:43.261 --> 00:00:46.822
+He was pushing the wrong side, and nothing on that door told him so.
+
+24
+00:00:47.083 --> 00:00:48.905
+In the end some other people came through,
+
+25
+00:00:49.035 --> 00:00:50.322
+and he saw how they did it.
+
+26
+00:00:50.681 --> 00:00:52.480
+The man was a friend of Don Norman,
+
+27
+00:00:52.776 --> 00:00:55.361
+and Norman put him on the first pages of this book.
+
+28
+00:00:55.622 --> 00:00:57.289
+The Design of Everyday Things.
+
+29
+00:00:57.550 --> 00:01:01.099
+It came out in 1988, under a slightly different name,
+
+30
+00:01:01.396 --> 00:01:03.492
+and it was rewritten in 2013.
+
+31
+00:01:03.765 --> 00:01:05.182
+That's the edition we're using.
+
+32
+00:01:05.507 --> 00:01:06.996
+Look at the coffeepot on the front.
+
+33
+00:01:07.257 --> 00:01:09.473
+The handle and the spout are on the same side.
+
+34
+00:01:09.745 --> 00:01:10.842
+Now imagine pouring.
+
+35
+00:01:11.103 --> 00:01:12.580
+You worked it out in about a second,
+
+36
+00:01:12.626 --> 00:01:13.127
+didn't you?
+
+37
+00:01:13.388 --> 00:01:14.592
+Nobody had to explain.
+
+38
+00:01:14.853 --> 00:01:17.794
+Hold on to that feeling, because the whole book is built on it.
+
+39
+00:01:18.055 --> 00:01:19.973
+An object talks to your hands.
+
+40
+00:01:20.245 --> 00:01:22.377
+The question is whether it tells the truth.
+
+41
+00:01:22.733 --> 00:01:24.568
+This series has four episodes.
+
+42
+00:01:24.840 --> 00:01:28.770
+Today: doors, clues, and what goes on in your head when you use a thing.
+
+43
+00:01:29.031 --> 00:01:32.520
+Next, memory, and why the best instruction is a shape.
+
+44
+00:01:32.828 --> 00:01:34.210
+Third, human error.
+
+45
+00:01:34.459 --> 00:01:37.068
+And last, how good design is really made,
+
+46
+00:01:37.198 --> 00:01:38.675
+and why it so often isn't.
+
+47
+00:01:39.035 --> 00:01:40.429
+One promise before we begin.
+
+48
+00:01:40.690 --> 00:01:44.441
+The book is from 2013, and some things have changed.
+
+49
+00:01:44.714 --> 00:01:47.465
+When we add something newer, or correct a detail,
+
+50
+00:01:47.761 --> 00:01:49.060
+you'll hear the word "update".
+
+51
+00:01:49.309 --> 00:01:53.048
+Everything else is Norman's view, told in our own words.
+
+52
+00:01:53.801 --> 00:01:54.636
+You know this door.
+
+53
+00:01:54.908 --> 00:01:56.767
+It has a handle that begs to be pulled,
+
+54
+00:01:57.123 --> 00:01:59.505
+and above it there's a little sign that says "push".
+
+55
+00:01:59.778 --> 00:02:00.564
+You pull anyway.
+
+56
+00:02:00.837 --> 00:02:01.898
+Everybody pulls.
+
+57
+00:02:02.170 --> 00:02:04.005
+Then you look around to see who was watching.
+
+58
+00:02:04.343 --> 00:02:05.380
+People have a name for it.
+
+59
+00:02:05.653 --> 00:02:06.761
+They call it a Norman door.
+
+60
+00:02:07.010 --> 00:02:07.594
+Poor man.
+
+61
+00:02:07.843 --> 00:02:10.094
+He writes a book about confusing doors,
+
+62
+00:02:10.320 --> 00:02:12.654
+and they name the confusing ones after him.
+
+63
+00:02:13.013 --> 00:02:14.014
+Think about that sign.
+
+64
+00:02:14.287 --> 00:02:16.657
+A door is about the simplest machine there is.
+
+65
+00:02:16.918 --> 00:02:18.217
+You can do two things with it:
+
+66
+00:02:18.525 --> 00:02:19.788
+open it, or close it.
+
+67
+00:02:20.049 --> 00:02:22.193
+If a thing that simple needs an instruction,
+
+68
+00:02:22.358 --> 00:02:25.062
+even one word long, then something has gone wrong.
+
+69
+00:02:25.335 --> 00:02:26.740
+And it hasn't gone wrong with you.
+
+70
+00:02:27.083 --> 00:02:30.334
+Norman says that good design has two important qualities.
+
+71
+00:02:30.595 --> 00:02:32.656
+The first is discoverability.
+
+72
+00:02:32.905 --> 00:02:34.418
+Can you find out what's possible here,
+
+73
+00:02:34.667 --> 00:02:36.096
+and where, and how?
+
+74
+00:02:36.345 --> 00:02:37.977
+The second is understanding.
+
+75
+00:02:38.250 --> 00:02:39.096
+What does it all mean?
+
+76
+00:02:39.369 --> 00:02:40.465
+What are these buttons for?
+
+77
+00:02:40.738 --> 00:02:42.203
+The glass doors had neither.
+
+78
+00:02:42.545 --> 00:02:43.975
+So where should a designer start?
+
+79
+00:02:44.248 --> 00:02:44.951
+With people.
+
+80
+00:02:45.212 --> 00:02:47.760
+That sounds obvious, and it's surprisingly rare.
+
+81
+00:02:48.009 --> 00:02:50.272
+Norman was trained as an engineer first,
+
+82
+00:02:50.545 --> 00:02:52.760
+and only later as a psychologist.
+
+83
+00:02:53.021 --> 00:02:55.951
+And he noticed that engineers tend to be logical,
+
+84
+00:02:56.236 --> 00:02:59.034
+and to expect everybody else to be logical too.
+
+85
+00:02:59.283 --> 00:03:01.510
+They say, "but it's written in the manual."
+
+86
+00:03:01.795 --> 00:03:05.379
+His answer is: you're designing for people the way you wish they were.
+
+87
+00:03:05.640 --> 00:03:07.320
+Design for them the way they are.
+
+88
+00:03:07.679 --> 00:03:10.204
+This isn't only about embarrassment at a shop door.
+
+89
+00:03:10.465 --> 00:03:15.037
+In March 1979 there was an accident at a nuclear power station in Pennsylvania,
+
+90
+00:03:15.143 --> 00:03:16.382
+at Three Mile Island.
+
+91
+00:03:16.655 --> 00:03:19.609
+Norman was one of the people asked to look at the control room,
+
+92
+00:03:19.727 --> 00:03:23.442
+to find out why the operators had made such terrible mistakes.
+
+93
+00:03:23.703 --> 00:03:27.478
+What he and his colleagues found was that the operators were intelligent people,
+
+94
+00:03:27.762 --> 00:03:31.372
+and that the room was so badly designed that it could have been made to cause
+
+95
+00:03:31.382 --> 00:03:32.037
+errors.
+
+96
+00:03:32.322 --> 00:03:35.335
+The same questions apply to a door and to a reactor.
+
+97
+00:03:36.101 --> 00:03:39.031
+Now we need a few words, and the first one is famous.
+
+98
+00:03:39.304 --> 00:03:40.066
+Affordance.
+
+99
+00:03:40.339 --> 00:03:42.436
+It comes from a psychologist called J.
+
+100
+00:03:42.446 --> 00:03:42.828
+J.
+
+101
+00:03:42.982 --> 00:03:43.543
+Gibson.
+
+102
+00:03:43.792 --> 00:03:46.638
+An affordance is what a person can do with a thing.
+
+103
+00:03:46.899 --> 00:03:48.078
+A chair can be sat on.
+
+104
+00:03:48.339 --> 00:03:50.185
+A small stone can be thrown.
+
+105
+00:03:50.543 --> 00:03:52.818
+But notice: it isn't in the chair alone.
+
+106
+00:03:53.091 --> 00:03:55.437
+A heavy chair can be lifted by a strong man,
+
+107
+00:03:55.579 --> 00:03:57.104
+and not by a small child.
+
+108
+00:03:57.376 --> 00:03:59.032
+Same chair, different affordance.
+
+109
+00:03:59.305 --> 00:04:02.270
+It's a relationship between the thing and the person.
+
+110
+00:04:02.609 --> 00:04:05.813
+The second word is less famous, and more useful.
+
+111
+00:04:06.074 --> 00:04:06.836
+Signifier.
+
+112
+00:04:07.097 --> 00:04:10.015
+A signifier is any clue that shows you where to act,
+
+113
+00:04:10.300 --> 00:04:10.884
+and how.
+
+114
+00:04:11.157 --> 00:04:12.717
+The metal plate on a door says:
+
+115
+00:04:12.954 --> 00:04:14.479
+push, and push here.
+
+116
+00:04:14.740 --> 00:04:17.265
+Norman puts it in two short sentences.
+
+117
+00:04:17.574 --> 00:04:20.420
+"Affordances determine what actions are possible.
+
+118
+00:04:20.693 --> 00:04:24.277
+Signifiers communicate where the action should take place."
+
+119
+00:04:24.647 --> 00:04:26.791
+Go back to our man in the glass box.
+
+120
+00:04:27.064 --> 00:04:28.279
+The door could be pushed.
+
+121
+00:04:28.552 --> 00:04:30.446
+The affordance was there the whole time.
+
+122
+00:04:30.707 --> 00:04:32.660
+What was missing was the signifier.
+
+123
+00:04:32.933 --> 00:04:34.910
+That's why designers care more about the clue.
+
+124
+00:04:35.183 --> 00:04:38.446
+It's no use being able to do something if nobody can tell.
+
+125
+00:04:38.789 --> 00:04:41.362
+Signifiers don't have to be made on purpose.
+
+126
+00:04:41.623 --> 00:04:43.457
+When you see a path across the grass,
+
+127
+00:04:43.527 --> 00:04:45.909
+that's a signifier: people walk here.
+
+128
+00:04:46.170 --> 00:04:48.945
+A bookmark sticking out of a book tells you how much is left.
+
+129
+00:04:49.206 --> 00:04:50.564
+And a signifier can lie.
+
+130
+00:04:50.825 --> 00:04:53.993
+Our pull handle on a push door is an excellent signifier.
+
+131
+00:04:54.254 --> 00:04:56.314
+It's clear, it's strong, and it's wrong.
+
+132
+00:04:56.651 --> 00:04:58.259
+My favorite one is a sink.
+
+133
+00:04:58.532 --> 00:05:00.271
+Norman was in a hotel in London,
+
+134
+00:05:00.568 --> 00:05:05.069
+and he had washed his face, and he couldn't find the way to let the dirty water out.
+
+135
+00:05:05.330 --> 00:05:07.890
+No lever, no plug, no chain.
+
+136
+00:05:08.163 --> 00:05:09.140
+At last he found it.
+
+137
+00:05:09.413 --> 00:05:10.914
+You had to push the stopper down,
+
+138
+00:05:10.973 --> 00:05:11.759
+with your hand.
+
+139
+00:05:12.008 --> 00:05:14.235
+So you put your clean hand back into the dirty water.
+
+140
+00:05:14.508 --> 00:05:15.438
+Very elegant.
+
+141
+00:05:15.699 --> 00:05:17.771
+And next time you wash your hands you can think of him.
+
+142
+00:05:18.581 --> 00:05:19.153
+Third word.
+
+143
+00:05:19.414 --> 00:05:19.903
+Mapping.
+
+144
+00:05:20.176 --> 00:05:23.213
+That's the relationship between a control and what it does.
+
+145
+00:05:23.486 --> 00:05:25.118
+Turn a steering wheel to the right,
+
+146
+00:05:25.390 --> 00:05:26.713
+and the car goes to the right.
+
+147
+00:05:26.974 --> 00:05:27.975
+You never think about it.
+
+148
+00:05:28.248 --> 00:05:29.820
+That's what a good mapping feels like.
+
+149
+00:05:30.069 --> 00:05:31.177
+It feels like nothing.
+
+150
+00:05:31.523 --> 00:05:34.477
+Some cars have a seat control in the shape of a little seat.
+
+151
+00:05:34.726 --> 00:05:36.191
+Lift the front of the little seat,
+
+152
+00:05:36.488 --> 00:05:38.084
+and the front of your seat goes up.
+
+153
+00:05:38.345 --> 00:05:40.203
+No label, no manual.
+
+154
+00:05:40.464 --> 00:05:42.465
+We'll come back to mappings in the next episode,
+
+155
+00:05:42.559 --> 00:05:44.655
+because there's a stove waiting for us.
+
+156
+00:05:45.053 --> 00:05:45.697
+Fourth word.
+
+157
+00:05:46.029 --> 00:05:46.637
+Feedback.
+
+158
+00:05:46.886 --> 00:05:48.601
+You did something; what happened?
+
+159
+00:05:48.874 --> 00:05:50.387
+You press the button for the elevator,
+
+160
+00:05:50.636 --> 00:05:51.613
+and a light comes on.
+
+161
+00:05:51.886 --> 00:05:52.220
+Good.
+
+162
+00:05:52.481 --> 00:05:53.054
+It heard you.
+
+163
+00:05:53.315 --> 00:05:54.899
+If there's no light, what do you do?
+
+164
+00:05:55.148 --> 00:05:55.958
+You press it again.
+
+165
+00:05:56.219 --> 00:05:59.554
+And again, harder, as if that would bring it down faster.
+
+166
+00:05:59.951 --> 00:06:01.309
+Feedback has to be fast.
+
+167
+00:06:01.582 --> 00:06:03.607
+A tenth of a second, says Norman.
+
+168
+00:06:03.868 --> 00:06:07.404
+If it takes longer than that, it already begins to disturb us.
+
+169
+00:06:07.665 --> 00:06:09.249
+It has to tell you something useful.
+
+170
+00:06:09.510 --> 00:06:11.380
+And there mustn't be too much of it.
+
+171
+00:06:11.618 --> 00:06:16.166
+A machine that beeps for everything is like a person who never stops talking.
+
+172
+00:06:16.439 --> 00:06:20.726
+After a while you don't listen, and then one day it says something important.
+
+173
+00:06:21.077 --> 00:06:22.912
+Put it together with a pair of scissors.
+
+174
+00:06:23.172 --> 00:06:25.471
+You see two holes, so something goes in:
+
+175
+00:06:25.768 --> 00:06:26.578
+fingers.
+
+176
+00:06:26.851 --> 00:06:29.554
+One hole is bigger, so more fingers go there.
+
+177
+00:06:29.815 --> 00:06:32.031
+You move the handles, and the blades move.
+
+178
+00:06:32.280 --> 00:06:34.364
+Even if you'd never seen scissors before,
+
+179
+00:06:34.732 --> 00:06:35.733
+you'd have it in a minute.
+
+180
+00:06:36.059 --> 00:06:38.548
+Now an old digital watch with five buttons.
+
+181
+00:06:38.809 --> 00:06:39.977
+Which one sets the time?
+
+182
+00:06:40.250 --> 00:06:41.096
+You can't see it.
+
+183
+00:06:41.357 --> 00:06:44.453
+You push one, and something changes, and you don't know what,
+
+184
+00:06:44.702 --> 00:06:46.703
+and now it's in a mode you can't get out of.
+
+185
+00:06:46.976 --> 00:06:48.084
+Both of these are tools.
+
+186
+00:06:48.357 --> 00:06:49.453
+Only one of them talks to you.
+
+187
+00:06:50.225 --> 00:06:53.357
+Norman once owned a refrigerator that looked perfectly simple.
+
+188
+00:06:53.618 --> 00:06:57.119
+Two compartments: a freezer, and a place for fresh food.
+
+189
+00:06:57.380 --> 00:06:58.750
+And two controls.
+
+190
+00:06:59.023 --> 00:07:01.726
+One was marked for the freezer, one for the fresh food.
+
+191
+00:07:01.987 --> 00:07:02.917
+What could be easier?
+
+192
+00:07:03.263 --> 00:07:05.621
+Imagine that your fresh food is too warm,
+
+193
+00:07:05.918 --> 00:07:07.526
+and the freezer is just right.
+
+194
+00:07:07.799 --> 00:07:10.776
+So you turn the control for the fresh food to make it colder.
+
+195
+00:07:11.037 --> 00:07:13.169
+You have to wait a whole day to see the result.
+
+196
+00:07:13.442 --> 00:07:15.550
+And the next day the fresh food is better,
+
+197
+00:07:15.787 --> 00:07:17.562
+but the freezer has changed too.
+
+198
+00:07:17.823 --> 00:07:20.360
+So you turn that one back, and wait another day.
+
+199
+00:07:20.620 --> 00:07:22.776
+And now the fresh food is wrong again.
+
+200
+00:07:23.129 --> 00:07:24.475
+Here's what was really inside.
+
+201
+00:07:24.748 --> 00:07:26.642
+There weren't two cooling systems.
+
+202
+00:07:26.915 --> 00:07:27.630
+There was one.
+
+203
+00:07:27.891 --> 00:07:32.703
+One control set the cooling, and the other decided how the cold air was shared
+
+204
+00:07:32.713 --> 00:07:33.916
+between the two parts.
+
+205
+00:07:34.189 --> 00:07:35.963
+Each control changed both.
+
+206
+00:07:36.224 --> 00:07:39.571
+The labels told a simple story, and the story wasn't true.
+
+207
+00:07:39.899 --> 00:07:41.662
+That story in your head has a name:
+
+208
+00:07:41.995 --> 00:07:43.186
+a conceptual model.
+
+209
+00:07:43.447 --> 00:07:46.388
+It's an explanation, usually a very simple one,
+
+210
+00:07:46.685 --> 00:07:47.900
+of how something works.
+
+211
+00:07:48.161 --> 00:07:50.067
+It doesn't have to be exactly true.
+
+212
+00:07:50.316 --> 00:07:52.329
+It has to be good enough to tell you what to do.
+
+213
+00:07:52.590 --> 00:07:54.758
+When it's wrong, you do sensible things,
+
+214
+00:07:54.768 --> 00:07:55.686
+and they don't work.
+
+215
+00:07:56.009 --> 00:07:56.927
+And where do you get it from?
+
+216
+00:07:57.188 --> 00:07:58.606
+You can't telephone the designer.
+
+217
+00:07:58.878 --> 00:08:01.535
+You've only got the thing itself: how it looks,
+
+218
+00:08:01.545 --> 00:08:04.308
+what the labels say, what happens when you touch it.
+
+219
+00:08:04.557 --> 00:08:06.582
+Norman calls that the system image.
+
+220
+00:08:06.843 --> 00:08:09.165
+The designer talks to you through the object,
+
+221
+00:08:09.390 --> 00:08:10.915
+and only through the object.
+
+222
+00:08:11.188 --> 00:08:12.879
+So the object had better be clear.
+
+223
+00:08:13.223 --> 00:08:15.081
+Another example, from many homes.
+
+224
+00:08:15.342 --> 00:08:19.237
+You come in, it's cold, and you turn the heating up to thirty so that the room warms
+
+225
+00:08:19.247 --> 00:08:20.058
+up faster.
+
+226
+00:08:20.307 --> 00:08:21.272
+Lots of people do it.
+
+227
+00:08:21.521 --> 00:08:23.224
+The model in their head is a tap:
+
+228
+00:08:23.664 --> 00:08:25.558
+open it more and more comes out.
+
+229
+00:08:25.842 --> 00:08:28.224
+But a simple heater is either on or off.
+
+230
+00:08:28.497 --> 00:08:30.320
+It works just as hard at twenty-one.
+
+231
+00:08:30.592 --> 00:08:32.748
+All you'll get is a room that's much too hot,
+
+232
+00:08:32.771 --> 00:08:33.272
+later.
+
+233
+00:08:33.617 --> 00:08:34.130
+Update.
+
+234
+00:08:34.391 --> 00:08:36.844
+That's true of the simple on-and-off kind.
+
+235
+00:08:37.105 --> 00:08:39.499
+Some modern systems can change their speed,
+
+236
+00:08:39.808 --> 00:08:42.118
+and they do work harder when the difference is big.
+
+237
+00:08:42.379 --> 00:08:43.904
+So the lesson isn't "you're wrong".
+
+238
+00:08:44.308 --> 00:08:47.321
+The lesson is that nothing on the wall tells you which kind you've got.
+
+239
+00:08:48.095 --> 00:08:51.787
+A visitor in Norman's office wanted some papers from a filing cabinet,
+
+240
+00:08:52.060 --> 00:08:53.227
+and the drawer wouldn't open.
+
+241
+00:08:53.488 --> 00:08:54.572
+Norman came over.
+
+242
+00:08:54.833 --> 00:08:56.715
+He twisted the front, he pushed hard,
+
+243
+00:08:57.036 --> 00:08:58.263
+and he hit it with his hand,
+
+244
+00:08:58.548 --> 00:08:59.751
+and the drawer slid out.
+
+245
+00:09:00.072 --> 00:09:02.537
+"Oh," said the visitor, "I'm sorry.
+
+246
+00:09:02.798 --> 00:09:04.680
+I'm so bad at mechanical things."
+
+247
+00:09:05.057 --> 00:09:06.903
+Bad at mechanical things!
+
+248
+00:09:07.164 --> 00:09:08.237
+The drawer was stuck.
+
+249
+00:09:08.522 --> 00:09:09.308
+But that's what we do.
+
+250
+00:09:09.581 --> 00:09:10.844
+We'll come back to that in a minute,
+
+251
+00:09:10.950 --> 00:09:13.487
+because it may be the most important thing in this episode.
+
+252
+00:09:13.895 --> 00:09:15.086
+First, look at what was missing.
+
+253
+00:09:15.347 --> 00:09:18.360
+Imagine that you're standing on one side of a deep valley,
+
+254
+00:09:18.669 --> 00:09:20.336
+and the machine is on the other.
+
+255
+00:09:20.597 --> 00:09:22.217
+There are really two valleys.
+
+256
+00:09:22.490 --> 00:09:24.574
+The first one is: how do I do it?
+
+257
+00:09:24.835 --> 00:09:27.336
+Norman calls it the Gulf of Execution.
+
+258
+00:09:27.585 --> 00:09:29.193
+The second is: what happened?
+
+259
+00:09:29.431 --> 00:09:31.170
+The Gulf of Evaluation.
+
+260
+00:09:31.517 --> 00:09:33.828
+The first gulf needs a bridge of clues:
+
+261
+00:09:34.101 --> 00:09:37.792
+signifiers, good mappings, constraints, and a clear model.
+
+262
+00:09:38.065 --> 00:09:41.102
+The second needs feedback, and again, a clear model.
+
+263
+00:09:41.374 --> 00:09:43.578
+The cabinet had a bad first gulf.
+
+264
+00:09:43.851 --> 00:09:45.173
+It looked as if you should pull,
+
+265
+00:09:45.482 --> 00:09:46.697
+and pulling did nothing.
+
+266
+00:09:47.051 --> 00:09:50.350
+Norman walks across both gulfs in seven stages.
+
+267
+00:09:50.623 --> 00:09:52.255
+You're reading, and it's getting dark.
+
+268
+00:09:52.516 --> 00:09:53.576
+One: the goal.
+
+269
+00:09:53.825 --> 00:09:54.564
+I want more light.
+
+270
+00:09:54.837 --> 00:09:55.517
+Two: plan.
+
+271
+00:09:55.777 --> 00:09:57.957
+I could open the curtain, or use the lamp.
+
+272
+00:09:58.230 --> 00:09:58.766
+The lamp.
+
+273
+00:09:59.063 --> 00:10:00.445
+Three: specify.
+
+274
+00:10:00.694 --> 00:10:02.778
+Reach to the left, find the switch.
+
+275
+00:10:03.087 --> 00:10:03.981
+Four: perform.
+
+276
+00:10:04.242 --> 00:10:04.671
+Click.
+
+277
+00:10:05.009 --> 00:10:05.784
+And now back.
+
+278
+00:10:06.104 --> 00:10:07.046
+Five: perceive.
+
+279
+00:10:07.307 --> 00:10:08.332
+Something changed.
+
+280
+00:10:08.604 --> 00:10:09.974
+Six: interpret.
+
+281
+00:10:10.247 --> 00:10:11.153
+The lamp is on.
+
+282
+00:10:11.426 --> 00:10:12.641
+Seven: compare.
+
+283
+00:10:12.914 --> 00:10:13.724
+Is that what I wanted?
+
+284
+00:10:13.985 --> 00:10:15.141
+Yes, I can read again.
+
+285
+00:10:15.390 --> 00:10:18.951
+Seven stages, two seconds, and you didn't notice one of them.
+
+286
+00:10:19.200 --> 00:10:22.427
+Until you're in a hotel room, and the switch isn't there.
+
+287
+00:10:22.751 --> 00:10:25.621
+It's a sketch, and Norman says so himself.
+
+288
+00:10:25.894 --> 00:10:27.693
+We don't always go through all seven,
+
+289
+00:10:27.954 --> 00:10:29.467
+and we don't always begin with a goal.
+
+290
+00:10:29.728 --> 00:10:33.812
+Sometimes you walk past a shop, and only then remember that you need milk.
+
+291
+00:10:34.085 --> 00:10:34.871
+But it's a good tool.
+
+292
+00:10:35.132 --> 00:10:37.133
+When something is hard to use, ask:
+
+293
+00:10:37.525 --> 00:10:39.764
+am I stuck before the action, or after it?
+
+294
+00:10:40.025 --> 00:10:42.086
+Before: it needs a better clue.
+
+295
+00:10:42.359 --> 00:10:44.479
+After: it needs better feedback.
+
+296
+00:10:45.221 --> 00:10:47.079
+People aren't only thinking machines.
+
+297
+00:10:47.340 --> 00:10:49.520
+They like things, and hate things.
+
+298
+00:10:49.805 --> 00:10:53.151
+So Norman describes three levels at which we meet an object.
+
+299
+00:10:53.412 --> 00:10:54.937
+The first he calls visceral.
+
+300
+00:10:55.198 --> 00:10:55.734
+It's quick.
+
+301
+00:10:55.995 --> 00:10:58.151
+It's how a thing looks, and sounds,
+
+302
+00:10:58.174 --> 00:11:00.865
+and feels, before you've had a single thought about it.
+
+303
+00:11:01.223 --> 00:11:03.165
+The second level is behavioral.
+
+304
+00:11:03.438 --> 00:11:04.677
+That's skill, and habit.
+
+305
+00:11:04.938 --> 00:11:06.248
+You decide to pick up a cup,
+
+306
+00:11:06.378 --> 00:11:08.046
+and your hand does the rest.
+
+307
+00:11:08.307 --> 00:11:10.891
+At this level we live on expectations.
+
+308
+00:11:11.164 --> 00:11:12.534
+When the thing does what you expected,
+
+309
+00:11:12.664 --> 00:11:13.593
+it feels good.
+
+310
+00:11:13.854 --> 00:11:17.569
+When it doesn't, you're annoyed, and often you can't even say why.
+
+311
+00:11:17.909 --> 00:11:19.601
+The third is reflective.
+
+312
+00:11:19.874 --> 00:11:22.541
+That's conscious thought, and it comes afterwards.
+
+313
+00:11:22.802 --> 00:11:23.422
+Was it worth it?
+
+314
+00:11:23.695 --> 00:11:24.851
+Would I tell a friend to buy one?
+
+315
+00:11:25.112 --> 00:11:26.255
+And memory lives here.
+
+316
+00:11:26.504 --> 00:11:30.291
+A journey with some terrible moments can be a wonderful story later.
+
+317
+00:11:30.552 --> 00:11:34.756
+So a product you're proud of may be forgiven for a small problem that you had with
+
+318
+00:11:34.766 --> 00:11:35.041
+it.
+
+319
+00:11:35.399 --> 00:11:36.233
+Two updates.
+
+320
+00:11:36.518 --> 00:11:39.436
+The book sometimes calls the fast level the lizard brain.
+
+321
+00:11:39.697 --> 00:11:44.341
+Scientists don't think of the brain as having an old lizard inside it any more,
+
+322
+00:11:44.566 --> 00:11:45.876
+so we'll leave the lizard out.
+
+323
+00:11:46.137 --> 00:11:48.602
+And does beauty really make things work better?
+
+324
+00:11:48.852 --> 00:11:50.233
+A little, on average.
+
+325
+00:11:50.482 --> 00:11:55.674
+A review of thirty-one studies, from 2026, found a modest benefit.
+
+326
+00:11:55.947 --> 00:11:57.912
+So make it beautiful, by all means.
+
+327
+00:11:58.173 --> 00:12:01.424
+But a beautiful door that won't open is still a bad door.
+
+328
+00:12:02.177 --> 00:12:05.940
+Now, back to that visitor who said sorry to a filing cabinet.
+
+329
+00:12:06.201 --> 00:12:08.857
+Norman was once asked to try out a computer program.
+
+330
+00:12:09.130 --> 00:12:10.976
+The keyboard had a key called Return,
+
+331
+00:12:11.320 --> 00:12:13.857
+and right beside it, a key called Enter.
+
+332
+00:12:14.118 --> 00:12:15.297
+They did different things.
+
+333
+00:12:15.558 --> 00:12:18.881
+If you hit the wrong one, the last few minutes of your work were lost,
+
+334
+00:12:18.951 --> 00:12:19.500
+for good.
+
+335
+00:12:19.835 --> 00:12:21.039
+He told the designer about it.
+
+336
+00:12:21.288 --> 00:12:22.539
+The designer was surprised.
+
+337
+00:12:22.871 --> 00:12:24.098
+"Why did you make that mistake?
+
+338
+00:12:24.371 --> 00:12:25.527
+Didn't you read the manual?"
+
+339
+00:12:26.061 --> 00:12:28.372
+And he explained that nobody else had this problem.
+
+340
+00:12:28.633 --> 00:12:30.455
+They'd been using the system for months,
+
+341
+00:12:30.550 --> 00:12:31.800
+and no one had complained.
+
+342
+00:12:32.141 --> 00:12:35.559
+So Norman and the designer went to the people who used it every day,
+
+343
+00:12:35.856 --> 00:12:36.607
+and asked.
+
+344
+00:12:36.879 --> 00:12:38.845
+Do you ever press Return when you should press Enter?
+
+345
+00:12:39.189 --> 00:12:40.166
+"Oh, yes," they said.
+
+346
+00:12:40.487 --> 00:12:41.333
+"We do that a lot."
+
+347
+00:12:41.606 --> 00:12:42.583
+And do you lose your work?
+
+348
+00:12:42.856 --> 00:12:44.095
+Yes, that happens too.
+
+349
+00:12:44.379 --> 00:12:45.726
+Then why didn't you say anything?
+
+350
+00:12:45.998 --> 00:12:48.345
+They'd been asked to report all problems.
+
+351
+00:12:48.618 --> 00:12:50.428
+But they didn't think it was a problem with the system.
+
+352
+00:12:50.701 --> 00:12:51.999
+They thought it was a problem with them.
+
+353
+00:12:52.343 --> 00:12:53.142
+That's the trap.
+
+354
+00:12:53.391 --> 00:12:55.499
+Everyone fails in the same place.
+
+355
+00:12:55.760 --> 00:12:57.785
+Each of them thinks they're the only one.
+
+356
+00:12:58.046 --> 00:12:59.344
+Everyone keeps quiet.
+
+357
+00:12:59.617 --> 00:13:02.773
+And the designer sits upstairs and thinks that everything's fine.
+
+358
+00:13:03.034 --> 00:13:05.618
+Norman calls it a conspiracy of silence.
+
+359
+00:13:05.945 --> 00:13:06.887
+It can go deeper.
+
+360
+00:13:07.148 --> 00:13:09.208
+If you fail at something again and again,
+
+361
+00:13:09.529 --> 00:13:11.399
+you may decide that you can't do it at all.
+
+362
+00:13:11.660 --> 00:13:14.434
+Norman uses the term "learned helplessness",
+
+363
+00:13:14.564 --> 00:13:18.912
+and he wonders how many people who say "I can't do maths" or "I'm no good with
+
+364
+00:13:18.922 --> 00:13:21.268
+computers" learned it from a few bad books,
+
+365
+00:13:21.338 --> 00:13:22.625
+and a few bad machines.
+
+366
+00:13:22.898 --> 00:13:27.553
+Update: the two psychologists behind that idea looked at it again in 2016,
+
+367
+00:13:27.695 --> 00:13:28.530
+and turned it round.
+
+368
+00:13:28.791 --> 00:13:32.315
+They now think giving up is the starting point under long stress,
+
+369
+00:13:32.576 --> 00:13:34.839
+and that what we learn is that we have control.
+
+370
+00:13:35.112 --> 00:13:36.208
+Which is rather hopeful.
+
+371
+00:13:36.527 --> 00:13:37.838
+So, is it always the design?
+
+372
+00:13:38.111 --> 00:13:38.516
+No.
+
+373
+00:13:38.789 --> 00:13:40.004
+Norman doesn't say that.
+
+374
+00:13:40.277 --> 00:13:41.814
+Sometimes people are careless.
+
+375
+00:13:42.099 --> 00:13:43.362
+Sometimes they've been drinking.
+
+376
+00:13:43.634 --> 00:13:44.873
+But don't assume it's your fault.
+
+377
+00:13:45.146 --> 00:13:47.350
+If you had trouble with it, somebody else did too.
+
+378
+00:13:47.599 --> 00:13:48.874
+Look at the thing first.
+
+379
+00:13:49.146 --> 00:13:51.302
+And if you can, tell the people who made it.
+
+380
+00:13:51.575 --> 00:13:52.897
+Kindly, and exactly.
+
+381
+00:13:53.146 --> 00:13:54.969
+It's the only way they'll ever know.
+
+382
+00:13:55.733 --> 00:13:56.972
+Let's collect what we have.
+
+383
+00:13:57.233 --> 00:13:59.972
+Norman ends this part with seven principles.
+
+384
+00:14:00.245 --> 00:14:02.603
+Discoverability: can I find out what's possible?
+
+385
+00:14:02.924 --> 00:14:04.389
+Feedback: do I know what happened?
+
+386
+00:14:04.650 --> 00:14:07.544
+A conceptual model: do I have the right story in my head?
+
+387
+00:14:07.805 --> 00:14:10.008
+Affordances: can the thing be done at all?
+
+388
+00:14:10.281 --> 00:14:12.770
+Signifiers: is there a clue that shows me?
+
+389
+00:14:13.031 --> 00:14:15.603
+Mappings: does the control match the result?
+
+390
+00:14:15.852 --> 00:14:19.008
+And constraints: is something keeping me from doing it wrong?
+
+391
+00:14:19.355 --> 00:14:21.237
+We haven't talked about that last one yet.
+
+392
+00:14:21.498 --> 00:14:23.523
+It gets a big part of the next episode,
+
+393
+00:14:23.617 --> 00:14:25.082
+with a toy motorcycle.
+
+394
+00:14:25.433 --> 00:14:26.934
+And here's a way to remember it all.
+
+395
+00:14:27.195 --> 00:14:29.827
+Before you act, you need an answer to one question:
+
+396
+00:14:30.219 --> 00:14:30.970
+what can I do?
+
+397
+00:14:31.219 --> 00:14:32.958
+Norman calls that feedforward.
+
+398
+00:14:33.219 --> 00:14:35.684
+After you act, you need an answer to another:
+
+399
+00:14:36.171 --> 00:14:36.803
+what happened?
+
+400
+00:14:37.064 --> 00:14:37.851
+That's feedback.
+
+401
+00:14:38.100 --> 00:14:40.672
+A good object answers both, without being asked.
+
+402
+00:14:41.003 --> 00:14:42.373
+Try it on a hotel shower.
+
+403
+00:14:42.634 --> 00:14:43.421
+What's possible?
+
+404
+00:14:43.694 --> 00:14:44.314
+Unclear.
+
+405
+00:14:44.563 --> 00:14:45.361
+Which way is hot?
+
+406
+00:14:45.610 --> 00:14:46.290
+No sign.
+
+407
+00:14:46.563 --> 00:14:47.135
+Did it work?
+
+408
+00:14:47.396 --> 00:14:49.647
+Yes, there's ice water on my shoulder.
+
+409
+00:14:49.920 --> 00:14:52.004
+That's excellent feedback, at the wrong moment.
+
+410
+00:14:52.349 --> 00:14:53.433
+Time for a quiz.
+
+411
+00:14:53.694 --> 00:14:54.493
+Pause if you like.
+
+412
+00:14:54.754 --> 00:14:56.969
+Lina presses the button at a crosswalk.
+
+413
+00:14:57.230 --> 00:14:59.231
+Nothing lights up, and nothing clicks.
+
+414
+00:14:59.492 --> 00:15:01.184
+She presses it six more times.
+
+415
+00:15:01.456 --> 00:15:02.088
+What's missing?
+
+416
+00:15:02.349 --> 00:15:06.100
+A: an affordance, because the button can't be pressed.
+
+417
+00:15:06.373 --> 00:15:09.231
+B: feedback, because the button doesn't answer.
+
+418
+00:15:09.492 --> 00:15:13.743
+Or C: a constraint, because she should be allowed to press it only once.
+
+419
+00:15:14.099 --> 00:15:15.029
+The answer is B.
+
+420
+00:15:15.302 --> 00:15:18.612
+The button can be pressed, she's proved that seven times.
+
+421
+00:15:18.885 --> 00:15:20.803
+She's standing in front of the second gulf:
+
+422
+00:15:20.944 --> 00:15:21.624
+did it work?
+
+423
+00:15:21.897 --> 00:15:23.934
+One small light would build the bridge.
+
+424
+00:15:24.389 --> 00:15:25.711
+Five lines to take with you.
+
+425
+00:15:25.948 --> 00:15:28.330
+If a door needs a manual, the door is wrong.
+
+426
+00:15:28.591 --> 00:15:32.139
+Affordance: you can; signifier: here's how.
+
+427
+00:15:32.400 --> 00:15:36.366
+The control should match the result, and the result should answer at once.
+
+428
+00:15:36.639 --> 00:15:38.985
+The picture in your head decides what you do,
+
+429
+00:15:39.317 --> 00:15:40.866
+so the object should draw it well.
+
+430
+00:15:41.127 --> 00:15:42.390
+And don't assume it's your fault.
+
+431
+00:15:42.743 --> 00:15:43.935
+Your practice for this week.
+
+432
+00:15:44.243 --> 00:15:46.292
+Find one door that lies to you.
+
+433
+00:15:46.553 --> 00:15:47.530
+Take a photo of it.
+
+434
+00:15:47.803 --> 00:15:51.185
+Then say, in one sentence, what the wrong clue was,
+
+435
+00:15:51.243 --> 00:15:52.661
+and what you'd put there instead.
+
+436
+00:15:53.009 --> 00:15:56.344
+In the next episode: something you have touched thousands of times,
+
+437
+00:15:56.390 --> 00:15:57.844
+and probably can't draw.
+
+438
+00:15:58.081 --> 00:16:00.665
+A professor who couldn't use his own motorcycle.
+
+439
+00:16:00.902 --> 00:16:03.689
+And a stove with four burners, four knobs,
+
+440
+00:16:03.914 --> 00:16:05.427
+and twenty-four ways to be wrong.
+
+441
+00:16:05.700 --> 00:16:06.344
+See you there.
+

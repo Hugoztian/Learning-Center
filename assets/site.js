@@ -162,6 +162,7 @@
     {slug:'how-to-win-friends', re:/^videos\/ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
     {slug:'the-hero-with-a-thousand-faces', re:/^videos\/ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
     {slug:'the-almanack-of-naval-ravikant', re:/^videos\/ep0[1-5]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
+    {slug:'the-design-of-everyday-things', re:/^videos\/ep0[1-4]\.mp4$/, vtt:function(s){ return s.replace(/\.mp4$/,'.vtt'); }},
   ];
   var rule=null;
   for(var i=0;i<RULES.length;i++){ if(path.indexOf('/books/'+RULES[i].slug+'/')>=0){ rule=RULES[i]; break; } }

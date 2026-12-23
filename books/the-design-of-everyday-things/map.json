@@ -1,0 +1,442 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "The Design of Everyday Things knowledge map for assets/viz.js. Four pillars = four episodes; 40 concept nodes covering all 38 lessons (combined lesson groups split into one node per lesson) plus the introduction and the critics; each node jumps to its part of the guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Everyday",
+   "Things"
+  ],
+  "title": "The Design of Everyday Things",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "The book’s claim: when people struggle with a door, a stove or a control room, look at the design before you blame the person. Good design makes the right action easy to discover, shows what happened, and expects people to make errors.",
+  "example": "A man is trapped between two rows of glass doors, because nothing shows him which side to push."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "Doors",
+    "That Lie"
+   ],
+   "title": "Episode 1: Doors That Lie",
+   "chip": "Chapters 1–2, pp. 1–73 · 9 lessons",
+   "anchor": "#episode-1",
+   "side": "left",
+   "explain": "When something simple needs a sign, look at the thing and not at the person.",
+   "example": "Episode 1 script: Chapters 1–2, pp. 1–73 · 9 lessons.",
+   "link": "Chapters 1–2, pp. 1–73 · 9 lessons",
+   "children": [
+    {
+     "id": "intro",
+     "label": "The coffeepot",
+     "title": "Before You Start: The Red Coffeepot",
+     "explain": "Read this book with your eyes open and your hands busy. Every room is an exercise.",
+     "example": "Imagine holding the pot by its handle. Tip it, and the coffee comes out towards your own arm. Nobody has to explain that. You can see it. That is the book’s whole method: look at…",
+     "link": "Episode 1",
+     "anchor": "#intro"
+    },
+    {
+     "id": "d1",
+     "label": "Norman doors",
+     "title": "1.1 Norman Doors",
+     "explain": "Good design has two qualities. Discoverability: can you work out what is possible, and how? Understanding: what does it all mean?",
+     "example": "A friend of Norman’s was trapped between two rows of glass doors at a European post office. They were elegant, with no visible pillars or hinges, so he couldn’t see which side to push. Other people now call confusing doors…",
+     "link": "Episode 1",
+     "anchor": "#d1"
+    },
+    {
+     "id": "hcd",
+     "label": "Human-centered design",
+     "title": "1.2 Human-Centered Design",
+     "explain": "Start with people’s needs, abilities and behavior, and fit the machine to them. Most problems come from expecting people to think like machines.",
+     "example": "Norman was trained as an engineer and then as a psychologist. After the 1979 accident at Three Mile Island he was asked to help find out why the operators had misread the plant. He and his colleagues concluded that the control…",
+     "link": "Episode 1",
+     "anchor": "#d1"
+    },
+    {
+     "id": "affsig",
+     "label": "Affordances & signifiers",
+     "title": "1.3 Affordances and Signifiers",
+     "explain": "An affordance is what a person is able to do with an object; it depends on both of them. A signifier is any clue you can perceive that shows where and how to act.",
+     "example": "Norman: “Affordances determine what actions are possible. Signifiers communicate where the action should take place.” (p. 14). The idea of affordance comes from the psychologist J. J. Gibson.",
+     "link": "Episode 1",
+     "anchor": "#d2"
+    },
+    {
+     "id": "mapfb",
+     "label": "Mapping & feedback",
+     "title": "1.4 Mapping and Feedback",
+     "explain": "Mapping is the link between a control and its result. Feedback tells you what your action did, and it must come at once and be easy to read.",
+     "example": "A steering wheel turns the way the car turns: a good mapping. For feedback, Norman gives about a tenth of a second as the target for a first response. Too much beeping is as bad as none.",
+     "link": "Episode 1",
+     "anchor": "#d2"
+    },
+    {
+     "id": "d3",
+     "label": "Conceptual models",
+     "title": "1.5 Conceptual Models",
+     "explain": "A conceptual model is a simplified explanation of how something works. You build yours from what the thing shows you: its shape, its labels, its behavior. Norman calls all of that the system image.",
+     "example": "His fridge had two controls, labeled as if one ran the freezer and the other the fresh food. In fact each control affected both. The labels gave him the wrong model, so he could never set it properly.",
+     "link": "Episode 1",
+     "anchor": "#d3"
+    },
+    {
+     "id": "gulfs",
+     "label": "Two gulfs, seven stages",
+     "title": "1.6 Two Gulfs, Seven Stages",
+     "explain": "Between you and a machine lie two gulfs. Execution: how do I do what I want? Evaluation: what happened? Seven stages cross them: goal; plan, specify, perform; perceive, interpret, compare.",
+     "example": "A visitor couldn’t open a filing cabinet. Norman pushed, twisted and finally banged it with his hand, and it slid open. The visitor apologized for being bad at mechanical things.",
+     "link": "Episode 1",
+     "anchor": "#d4"
+    },
+    {
+     "id": "levels",
+     "label": "Three levels of mind",
+     "title": "1.7 Three Levels of Mind",
+     "explain": "Visceral: a fast reaction to how a thing looks and feels. Behavioral: learned skill, run by expectation. Reflective: conscious thought, memory and pride. A good product speaks to all three.",
+     "example": "The way you remember a thing can outweigh small troubles while using it. Update: the book’s nickname “lizard brain” is outdated anatomy (Cesario and others, 2020). Update: a 2026 review of 31 studies found that attractive designs…",
+     "link": "Episode 1",
+     "anchor": "#d4"
+    },
+    {
+     "id": "blame",
+     "label": "Don’t blame yourself",
+     "title": "1.8 Don’t Assume It’s Your Fault",
+     "explain": "People blame themselves for trouble with simple things, and keep quiet about it, so designers never find out.",
+     "example": "Workers lost minutes of work whenever they pressed Return instead of Enter. The designer had heard no complaints. When Norman asked, they said it happened a lot, and that it was their own fault. Update: learned helplessness was…",
+     "link": "Episode 1",
+     "anchor": "#d5"
+    },
+    {
+     "id": "seven",
+     "label": "Seven principles",
+     "title": "1.9 Seven Principles",
+     "explain": "Discoverability, feedback, conceptual model, affordances, signifiers, mappings, constraints. Together they answer: what can I do, how do I do it, what happened, and what does it mean?",
+     "example": "Norman splits the information in two. Feedforward helps before you act: what can I do? Feedback helps afterwards: what happened?",
+     "link": "Episode 1",
+     "anchor": "#d5"
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "Knowledge in",
+    "the World"
+   ],
+   "title": "Episode 2: Knowledge in the World",
+   "chip": "Chapters 3–4, pp. 74–161 · 10 lessons",
+   "anchor": "#episode-2",
+   "side": "left",
+   "explain": "Don’t ask memory to do what the world can do for you.",
+   "example": "Episode 2 script: Chapters 3–4, pp. 74–161 · 10 lessons.",
+   "link": "Chapters 3–4, pp. 74–161 · 10 lessons",
+   "children": [
+    {
+     "id": "imprecise",
+     "label": "Rough knowledge",
+     "title": "2.1 Precise Behavior from Imprecise Knowledge",
+     "explain": "We act accurately with rough knowledge, because the world holds the rest. We only need to tell things apart, not to describe them.",
+     "example": "Fewer than half of the students in a 1979 US study could pick the right drawing of a penny. That is poor memory for detail, not trouble using real coins. Update: the book says Britain’s pound coin came before decimal money.…",
+     "link": "Episode 2",
+     "anchor": "#m1"
+    },
+    {
+     "id": "memory",
+     "label": "How memory works",
+     "title": "2.2 How Memory Works",
+     "explain": "Short-term memory is small and easily lost. Long-term memory is large, but hard to search unless things have meaning and structure.",
+     "example": "The book gives five to seven items as the usual limit, and three to five as a safer guide. Update: Cowan’s 2010 review also says about three to five meaningful items. Don’t make people carry a code from one screen to the next.",
+     "link": "Episode 2",
+     "anchor": "#m1"
+    },
+    {
+     "id": "models",
+     "label": "Good enough models",
+     "title": "2.3 Good Enough Models",
+     "explain": "A simplified model can be scientifically wrong and still give you the right action.",
+     "example": "To turn Fahrenheit into Celsius roughly: take away 30 and halve it. Professor Sayeki kept mixing up his motorcycle’s turn switch, until he linked it to the way the handlebars move.",
+     "link": "Episode 2",
+     "anchor": "#m2"
+    },
+    {
+     "id": "headworld",
+     "label": "Head or world?",
+     "title": "2.4 In the Head or in the World?",
+     "explain": "Knowledge in the head is quick but must be learned. Knowledge in the world is always there, but must be found and read. Good design lets you use both.",
+     "example": "Must you take a book tomorrow? Put it on top of your car keys. A reminder needs two things: the signal (something!) and the message (what?).",
+     "link": "Episode 2",
+     "anchor": "#m2"
+    },
+    {
+     "id": "natmap",
+     "label": "Natural mapping",
+     "title": "2.5 Natural Mapping",
+     "explain": "Best: the control sits on the thing itself. Next best: beside it. Third: controls in the same pattern as the things they control.",
+     "example": "Four burners in a square, four knobs in a line: many stoves need labels, and people still turn the wrong knob. Norman fitted light switches on a floor plan of his room.",
+     "link": "Episode 2",
+     "anchor": "#m3"
+    },
+    {
+     "id": "culture",
+     "label": "Culture changes the map",
+     "title": "2.6 Culture Changes the Map",
+     "explain": "What feels natural in one culture may not in another.",
+     "example": "Aymara speakers in the Andes talk of the past as in front, where it can be seen, and the future as behind. In a 2010 study, people from Pormpuraaw, Australia, arranged pictures of time from east to west. Update: Norman expected…",
+     "link": "Episode 2",
+     "anchor": "#m3"
+    },
+    {
+     "id": "constr",
+     "label": "Four constraints",
+     "title": "2.7 Four Kinds of Constraints",
+     "explain": "Constraints limit what you can sensibly do. Physical: it won’t fit. Cultural: we don’t do that here. Semantic: that would make no sense. Logical: only one piece is left.",
+     "example": "Adults who had never seen a Lego police motorcycle could build its fifteen pieces without instructions. Most batteries fail the test: they go in the wrong way round. Update: USB-C (2014) solved an old complaint, because the plug…",
+     "link": "Episode 2",
+     "anchor": "#m4"
+    },
+    {
+     "id": "forcing",
+     "label": "Forcing functions",
+     "title": "2.8 Forcing Functions",
+     "explain": "Strong constraints that stop you from going on. Interlock: things must happen in the right order. Lock-in: don’t leave too early. Lockout: don’t enter a dangerous place.",
+     "example": "A microwave stops when you open the door (interlock). A program asks you to save before it closes (lock-in). A gate at ground level stops people in a fire from running on down to the basement (lockout).",
+     "link": "Episode 2",
+     "anchor": "#m4"
+    },
+    {
+     "id": "conv",
+     "label": "Conventions & taps",
+     "title": "2.9 Conventions, Elevators and Taps",
+     "explain": "Conventions are cultural constraints. They save thinking, and they make change painful, even when the change is better.",
+     "example": "In some buildings you choose your floor in the lobby, and there are no floor buttons inside the elevator. It is efficient, and alarming the first time. Taps hide two questions, how hot and how much, behind many different handles.",
+     "link": "Episode 2",
+     "anchor": "#m5"
+    },
+    {
+     "id": "sound",
+     "label": "Sound as a clue",
+     "title": "2.10 Sound as a Clue",
+     "explain": "Sound tells us about things we can’t see: a bolt sliding home, a kettle boiling, a car behind us.",
+     "example": "Electric cars were so quiet that blind pedestrians couldn’t hear them. Update: US rules now require a warning sound at speeds up to about 30 km/h, for all covered vehicles since March 2021. The EU has required one for all new…",
+     "link": "Episode 2",
+     "anchor": "#m5"
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "label": [
+    "Human Error?",
+    "Bad Design"
+   ],
+   "title": "Episode 3: Human Error? Bad Design",
+   "chip": "Chapter 5, pp. 162–216 · 9 lessons",
+   "anchor": "#episode-3",
+   "side": "right",
+   "explain": "“Eliminate the term human error,” Norman advises (p. 67). He means: don’t stop there. People are sometimes responsible, as with drunk driving.",
+   "example": "Episode 3 script: Chapter 5, pp. 162–216 · 9 lessons.",
+   "link": "Chapter 5, pp. 162–216 · 9 lessons",
+   "children": [
+    {
+     "id": "e1",
+     "label": "Asking why",
+     "title": "3.1 Why Do Things Go Wrong?",
+     "explain": "When an investigation ends with “somebody made a mistake”, it has stopped too early. Ask why, and ask again.",
+     "example": "The Five Whys come from the Toyota Production System; the book credits Sakichi Toyoda and warns that there may be no single root cause. An F-22 crash in 2010 was blamed on the pilot. In 2013 the Defense Department’s Inspector…",
+     "link": "Episode 3",
+     "anchor": "#e1"
+    },
+    {
+     "id": "slips",
+     "label": "Slips",
+     "title": "3.2 Slips",
+     "explain": "A slip: you meant to do the right thing, and did another. Slips happen to skilled people, because they aren’t paying attention. Some are lapses of memory.",
+     "example": "A man threw his sweaty shirt at the laundry basket, and it landed in the toilet, in another room. Norman himself has put his coffee cup in the refrigerator. Similar things invite slips; so do modes, where one button does several…",
+     "link": "Episode 3",
+     "anchor": "#e2"
+    },
+    {
+     "id": "mistakes",
+     "label": "Mistakes",
+     "title": "3.3 Mistakes",
+     "explain": "A mistake: the goal or the plan is wrong. You follow the wrong rule, you don’t know enough, or you forget part of the plan.",
+     "example": "Air Canada Flight 143 ran out of fuel in 1983 and glided to a landing at Gimli, Manitoba. The fuel had been worked out with pounds in place of kilograms. Update: the FAA’s account adds failed fuel gauges, gaps in training, and a…",
+     "link": "Episode 3",
+     "anchor": "#e2"
+    },
+    {
+     "id": "checklists",
+     "label": "Pressure & checklists",
+     "title": "3.4 Pressure and Checklists",
+     "explain": "Hurry, money and politeness push people into risks. A checklist worked through by two people together is a strong defense.",
+     "example": "In fog at Tenerife in 1977, two Boeing 747s collided and 583 people died. Time pressure, unclear radio messages and rank all played a part. When one person fills in a list and another checks it later, each may relax and trust the…",
+     "link": "Episode 3",
+     "anchor": "#e3"
+    },
+    {
+     "id": "report",
+     "label": "Safe to report",
+     "title": "3.5 Make It Safe to Report",
+     "explain": "You can’t fix an error that people hide. Reward the report, and study the cause.",
+     "example": "At Toyota, workers are expected to stop the line and call for help when something is wrong. Poka-yoke, from Shigeo Shingo, means small fixes that make an error hard to repeat. NASA collects pilots’ own reports of their errors…",
+     "link": "Episode 3",
+     "anchor": "#e3"
+    },
+    {
+     "id": "noticing",
+     "label": "Noticing errors",
+     "title": "3.6 Noticing Errors",
+     "explain": "Slips are often easy to notice, if there is feedback. Mistakes are hard, because everything seems to go according to plan.",
+     "example": "A family driving to a mountain town kept seeing signs for Las Vegas, and found a reason for each one. Afterwards the clues look obvious. That is hindsight.",
+     "link": "Episode 3",
+     "anchor": "#e4"
+    },
+    {
+     "id": "forgive",
+     "label": "Design for error",
+     "title": "3.7 Design for Error",
+     "explain": "Assume that every possible error will happen. Prevent it, make it reversible, check whether the action makes sense, and help people recover.",
+     "example": "“Are you sure you want to delete this?” “Yes!” And only then do you see that it was the wrong file. Undo is far better than a question. Our wording of his rule: don’t say “error”, help the person finish.",
+     "link": "Episode 3",
+     "anchor": "#e4"
+    },
+    {
+     "id": "cheese",
+     "label": "Swiss cheese",
+     "title": "3.8 Swiss Cheese and Resilience",
+     "explain": "Picture safeguards as slices of Swiss cheese. An accident gets through only when the holes line up. Add slices, make the holes smaller, and warn people when several have lined up.",
+     "example": "The model is James Reason’s. Update: some safety researchers find it too simple, because real safeguards change and can fail together (Wiegmann and others, 2022). Resilience engineering goes further: practice for surprises, and…",
+     "link": "Episode 3",
+     "anchor": "#e5"
+    },
+    {
+     "id": "automation",
+     "label": "Paradox of automation",
+     "title": "3.9 The Paradox of Automation",
+     "explain": "Automation does the easy part well. When it fails, it often fails without a word, and hands a hard situation to someone who isn’t ready.",
+     "example": "A cruise ship, the Royal Majesty, lost its GPS signal, and nobody noticed that the system had switched to guessing its position. It ran aground near Nantucket. Update: the book’s text says 1997. The accident was on June 10, 1995…",
+     "link": "Episode 3",
+     "anchor": "#e5"
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "label": [
+    "The Right",
+    "Problem"
+   ],
+   "title": "Episode 4: The Right Problem",
+   "chip": "Chapters 6–7, pp. 217–298 · 10 lessons",
+   "anchor": "#episode-4",
+   "side": "right",
+   "explain": "A brilliant answer to the wrong question is still wrong.",
+   "example": "Episode 4 script: Chapters 6–7, pp. 217–298 · 10 lessons.",
+   "link": "Chapters 6–7, pp. 217–298 · 10 lessons",
+   "children": [
+    {
+     "id": "rightprob",
+     "label": "The right problem",
+     "title": "4.1 Solve the Right Problem",
+     "explain": "The problem you are given is usually a symptom. Find the real one before you look for a solution.",
+     "example": "Norman tells his clients that he won’t solve the problem they bring him, because it is hardly ever the real one. The old saying goes that people don’t want a drill, they want a hole. He goes on: they want shelves; they want their…",
+     "link": "Episode 4",
+     "anchor": "#t1"
+    },
+    {
+     "id": "diamond",
+     "label": "Double diamond",
+     "title": "4.2 The Double Diamond",
+     "explain": "First diamond: explore widely, then choose the right problem. Second diamond: explore widely, then choose the right solution. Inside each: observe, generate ideas, build a prototype, test, and go round again.",
+     "example": "The British Design Council’s model (developed in 2003, launched in 2004, by its own history). Test with five people, improve, then test with five new ones. Update: in one 2003 study, groups of five found from 55% to 99% of the…",
+     "link": "Episode 4",
+     "anchor": "#t1"
+    },
+    {
+     "id": "activity",
+     "label": "Design for activities",
+     "title": "4.3 Design for Activities",
+     "explain": "Focus on the whole activity, not only on one person or one task. People will learn a new tool if it fits the activity well.",
+     "example": "Norman explains the iPod’s success this way: it supported the whole business of listening, from finding and buying music to playing it. Update: since 2023 he has argued for humanity-centered design, which also counts communities…",
+     "link": "Episode 4",
+     "anchor": "#t2"
+    },
+    {
+     "id": "schedule",
+     "label": "Norman’s Law",
+     "title": "4.4 What Really Happens",
+     "explain": "Real projects lack time and money. That is a reason to plan the research early, and keep it going between projects.",
+     "example": "Norman’s Law, a joke with a point: “The day a product development process starts, it is behind schedule and above budget.” (p. 237). Good products also need engineers, sellers and makers who respect one another.",
+     "link": "Episode 4",
+     "anchor": "#t2"
+    },
+    {
+     "id": "everyone",
+     "label": "Design for everyone",
+     "title": "4.5 Design for Everyone",
+     "explain": "No single size fits all. If you fit 95 people in 100, you still leave out millions. Offer choices and adjustments, and don’t make help look shameful.",
+     "example": "People avoid aids that make them look weak. Sam Farber’s vegetable peeler, made for hands that hurt, was sold simply as a better peeler, and it was better for everybody.",
+     "link": "Episode 4",
+     "anchor": "#t3"
+    },
+    {
+     "id": "complex",
+     "label": "Complex, not confusing",
+     "title": "4.6 Complexity, Standards, and Hard on Purpose",
+     "explain": "Life is complex, so tools may be, too. Confusion is the enemy. When nothing else works, agree on a standard: learn it once, use it everywhere. And some things should be difficult.",
+     "example": "A clock that runs backwards is just as logical as ours, and nearly unreadable. A school for disabled children had a door with two latches far apart, so that no child could leave alone. Update: every country has now formally…",
+     "link": "Episode 4",
+     "anchor": "#t3"
+    },
+    {
+     "id": "featuritis",
+     "label": "Featuritis",
+     "title": "4.7 Featuritis",
+     "explain": "Every feature has a reason. Added together, they bury the product. Copying each rival makes everyone the same.",
+     "example": "The Lego motorcycle of 1988 had fifteen pieces and needed no instructions. The later one had about twice as many, and Norman needed them. He follows Youngme Moon’s advice: get even better at what you do best.",
+     "link": "Episode 4",
+     "anchor": "#t4"
+    },
+    {
+     "id": "slow",
+     "label": "Why new things are slow",
+     "title": "4.8 Why New Things Take So Long",
+     "explain": "Technology changes fast; people and habits change slowly. Most new products fail, and the good ones can take decades.",
+     "example": "Punch’s Almanack for 1879 showed a couple talking with their daughter by “telephonoscope”, a video call. It was a cartoon. Early multi-touch tablets were built in the 1980s. On QWERTY: the book says it kept typebars from jamming…",
+     "link": "Episode 4",
+     "anchor": "#t4"
+    },
+    {
+     "id": "innov",
+     "label": "Two kinds of innovation",
+     "title": "4.9 Two Kinds of Innovation",
+     "explain": "Incremental: small, steady improvements. Radical: a new kind of thing. Both matter. Testing with people helps you climb your hill, but won’t show you a higher one.",
+     "example": "The first American car company was Duryea, and it lasted only a few years. Being first is not the same as winning.",
+     "link": "Episode 4",
+     "anchor": "#t5"
+    },
+    {
+     "id": "duty",
+     "label": "Design’s duty",
+     "title": "4.10 What Design Owes the World",
+     "explain": "Designers shape how people live, so they carry a duty. Selling new models for the sake of selling wears out the planet.",
+     "example": "Norman criticizes products made to go out of date, and hopes for “the rise of the small”: ordinary people with good, cheap tools who make what they need.",
+     "link": "Episode 4",
+     "anchor": "#t5"
+    },
+    {
+     "id": "crit",
+     "label": "Weighing the book",
+     "title": "Weighing the Book",
+     "explain": "Keep the questions. Update the examples.",
+     "example": "A book on usability with an unusable object on the front. It’s a good joke, and a good test. You understood the problem in one second, without a word of explanation. That’s the…",
+     "link": "Episode 4",
+     "anchor": "#crit"
+    }
+   ]
+  }
+ ]
+}
