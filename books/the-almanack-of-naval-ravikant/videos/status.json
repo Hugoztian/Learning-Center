@@ -1,0 +1,127 @@
+{
+  "ready": true,
+  "series": true,
+  "status": "ready",
+  "statusLabel": "Watch now",
+  "total": "5 episodes · 73:56",
+  "poster": "videos/poster.jpg",
+  "posterAlt": "The Almanack of Naval Ravikant 5-episode video series title card with the published HarperCollins India cover",
+  "note": "Five narrated learning videos with English captions, one for each part of the book.",
+  "episodes": [
+    {
+      "n": 1,
+      "id": "ep1",
+      "title": "The Wealth Formula",
+      "chapters": "Building Wealth · 5 chapters",
+      "anchor": "#intro",
+      "file": "ep01.mp4",
+      "captions": "ep01.vtt",
+      "length": "13:58",
+      "duration": "13:58",
+      "ready": true,
+      "status": "ready",
+      "summary": "A mother’s voice from the kitchen. Who is speaking, wealth, money and status, specific knowledge, long games and trust, signing your name, and equity.",
+      "covers": [
+        "A voice from the kitchen",
+        "Wealth, money and status: three different things",
+        "Specific knowledge, long games, your own name, a share of the business",
+        "The risk that comes with owning"
+      ],
+      "mp4": "ep01.mp4",
+      "vtt": "ep01.vtt",
+      "durationSeconds": 838.33
+    },
+    {
+      "n": 2,
+      "id": "ep2",
+      "title": "Leverage and Luck",
+      "chapters": "Building Wealth · 6 chapters",
+      "anchor": "#l1",
+      "file": "ep02.mp4",
+      "captions": "ep02.vtt",
+      "length": "13:51",
+      "duration": "13:51",
+      "ready": true,
+      "status": "ready",
+      "summary": "Archimedes and his lever. People, capital, code and media, judgment and the price of an hour, work that feels like play, four kinds of luck, and patience.",
+      "covers": [
+        "Archimedes and his lever",
+        "People, capital, code and media",
+        "Four kinds of luck, and who described them first",
+        "Patience, chance, and an honest look at who gets rich"
+      ],
+      "mp4": "ep02.mp4",
+      "vtt": "ep02.vtt",
+      "durationSeconds": 830.7
+    },
+    {
+      "n": 3,
+      "id": "ep3",
+      "title": "Clear Judgment",
+      "chapters": "Building Judgment · 6 chapters",
+      "anchor": "#j1",
+      "file": "ep03.mp4",
+      "captions": "ep03.vtt",
+      "length": "13:43",
+      "duration": "13:43",
+      "ready": true,
+      "status": "ready",
+      "summary": "Your friend on the bench, and an answer that takes a minute. Judgment, thinking from the ground up, labels, honest decisions, mental models, and reading for love.",
+      "covers": [
+        "Page 332, where everyone is stuck",
+        "Thinking from the ground up",
+        "A small box of mental models, with one dollar and thirty years",
+        "How to fall in love with reading again"
+      ],
+      "mp4": "ep03.mp4",
+      "vtt": "ep03.vtt",
+      "durationSeconds": 822.57
+    },
+    {
+      "n": 4,
+      "id": "ep4",
+      "title": "The Happiness Skill",
+      "chapters": "Learning Happiness · 9 chapters",
+      "anchor": "#h1",
+      "file": "ep04.mp4",
+      "captions": "ep04.vtt",
+      "length": "13:35",
+      "duration": "13:35",
+      "ready": true,
+      "status": "ready",
+      "summary": "The car that hasn’t arrived. Happiness as a learned skill, presence and peace, desire and success, envy and habits, and acceptance.",
+      "covers": [
+        "The car that hasn’t arrived",
+        "Desire, envy and the complete swap",
+        "Change it, accept it, or leave it",
+        "What research says about money and mood"
+      ],
+      "mp4": "ep04.mp4",
+      "vtt": "ep04.vtt",
+      "durationSeconds": 814.63
+    },
+    {
+      "n": 5,
+      "id": "ep5",
+      "title": "Save Yourself",
+      "chapters": "Saving Yourself and Philosophy · 10 chapters",
+      "anchor": "#s1",
+      "file": "ep05.mp4",
+      "captions": "ep05.vtt",
+      "length": "18:50",
+      "duration": "18:50",
+      "ready": true,
+      "status": "ready",
+      "summary": "A toothbrush and a daydream. Being yourself, health, the monkey mind, freedom, meaning and values, the present, and a fair look at the whole book.",
+      "covers": [
+        "A toothbrush and a monkey",
+        "Health, habits, freedom and anger",
+        "Three answers to the meaning of life",
+        "What the book gets wrong, and what to keep"
+      ],
+      "mp4": "ep05.mp4",
+      "vtt": "ep05.vtt",
+      "durationSeconds": 1130.1
+    }
+  ]
+}

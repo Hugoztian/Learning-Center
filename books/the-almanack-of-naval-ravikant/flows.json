@@ -1,0 +1,87 @@
+{
+ "schema": "learning-center-flows/1",
+ "note": "Practice ladder for The Almanack of Naval Ravikant (data-viz=ladder). Our own illustrative scores, not research data.",
+ "ladder": {
+  "title": "Which step can you take next?",
+  "anchor": "#intro",
+  "hint": "Our own illustrative ranking. Longer bar = harder to do well.",
+  "groups": [
+   {
+    "id": "start",
+    "label": "Start here",
+    "color": 1
+   },
+   {
+    "id": "stretch",
+    "label": "Stretch",
+    "color": 3
+   }
+  ],
+  "items": [
+   {
+    "label": "Name your wealth, money and status goals",
+    "score": 12,
+    "group": "start",
+    "anchor": "#w1",
+    "explain": "Chapter 1.1.",
+    "example": "Three words, three lists."
+   },
+   {
+    "label": "Read ten pages you enjoy",
+    "score": 16,
+    "group": "start",
+    "anchor": "#j4",
+    "explain": "Chapter 3.6.",
+    "example": "Any ten pages."
+   },
+   {
+    "label": "Take a walk without your phone",
+    "score": 24,
+    "group": "start",
+    "anchor": "#h2",
+    "explain": "Chapter 4.3.",
+    "example": "Name what you see."
+   },
+   {
+    "label": "Publish something under your name",
+    "score": 45,
+    "group": "start",
+    "anchor": "#w3",
+    "explain": "Chapter 1.4.",
+    "example": "A short, useful note is enough."
+   },
+   {
+    "label": "Say no when you can’t decide",
+    "score": 56,
+    "group": "stretch",
+    "anchor": "#j3",
+    "explain": "Chapter 3.5.",
+    "example": "Try it with small things first."
+   },
+   {
+    "label": "Look for proof that you’re wrong",
+    "score": 70,
+    "group": "stretch",
+    "anchor": "#j2",
+    "explain": "Chapter 3.4.",
+    "example": "Especially when the answer suits you."
+   },
+   {
+    "label": "Keep your lifestyle still when your pay rises",
+    "score": 80,
+    "group": "stretch",
+    "anchor": "#l3",
+    "explain": "Chapter 2.4.",
+    "example": "Move the difference before you see it."
+   },
+   {
+    "label": "Drop a desire you have fed for years",
+    "score": 93,
+    "group": "stretch",
+    "anchor": "#h3",
+    "explain": "Chapter 4.5.",
+    "example": "Harder than getting it."
+   }
+  ]
+ }
+}

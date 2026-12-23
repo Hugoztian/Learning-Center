@@ -120,12 +120,12 @@ var Pop=(function(){
        window around the hovered node) sometimes settles on a spot over other nodes. Scan the whole viewport for a
        spot that touches no node (as the spider-web maps do); if none exists, dock the card below the map.
        Scoped to the Chip War knowledge map so every other book keeps its current tooltip placement. */
-    if(vw>640 && /\/books\/(chip-war|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces)\//.test(location.pathname) && host && host.id==='mindmap'){
+    if(vw>640 && /\/books\/(chip-war|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces|the-almanack-of-naval-ravikant)\//.test(location.pathname) && host && host.id==='mindmap'){
       if(dockHost && dockHost!==host) undock();
       if(placeWeb(rect,pt,el,host)){ if(dockHost) undock(); return; }
       dock(host,cur.pinned); return;
     }
-    if(vw<=640 && /\/books\/(chip-war|immune|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces)\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
+    if(vw<=640 && /\/books\/(chip-war|immune|intelligent-investor|how-to-win-friends|the-hero-with-a-thousand-faces|the-almanack-of-naval-ravikant)\//.test(location.pathname) && host && host.matches && host.matches('#mindmap, #ladderHost, [data-viz="ladder"]')){
       dock(host,cur.pinned); return;
     }
     if(isWeb(host)){

@@ -4111,24 +4111,308 @@
     },
     {
       "number": 80,
-      "slug": "shelf-the-almanack-of-naval-ravikant-a-guide-to-wealth-and-happi-15e81402a7",
-      "title": "The Almanack of Naval Ravikant: A Guide to Wealth and Happiness",
+      "slug": "the-almanack-of-naval-ravikant",
+      "title": "The Almanack of Naval Ravikant",
+      "subtitle": "A Guide to Wealth and Happiness",
       "author": "Eric Jorgenson",
-      "dateRead": "2023-12-01",
+      "description": "Eric Jorgenson gathers a decade of Naval Ravikant’s tweets, talks and interviews into one guide. Its first half treats wealth as a skill built from specific knowledge, accountability, leverage and judgment. Its second half treats happiness as a skill too: fewer desires, more presence, and peace.",
       "categories": [
         "investing"
       ],
-      "status": "read",
-      "shelfOnly": true,
-      "guideStatus": "coming-soon",
+      "href": "books/the-almanack-of-naval-ravikant/",
+      "cover": "books/the-almanack-of-naval-ravikant/cover.jpg",
+      "coverStyle": "gold",
+      "map": "books/the-almanack-of-naval-ravikant/#knowledge-map",
+      "flows": "books/the-almanack-of-naval-ravikant/#interactive-flows",
+      "status": "available",
+      "chapters": 36,
+      "chaptersLabel": "2 parts · 36 chapters",
+      "guideStatus": "ready",
       "video": {
-        "status": "coming-soon"
+        "status": "ready",
+        "length": "5 eps · 73:56",
+        "episodes": 5
       },
-      "mapStatus": "coming-soon",
+      "dateRead": "2023-12-01",
       "datePublished": "2020",
       "goodreadsCover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598011736i/54898389.jpg",
       "pageCount": 244,
-      "description": "Eric Jorgenson assembles Naval Ravikant's interviews, posts, and talks into a guide to building wealth through judgment and leverage, and to thinking about happiness separately from financial success."
+      "hooks": [
+        {
+          "n": 1,
+          "label": "Who is speaking?",
+          "hook": "His words, another man’s scissors.",
+          "anchor": "#intro"
+        },
+        {
+          "n": 2,
+          "label": "1.1 · Understand How Wealth Is Created",
+          "hook": "Own things that work the night shift.",
+          "anchor": "#w1"
+        },
+        {
+          "n": 3,
+          "label": "1.2 · Find and Build Specific Knowledge",
+          "hook": "It looks like work to them and feels like play to you.",
+          "anchor": "#w2"
+        },
+        {
+          "n": 4,
+          "label": "1.3 · Play Long-Term Games with Long-Term People",
+          "hook": "Trust is money that compounds.",
+          "anchor": "#w3"
+        },
+        {
+          "n": 5,
+          "label": "1.4 · Take on Accountability",
+          "hook": "Sign your name.",
+          "anchor": "#w3"
+        },
+        {
+          "n": 6,
+          "label": "1.5 · Build or Buy Equity in a Business",
+          "hook": "Rent out your hours, and the pay stops when you do.",
+          "anchor": "#w4"
+        },
+        {
+          "n": 7,
+          "label": "2.1 · Find a Position of Leverage",
+          "hook": "One push, a thousand echoes.",
+          "anchor": "#l1"
+        },
+        {
+          "n": 8,
+          "label": "2.2 · Get Paid for Your Judgment",
+          "hook": "Steer the ship; don’t row faster.",
+          "anchor": "#l2"
+        },
+        {
+          "n": 9,
+          "label": "2.3 · Prioritize and Focus",
+          "hook": "Give your hour a price.",
+          "anchor": "#l2"
+        },
+        {
+          "n": 10,
+          "label": "2.4 · Find Work That Feels Like Play",
+          "hook": "Retired means today is enough.",
+          "anchor": "#l3"
+        },
+        {
+          "n": 11,
+          "label": "2.5 · How to Get Lucky",
+          "hook": "Be the diver they come looking for.",
+          "anchor": "#l4"
+        },
+        {
+          "n": 12,
+          "label": "2.6 · Be Patient",
+          "hook": "Do the work, and stop counting the days.",
+          "anchor": "#l4"
+        },
+        {
+          "n": 13,
+          "label": "3.1 · Judgment",
+          "hook": "Direction beats speed.",
+          "anchor": "#j1"
+        },
+        {
+          "n": 14,
+          "label": "3.2 · How to Think Clearly",
+          "hook": "If you can’t rebuild it, you only memorized it.",
+          "anchor": "#j1"
+        },
+        {
+          "n": 15,
+          "label": "3.3 · Shed Your Identity to See Reality",
+          "hook": "Hold your labels loosely.",
+          "anchor": "#j2"
+        },
+        {
+          "n": 16,
+          "label": "3.4 · Learn the Skills of Decision-Making",
+          "hook": "Don’t fool yourself first.",
+          "anchor": "#j2"
+        },
+        {
+          "n": 17,
+          "label": "3.5 · Collect Mental Models",
+          "hook": "Avoid the wrong move, and the right one gets easier.",
+          "anchor": "#j3"
+        },
+        {
+          "n": 18,
+          "label": "3.6 · Learn to Love to Read",
+          "hook": "Read what you love until you love to read.",
+          "anchor": "#j4"
+        },
+        {
+          "n": 19,
+          "label": "4.1 · Happiness Is Learned",
+          "hook": "Nothing missing: that’s the feeling.",
+          "anchor": "#h1"
+        },
+        {
+          "n": 20,
+          "label": "4.2 · Happiness Is a Choice",
+          "hook": "You can train a mind.",
+          "anchor": "#h1"
+        },
+        {
+          "n": 21,
+          "label": "4.3 · Happiness Requires Presence",
+          "hook": "Your body is here. Where are you?",
+          "anchor": "#h2"
+        },
+        {
+          "n": 22,
+          "label": "4.4 · Happiness Requires Peace",
+          "hook": "Peace at rest, joy in motion.",
+          "anchor": "#h2"
+        },
+        {
+          "n": 23,
+          "label": "4.5 · Every Desire Is a Chosen Unhappiness",
+          "hook": "Pick your desires like you pick your battles.",
+          "anchor": "#h3"
+        },
+        {
+          "n": 24,
+          "label": "4.6 · Success Does Not Earn Happiness",
+          "hook": "The winner may be the one who can leave the table.",
+          "anchor": "#h3"
+        },
+        {
+          "n": 25,
+          "label": "4.7 · Envy Is the Enemy of Happiness",
+          "hook": "Swap the whole life, or none of it.",
+          "anchor": "#h4"
+        },
+        {
+          "n": 26,
+          "label": "4.8 · Happiness Is Built by Habits",
+          "hook": "Choose the people who shape you.",
+          "anchor": "#h4"
+        },
+        {
+          "n": 27,
+          "label": "4.9 · Find Happiness in Acceptance",
+          "hook": "Change it, accept it, or leave it.",
+          "anchor": "#h5"
+        },
+        {
+          "n": 28,
+          "label": "5.1 · Choosing to Be Yourself",
+          "hook": "No one can beat you at being you.",
+          "anchor": "#s1"
+        },
+        {
+          "n": 29,
+          "label": "5.2 · Choosing to Care for Yourself",
+          "hook": "Hard choices, easy life.",
+          "anchor": "#s1"
+        },
+        {
+          "n": 30,
+          "label": "5.3 · Meditation + Mental Strength",
+          "hook": "Let the inbox empty itself.",
+          "anchor": "#s2"
+        },
+        {
+          "n": 31,
+          "label": "5.4 · Choosing to Build Yourself",
+          "hook": "Impatient with the task, patient with the result.",
+          "anchor": "#s3"
+        },
+        {
+          "n": 32,
+          "label": "5.5 · Choosing to Grow Yourself",
+          "hook": "Build the garden, not the goal.",
+          "anchor": "#s3"
+        },
+        {
+          "n": 33,
+          "label": "5.6 · Choosing to Free Yourself",
+          "hook": "From “free to” to “free from”.",
+          "anchor": "#s4"
+        },
+        {
+          "n": 34,
+          "label": "5.7 · The Meanings of Life",
+          "hook": "You hold the pen.",
+          "anchor": "#ph1"
+        },
+        {
+          "n": 35,
+          "label": "5.8 · Live by Your Values",
+          "hook": "Look for people who don’t need the rules explained.",
+          "anchor": "#ph1"
+        },
+        {
+          "n": 36,
+          "label": "5.9 · Rational Buddhism",
+          "hook": "Test it, keep it, or put it down.",
+          "anchor": "#ph2"
+        },
+        {
+          "n": 37,
+          "label": "5.10 · The Present Is All We Have",
+          "hook": "This is the moment. Here.",
+          "anchor": "#ph2"
+        },
+        {
+          "n": 38,
+          "label": "Weighing the book",
+          "hook": "A good compass is not a map of everyone.",
+          "anchor": "#crit"
+        }
+      ],
+      "shelfOnly": false,
+      "mapStatus": "ready",
+      "videoStatus": "videos/status.json",
+      "episodeCount": 5,
+      "mapLabel": "Knowledge Map",
+      "episodes": [
+        {
+          "num": 1,
+          "title": "The Wealth Formula",
+          "parts": "Building Wealth · 5 chapters",
+          "ready": true,
+          "duration": "13:58"
+        },
+        {
+          "num": 2,
+          "title": "Leverage and Luck",
+          "parts": "Building Wealth · 6 chapters",
+          "ready": true,
+          "duration": "13:51"
+        },
+        {
+          "num": 3,
+          "title": "Clear Judgment",
+          "parts": "Building Judgment · 6 chapters",
+          "ready": true,
+          "duration": "13:43"
+        },
+        {
+          "num": 4,
+          "title": "The Happiness Skill",
+          "parts": "Learning Happiness · 9 chapters",
+          "ready": true,
+          "duration": "13:35"
+        },
+        {
+          "num": 5,
+          "title": "Save Yourself",
+          "parts": "Saving Yourself and Philosophy · 10 chapters",
+          "ready": true,
+          "duration": "18:50"
+        }
+      ],
+      "illustrations": {
+        "href": "books/the-almanack-of-naval-ravikant/#interactive-illustrations",
+        "count": 6
+      }
     },
     {
       "number": 81,

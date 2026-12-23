@@ -1,0 +1,377 @@
+{
+ "schema": "learning-center-map/1",
+ "note": "The Almanack of Naval Ravikant knowledge map for assets/viz.js. Five pillars = five episodes; 31 concept nodes, one for each guide chapter group with the combined chapters split out (1.3/1.4, 2.2/2.3, 2.5/2.6, 3.1/3.2, 3.3/3.4, 4.1/4.2); each node jumps to its part of the guide.",
+ "root": {
+  "id": "root",
+  "label": [
+   "Wealth and",
+   "Happiness"
+  ],
+  "title": "The Almanack of Naval Ravikant",
+  "chip": "Book overview",
+  "anchor": "#overview",
+  "explain": "The book’s two claims: wealth comes less from hours than from owning something only you can offer, multiplied by leverage and guided by judgment; and happiness is not the prize at the end of that road, but a separate skill you practise now.",
+  "example": "A mother calls from the kitchen: no, you’re going to go into business. She had seen what he was good at."
+ },
+ "pillars": [
+  {
+   "id": "ep1",
+   "label": [
+    "The Wealth",
+    "Formula"
+   ],
+   "title": "Episode 1: The Wealth Formula",
+   "chip": "Building Wealth, pp. 29–54 · 5 chapters",
+   "anchor": "#intro",
+   "side": "left",
+   "explain": "Seek wealth, not money or status: aim for things that earn, not for applause.",
+   "example": "Episode 1 script: Building Wealth, pp. 29–54 · 5 chapters.",
+   "link": "Building Wealth, pp. 29–54 · 5 chapters",
+   "children": [
+    {
+     "id": "intro",
+     "label": "Who is speaking?",
+     "title": "Before You Start: Who Is Speaking?",
+     "explain": "Read it as Tim Ferriss advises in the foreword: test every idea in your own life, and take nothing as gospel.",
+     "example": "His neighbourhood wasn’t very safe and his mother worked. So he went straight from school to the library and stayed until it closed. He had few friends. The best thinkers of…",
+     "link": "Episode 1",
+     "anchor": "#intro"
+    },
+    {
+     "id": "w1",
+     "label": "What wealth is",
+     "title": "Understand How Wealth Is Created",
+     "explain": "Seek wealth, not money or status: aim for things that earn, not for applause.",
+     "example": "Many people play the wealth game, in which both sides can gain. Others play the status game, in which someone can only rise if someone else goes down. Update: researchers point…",
+     "link": "Episode 1",
+     "anchor": "#w1"
+    },
+    {
+     "id": "w2",
+     "label": "Specific knowledge",
+     "title": "Find and Build Specific Knowledge",
+     "explain": "Your edge lies where curiosity, talent and history overlap.",
+     "example": "At fifteen or sixteen, Naval tells a friend that he is going to be an astrophysicist. From the kitchen his mother says: no, you’ll go into business. He is offended. What does she…",
+     "link": "Episode 1",
+     "anchor": "#w2"
+    },
+    {
+     "id": "longgames",
+     "label": "Long-term games",
+     "title": "Play Long-Term Games with Long-Term People",
+     "explain": "The big returns, in wealth, relationships and knowledge, come from compound interest, and compounding needs time with the same good people.",
+     "example": "He likes doing deals with the investor Elad Gil, who always rounds the last dollar in the other person’s favour. So Naval brings him every deal.",
+     "link": "Episode 1",
+     "anchor": "#w3"
+    },
+    {
+     "id": "account",
+     "label": "Accountability",
+     "title": "Take on Accountability",
+     "explain": "Take responsibility, and business risk, under your own name. You get the blame when it fails and the credit when it works.",
+     "example": "When Naval began to write about philosophy under his own name, people in his industry warned him that he was ending his career.",
+     "link": "Episode 1",
+     "anchor": "#w3"
+    },
+    {
+     "id": "w4",
+     "label": "Equity",
+     "title": "Build or Buy Equity",
+     "explain": "Ownership opens the door to more, and lets risk in too.",
+     "example": "A doctor sees patients all day, and the pay stops when the day does. If she also owns the clinic, it earns while she is on holiday. It can also lose money while she is on holiday.…",
+     "link": "Episode 1",
+     "anchor": "#w4"
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "label": [
+    "Leverage",
+    "and Luck"
+   ],
+   "title": "Episode 2: Leverage and Luck",
+   "chip": "Building Wealth, pp. 55–91 · 6 chapters",
+   "anchor": "#l1",
+   "side": "left",
+   "explain": "Code and media are the levers you can pick up without asking.",
+   "example": "Episode 2 script: Building Wealth, pp. 55–91 · 6 chapters.",
+   "link": "Building Wealth, pp. 55–91 · 6 chapters",
+   "children": [
+    {
+     "id": "l1",
+     "label": "Leverage",
+     "title": "Find a Position of Leverage",
+     "explain": "Code and media are the levers you can pick up without asking.",
+     "example": "A day labourer repairs the wall. A contractor runs the crew. A developer buys, rebuilds and sells the house. A fund manager backs a hundred developers. A company writes software…",
+     "link": "Episode 2",
+     "anchor": "#l1"
+    },
+    {
+     "id": "paidjudgment",
+     "label": "Paid for judgment",
+     "title": "Get Paid for Your Judgment",
+     "explain": "The more leverage you hold, the more each decision matters and the less the hours do.",
+     "example": "He imagines a leader who is right 85% of the time instead of 75%, steering a very large company. That small edge is worth a fortune. (The figures are his illustration.)",
+     "link": "Episode 2",
+     "anchor": "#l2"
+    },
+    {
+     "id": "hourprice",
+     "label": "Your hour’s price",
+     "title": "Prioritize and Focus",
+     "explain": "Set a high hourly rate for yourself, and don’t spend an hour on something worth less. Spend real time on the big three: where you live, who you are with, what you do.",
+     "example": "Long before he had money he told himself that his time was worth $5,000 an hour. He still caught himself arguing with an electrician.",
+     "link": "Episode 2",
+     "anchor": "#l2"
+    },
+    {
+     "id": "l3",
+     "label": "Work as play",
+     "title": "Find Work That Feels Like Play",
+     "explain": "Money can buy freedom, but only if your wants don’t grow as fast as your pay.",
+     "example": "In 1996 Naval told everyone at work that he was only there for a while and would soon start a company. Months passed. You’re still here? they asked. In the end he was so…",
+     "link": "Episode 2",
+     "anchor": "#l3"
+    },
+    {
+     "id": "getlucky",
+     "label": "How to get lucky",
+     "title": "How to Get Lucky",
+     "explain": "There are four kinds of luck: blind luck, luck from motion, luck you are skilled enough to notice, and luck that comes looking for you because of who you are.",
+     "example": "Someone else finds a sunken treasure ship, by blind luck, and has to come to you, the best deep-sea diver. The four kinds were set out by the neurologist James H. Austin (1978).",
+     "link": "Episode 2",
+     "anchor": "#l4"
+    },
+    {
+     "id": "patient",
+     "label": "Be patient",
+     "title": "Be Patient",
+     "explain": "Good people get good results on a long enough timescale, Naval believes. If you keep count, your patience runs out first.",
+     "example": "He looks back at the most able people he met at the start of his career and says nearly all did well in time. Update: that is his circle, not a sample.",
+     "link": "Episode 2",
+     "anchor": "#l4"
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "label": [
+    "Clear",
+    "Judgment"
+   ],
+   "title": "Episode 3: Clear Judgment",
+   "chip": "Building Judgment, pp. 93–123 · 6 chapters",
+   "anchor": "#j1",
+   "side": "left",
+   "explain": "Pick the direction with open eyes, then walk.",
+   "example": "Episode 3 script: Building Judgment, pp. 93–123 · 6 chapters.",
+   "link": "Building Judgment, pp. 93–123 · 6 chapters",
+   "children": [
+    {
+     "id": "judgment",
+     "label": "Judgment",
+     "title": "Judgment",
+     "explain": "Wisdom is knowing the long-term consequences of your actions. Judgment is wisdom applied to problems outside you.",
+     "example": "In an age of leverage, he says, one right decision can win everything. Hard work still matters: without it you develop neither judgment nor leverage.",
+     "link": "Episode 3",
+     "anchor": "#j1"
+    },
+    {
+     "id": "clearthink",
+     "label": "Thinking clearly",
+     "title": "How to Think Clearly",
+     "explain": "Clear thinkers know the basics so well that they can work the rest out again. What clouds us is the wish that things were different.",
+     "example": "When a business is going badly he says so out loud, to friends and partners, so that he can’t hide it from himself.",
+     "link": "Episode 3",
+     "anchor": "#j1"
+    },
+    {
+     "id": "identity",
+     "label": "Shed your identity",
+     "title": "Shed Your Identity to See Reality",
+     "explain": "Every label you wear asks you to defend it. Beliefs that arrive in a neat bundle deserve a second look, one by one.",
+     "example": "He once called himself a libertarian, and noticed that he was defending positions he had never thought through.",
+     "link": "Episode 3",
+     "anchor": "#j2"
+    },
+    {
+     "id": "decisions",
+     "label": "Honest decisions",
+     "title": "Learn the Skills of Decision-Making",
+     "explain": "Raise the bar for any conclusion that happens to suit you. Be honest without being cruel: praise the person, criticize the approach.",
+     "example": "In his 1974 Caltech speech, Richard Feynman said the first principle is that you must not fool yourself, and that you are the easiest person to fool.",
+     "link": "Episode 3",
+     "anchor": "#j2"
+    },
+    {
+     "id": "j3",
+     "label": "Mental models",
+     "title": "Collect Mental Models",
+     "explain": "A few simple tools, used every day, beat a long list you only admire.",
+     "example": "At 10% a year, $1 becomes $1.10, then $1.21, then $1.33. Leave it for thirty years and it is about $17. At 30% a year it would be about $2,620. The sum is right. Update: almost…",
+     "link": "Episode 3",
+     "anchor": "#j3"
+    },
+    {
+     "id": "j4",
+     "label": "Reading",
+     "title": "Learn to Love to Read",
+     "explain": "Read for love first. Depth follows.",
+     "example": "Everyone is stuck on some book. You can’t go on and you feel you mustn’t stop, so you give up reading for a while. Naval’s way out: no book has a right to be…",
+     "link": "Episode 3",
+     "anchor": "#j4"
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "label": [
+    "The Happiness",
+    "Skill"
+   ],
+   "title": "Episode 4: The Happiness Skill",
+   "chip": "Learning Happiness, pp. 127–155 · 9 chapters",
+   "anchor": "#h1",
+   "side": "right",
+   "explain": "Treat happiness as something to practise, and be gentle with those who can’t.",
+   "example": "Episode 4 script: Learning Happiness, pp. 127–155 · 9 chapters.",
+   "link": "Learning Happiness, pp. 127–155 · 9 chapters",
+   "children": [
+    {
+     "id": "learned",
+     "label": "Happiness is learned",
+     "title": "Happiness Is Learned",
+     "explain": "For Naval, happiness is a default state. It is what is left when the sense that something is missing goes away.",
+     "example": "Ten years earlier he would have scored himself two or three out of ten; at the time of the interview, nine. He gives most of the credit to practice, and a small part to money.",
+     "link": "Episode 4",
+     "anchor": "#h1"
+    },
+    {
+     "id": "choice",
+     "label": "Happiness is a choice",
+     "title": "Happiness Is a Choice",
+     "explain": "He calls happiness a choice you make and a skill you build. The mind is as trainable as the body. Depression is an illness, not a choice, and it can be treated.",
+     "example": "Elsewhere in the book he accepts a genetic range and sets chemical depression apart.",
+     "link": "Episode 4",
+     "anchor": "#h1"
+    },
+    {
+     "id": "h2",
+     "label": "Presence and peace",
+     "title": "Presence and Peace",
+     "explain": "Peace is what he means by happiness, and it only happens now.",
+     "example": "Sit down. No book, no music, no phone. Within a minute something says: get up, do something. Naval calls it nexting. Noticing that voice is already the…",
+     "link": "Episode 4",
+     "anchor": "#h2"
+    },
+    {
+     "id": "h3",
+     "label": "Desire and success",
+     "title": "Desire and Success",
+     "explain": "Money helps, but wanting less may help more.",
+     "example": "The new car hasn’t arrived, and every night he reads about it. It’s a silly object, he says; it won’t change my life. He isn’t hooked on the car. He is hooked on the…",
+     "link": "Episode 4",
+     "anchor": "#h3"
+    },
+    {
+     "id": "h4",
+     "label": "Envy and habits",
+     "title": "Envy and Habits",
+     "explain": "Stop comparing pieces; start choosing habits and company.",
+     "example": "He envied one man’s looks and another man’s money. Then he saw the catch: you can’t shop for pieces. It’s all of that person’s days, worries, family and temper, or nothing. He…",
+     "link": "Episode 4",
+     "anchor": "#h4"
+    },
+    {
+     "id": "h5",
+     "label": "Acceptance",
+     "title": "Find Happiness in Acceptance",
+     "explain": "Most misery sits in the space between wishing and choosing.",
+     "example": "After an event someone floods his inbox with a hundred pictures. A flash of annoyance: couldn’t you have picked a few? Then the question he has trained himself to ask: what is…",
+     "link": "Episode 4",
+     "anchor": "#h5"
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "label": [
+    "Save",
+    "Yourself"
+   ],
+   "title": "Episode 5: Save Yourself",
+   "chip": "Saving Yourself and Philosophy, pp. 157–203 · 10 chapters",
+   "anchor": "#s1",
+   "side": "right",
+   "explain": "Hard now and easy later usually beats easy now and hard later.",
+   "example": "Episode 5 script: Saving Yourself and Philosophy, pp. 157–203 · 10 chapters.",
+   "link": "Saving Yourself and Philosophy, pp. 157–203 · 10 chapters",
+   "children": [
+    {
+     "id": "s1",
+     "label": "Self and health",
+     "title": "Be Yourself, and Care for Yourself",
+     "explain": "Hard now and easy later usually beats easy now and hard later.",
+     "example": "The world can wait thirty minutes, says Naval, even if it is melting down. He doesn’t start his day until he has worked out. He didn’t find the time. He moved it to the…",
+     "link": "Episode 5",
+     "anchor": "#s1"
+    },
+    {
+     "id": "s2",
+     "label": "Meditation",
+     "title": "Meditation and Mental Strength",
+     "explain": "You don’t have to stop the monkey. You only have to see it.",
+     "example": "He is brushing his teeth, and in his head he is already giving a brilliant interview. He catches himself. Why can’t I just stand here and brush my teeth? He comes back, notices…",
+     "link": "Episode 5",
+     "anchor": "#s2"
+    },
+    {
+     "id": "s3",
+     "label": "Build and grow",
+     "title": "Build and Grow Yourself",
+     "explain": "Change your surroundings and your habits, and let time do the rest.",
+     "example": "Don’t announce that you will quit, if you won’t, he says. Be honest: I’m not ready. Then promise something smaller, out loud, to people who will remember. Keep it, and take the…",
+     "link": "Episode 5",
+     "anchor": "#s3"
+    },
+    {
+     "id": "s4",
+     "label": "Freedom",
+     "title": "Choosing to Free Yourself",
+     "explain": "The last freedom is freedom from your own reactions.",
+     "example": "He doesn’t claim to have escaped. The best case, he says, is that he is a rat who can look up at the clouds once in a while. Knowing that you are in a race is already…",
+     "link": "Episode 5",
+     "anchor": "#s4"
+    },
+    {
+     "id": "ph1",
+     "label": "Meaning and values",
+     "title": "Meaning and Values",
+     "explain": "No one can hand you a meaning; you can choose one and live by it.",
+     "example": "Then you have a child, he says, and suddenly the most important thing in the universe is outside your own body. It doesn’t prove anything about the cosmos. It only moves the…",
+     "link": "Episode 5",
+     "anchor": "#ph1"
+    },
+    {
+     "id": "ph2",
+     "label": "The present",
+     "title": "Rational Buddhism and the Present",
+     "explain": "Test ideas by living them, and live them now.",
+     "example": "An idea arrives, bright and complete, and you write it on the list for later. By then it has gone cold. Naval treats inspiration like fresh fruit: use it…",
+     "link": "Episode 5",
+     "anchor": "#ph2"
+    },
+    {
+     "id": "crit",
+     "label": "Weighing the book",
+     "title": "Weighing the Book",
+     "explain": "Keep the compass: learn, own, be honest, want less. Leave the promise.",
+     "example": "Ask ten successful founders how they did it and you will hear ten good stories. The people who did the same and failed weren’t invited. That doesn’t make the advice wrong. It…",
+     "link": "Episode 5",
+     "anchor": "#crit"
+    }
+   ]
+  }
+ ]
+}
